@@ -101,3 +101,22 @@ def test_save_json_creates_folders(tmp_path: Path) -> None:
     out_path = tmp_path / "nested" / "deeper" / "results.json"
     arena_eval_utils.save_json({"x": [1, 2]}, out_path)
     assert json.loads(out_path.read_text()) == {"x": [1, 2]}
+
+
+def test_baseline_model_pairs() -> None:
+    """Default compares each model to the first; all_pairs compares every pair."""
+    pairs = arena_eval_utils.baseline_model_pairs
+    models = ["a", "b", "c"]
+    assert pairs(models, all_pairs=False) == [("a", "b"), ("a", "c")]
+    assert pairs(models, all_pairs=True) == [("a", "b"), ("a", "c"), ("b", "c")]
+    assert pairs(["a"], all_pairs=True) == []
+
+
+def test_format_gap_cell() -> None:
+    """Gaps print in each metric's units, with a * only when significant."""
+    gap = {"gap": 0.04, "low": -0.01, "high": 0.09, "significant": False}
+    assert arena_eval_utils.format_gap_cell("win_rate", gap) == "+4 pts [-1, +9] "
+    gap = {"gap": 0.25, "low": 0.1, "high": 0.4, "significant": True}
+    assert arena_eval_utils.format_gap_cell("lives_taken", gap) == (
+        "+0.25 [+0.10, +0.40]*"
+    )

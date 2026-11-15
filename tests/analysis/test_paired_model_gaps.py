@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import arena_eval_utils
 import numpy as np
 import paired_model_gaps
 import pytest
@@ -82,7 +83,7 @@ def test_identical_models_have_no_gap() -> None:
     matches = fake_model_matches([True, False] * 50)
     pair_gaps = paired_model_gaps.gaps_on_shared_matches(matches, matches, [6])
     assert pair_gaps["matches"] == 100
-    for metric in paired_model_gaps.PER_MATCH_METRICS:
+    for metric in arena_eval_utils.PER_MATCH_METRICS:
         assert pair_gaps[metric]["gap"] == 0.0
         assert not pair_gaps[metric]["significant"]
     assert pair_gaps["only_baseline_won"] == pair_gaps["only_model_won"] == 0
@@ -119,15 +120,6 @@ def test_only_shared_matches_are_compared() -> None:
     assert gaps(baseline_matches, model_matches, [7]) is None  # none at level 7
 
 
-def test_baseline_model_pairs() -> None:
-    """Default compares each model to the first; all_pairs compares every pair."""
-    pairs = paired_model_gaps.baseline_model_pairs
-    models = ["a", "b", "c"]
-    assert pairs(models, all_pairs=False) == [("a", "b"), ("a", "c")]
-    assert pairs(models, all_pairs=True) == [("a", "b"), ("a", "c"), ("b", "c")]
-    assert pairs(["a"], all_pairs=True) == []
-
-
 def test_gap_table_and_json(tmp_path: Path) -> None:
     """The gap table shows each pair with marks, and the JSON keeps the details.
 
@@ -139,13 +131,13 @@ def test_gap_table_and_json(tmp_path: Path) -> None:
         "same": fake_model_matches([True] * 20 + [False] * 80),
         "better": fake_model_matches([True] * 60 + [False] * 40),
     }
-    pairs = paired_model_gaps.baseline_model_pairs(
+    pairs = arena_eval_utils.baseline_model_pairs(
         list(matches_by_model), all_pairs=False
     )
     all_pair_gaps = paired_model_gaps.pair_gaps_by_level(
         matches_by_model, pairs, level_names={6: "Hard"}
     )
-    lines = paired_model_gaps.gap_table_lines(all_pair_gaps)
+    lines = arena_eval_utils.gap_table_lines(all_pair_gaps)
 
     assert "same vs base" in lines[1] and "+0 pts [+0, +0] " in lines[1]
     assert "better vs base" in lines[2] and "+40 pts" in lines[2]
@@ -167,4 +159,4 @@ def test_gap_table_without_shared_matches() -> None:
         "b": fake_model_matches([True] * 5, level=7),
     }
     all_pair_gaps = paired_model_gaps.pair_gaps_by_level(matches_by_model, [("a", "b")])
-    assert "no shared matches" in paired_model_gaps.gap_table_lines(all_pair_gaps)[1]
+    assert "no shared matches" in arena_eval_utils.gap_table_lines(all_pair_gaps)[1]
