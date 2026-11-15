@@ -28,12 +28,14 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import json
 import math
-from pathlib import Path
 from typing import Any
 
 import numpy as np
+
+# arena_eval_utils.py sits next to this file; running the script puts this folder
+# on sys.path.
+from arena_eval_utils import Z_SCORE_95, add_out_argument, save_json
 
 # Win rate of the current baseline against Hard and above (att05, round 16).
 DEFAULT_BASELINE_WIN_RATE = 0.19
@@ -50,9 +52,6 @@ DEFAULT_SIMULATIONS = 4_000
 
 # Fixed random seed, so the same settings always give the same answers.
 SIMULATION_SEED = 0
-
-# z-score for a two-sided 95% range.
-Z_SCORE_95 = 1.959964
 
 # Largest match count the search tries before giving up.
 MAX_MATCHES = 100_000
@@ -392,11 +391,7 @@ def main() -> None:
         default=DEFAULT_SIMULATIONS,
         help="fake experiments per estimate (default: %(default)s)",
     )
-    parser.add_argument(
-        "--out",
-        type=Path,
-        help="also save the numbers to this JSON file",
-    )
+    add_out_argument(parser)
     args = parser.parse_args()
 
     tables = power_tables(
@@ -410,8 +405,7 @@ def main() -> None:
     print("\n".join(power_table_lines(tables)))
 
     if args.out:
-        args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(json.dumps(tables, indent=2) + "\n")
+        save_json(tables, args.out)
         print(f"\nSaved to {args.out}")
 
 

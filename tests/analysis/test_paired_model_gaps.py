@@ -2,36 +2,12 @@
 
 from __future__ import annotations
 
-import importlib
 import json
-import sys
 from pathlib import Path
-from types import ModuleType
 
 import numpy as np
+import paired_model_gaps
 import pytest
-
-ANALYSIS_DIR = Path(__file__).resolve().parents[1] / "analysis"
-
-
-def import_analysis_module(name: str) -> ModuleType:
-    """Import a script from analysis/, which is a folder of scripts, not a package.
-
-    The folder is put on sys.path, as it is when a script there is run directly, so
-    paired_model_gaps.py can import win_rate_ranges.py next to it.
-
-    Args:
-        name: The script's file name without ".py".
-
-    Returns:
-        The imported module.
-    """
-    if str(ANALYSIS_DIR) not in sys.path:
-        sys.path.insert(0, str(ANALYSIS_DIR))
-    return importlib.import_module(name)
-
-
-paired_model_gaps = import_analysis_module("paired_model_gaps")
 
 
 def fake_match(seed: int, level: int, won: bool) -> dict[str, object]:

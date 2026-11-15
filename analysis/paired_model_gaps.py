@@ -8,7 +8,7 @@ times). A gap is marked "*" when its range does not include 0, meaning the diffe
 is unlikely to be luck. The saved JSON also holds the exact McNemar test on wins
 (matches where only one of the two models won) as a p-value.
 
-Matches are loaded with win_rate_ranges.py, which this script reuses unchanged.
+Matches are loaded with the shared helpers in arena_eval_utils.py.
 
 Usage:
     uv run python analysis/paired_model_gaps.py NAME=runs/arena/DIR [NAME=DIR,...]
@@ -22,7 +22,6 @@ schedules into one model's matches. --out also saves the numbers as JSON.
 from __future__ import annotations
 
 import argparse
-import json
 import math
 from collections.abc import Callable
 from pathlib import Path
@@ -30,16 +29,18 @@ from typing import Any
 
 import numpy as np
 
-# win_rate_ranges.py sits next to this file; running the script puts this folder
+# arena_eval_utils.py sits next to this file; running the script puts this folder
 # on sys.path.
-from win_rate_ranges import (
+from arena_eval_utils import (
     ALL_LEVELS_LABEL,
     BOT_LEVEL_NAMES,
     ArenaMatch,
     ModelMatches,
+    add_models_argument,
+    add_out_argument,
     bot_level_groups,
-    load_arena_matches,
-    parse_model_argument,
+    load_matches_by_model,
+    save_json,
 )
 
 # Gap, range ends and significance of one metric between two models.
@@ -328,13 +329,12 @@ def save_gaps_json(all_pair_gaps: list[PairGapsByLevel], path: Path) -> None:
         all_pair_gaps: The output of pair_gaps_by_level.
         path: The JSON file to write; its parent folders are created if needed.
     """
-    path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "confidence": 0.95,
         "interval": f"paired bootstrap, {BOOTSTRAP_SAMPLES} samples",
         "comparisons": all_pair_gaps,
     }
-    path.write_text(json.dumps(payload, indent=2) + "\n")
+    save_json(payload, path)
 
 
 def main() -> None:
@@ -342,30 +342,20 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description="Gaps between models on the same matches, with 95%% ranges."
     )
-    parser.add_argument(
-        "models",
-        nargs="+",
-        type=parse_model_argument,
-        metavar="NAME=DIR[,DIR...]",
-        help="a model's name and its arena folder(s); the first is the baseline",
+    add_models_argument(
+        parser, "a model's name and its arena folder(s); the first is the baseline"
     )
     parser.add_argument(
         "--all-pairs",
         action="store_true",
         help="compare every pair of models, not only each one against the first",
     )
-    parser.add_argument(
-        "--out",
-        type=Path,
-        help="also save the numbers to this JSON file",
-    )
+    add_out_argument(parser)
     args = parser.parse_args()
     if len(args.models) < 2:
         parser.error("give at least two models to compare")
 
-    matches_by_model = {
-        model: load_arena_matches(folders) for model, folders in args.models
-    }
+    matches_by_model = load_matches_by_model(args.models)
     pairs = baseline_model_pairs(list(matches_by_model), args.all_pairs)
     all_pair_gaps = pair_gaps_by_level(matches_by_model, pairs)
     print(f"Gap on the same matches, {ALL_LEVELS_LABEL.lower()}: gap [95% range]")

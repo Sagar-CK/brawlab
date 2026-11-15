@@ -2,31 +2,8 @@
 
 from __future__ import annotations
 
-import importlib
-import sys
-from pathlib import Path
-from types import ModuleType
-
+import power_analysis
 import pytest
-
-ANALYSIS_DIR = Path(__file__).resolve().parents[1] / "analysis"
-
-
-def import_analysis_module(name: str) -> ModuleType:
-    """Import a script from analysis/, which is a folder of scripts, not a package.
-
-    Args:
-        name: The script's file name without ".py".
-
-    Returns:
-        The imported module.
-    """
-    if str(ANALYSIS_DIR) not in sys.path:
-        sys.path.insert(0, str(ANALYSIS_DIR))
-    return importlib.import_module(name)
-
-
-power_analysis = import_analysis_module("power_analysis")
 
 # Fewer fake experiments than the default, to keep the tests fast.
 TEST_SIMULATIONS = 2_000
