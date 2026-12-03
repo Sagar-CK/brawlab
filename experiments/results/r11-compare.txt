@@ -1,0 +1,84 @@
+== schedule seed 0
+
+Wins
+                              r6-f25               att05                iter               teach                both
+Hard                   30% (9 of 30)       23% (7 of 30)      33% (10 of 30)       13% (4 of 30)       13% (4 of 30)
+Extreme                 3% (1 of 30)       23% (7 of 30)        7% (2 of 30)       10% (3 of 30)       13% (4 of 30)
+Chosen                  7% (2 of 30)       10% (3 of 30)        0% (0 of 30)       13% (4 of 30)        0% (0 of 30)
+Hard and above        13% (12 of 90)      19% (17 of 90)      13% (12 of 90)      12% (11 of 90)        9% (8 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+r6-f25           damage    341 /    561   stocks 1.37 / 2.86   self-destructs 0.08   input changes per s 7.9
+att05            damage    388 /    543   stocks 1.63 / 2.73   self-destructs 0.16   input changes per s 8.0
+iter             damage    376 /    532   stocks 1.53 / 2.81   self-destructs 0.14   input changes per s 8.1
+teach            damage    353 /    513   stocks 1.37 / 2.86   self-destructs 0.21   input changes per s 7.8
+both             damage    345 /    495   stocks 1.44 / 2.90   self-destructs 0.27   input changes per s 7.9
+
+Against r6-f25 on the same matches, Hard and above (mean difference per match)
+att05            wins +0.06 (se 0.06, n 90)   damage margin +65.07 (se 21.65, n 90)   stocks taken +0.27 (se 0.13, n 90)
+iter             wins +0.00 (se 0.04, n 90)   damage margin +63.53 (se 17.43, n 90)   stocks taken +0.17 (se 0.11, n 90)
+teach            wins -0.01 (se 0.05, n 90)   damage margin +60.29 (se 20.14, n 90)   stocks taken +0.00 (se 0.12, n 90)
+both             wins -0.04 (se 0.04, n 90)   damage margin +70.58 (se 19.19, n 90)   stocks taken +0.08 (se 0.11, n 90)
+iter against att05: wins -0.06 (se 0.05, n 90)   damage margin -1.54 (se 18.95, n 90)   stocks taken -0.10 (se 0.12, n 90)
+teach against att05: wins -0.07 (se 0.06, n 90)   damage margin -4.78 (se 19.29, n 90)   stocks taken -0.27 (se 0.13, n 90)
+both against att05: wins -0.10 (se 0.05, n 90)   damage margin +5.51 (se 20.69, n 90)   stocks taken -0.19 (se 0.11, n 90)
+teach against iter: wins -0.01 (se 0.05, n 90)   damage margin -3.24 (se 19.07, n 90)   stocks taken -0.17 (se 0.12, n 90)
+both against iter: wins -0.04 (se 0.04, n 90)   damage margin +7.05 (se 18.67, n 90)   stocks taken -0.09 (se 0.11, n 90)
+both against teach: wins -0.03 (se 0.04, n 90)   damage margin +10.29 (se 18.30, n 90)   stocks taken +0.08 (se 0.12, n 90)
+== schedule seed 1
+
+Wins
+                              r6-f25               att05                iter                both
+Hard                   13% (4 of 30)       20% (6 of 30)       17% (5 of 30)       20% (6 of 30)
+Extreme                 7% (2 of 30)       17% (5 of 30)       13% (4 of 30)       10% (3 of 30)
+Chosen                  3% (1 of 30)       10% (3 of 30)       13% (4 of 30)        7% (2 of 30)
+Hard and above          8% (7 of 90)      16% (14 of 90)      14% (13 of 90)      12% (11 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+r6-f25           damage    325 /    562   stocks 1.32 / 2.92   self-destructs 0.10   input changes per s 7.8
+att05            damage    362 /    537   stocks 1.61 / 2.78   self-destructs 0.11   input changes per s 8.0
+iter             damage    351 /    549   stocks 1.41 / 2.81   self-destructs 0.14   input changes per s 8.0
+both             damage    346 /    512   stocks 1.41 / 2.87   self-destructs 0.16   input changes per s 8.0
+
+Against r6-f25 on the same matches, Hard and above (mean difference per match)
+att05            wins +0.08 (se 0.05, n 90)   damage margin +62.84 (se 19.24, n 90)   stocks taken +0.29 (se 0.12, n 90)
+iter             wins +0.07 (se 0.04, n 90)   damage margin +40.19 (se 17.12, n 90)   stocks taken +0.09 (se 0.12, n 90)
+both             wins +0.04 (se 0.04, n 90)   damage margin +70.85 (se 17.59, n 90)   stocks taken +0.09 (se 0.12, n 90)
+iter against att05: wins -0.01 (se 0.06, n 90)   damage margin -22.65 (se 18.27, n 90)   stocks taken -0.20 (se 0.13, n 90)
+both against att05: wins -0.03 (se 0.04, n 90)   damage margin +8.01 (se 19.45, n 90)   stocks taken -0.20 (se 0.11, n 90)
+both against iter: wins -0.02 (se 0.05, n 90)   damage margin +30.66 (se 16.34, n 90)   stocks taken +0.00 (se 0.14, n 90)
+                                             att05            iter           teach            both         teacher
+matches                                         90              90              90              90             300
+attack presses/min                            33.2            33.4            30.9            32.2            38.7
+lands first                                    30%             32%             32%             33%             37%
+hit first                                      16%             16%             16%             15%             16%
+neither                                        54%             53%             52%             52%             47%
+                                             att05            iter           teach            both         teacher
+matches                                         90              90              90              90             300
+opening hits taken/min                         9.6             9.7            10.0             9.9             8.5
+hits per opening (combo length)               3.26            3.42            3.33            3.32            3.22
+  after own attack                       2.9 (30%)       2.6 (26%)       2.8 (28%)       2.9 (29%)       2.8 (33%)
+  after own dodge                        1.2 (13%)       1.5 (15%)       1.5 (15%)       1.7 (17%)        0.6 (7%)
+  after own both                         1.5 (15%)       1.5 (16%)       1.4 (14%)       1.2 (12%)       1.8 (22%)
+  after own neither                      4.0 (42%)       4.1 (43%)       4.4 (44%)       4.1 (42%)       3.2 (38%)
+                                             att05            iter           teach            both         teacher
+matches                                         90              90              90              90             300
+minutes                                      318.6           311.7           290.2           287.4          1011.1
+light presses/min                             22.8            24.5            21.9            23.2            27.3
+heavy presses/min                             10.3             8.9             9.0             9.0            11.4
+dodge presses/min                             39.5            40.1            37.4            38.5            35.6
+jump presses/min                              53.9            54.7            53.2            55.4            50.7
+hits taken/min                                31.4            33.2            33.5            32.7            27.3
+damage per hit taken                           4.9             4.6             4.8             4.7             4.9
+hits dealt/min                                21.7            22.8            24.2            22.7            33.6
+damage per hit dealt                           5.0             4.8             4.5             4.8             4.7
+close attacks faced/min                       20.1            21.5            21.0            20.9            19.1
+answered by dodge/jump in 250 ms               40%             38%             39%             39%             34%
+median answer ms                              48.0            48.0            48.0            48.0            48.0
+hit within 500 ms                              42%             41%             42%             43%             38%
+median distance                                765             750             748             753             799
+share of time within 300                       17%             17%             17%             17%             16%
+{"ckpt": "runs/modal/v5-512x8-r9-ft2000-att05/ckpt-002000.pt", "good": 981, "bad": 1124, "p_start_good": 0.6705, "p_start_bad": 0.3649, "auc": 0.7172}
+{"ckpt": "runs/modal/v5-512x8-r11-iter/ckpt-002000.pt", "good": 981, "bad": 1124, "p_start_good": 0.6199, "p_start_bad": 0.3082, "auc": 0.7274}
+{"ckpt": "runs/modal/v5-512x8-r11-teach/ckpt-002000.pt", "good": 981, "bad": 1124, "p_start_good": 0.6166, "p_start_bad": 0.2713, "auc": 0.7491}
+{"ckpt": "runs/modal/v5-512x8-r11-both/ckpt-002000.pt", "good": 981, "bad": 1124, "p_start_good": 0.5932, "p_start_bad": 0.2436, "auc": 0.7511}

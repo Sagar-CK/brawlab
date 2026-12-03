@@ -1,0 +1,47 @@
+
+Wins
+                            baseline            c1k-2000   r5a-f50-3000@3000 r5b-f25-12500@12500   r5b-f50-5000@5000   r5b-f50-7500@7500    r6-f50-9500@9500  r6-f25-16000@15500
+Hard                    0% (0 of 30)        7% (2 of 30)       10% (3 of 30)       23% (7 of 30)       13% (4 of 30)        7% (2 of 30)       17% (5 of 30)       30% (9 of 30)
+Extreme                 0% (0 of 30)        0% (0 of 30)       10% (3 of 30)       10% (3 of 30)        7% (2 of 30)       20% (6 of 30)       13% (4 of 30)        3% (1 of 30)
+Chosen                  3% (1 of 30)       10% (3 of 30)        0% (0 of 30)        0% (0 of 30)       10% (3 of 30)        3% (1 of 30)        3% (1 of 30)        7% (2 of 30)
+Hard and above          1% (1 of 90)        6% (5 of 90)        7% (6 of 90)      11% (10 of 90)       10% (9 of 90)       10% (9 of 90)      11% (10 of 90)      13% (12 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+baseline         damage    120 /    605   stocks 0.38 / 2.99   self-destructs 0.07   input changes per s 8.1
+c1k-2000         damage    272 /    587   stocks 1.16 / 2.92   self-destructs 0.10   input changes per s 8.1
+r5a-f50-3000@3000 damage    314 /    576   stocks 1.16 / 2.91   self-destructs 0.06   input changes per s 8.0
+r5b-f25-12500@12500 damage    324 /    565   stocks 1.29 / 2.84   self-destructs 0.08   input changes per s 8.0
+r5b-f50-5000@5000 damage    332 /    567   stocks 1.27 / 2.89   self-destructs 0.11   input changes per s 7.9
+r5b-f50-7500@7500 damage    335 /    575   stocks 1.29 / 2.90   self-destructs 0.06   input changes per s 8.0
+r6-f50-9500@9500 damage    335 /    564   stocks 1.36 / 2.88   self-destructs 0.11   input changes per s 8.0
+r6-f25-16000@15500 damage    341 /    561   stocks 1.37 / 2.86   self-destructs 0.08   input changes per s 7.9
+
+Against baseline on the same matches, Hard and above (mean difference per match)
+c1k-2000         wins +0.04 (se 0.02, n 90)   damage margin +170.22 (se 15.36, n 90)   stocks taken +0.78 (se 0.09, n 90)
+r5a-f50-3000@3000 wins +0.06 (se 0.03, n 90)   damage margin +223.05 (se 17.01, n 90)   stocks taken +0.78 (se 0.11, n 90)
+r5b-f25-12500@12500 wins +0.10 (se 0.04, n 90)   damage margin +244.18 (se 18.25, n 90)   stocks taken +0.91 (se 0.11, n 90)
+r5b-f50-5000@5000 wins +0.09 (se 0.03, n 90)   damage margin +250.11 (se 18.06, n 90)   stocks taken +0.89 (se 0.10, n 90)
+r5b-f50-7500@7500 wins +0.09 (se 0.03, n 90)   damage margin +245.05 (se 17.28, n 90)   stocks taken +0.91 (se 0.11, n 90)
+r6-f50-9500@9500 wins +0.10 (se 0.04, n 90)   damage margin +256.72 (se 16.07, n 90)   stocks taken +0.98 (se 0.10, n 90)
+r6-f25-16000@15500 wins +0.12 (se 0.04, n 90)   damage margin +265.46 (se 18.57, n 90)   stocks taken +0.99 (se 0.12, n 90)
+r5a-f50-3000@3000 against c1k-2000: wins +0.01 (se 0.04, n 90)   damage margin +52.84 (se 16.72, n 90)   stocks taken +0.00 (se 0.12, n 90)
+r5b-f25-12500@12500 against c1k-2000: wins +0.06 (se 0.04, n 90)   damage margin +73.97 (se 18.07, n 90)   stocks taken +0.13 (se 0.11, n 90)
+r5b-f50-5000@5000 against c1k-2000: wins +0.04 (se 0.04, n 90)   damage margin +79.90 (se 18.60, n 90)   stocks taken +0.11 (se 0.11, n 90)
+r5b-f50-7500@7500 against c1k-2000: wins +0.04 (se 0.04, n 90)   damage margin +74.83 (se 17.82, n 90)   stocks taken +0.13 (se 0.12, n 90)
+r6-f50-9500@9500 against c1k-2000: wins +0.06 (se 0.04, n 90)   damage margin +86.50 (se 18.35, n 90)   stocks taken +0.20 (se 0.12, n 90)
+r6-f25-16000@15500 against c1k-2000: wins +0.08 (se 0.04, n 90)   damage margin +95.25 (se 18.73, n 90)   stocks taken +0.21 (se 0.13, n 90)
+r5b-f25-12500@12500 against r5a-f50-3000@3000: wins +0.04 (se 0.04, n 90)   damage margin +21.13 (se 21.24, n 90)   stocks taken +0.13 (se 0.12, n 90)
+r5b-f50-5000@5000 against r5a-f50-3000@3000: wins +0.03 (se 0.04, n 90)   damage margin +27.06 (se 19.79, n 90)   stocks taken +0.11 (se 0.12, n 90)
+r5b-f50-7500@7500 against r5a-f50-3000@3000: wins +0.03 (se 0.04, n 90)   damage margin +21.99 (se 20.85, n 90)   stocks taken +0.13 (se 0.12, n 90)
+r6-f50-9500@9500 against r5a-f50-3000@3000: wins +0.04 (se 0.04, n 90)   damage margin +33.67 (se 19.95, n 90)   stocks taken +0.20 (se 0.12, n 90)
+r6-f25-16000@15500 against r5a-f50-3000@3000: wins +0.07 (se 0.04, n 90)   damage margin +42.41 (se 18.32, n 90)   stocks taken +0.21 (se 0.12, n 90)
+r5b-f50-5000@5000 against r5b-f25-12500@12500: wins -0.01 (se 0.05, n 90)   damage margin +5.93 (se 21.39, n 90)   stocks taken -0.02 (se 0.12, n 90)
+r5b-f50-7500@7500 against r5b-f25-12500@12500: wins -0.01 (se 0.05, n 90)   damage margin +0.86 (se 19.30, n 90)   stocks taken +0.00 (se 0.12, n 90)
+r6-f50-9500@9500 against r5b-f25-12500@12500: wins +0.00 (se 0.05, n 90)   damage margin +12.53 (se 20.04, n 90)   stocks taken +0.07 (se 0.12, n 90)
+r6-f25-16000@15500 against r5b-f25-12500@12500: wins +0.02 (se 0.04, n 90)   damage margin +21.28 (se 21.33, n 90)   stocks taken +0.08 (se 0.12, n 90)
+r5b-f50-7500@7500 against r5b-f50-5000@5000: wins +0.00 (se 0.04, n 90)   damage margin -5.06 (se 19.86, n 90)   stocks taken +0.02 (se 0.13, n 90)
+r6-f50-9500@9500 against r5b-f50-5000@5000: wins +0.01 (se 0.04, n 90)   damage margin +6.61 (se 17.47, n 90)   stocks taken +0.09 (se 0.12, n 90)
+r6-f25-16000@15500 against r5b-f50-5000@5000: wins +0.03 (se 0.05, n 90)   damage margin +15.35 (se 21.02, n 90)   stocks taken +0.10 (se 0.12, n 90)
+r6-f50-9500@9500 against r5b-f50-7500@7500: wins +0.01 (se 0.04, n 90)   damage margin +11.67 (se 17.79, n 90)   stocks taken +0.07 (se 0.12, n 90)
+r6-f25-16000@15500 against r5b-f50-7500@7500: wins +0.03 (se 0.05, n 90)   damage margin +20.42 (se 20.28, n 90)   stocks taken +0.08 (se 0.13, n 90)
+r6-f25-16000@15500 against r6-f50-9500@9500: wins +0.02 (se 0.05, n 90)   damage margin +8.75 (se 21.17, n 90)   stocks taken +0.01 (se 0.12, n 90)

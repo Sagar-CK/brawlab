@@ -1,0 +1,85 @@
+== schedule seed 0
+
+Wins
+                               att05                sft2          sft2-att05                  sc                 scn
+Hard                   23% (7 of 30)       17% (5 of 30)      50% (15 of 30)       13% (4 of 30)       30% (9 of 30)
+Extreme                23% (7 of 30)       17% (5 of 30)       20% (6 of 30)        7% (2 of 30)       23% (7 of 30)
+Chosen                 10% (3 of 30)       17% (5 of 30)       23% (7 of 30)        7% (2 of 30)       10% (3 of 30)
+Hard and above        19% (17 of 90)      17% (15 of 90)      31% (28 of 90)        9% (8 of 90)      21% (19 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+att05            damage    388 /    543   stocks 1.63 / 2.73   self-destructs 0.16   input changes per s 8.0
+sft2             damage    355 /    547   stocks 1.52 / 2.79   self-destructs 0.06   input changes per s 7.9
+sft2-att05       damage    406 /    532   stocks 1.84 / 2.62   self-destructs 0.11   input changes per s 8.0
+sc               damage    369 /    566   stocks 1.42 / 2.88   self-destructs 0.09   input changes per s 8.0
+scn              damage    386 /    571   stocks 1.68 / 2.77   self-destructs 0.02   input changes per s 7.8
+
+Against att05 on the same matches, Hard and above (mean difference per match)
+sft2             wins -0.02 (se 0.05, n 90)   damage margin -37.71 (se 20.62, n 90)   stocks taken -0.11 (se 0.11, n 90)
+sft2-att05       wins +0.12 (se 0.06, n 90)   damage margin +28.78 (se 19.50, n 90)   stocks taken +0.21 (se 0.11, n 90)
+sc               wins -0.10 (se 0.04, n 90)   damage margin -41.44 (se 19.32, n 90)   stocks taken -0.21 (se 0.11, n 90)
+scn              wins +0.02 (se 0.06, n 90)   damage margin -29.60 (se 19.81, n 90)   stocks taken +0.04 (se 0.11, n 90)
+sft2-att05 against sft2: wins +0.14 (se 0.07, n 90)   damage margin +66.49 (se 19.97, n 90)   stocks taken +0.32 (se 0.13, n 90)
+sc against sft2: wins -0.08 (se 0.05, n 90)   damage margin -3.73 (se 18.13, n 90)   stocks taken -0.10 (se 0.11, n 90)
+scn against sft2: wins +0.04 (se 0.06, n 90)   damage margin +8.11 (se 21.81, n 90)   stocks taken +0.16 (se 0.13, n 90)
+sc against sft2-att05: wins -0.22 (se 0.05, n 90)   damage margin -70.22 (se 19.96, n 90)   stocks taken -0.42 (se 0.12, n 90)
+scn against sft2-att05: wins -0.10 (se 0.06, n 90)   damage margin -58.38 (se 18.38, n 90)   stocks taken -0.17 (se 0.11, n 90)
+scn against sc: wins +0.12 (se 0.05, n 90)   damage margin +11.84 (se 21.17, n 90)   stocks taken +0.26 (se 0.12, n 90)
+== schedule seed 1
+
+Wins
+                               att05                sft2          sft2-att05                  sc                 scn
+Hard                   20% (6 of 30)       10% (3 of 30)       13% (4 of 30)       23% (7 of 30)       20% (6 of 30)
+Extreme                17% (5 of 30)       10% (3 of 30)       13% (4 of 30)       13% (4 of 30)       10% (3 of 30)
+Chosen                 10% (3 of 30)        7% (2 of 30)       10% (3 of 30)       20% (6 of 30)       10% (3 of 30)
+Hard and above        16% (14 of 90)        9% (8 of 90)      12% (11 of 90)      19% (17 of 90)      13% (12 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+att05            damage    362 /    537   stocks 1.61 / 2.78   self-destructs 0.11   input changes per s 8.0
+sft2             damage    330 /    565   stocks 1.24 / 2.89   self-destructs 0.12   input changes per s 8.0
+sft2-att05       damage    375 /    551   stocks 1.53 / 2.84   self-destructs 0.08   input changes per s 7.9
+sc               damage    393 /    564   stocks 1.64 / 2.74   self-destructs 0.10   input changes per s 8.0
+scn              damage    364 /    557   stocks 1.48 / 2.86   self-destructs 0.10   input changes per s 7.8
+
+Against att05 on the same matches, Hard and above (mean difference per match)
+sft2             wins -0.07 (se 0.05, n 90)   damage margin -60.38 (se 19.70, n 90)   stocks taken -0.37 (se 0.12, n 90)
+sft2-att05       wins -0.03 (se 0.05, n 90)   damage margin -1.35 (se 18.77, n 90)   stocks taken -0.08 (se 0.11, n 90)
+sc               wins +0.03 (se 0.05, n 90)   damage margin +4.10 (se 21.49, n 90)   stocks taken +0.03 (se 0.12, n 90)
+scn              wins -0.02 (se 0.05, n 90)   damage margin -19.07 (se 18.78, n 90)   stocks taken -0.13 (se 0.10, n 90)
+sft2-att05 against sft2: wins +0.03 (se 0.05, n 90)   damage margin +59.02 (se 17.24, n 90)   stocks taken +0.29 (se 0.12, n 90)
+sc against sft2: wins +0.10 (se 0.05, n 90)   damage margin +64.47 (se 20.15, n 90)   stocks taken +0.40 (se 0.11, n 90)
+scn against sft2: wins +0.04 (se 0.04, n 90)   damage margin +41.31 (se 19.21, n 90)   stocks taken +0.23 (se 0.12, n 90)
+sc against sft2-att05: wins +0.07 (se 0.05, n 90)   damage margin +5.45 (se 21.20, n 90)   stocks taken +0.11 (se 0.11, n 90)
+scn against sft2-att05: wins +0.01 (se 0.05, n 90)   damage margin -17.71 (se 17.54, n 90)   stocks taken -0.06 (se 0.11, n 90)
+scn against sc: wins -0.06 (se 0.05, n 90)   damage margin -23.16 (se 19.56, n 90)   stocks taken -0.17 (se 0.12, n 90)
+                                        sft2-att05              sc             scn         teacher
+matches                                         90              90              90             300
+attack presses/min                            34.0            35.1            33.0            38.7
+lands first                                    30%             29%             29%             37%
+hit first                                      17%             18%             19%             16%
+neither                                        53%             53%             52%             47%
+                                        sft2-att05              sc             scn         teacher
+matches                                         90              90              90             300
+opening hits taken/min                         9.6            10.1            10.2             8.5
+hits per opening (combo length)                3.3            3.35            3.25            3.22
+  after own attack                       3.1 (32%)       3.1 (31%)       3.0 (30%)       2.8 (33%)
+  after own dodge                        1.3 (14%)       1.3 (13%)       1.1 (11%)        0.6 (7%)
+  after own both                         1.5 (16%)       1.8 (18%)       2.1 (20%)       1.8 (22%)
+  after own neither                      3.7 (38%)       3.8 (38%)       4.0 (39%)       3.2 (38%)
+                                        sft2-att05              sc             scn         teacher
+matches                                         90              90              90             300
+minutes                                      315.8           315.1           315.2          1011.1
+light presses/min                             22.8            24.1            20.0            27.3
+heavy presses/min                             11.2            11.0            13.1            11.4
+dodge presses/min                             39.2            42.1            37.9            35.6
+jump presses/min                              54.0            52.4            51.5            50.7
+hits taken/min                                31.7            33.7            33.1            27.3
+damage per hit taken                           4.8             4.8             4.9             4.9
+hits dealt/min                                24.4            23.7            23.9            33.6
+damage per hit dealt                           4.8             4.4             4.6             4.7
+close attacks faced/min                       19.9            20.2            20.7            19.1
+answered by dodge/jump in 250 ms               39%             39%             37%             34%
+median answer ms                              48.0            48.0            48.0            48.0
+hit within 500 ms                              40%             42%             41%             38%
+median distance                                765             752             747             799
+share of time within 300                       16%             17%             17%             16%

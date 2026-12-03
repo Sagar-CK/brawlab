@@ -1,0 +1,57 @@
+
+Wins
+                            baseline            c1k-2000        r6-f25@15500          oc20@16000          oc60@16000
+Hard                    0% (0 of 30)        7% (2 of 30)       30% (9 of 30)        7% (2 of 30)        3% (1 of 30)
+Extreme                 0% (0 of 30)        0% (0 of 30)        3% (1 of 30)        3% (1 of 30)        3% (1 of 30)
+Chosen                  3% (1 of 30)       10% (3 of 30)        7% (2 of 30)        0% (0 of 30)        7% (2 of 30)
+Hard and above          1% (1 of 90)        6% (5 of 90)      13% (12 of 90)        3% (3 of 90)        4% (4 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+baseline         damage    120 /    605   stocks 0.38 / 2.99   self-destructs 0.07   input changes per s 8.1
+c1k-2000         damage    272 /    587   stocks 1.16 / 2.92   self-destructs 0.10   input changes per s 8.1
+r6-f25@15500     damage    341 /    561   stocks 1.37 / 2.86   self-destructs 0.08   input changes per s 7.9
+oc20@16000       damage    274 /    530   stocks 1.00 / 2.94   self-destructs 0.16   input changes per s 6.9
+oc60@16000       damage    211 /    499   stocks 0.74 / 2.96   self-destructs 0.21   input changes per s 6.1
+
+Against baseline on the same matches, Hard and above (mean difference per match)
+c1k-2000         wins +0.04 (se 0.02, n 90)   damage margin +170.22 (se 15.36, n 90)   stocks taken +0.78 (se 0.09, n 90)
+r6-f25@15500     wins +0.12 (se 0.04, n 90)   damage margin +265.46 (se 18.57, n 90)   stocks taken +0.99 (se 0.12, n 90)
+oc20@16000       wins +0.02 (se 0.02, n 90)   damage margin +229.06 (se 15.73, n 90)   stocks taken +0.62 (se 0.10, n 90)
+oc60@16000       wins +0.03 (se 0.02, n 90)   damage margin +197.50 (se 16.80, n 90)   stocks taken +0.37 (se 0.10, n 90)
+r6-f25@15500 against c1k-2000: wins +0.08 (se 0.04, n 90)   damage margin +95.25 (se 18.73, n 90)   stocks taken +0.21 (se 0.13, n 90)
+oc20@16000 against c1k-2000: wins -0.02 (se 0.03, n 90)   damage margin +58.85 (se 18.92, n 90)   stocks taken -0.16 (se 0.12, n 90)
+oc60@16000 against c1k-2000: wins -0.01 (se 0.03, n 90)   damage margin +27.29 (se 16.10, n 90)   stocks taken -0.41 (se 0.11, n 90)
+oc20@16000 against r6-f25@15500: wins -0.10 (se 0.04, n 90)   damage margin -36.40 (se 18.22, n 90)   stocks taken -0.37 (se 0.11, n 90)
+oc60@16000 against r6-f25@15500: wins -0.09 (se 0.04, n 90)   damage margin -67.96 (se 21.35, n 90)   stocks taken -0.62 (se 0.13, n 90)
+oc60@16000 against oc20@16000: wins +0.01 (se 0.03, n 90)   damage margin -31.56 (se 16.75, n 90)   stocks taken -0.26 (se 0.12, n 90)
+                                             r6f25            oc20            oc60         teacher
+matches                                         90              90              90             300
+attack presses/min                            37.5            35.7            39.1            38.7
+lands first                                    27%             25%             24%             37%
+hit first                                      23%             22%             22%             16%
+neither                                        51%             53%             54%             47%
+                                             r6f25            oc20            oc60         teacher
+matches                                         90              90              90             300
+opening hits taken/min                        10.5            11.7            12.2             8.5
+hits per opening (combo length)               3.41            3.48            3.61            3.22
+  after own attack                       4.0 (38%)       4.5 (38%)       5.0 (41%)       2.8 (33%)
+  after own dodge                         0.8 (8%)        0.7 (6%)        0.7 (5%)        0.6 (7%)
+  after own both                         2.1 (20%)       1.7 (15%)       1.3 (10%)       1.8 (22%)
+  after own neither                      3.5 (34%)       4.8 (41%)       5.3 (44%)       3.2 (38%)
+                                             r6f25            oc20            oc60         teacher
+matches                                         90              90              90             300
+minutes                                      295.4           248.3           217.8          1011.1
+light presses/min                             26.4            23.1            25.8            27.3
+heavy presses/min                             11.1            12.6            13.3            11.4
+dodge presses/min                             34.5            32.6            34.7            35.6
+jump presses/min                              52.2            47.6            44.3            50.7
+hits taken/min                                35.8            40.8            44.0            27.3
+damage per hit taken                           4.8             4.7             4.7             4.9
+hits dealt/min                                23.5            21.3            19.9            33.6
+damage per hit dealt                           4.4             4.7             4.4             4.7
+close attacks faced/min                       21.3            20.3            20.9            19.1
+answered by dodge/jump in 250 ms               36%             27%             21%             34%
+median answer ms                              48.0            64.0            64.0            48.0
+hit within 500 ms                              43%             48%             51%             38%
+median distance                                752             771             774             799
+share of time within 300                       17%             17%             18%             16%

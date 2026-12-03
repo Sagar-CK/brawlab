@@ -1,0 +1,126 @@
+== schedules 0, 1 and 2 pooled
+
+Wins
+                               att05          sft2-att05                sft3          sft3-att05
+Hard                  22% (20 of 90)      29% (26 of 90)      24% (22 of 90)      28% (25 of 90)
+Extreme               21% (19 of 90)      21% (19 of 90)      16% (14 of 90)      20% (18 of 90)
+Chosen                12% (11 of 90)      18% (16 of 90)        7% (6 of 90)       10% (9 of 90)
+Hard and above       19% (50 of 270)     23% (61 of 270)     16% (42 of 270)     19% (52 of 270)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+att05            damage    378 /    540   stocks 1.64 / 2.75   self-destructs 0.12   input changes per s 8.0
+sft2-att05       damage    398 /    541   stocks 1.70 / 2.72   self-destructs 0.12   input changes per s 8.0
+sft3             damage    363 /    561   stocks 1.50 / 2.82   self-destructs 0.07   input changes per s 7.8
+sft3-att05       damage    384 /    541   stocks 1.60 / 2.76   self-destructs 0.11   input changes per s 7.9
+
+Against att05 on the same matches, Hard and above (mean difference per match)
+sft2-att05       wins +0.04 (se 0.03, n 270)   damage margin +19.04 (se 11.56, n 270)   stocks taken +0.07 (se 0.07, n 270)
+sft3             wins -0.03 (se 0.03, n 270)   damage margin -35.32 (se 12.11, n 270)   stocks taken -0.14 (se 0.07, n 270)
+sft3-att05       wins +0.01 (se 0.03, n 270)   damage margin +5.42 (se 12.81, n 270)   stocks taken -0.04 (se 0.07, n 270)
+sft3 against sft2-att05: wins -0.07 (se 0.03, n 270)   damage margin -54.36 (se 12.62, n 270)   stocks taken -0.20 (se 0.07, n 270)
+sft3-att05 against sft2-att05: wins -0.03 (se 0.03, n 270)   damage margin -13.61 (se 12.35, n 270)   stocks taken -0.11 (se 0.07, n 270)
+sft3-att05 against sft3: wins +0.04 (se 0.03, n 270)   damage margin +40.74 (se 12.52, n 270)   stocks taken +0.10 (se 0.07, n 270)
+
+== schedules 0 and 1 pooled: the bases
+
+Wins
+                                sft2                sft3
+Hard                   13% (8 of 60)      22% (13 of 60)
+Extreme                13% (8 of 60)       10% (6 of 60)
+Chosen                 12% (7 of 60)        7% (4 of 60)
+Hard and above       13% (23 of 180)     13% (23 of 180)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+sft2             damage    342 /    556   stocks 1.38 / 2.84   self-destructs 0.09   input changes per s 7.9
+sft3             damage    361 /    570   stocks 1.47 / 2.86   self-destructs 0.07   input changes per s 7.8
+
+Against sft2 on the same matches, Hard and above (mean difference per match)
+sft3             wins +0.00 (se 0.03, n 180)   damage margin +4.80 (se 13.23, n 180)   stocks taken +0.08 (se 0.08, n 180)
+
+== schedule seed 0
+
+Wins
+                          sft2-att05                sft3          sft3-att05
+Hard                  50% (15 of 30)       13% (4 of 30)      37% (11 of 30)
+Extreme                20% (6 of 30)       10% (3 of 30)      33% (10 of 30)
+Chosen                 23% (7 of 30)        7% (2 of 30)       20% (6 of 30)
+Hard and above        31% (28 of 90)       10% (9 of 90)      30% (27 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+sft2-att05       damage    406 /    532   stocks 1.84 / 2.62   self-destructs 0.11   input changes per s 8.0
+sft3             damage    366 /    576   stocks 1.49 / 2.88   self-destructs 0.09   input changes per s 7.8
+sft3-att05       damage    388 /    520   stocks 1.72 / 2.59   self-destructs 0.12   input changes per s 7.9
+
+Against sft2-att05 on the same matches, Hard and above (mean difference per match)
+sft3             wins -0.21 (se 0.06, n 90)   damage margin -84.12 (se 20.80, n 90)   stocks taken -0.36 (se 0.12, n 90)
+sft3-att05       wins -0.01 (se 0.06, n 90)   damage margin -5.05 (se 22.72, n 90)   stocks taken -0.12 (se 0.14, n 90)
+sft3-att05 against sft3: wins +0.20 (se 0.06, n 90)   damage margin +79.07 (se 22.76, n 90)   stocks taken +0.23 (se 0.12, n 90)
+
+== schedule seed 1
+
+Wins
+                          sft2-att05                sft3          sft3-att05
+Hard                   13% (4 of 30)       30% (9 of 30)       27% (8 of 30)
+Extreme                13% (4 of 30)       10% (3 of 30)       20% (6 of 30)
+Chosen                 10% (3 of 30)        7% (2 of 30)        0% (0 of 30)
+Hard and above        12% (11 of 90)      16% (14 of 90)      16% (14 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+sft2-att05       damage    375 /    551   stocks 1.53 / 2.84   self-destructs 0.08   input changes per s 7.9
+sft3             damage    356 /    564   stocks 1.44 / 2.83   self-destructs 0.06   input changes per s 7.8
+sft3-att05       damage    384 /    561   stocks 1.53 / 2.81   self-destructs 0.11   input changes per s 7.9
+
+Against sft2-att05 on the same matches, Hard and above (mean difference per match)
+sft3             wins +0.03 (se 0.05, n 90)   damage margin -31.80 (se 19.61, n 90)   stocks taken -0.09 (se 0.12, n 90)
+sft3-att05       wins +0.03 (se 0.05, n 90)   damage margin -1.02 (se 20.02, n 90)   stocks taken +0.00 (se 0.11, n 90)
+sft3-att05 against sft3: wins +0.00 (se 0.05, n 90)   damage margin +30.78 (se 20.10, n 90)   stocks taken +0.09 (se 0.12, n 90)
+
+== schedule seed 2
+
+Wins
+                          sft2-att05                sft3          sft3-att05
+Hard                   23% (7 of 30)       30% (9 of 30)       20% (6 of 30)
+Extreme                30% (9 of 30)       27% (8 of 30)        7% (2 of 30)
+Chosen                 20% (6 of 30)        7% (2 of 30)       10% (3 of 30)
+Hard and above        24% (22 of 90)      21% (19 of 90)      12% (11 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+sft2-att05       damage    413 /    541   stocks 1.73 / 2.70   self-destructs 0.18   input changes per s 8.0
+sft3             damage    367 /    542   stocks 1.57 / 2.74   self-destructs 0.08   input changes per s 7.9
+sft3-att05       damage    380 /    543   stocks 1.53 / 2.89   self-destructs 0.09   input changes per s 7.9
+
+Against sft2-att05 on the same matches, Hard and above (mean difference per match)
+sft3             wins -0.03 (se 0.06, n 90)   damage margin -47.15 (se 24.70, n 90)   stocks taken -0.17 (se 0.12, n 90)
+sft3-att05       wins -0.12 (se 0.05, n 90)   damage margin -34.77 (se 21.40, n 90)   stocks taken -0.20 (se 0.12, n 90)
+sft3-att05 against sft3: wins -0.09 (se 0.05, n 90)   damage margin +12.38 (se 21.75, n 90)   stocks taken -0.03 (se 0.12, n 90)
+                                        sft2-att05            sft3      sft3-att05         teacher
+matches                                         90              90              90             300
+attack presses/min                            34.0            35.1            35.5            38.7
+lands first                                    30%             28%             30%             37%
+hit first                                      17%             23%             18%             16%
+neither                                        53%             50%             52%             47%
+                                        sft2-att05            sft3      sft3-att05         teacher
+matches                                         90              90              90             300
+opening hits taken/min                         9.6            10.4             9.7             8.5
+hits per opening (combo length)                3.3            3.55            3.28            3.22
+  after own attack                       3.1 (32%)       3.9 (37%)       2.9 (29%)       2.8 (33%)
+  after own dodge                        1.3 (14%)        0.7 (7%)       1.1 (11%)        0.6 (7%)
+  after own both                         1.5 (16%)       2.2 (21%)       1.8 (19%)       1.8 (22%)
+  after own neither                      3.7 (38%)       3.6 (35%)       4.0 (41%)       3.2 (38%)
+                                        sft2-att05            sft3      sft3-att05         teacher
+matches                                         90              90              90             300
+minutes                                      315.8           309.2           300.0          1011.1
+light presses/min                             22.8            24.1            25.1            27.3
+heavy presses/min                             11.2            10.9            10.3            11.4
+dodge presses/min                             39.2            33.3            36.0            35.6
+jump presses/min                              54.0            52.2            52.8            50.7
+hits taken/min                                31.7            36.7            31.9            27.3
+damage per hit taken                           4.8             4.6             4.9             4.9
+hits dealt/min                                24.4            22.2            25.5            33.6
+damage per hit dealt                           4.8             4.8             4.6             4.7
+close attacks faced/min                       19.9            19.9            21.2            19.1
+answered by dodge/jump in 250 ms               39%             36%             38%             34%
+median answer ms                              48.0            48.0            64.0            48.0
+hit within 500 ms                              40%             43%             40%             38%
+median distance                                765             768             757             799
+share of time within 300                       16%             16%             17%             16%

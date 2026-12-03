@@ -1,0 +1,97 @@
+== schedule seed 0
+
+Wins
+                              r6-f25               att05                 sft           sft-att05                sft2          sft2-att05
+Hard                   30% (9 of 30)       23% (7 of 30)       20% (6 of 30)       27% (8 of 30)       17% (5 of 30)      50% (15 of 30)
+Extreme                 3% (1 of 30)       23% (7 of 30)       10% (3 of 30)        7% (2 of 30)       17% (5 of 30)       20% (6 of 30)
+Chosen                  7% (2 of 30)       10% (3 of 30)       13% (4 of 30)       10% (3 of 30)       17% (5 of 30)       23% (7 of 30)
+Hard and above        13% (12 of 90)      19% (17 of 90)      14% (13 of 90)      14% (13 of 90)      17% (15 of 90)      31% (28 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+r6-f25           damage    341 /    561   stocks 1.37 / 2.86   self-destructs 0.08   input changes per s 7.9
+att05            damage    388 /    543   stocks 1.63 / 2.73   self-destructs 0.16   input changes per s 8.0
+sft              damage    329 /    548   stocks 1.42 / 2.83   self-destructs 0.13   input changes per s 7.8
+sft-att05        damage    368 /    551   stocks 1.54 / 2.83   self-destructs 0.14   input changes per s 7.7
+sft2             damage    355 /    547   stocks 1.52 / 2.79   self-destructs 0.06   input changes per s 7.9
+sft2-att05       damage    406 /    532   stocks 1.84 / 2.62   self-destructs 0.11   input changes per s 8.0
+
+Against r6-f25 on the same matches, Hard and above (mean difference per match)
+att05            wins +0.06 (se 0.06, n 90)   damage margin +65.07 (se 21.65, n 90)   stocks taken +0.27 (se 0.13, n 90)
+sft              wins +0.01 (se 0.05, n 90)   damage margin +0.46 (se 20.41, n 90)   stocks taken +0.06 (se 0.12, n 90)
+sft-att05        wins +0.01 (se 0.05, n 90)   damage margin +36.26 (se 18.05, n 90)   stocks taken +0.18 (se 0.12, n 90)
+sft2             wins +0.03 (se 0.05, n 90)   damage margin +27.36 (se 18.95, n 90)   stocks taken +0.16 (se 0.13, n 90)
+sft2-att05       wins +0.18 (se 0.06, n 90)   damage margin +93.85 (se 18.17, n 90)   stocks taken +0.48 (se 0.12, n 90)
+sft against att05: wins -0.04 (se 0.06, n 90)   damage margin -64.60 (se 23.17, n 90)   stocks taken -0.21 (se 0.13, n 90)
+sft-att05 against att05: wins -0.04 (se 0.05, n 90)   damage margin -28.81 (se 19.67, n 90)   stocks taken -0.09 (se 0.12, n 90)
+sft2 against att05: wins -0.02 (se 0.05, n 90)   damage margin -37.71 (se 20.62, n 90)   stocks taken -0.11 (se 0.11, n 90)
+sft2-att05 against att05: wins +0.12 (se 0.06, n 90)   damage margin +28.78 (se 19.50, n 90)   stocks taken +0.21 (se 0.11, n 90)
+sft-att05 against sft: wins +0.00 (se 0.05, n 90)   damage margin +35.80 (se 20.48, n 90)   stocks taken +0.12 (se 0.13, n 90)
+sft2 against sft: wins +0.02 (se 0.05, n 90)   damage margin +26.90 (se 18.51, n 90)   stocks taken +0.10 (se 0.12, n 90)
+sft2-att05 against sft: wins +0.17 (se 0.06, n 90)   damage margin +93.38 (se 21.61, n 90)   stocks taken +0.42 (se 0.12, n 90)
+sft2 against sft-att05: wins +0.02 (se 0.05, n 90)   damage margin -8.90 (se 17.27, n 90)   stocks taken -0.02 (se 0.12, n 90)
+sft2-att05 against sft-att05: wins +0.17 (se 0.05, n 90)   damage margin +57.59 (se 19.46, n 90)   stocks taken +0.30 (se 0.12, n 90)
+sft2-att05 against sft2: wins +0.14 (se 0.07, n 90)   damage margin +66.49 (se 19.97, n 90)   stocks taken +0.32 (se 0.13, n 90)
+== schedule seed 1
+
+Wins
+                              r6-f25               att05                 sft           sft-att05                sft2          sft2-att05
+Hard                   13% (4 of 30)       20% (6 of 30)       30% (9 of 30)       20% (6 of 30)       10% (3 of 30)       13% (4 of 30)
+Extreme                 7% (2 of 30)       17% (5 of 30)       10% (3 of 30)       17% (5 of 30)       10% (3 of 30)       13% (4 of 30)
+Chosen                  3% (1 of 30)       10% (3 of 30)        7% (2 of 30)        3% (1 of 30)        7% (2 of 30)       10% (3 of 30)
+Hard and above          8% (7 of 90)      16% (14 of 90)      16% (14 of 90)      13% (12 of 90)        9% (8 of 90)      12% (11 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+r6-f25           damage    325 /    562   stocks 1.32 / 2.92   self-destructs 0.10   input changes per s 7.8
+att05            damage    362 /    537   stocks 1.61 / 2.78   self-destructs 0.11   input changes per s 8.0
+sft              damage    318 /    559   stocks 1.33 / 2.80   self-destructs 0.03   input changes per s 8.0
+sft-att05        damage    389 /    564   stocks 1.56 / 2.81   self-destructs 0.08   input changes per s 7.8
+sft2             damage    330 /    565   stocks 1.24 / 2.89   self-destructs 0.12   input changes per s 8.0
+sft2-att05       damage    375 /    551   stocks 1.53 / 2.84   self-destructs 0.08   input changes per s 7.9
+
+Against r6-f25 on the same matches, Hard and above (mean difference per match)
+att05            wins +0.08 (se 0.05, n 90)   damage margin +62.84 (se 19.24, n 90)   stocks taken +0.29 (se 0.12, n 90)
+sft              wins +0.08 (se 0.05, n 90)   damage margin -3.00 (se 20.04, n 90)   stocks taken +0.01 (se 0.12, n 90)
+sft-att05        wins +0.06 (se 0.05, n 90)   damage margin +62.09 (se 21.28, n 90)   stocks taken +0.23 (se 0.11, n 90)
+sft2             wins +0.01 (se 0.04, n 90)   damage margin +2.46 (se 17.56, n 90)   stocks taken -0.08 (se 0.11, n 90)
+sft2-att05       wins +0.04 (se 0.04, n 90)   damage margin +61.49 (se 20.22, n 90)   stocks taken +0.21 (se 0.10, n 90)
+sft against att05: wins +0.00 (se 0.05, n 90)   damage margin -65.85 (se 22.18, n 90)   stocks taken -0.28 (se 0.11, n 90)
+sft-att05 against att05: wins -0.02 (se 0.05, n 90)   damage margin -0.75 (se 20.15, n 90)   stocks taken -0.06 (se 0.11, n 90)
+sft2 against att05: wins -0.07 (se 0.05, n 90)   damage margin -60.38 (se 19.70, n 90)   stocks taken -0.37 (se 0.12, n 90)
+sft2-att05 against att05: wins -0.03 (se 0.05, n 90)   damage margin -1.35 (se 18.77, n 90)   stocks taken -0.08 (se 0.11, n 90)
+sft-att05 against sft: wins -0.02 (se 0.05, n 90)   damage margin +65.09 (se 20.95, n 90)   stocks taken +0.22 (se 0.11, n 90)
+sft2 against sft: wins -0.07 (se 0.04, n 90)   damage margin +5.47 (se 18.96, n 90)   stocks taken -0.09 (se 0.13, n 90)
+sft2-att05 against sft: wins -0.03 (se 0.05, n 90)   damage margin +64.49 (se 19.85, n 90)   stocks taken +0.20 (se 0.11, n 90)
+sft2 against sft-att05: wins -0.04 (se 0.05, n 90)   damage margin -59.62 (se 19.40, n 90)   stocks taken -0.31 (se 0.11, n 90)
+sft2-att05 against sft-att05: wins -0.01 (se 0.05, n 90)   damage margin -0.60 (se 19.35, n 90)   stocks taken -0.02 (se 0.11, n 90)
+sft2-att05 against sft2: wins +0.03 (se 0.05, n 90)   damage margin +59.02 (se 17.24, n 90)   stocks taken +0.29 (se 0.12, n 90)
+                                             r6f25           att05            sft2      sft2-att05         teacher
+matches                                         90              90              90              90             300
+attack presses/min                            37.5            33.2            36.1            34.0            38.7
+lands first                                    27%             30%             27%             30%             37%
+hit first                                      23%             16%             22%             17%             16%
+neither                                        51%             54%             51%             53%             47%
+                                             r6f25           att05            sft2      sft2-att05         teacher
+matches                                         90              90              90              90             300
+opening hits taken/min                        10.5             9.6            10.2             9.6             8.5
+hits per opening (combo length)               3.41            3.26            3.45             3.3            3.22
+  after own attack                       4.0 (38%)       2.9 (30%)       3.7 (36%)       3.1 (32%)       2.8 (33%)
+  after own dodge                         0.8 (8%)       1.2 (13%)        0.8 (8%)       1.3 (14%)        0.6 (7%)
+  after own both                         2.1 (20%)       1.5 (15%)       2.1 (21%)       1.5 (16%)       1.8 (22%)
+  after own neither                      3.5 (34%)       4.0 (42%)       3.6 (35%)       3.7 (38%)       3.2 (38%)
+                                             r6f25           att05            sft2      sft2-att05         teacher
+matches                                         90              90              90              90             300
+minutes                                      295.4           318.6           300.8           315.8          1011.1
+light presses/min                             26.4            22.8            24.7            22.8            27.3
+heavy presses/min                             11.1            10.3            11.4            11.2            11.4
+dodge presses/min                             34.5            39.5            34.6            39.2            35.6
+jump presses/min                              52.2            53.9            51.8            54.0            50.7
+hits taken/min                                35.8            31.4            35.2            31.7            27.3
+damage per hit taken                           4.8             4.9             4.6             4.8             4.9
+hits dealt/min                                23.5            21.7            22.1            24.4            33.6
+damage per hit dealt                           4.4             5.0             4.8             4.8             4.7
+close attacks faced/min                       21.3            20.1            20.2            19.9            19.1
+answered by dodge/jump in 250 ms               36%             40%             36%             39%             34%
+median answer ms                              48.0            48.0            48.0            48.0            48.0
+hit within 500 ms                              43%             42%             42%             40%             38%
+median distance                                752             765             775             765             799
+share of time within 300                       17%             17%             17%             16%             16%

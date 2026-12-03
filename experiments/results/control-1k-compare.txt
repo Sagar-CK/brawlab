@@ -1,0 +1,32 @@
+
+Wins
+                            baseline          control-r2             c1k-500            c1k-2000       c1k-2000@1000            base-500
+Hard                    0% (0 of 30)        3% (1 of 30)        3% (1 of 30)        7% (2 of 30)        7% (2 of 30)        7% (2 of 30)
+Extreme                 0% (0 of 30)        3% (1 of 30)        7% (2 of 30)        0% (0 of 30)       10% (3 of 30)        0% (0 of 30)
+Chosen                  3% (1 of 30)       13% (4 of 30)        0% (0 of 30)       10% (3 of 30)        3% (1 of 30)        7% (2 of 30)
+Hard and above          1% (1 of 90)        7% (6 of 90)        3% (3 of 90)        6% (5 of 90)        7% (6 of 90)        4% (4 of 90)
+
+Per match, Hard and above: damage dealt / taken, stocks taken / lost
+baseline         damage    120 /    605   stocks 0.38 / 2.99   self-destructs 0.07   input changes per s 8.1
+control-r2       damage    223 /    580   stocks 0.93 / 2.91   self-destructs 0.07   input changes per s 8.1
+c1k-500          damage    222 /    562   stocks 0.76 / 2.97   self-destructs 0.13   input changes per s 8.0
+c1k-2000         damage    272 /    587   stocks 1.16 / 2.92   self-destructs 0.10   input changes per s 8.1
+c1k-2000@1000    damage    247 /    569   stocks 0.94 / 2.93   self-destructs 0.06   input changes per s 7.8
+base-500         damage    131 /    584   stocks 0.53 / 2.96   self-destructs 0.07   input changes per s 8.3
+
+Against baseline on the same matches, Hard and above (mean difference per match)
+control-r2       wins +0.06 (se 0.02, n 90)   damage margin +128.37 (se 12.52, n 90)   stocks taken +0.56 (se 0.09, n 90)
+c1k-500          wins +0.02 (se 0.02, n 90)   damage margin +145.53 (se 13.14, n 90)   stocks taken +0.38 (se 0.10, n 90)
+c1k-2000         wins +0.04 (se 0.02, n 90)   damage margin +170.22 (se 15.36, n 90)   stocks taken +0.78 (se 0.09, n 90)
+c1k-2000@1000    wins +0.06 (se 0.02, n 90)   damage margin +163.34 (se 15.26, n 90)   stocks taken +0.57 (se 0.11, n 90)
+base-500         wins +0.03 (se 0.02, n 90)   damage margin +32.59 (se 13.93, n 90)   stocks taken +0.16 (se 0.10, n 90)
+c1k-500 against control-r2: wins -0.03 (se 0.03, n 90)   damage margin +17.16 (se 13.78, n 90)   stocks taken -0.18 (se 0.11, n 90)
+c1k-2000 against control-r2: wins -0.01 (se 0.03, n 90)   damage margin +41.85 (se 16.82, n 90)   stocks taken +0.22 (se 0.11, n 90)
+c1k-2000@1000 against control-r2: wins +0.00 (se 0.04, n 90)   damage margin +34.97 (se 16.44, n 90)   stocks taken +0.01 (se 0.12, n 90)
+base-500 against control-r2: wins -0.02 (se 0.03, n 90)   damage margin -95.78 (se 13.07, n 90)   stocks taken -0.40 (se 0.10, n 90)
+c1k-2000 against c1k-500: wins +0.02 (se 0.03, n 90)   damage margin +24.69 (se 15.42, n 90)   stocks taken +0.40 (se 0.10, n 90)
+c1k-2000@1000 against c1k-500: wins +0.03 (se 0.03, n 90)   damage margin +17.81 (se 16.38, n 90)   stocks taken +0.19 (se 0.11, n 90)
+base-500 against c1k-500: wins +0.01 (se 0.03, n 90)   damage margin -112.94 (se 13.52, n 90)   stocks taken -0.22 (se 0.12, n 90)
+c1k-2000@1000 against c1k-2000: wins +0.01 (se 0.03, n 90)   damage margin -6.88 (se 17.01, n 90)   stocks taken -0.21 (se 0.11, n 90)
+base-500 against c1k-2000: wins -0.01 (se 0.03, n 90)   damage margin -137.63 (se 16.58, n 90)   stocks taken -0.62 (se 0.11, n 90)
+base-500 against c1k-2000@1000: wins -0.02 (se 0.04, n 90)   damage margin -130.75 (se 15.12, n 90)   stocks taken -0.41 (se 0.12, n 90)
