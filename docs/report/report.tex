@@ -1,0 +1,244 @@
+\documentclass{article}
+% Brawl Lab report draft. Overleaf compiles this file as main.tex.
+\usepackage[final,nonatbib]{neurips_2026}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array}
+\usepackage{graphicx,float}
+\graphicspath{{state-figures/}}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\makeatletter
+\renewcommand{\@noticestring}{COMS 4776: Neural Networks and Deep Learning. Working report, November 16, 2026.}
+\makeatother
+\newcommand{\todoitem}{\item[$\square$]}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\title{Brawl Lab: Action-Policy Study and Size Pilot}
+\author{Sagar Chethan Kumar \And Rohith Kanathur}
+\begin{document}
+\raggedbottom
+\maketitle
+
+This report records the action-policy study, the completed one-seed size-pilot training, and the remaining comparisons. The offline learning curves in Section~\ref{sec:pilot} are measured. Live evaluation is paused with incomplete model totals, so it supports no model ranking yet. Appendix~\ref{app:planned-figures} contains synthetic examples of the planned analyses.
+
+\section{Question and starting point}
+
+How do network size, recent history, and policy design affect learning to play Brawlhalla from demonstrations? We will first choose a practical network size within one architecture family, then study history and individual design choices. Behavior cloning (BC), our supervised fine-tuning (SFT) stage, learns the expert's buttons. These comparisons use plain imitation before return weighting or reinforcement learning (RL).
+
+We will reuse the existing structured-state recorder, arena, and pooled v6 architecture. Earlier training runs inform the design but are exploratory: some training data reused development setups, and historical model comparisons changed several ingredients together. The new comparison starts from random weights and audited data. Its conclusions concern imitation under this protocol; the best history length may change after teacher corrections or RL.
+
+The current scope uses structured game state. Pixels and world models are deferred. Return-weighted imitation and Proximal Policy Optimization (PPO), which updates the policy from its own games, are the next training comparisons; teacher corrections, return conditioning, and self-play remain possible follow-ups rather than requirements for the first report.
+
+\section{A benchmark fixed before training}
+
+Two independent banks reserve match setups: one for development and one for final evaluation. Each bank has 50 setups per opponent level, played from both fighter slots, giving 100 games per level. A setup specifies the game seed, legend pair, stage, opponent level, and match rules. Legends and stages will be distributed across the bank rather than exhausting every combination.
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Opponent levels & Use & Reporting \\
+\midrule
+Dummy & Basic functionality & Separate diagnostic \\
+Weak, Easy, Medium & Lower ladder & Each level separately \\
+Hard, Extreme, Chosen & Main comparison & Each level and their mean \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Every policy and the Chosen reference will play the same setups. Each game earns 1 point for a win, 0.5 for a draw, and 0 for a loss. The primary score is the equally weighted mean of these points against Hard, Extreme, and Chosen. Figures express this mean as a percentage of possible points. Easy and the other levels remain visible in every full scorecard. Secondary measures are damage dealt minus taken, lives taken minus lost, recovery failures, and decision latency. The existing low-damage-death measure will be labeled as a self-destruct proxy until checked against recorded play.
+
+The game build, arena build, action sampling, decision cadence, match limit, and tie rule are fixed for each comparison. The current pilot stops on ordinary runner or validation errors, retaining raw attempts and independently verified completed games. It has no automatic retries or restart allowance. A reviewed repair must preserve the frozen setup and checkpoint identities; resource pauses resume only unfinished entries. Invalid attempts do not supply winner labels. Reportable live comparisons require complete banks, with both sides of each setup kept together in analysis.
+
+Development results guide choices. The final bank remains sealed until the model configurations, checkpoints, analysis, and comparison family are fixed. Training collection must exclude both banks, and all reused data must pass the same overlap check. Once final results are opened, further tuning requires a new final bank.
+
+\section{Observations and demonstrations}
+
+We will retain the latest collector's full structured recordings: both fighters' positions, velocities, damage, lives, movement resources, combat state, held weapons, and controls; items, active powers, moving platforms, and world timers. Verified game tables supply stage geometry and legend/weapon information. The controlled fighter is identified explicitly, and each observation contains only information available before the target action is applied.
+
+We will record Chosen playing against the full bot ladder, with both fighter slots represented. Initially, only Chosen-controlled perspectives supply action targets; when both fighters are Chosen, both perspectives may be used. Opponent-level sampling weights will be fixed before training. Lower-level bots' actions remain in the recordings as opponent behavior, not as expert targets for this experiment.
+
+Existing compatible matches can supply these demonstrations. Geometry and legend information can be joined from tables, and histories and future-button targets can be repacked. Missing combat fields or objects lost through recorder overflow require new logging and collection; they cannot be reconstructed by filling in zeros. We will verify action timing and recorded/live input agreement before freezing the dataset. A recorder revision applies to the common dataset for all compared models.
+
+Training, offline validation, and offline test splits will be made by whole match, grouping duplicate setups and both fighter perspectives. The offline splits measure prediction quality; the development and final banks measure autonomous play. Dataset hashes, exclusions, mixture weights, preprocessing, and game-table hashes will be recorded with every run. Input-subset experiments will mask fields later while preserving the original recordings.
+
+\section{One reference policy}
+
+Our starting family is pooled v6. The existing 512-wide, eight-layer configuration has approximately 31 million parameters; this is a starting point, not an established optimum. Small shared networks encode objects, which are summed by category and combined with fighter and world features into one vector per tick. Learned embeddings represent identities such as legend, weapon, stage, and move. A causal transformer with eight attention heads and rotary position encoding processes the recent vectors. The size study varies temporal width while holding depth and the object encoder fixed.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{policy-overview.pdf}
+\caption{The starting policy family. We first compare temporal widths, then histories at a fixed chosen width. Later comparisons change one component at a time.}
+\end{figure}
+
+Four independent heads predict the next four ticks of controls, each as a distribution over 1,024 combinations of ten buttons. During play, only the next-tick action is sampled and applied; the policy then observes again. An autoregressive action head and entity attention remain separate later experiments.
+
+For a history $h_t$ ending at tick $t$, the imitation loss is
+\[
+\mathcal L_{\mathrm{BC}}=-\frac{1}{2.5}\mathbb E_{\mathcal D}
+\sum_{j=1}^{4} w_j\log\pi_{\theta,j}(a^*_{t+j}\mid h_t),
+\qquad (w_1,w_2,w_3,w_4)=(1,0.5,0.5,0.5).
+\]
+Here $\mathcal D$ is the frozen demonstration dataset, $a^*$ is Chosen's applied control, and $j$ identifies a future tick. These fixed weights preserve the existing multi-tick prediction objective; they do not depend on reward or whether an attack succeeds. Labels beyond a match boundary are masked.
+
+\section{Training length and fair comparisons}
+
+Model size and training duration belong in the same experiment. Larger transformers can reach a target loss in fewer updates, sometimes enough to offset their slower updates (\href{https://arxiv.org/abs/2002.11794}{Li et al., 2020}). Compute-optimal language-model studies likewise vary size and training duration together (\href{https://arxiv.org/abs/2203.15556}{Hoffmann et al., 2022}). These findings motivate our comparison; their numerical scaling rules are not established for game policies.
+
+We will retain checkpoints throughout training and show two views of each learning curve. Loss and development score against GPU-hours answer what a fixed compute budget buys. The same measurements against processed expert ticks answer how efficiently the model learns from demonstrations. Equal exposure is a useful controlled slice, but cannot by itself establish the best model for a compute budget or its eventual performance.
+
+The first pilot compared widths 256, 384, and 512 (10.5, 19.0, and 30.7 million parameters) with one seed and up to two H100 allocation-hours each. All used the same frozen data, 64-tick history, batch construction, and optimizer. A 100-update warmup followed by a constant learning rate lets us inspect learning across durations without treating the early part of a long cosine schedule as an optimized short run. The pilot saved checkpoints near 15, 30, 60, and 90 minutes and at the stopping limit. These curves describe this recipe; they are not evidence that every size has been optimally trained.
+
+After the pilot, choose a small set of common compute limits and an equal tuning allowance per arm, then confirm the useful comparisons with three seeds. For a budget-specific result, match the learning-rate schedule to that budget and allow each arm the same tuning opportunity. Retain the full curves and report whether they are still improving. Extensions are declared for the comparison family before more training; a flat curve over the observed range is not proof of convergence.
+
+Count one supervised tick as one expert decision timestamp with its available future-action labels. Repeated presentations count again; context-only ticks and the four prediction heads do not create additional examples. Report dataset size separately from presentations. Pair sampling order within each seed, log actual valid target counts, and match targets per update where feasible. Equal compute may therefore include different numbers of updates or passes through the data.
+
+GPU-hours mean elapsed allocation time on the same hardware, including loading, compilation, offline validation, and checkpointing. Record optimization throughput separately and report live-evaluation cost alongside training. This measures operational cost, not hardware-independent FLOPs. The total study budget must also include tuning, all seeds, failed runs, and a reserve.
+
+\clearpage
+\section{Measured size pilot, November 15--16}
+\label{sec:pilot}
+
+All three training runs completed. They share the frozen dataset, 64-tick history, eight layers, eight attention heads, and one training seed per width. Offline validation uses the same 128 matches and 57,128 target timestamps. Table~\ref{tab:pilot} reports the final time-budget checkpoints selected for live play; intermediate minimum-loss checkpoints do not replace them.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{rrrrrr}
+\toprule
+Width & Parameters & Updates & H100 hours & Ticks (billions) & End loss \\
+\midrule
+256 & 10,523,656 & 45,802 & 1.9394 & 1.1315 & 0.23855 \\
+384 & 19,024,134 & 46,287 & 1.9390 & 1.1435 & 0.23565 \\
+512 & 30,670,853 & 47,297 & 1.9398 & 1.1684 & 0.23963 \\
+\bottomrule
+\end{tabular}
+\caption{Measured budget endpoints. Hours include allocation overhead; tick counts include repeated supervised presentations. End loss is next-action validation loss in nats.}
+\label{tab:pilot}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{measured-loss-vs-allocation.pdf}\hfill
+\includegraphics[width=0.49\linewidth]{measured-loss-vs-exposure.pdf}
+\caption{Measured learning curves from the same checkpoints. Left: the pilot's allocation-time cost. Right: exposure to supervised timestamps. Width labels identify the three policies; no live-game scores appear here.}
+\label{fig:measured-size}
+\end{figure}
+
+The endpoint losses are close under this recipe. One training seed per width cannot establish a repeatable size advantage, and prediction loss does not establish stronger play. Allocation time includes compilation and other overhead, so it need not order the widths by examples processed. These curves do not show convergence or optimal tuning for each size.
+
+The live comparison is paused at the user's request, with 802 of 2,800 required games validated: Chosen reference 700, width 256 at 74, and widths 384 and 512 at 14 each. The balanced 14-game validation subset remains in every arm's total. Batch 0046 stopped on a recorded/live input mismatch; its unvalidated attempts are retained separately. The worker, private autoplay, and scheduled monitor are off. Resumption requires review of this failure and an explicit request to continue.
+
+Every arm must finish exactly the same 700 setup/slot entries. Only then will the report include all opponent levels, win/draw/loss counts, stock measures, and the primary score. Paired bootstrap intervals will resample setup IDs while retaining both slots, conditional on the single training seed per width. The early eight-game smoke and separate arena-repair diagnostics are excluded. The final bank remains sealed.
+
+The frozen endpoints, schedules, and hashes are recorded in the repository's \href{https://github.com/Sagar-CK/brawlab/blob/main/docs/size-pilot-20261115.md}{pilot record}. The \href{https://github.com/Sagar-CK/brawlab/tree/main/docs/figures/size-pilot-20261115}{published figure data} reproduce the offline curves without recordings or checkpoints.
+
+\section{Experiment order}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{0.17\linewidth}YY@{}}
+\toprule
+Stage & Change & Keep fixed \\
+\midrule
+1. Network size & Temporal widths 256, 384, 512 & Eight layers, eight heads, 64-tick history, pooled encoder, full state, independent heads, plain BC \\
+\addlinespace
+2. History & 32, 64, 128, 256 ticks & Chosen width and the rest of the reference recipe \\
+\addlinespace
+3. Policy design & Pooling/entity attention; then rotary/learned positions; then independent/autoregressive heads & Frozen size/history reference; one change per comparison \\
+\addlinespace
+4. Inputs & Remove one field group at a time & Selected full-state architecture and history \\
+\addlinespace
+5. Offline objective & Plain/return-weighted BC & Architecture, examples, exposure, and tuning allowance \\
+\addlinespace
+6. RL & PPO from the SFT base & Matched starting checkpoints and real-game step budget \\
+\addlinespace
+7. Broader opponents & Frozen opponent set; possible self-play & Independent evaluation opponents and declared collection budget \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+This is a staged study, not a search over every combination. The width study measures a size trend within one family; it does not determine whether width is better than depth. Record exact parameter counts and inference cost for each configuration. Choose a practical width from development results before varying history. With a modest budget, three sizes are more informative than calling one arbitrary size optimal.
+
+Size and history can interact. After the main sweeps, reserve a small two-by-two check of two widths and short/long history before making a broad history claim. If the history ranking changes, report that dependence. A later depth or attention-head-count study is useful only if the first results leave a specific question; those settings are held fixed initially.
+
+Architecture variants each start from the same frozen reference, rather than silently accumulating previous changes. Keep parameter counts close where feasible, disclose any mismatch, and report cost. If useful changes are combined, train and evaluate the combination explicitly. Input removals then use that selected full-state policy as their stated control, preserving model capacity where possible.
+
+The autoregressive comparison is lower priority. Here it means predicting later future ticks conditioned on earlier future actions, while the independent heads predict them from the same history. Since live play executes only the first predicted tick, the question is whether this training structure improves that first action. It does not automatically provide a longer plan at deployment.
+
+\section{History under plain imitation}
+
+We will train histories of 32, 64, 128, and 256 ticks, approximately 0.5, 1, 2, and 4 seconds, with three independent training seeds each. Each seed will be paired across history settings where possible. The specified history is the maximum available to the whole network, including its cache; it is not a separate window of that size in every layer. We will verify that older observations cannot affect the output.
+
+Parameters, input fields, source matches, action heads, optimizer recipe, and tuning allowance stay fixed. All variants score the same eligible target timestamps with enough preceding context for the longest history; shorter histories receive only their permitted past. Chunks must be long enough to contain both that context and the supervised targets. We will not shorten memory only at evaluation time.
+
+Compare histories at the declared compute limits, and also compare checkpoints at common exposure. Chunk lengths and loss masks must provide the same eligible supervised timestamps and sufficient preceding context; the current trainer's chunk sampling needs this extension before the history sweep. Equal optimizer steps alone do not guarantee equal exposure.
+
+We will also report training passes, GPU time, monetary cost, and inference latency. The study identifies useful history within the tested range and architecture; it does not establish the game's universal memory requirement. A current-tick-only control would be needed to test whether any past history is necessary.
+
+\section{Analysis to fill after the runs}
+
+Appendix~\ref{app:planned-figures} follows this order, beginning with size and history and retaining the full opponent scorecard throughout.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{0.24\linewidth}YY@{}}
+\toprule
+Output & What we will plot or tabulate & Question it answers \\
+\midrule
+Learning curves & Loss and development score versus GPU-hours and processed expert ticks. & Does a change improve learning per example, and at what cost? \\
+\addlinespace
+Size and history & Mean points versus width or history at several fixed compute limits; matched-exposure slices. & Does the preferred size or history change with training duration? \\
+\addlinespace
+Full bot ladder & Every opponent level, plus the top-three mean and Chosen reference. & Is a gain broad, or confined to particular opponents? \\
+\addlinespace
+Prediction and play & Offline loss and action-change accuracy alongside game outcomes. & Does better imitation correspond to better autonomous play? \\
+\addlinespace
+Behavior and cost & Lives, damage, recovery, decision latency, data exposures, and cost. & What changed in play, and what resources did it require? \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Curves will show all training seeds and uncertainty. We will use paired differences on shared game setups, keeping mirrored sides together, and confidence intervals that account for both training seeds and setups. Three seeds provide limited precision; an interval spanning useful improvement and degradation will be reported as inconclusive. A five-percentage-point change in the main score is the initial threshold for a practically useful difference, to be fixed before training.
+
+For future multi-seed confirmation studies, predeclare a primary compute limit and treat the other checkpoints as learning-curve analysis. The current pilot instead uses the immutable final time-budget endpoint of each run. To carry a model into the next stage, choose one checkpoint position per configuration by mean development score across seeds, breaking ties toward the earlier checkpoint. Keep all seeds and report both the selected checkpoint and the budget endpoint. The one-seed pilot supports feasibility and budget choices only. Final evaluation opens once for predeclared comparisons, with multiplicity accounted for if several improvements are claimed.
+
+The discussion will distinguish evidence from interpretation. For example, better results with longer history would show that this policy benefits from that information under imitation. They would not prove which past events it uses, or that the same history remains best after RL. Example matches will be sampled by a fixed rule, with wins and losses represented, to explain failures without replacing aggregate results.
+
+\section{Training changes after the policy studies}
+
+Network size, history, position encoding, and action-head comparisons reuse the same audited recordings, repacked as needed. Input subsets mask existing fields. Entity attention uses the same recorded facts as pooling; if an object was lost to recorder overflow, new logging and collection are required for both controls. New observation fields require a revised common dataset and retrained controls.
+
+Return-weighted BC gets a plain-BC control with identical examples and exposure. Freeze the reward definition and weighting rule before comparing them. Complete damage/life transitions can supply returns; missing outcomes require new logging or collection. If implemented as a continuation stage, both arms receive the same initial checkpoint and additional exposure. Return conditioning is a separate, optional test.
+
+PPO starts from the same selected SFT checkpoint for each paired seed. Compare live score against newly collected real-game steps and report training cost alongside it. The frozen SFT policy shows the gain over initialization; it is not a compute-matched learning control. Repeat short versus long history within PPO if resources permit, retaining each history's own SFT starting score. Equal environment steps mean equal collection opportunity, not identical trajectories.
+
+Rohith's November 15 branches provide statistical analyses (\texttt{eval-stats}) and a v5 PPO loop (\texttt{ppo-finetune}); neither is merged into the current study. The analysis must retain mirrored setup/slot identities, half-point draws, and complete-bank checks. PPO needs one agreed rollout contract, reward definition, and v6 deployment path, reconciled with the local RL work before new collection. The repository's \href{https://github.com/Sagar-CK/brawlab/blob/main/docs/BRANCH_REVIEW.md}{branch review} records the commits and integration requirements.
+
+Pixels and world models are deferred. Teacher corrections on learner-visited states would need newly queried expert actions and a control with equal additional labels. Self-play would require a fixed evaluation opponent bank kept out of training. These extensions can be added after the current questions are answered.
+
+\appendix
+\section{Execution checklist}
+The pilot froze 32,417 training, 1,834 validation, and 1,756 test matches, with recording hashes and Chosen-only perspectives. Training contains about 853 million expert-perspective ticks before masks. Sampling follows eligible windows, without equal opponent-level weights. Recordings cover Weak through Chosen; Chosen-versus-Dummy demonstrations would require collection.
+
+Two fresh banks reserve 700 games each, with seeds disjoint from the audited recordings and previous evaluation banks. All 56 initial validation games passed across the four arms. Both fighter slots, frozen legends and setups, action timing, sampling seeds, checkpoint identities, and full 480,000 ms capped matches are checked by the finite worker. Known-reference trajectories matched the earlier 120 fps recording at 300 fps in both slots. The Chosen reference completed its full development bank. The latest policy batch still failed input parity, so successful initial checks do not remove the remaining execution gate.
+
+November 15 planning used \$4.58 per H100 allocation-hour and about \$28 for the six-hour pilot, before validation and billing margin. This is a historical estimate; future sweeps and RL need separately declared budgets.
+
+Training and initial arena verification are complete. The remaining gates are:
+\begin{itemize}
+\setlength{\itemsep}{4pt}
+\todoitem Review the batch-0046 input mismatch, verify any repair, and preserve raw attempts. Resume only on request, with the frozen data contract, schedules, and endpoint hashes intact.
+\todoitem Complete all policy arms and verify exactly 700 matching setup/slot entries per arm. Retain per-game timing, parity, and outcome checks before aggregation.
+\todoitem Verify cache history boundaries, common target timestamps, and chunk masks before the history sweep. Use the pilot to declare confirmation budgets, tuning allowances, checkpoint rules, and training seeds.
+\todoitem Run the staged history, component, input, and objective comparisons against their stated controls; collect missing fields or labels under a new named data contract when needed.
+\todoitem Reconcile the PPO implementations and verify rollout identities, sampled-action probabilities, and reward timing before any new RL collection.
+\todoitem Freeze final configurations and comparison families before opening the final bank once. Retain unsuccessful variants and write findings with their limitations.
+\end{itemize}
+
+\subsection*{Before the final report is submitted}
+Expand the proposal's introduction and related work around the experiments actually completed. Replace this planning language with verified methods and results. Record each team member's actual contributions, distinguish prior project infrastructure from this study's work, and include the code and manifests needed to reproduce the experiments. The course handout recommends 4--6 pages plus references, with submission due December 14 at 2:00 pm.
+
+\clearpage
+\input{figure-plan}
+
+\end{document}

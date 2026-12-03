@@ -1,0 +1,155 @@
+% The v5-512x8 policy (brawl_lab/state_v5.py): per-tick encoder, sliding-window transformer, button-combination heads.
+% Build: tectonic docs/figures/policy-v5.tex
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,calc}
+
+\definecolor{ink}{HTML}{1F2933}
+\definecolor{soft}{HTML}{66717F}
+\definecolor{line}{HTML}{C3CAD3}
+\definecolor{paper}{HTML}{F5F6F8}
+\definecolor{enc}{HTML}{0F8A7E}
+\definecolor{tf}{HTML}{3B5BDB}
+\definecolor{hd}{HTML}{E8590C}
+
+\begin{document}
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize, color=ink,
+  >={Stealth[length=2mm,width=1.6mm]},
+  arr/.style={->, line width=0.7pt, draw=ink!75},
+  col/.style={draw=line, fill=paper, rounded corners=4pt, line width=0.6pt},
+  title/.style={font=\sffamily\small\bfseries, anchor=south west, inner sep=2pt},
+  size/.style={font=\sffamily\scriptsize, text=soft, anchor=south east, inner sep=2pt},
+  row/.style={anchor=west, text width=34mm, align=left, inner sep=0pt},
+  dim/.style={anchor=east, font=\sffamily\scriptsize\bfseries, text=soft},
+  note/.style={font=\sffamily\scriptsize, text=soft, align=center},
+  box/.style={draw=#1!75!black, fill=#1!9, rounded corners=2pt, line width=0.6pt, align=center, inner sep=3pt},
+  plus/.style={circle, draw=ink!75, fill=white, line width=0.6pt, inner sep=0pt, minimum size=3.6mm,
+               path picture={\draw[line width=0.6pt] (path picture bounding box.north) -- (path picture bounding box.south)
+                             (path picture bounding box.west) -- (path picture bounding box.east);}},
+]
+
+% ---------------------------------------------------------------- A: game state at tick t
+\draw[col] (0,0) rectangle (4.6,-7.4);
+\node[title] at (0,0.05) {Game state at tick $t$};
+\foreach \y/\name/\what/\d in {
+  -0.75/Own fighter/{position, velocity, damage, state, move, buttons held}/182,
+  -1.75/Opponent/{the same fields}/182,
+  -2.55/Items {\normalfont\scriptsize($\le$6)}/{weapons, gadgets}/128,
+  -3.35/Powers {\normalfont\scriptsize($\le$4 each)}/{hitboxes, projectiles}/256,
+  -4.15/Platforms {\normalfont\scriptsize($\le$6)}/{moving platforms}/64,
+  -4.95/World/{spawn timers, clock}/17,
+  -5.75/Match/{legends, stage, bot level}/88} {
+  \node[row] at (0.2,\y) {\textbf{\name}\\[-1pt]{\scriptsize\color{soft}\what}};
+  \node[dim] at (4.42,\y) {\d};
+}
+\draw[line] (0.2,-6.5) -- (4.42,-6.5);
+\node[anchor=west, font=\scriptsize, text=soft] at (0.2,-6.9) {about 62 ticks a second};
+\node[dim, text=ink] at (4.42,-6.9) {917};
+
+% ---------------------------------------------------------------- B: encoder
+\draw[col] (5.3,0) rectangle (9.2,-7.4);
+\node[title] at (5.3,0.05) {Encoder};
+\node[size] at (9.2,0.05) {2.0M};
+\foreach \i/\s in {0/solid,1/solid,2/dashed}
+  \draw[draw=enc!75!black, fill=white, \s, line width=0.5pt] (5.6,-0.62-\i*0.3) rectangle ++(0.42,-0.2);
+\node[box=enc, minimum width=7mm, minimum height=7mm] (phi) at (7.0,-0.92) {$\varphi$};
+\node[circle, draw=enc!75!black, fill=white, inner sep=0pt, minimum size=5.5mm] (sum) at (8.3,-0.92) {$\Sigma$};
+\foreach \i in {0,1,2} \draw[->, line width=0.5pt, draw=ink!60] (6.02,-0.72-\i*0.3) -- (6.64,-0.72-\i*0.3);
+\draw[arr] (phi) -- (sum);
+\node[note, text width=33mm] at (7.05,-1.85) {items, powers, platforms: one shared MLP per slot, then summed};
+\node[box=enc, text width=25mm] (emb) at (7.0,-3.0) {embeddings\\[-1pt]{\scriptsize moves, powers, legends, stage, level}};
+\node[box=enc, text width=25mm] (hot) at (7.0,-4.1) {one-hot codes,\\[-1pt]raw values};
+\draw[line width=2.4pt, draw=enc!75!black, line cap=round] (5.6,-4.95) -- (8.95,-4.95);
+\node[font=\scriptsize, text=enc!75!black, anchor=north] at (7.25,-5.05) {concat: 917 numbers};
+\node[box=enc, text width=28mm] (lin) at (7.25,-6.2) {\textbf{Linear} 917 $\to$ 512};
+\draw[arr] (sum.east) -| (8.85,-4.88);
+\draw[arr] (emb.south) -- (hot.north);
+\draw[arr] (hot.south) -- (7.0,-4.88);
+\draw[arr] (7.25,-5.42) -- (lin.north);
+\draw[arr, line width=1pt] (4.6,-3.4) -- (5.3,-3.4);
+
+% ---------------------------------------------------------------- C: transformer
+\draw[col] (9.9,0) rectangle (13.7,-7.4);
+\node[title] at (9.9,0.05) {Transformer};
+\node[size] at (13.7,0.05) {25.2M};
+\draw[draw=tf!75!black, fill=tf!5, rounded corners=3pt, line width=0.7pt] (10.2,-0.7) rectangle (13.0,-5.25);
+\node[font=\sffamily\Large\bfseries, text=tf!80!black] at (13.35,-1.05) {$\times$8};
+\coordinate (in) at (11.75,-5.25);
+\node[box=tf, minimum width=23mm] (ln1) at (11.75,-4.8) {LayerNorm};
+\node[box=tf, text width=21mm] (att) at (11.75,-3.97) {\textbf{Attention}\\[-1pt]{\scriptsize 8 heads, last 128 ticks}};
+\node[plus] (p1) at (11.75,-3.12) {};
+\node[box=tf, minimum width=23mm] (ln2) at (11.75,-2.57) {LayerNorm};
+\node[box=tf, text width=21mm] (mlp) at (11.75,-1.85) {\textbf{MLP}\\[-1pt]{\scriptsize 512\,$\to$\,2,048\,$\to$\,512}};
+\node[plus] (p2) at (11.75,-1.1) {};
+\draw[arr] (in) -- (ln1); \draw[arr] (ln1) -- (att); \draw[arr] (att) -- (p1);
+\draw[arr] (p1) -- (ln2); \draw[arr] (ln2) -- (mlp); \draw[arr] (mlp) -- (p2);
+\draw[arr, draw=ink!50] (11.75,-5.12) -| (10.4,-3.12) -- (p1.west);
+\draw[arr, draw=ink!50] (11.75,-2.88) -| (10.4,-1.1) -- (p2.west);
+% tokens: the new one from the encoder, then the cached earlier ticks
+\foreach \i in {0,...,7} {
+  \ifnum\i=0 \def\fc{enc!35}\else\def\fc{white}\fi
+  \draw[draw=ink!45, fill=\fc, line width=0.5pt] (10.2+\i*0.36,-6.07) rectangle ++(0.26,-0.26);
+}
+\node[font=\scriptsize, anchor=north] at (10.33,-6.42) {$x_t$};
+\node[font=\scriptsize, text=soft, anchor=north west, inner sep=1pt] at (10.58,-6.42) {$x_{t-1}\,\cdots\,x_{t-127}$, cached};
+\draw[arr, line width=1pt] (lin.east) -- (10.2,-6.2);
+\draw[arr] (11.75,-6.07) -- (in);
+
+% ---------------------------------------------------------------- D: heads and output
+\draw[col] (14.4,0) rectangle (18.8,-7.4);
+\node[title] at (14.4,0.05) {Output head};
+\node[size] at (18.8,0.05) {2.1M};
+\node[box=hd, minimum width=36mm] (lnh) at (16.6,-0.62) {LayerNorm};
+\node[box=hd, minimum width=36mm] (linh) at (16.6,-1.32) {\textbf{Linear} 512 $\to$ 4 $\times$ 1,024};
+\draw[arr] (p2.north) -- (11.75,-0.35) -- (14.05,-0.35) |- (lnh.west);
+\draw[arr] (lnh) -- (linh);
+\node[note, text width=40mm] at (16.6,-2.05) {softmax over all 1,024 ($2^{10}$) button combinations, for each of the next 4 ticks};
+\foreach \k/\y in {1/-3.1,2/-3.75,3/-4.4,4/-5.05} {
+  \ifnum\k=1 \def\bc{hd}\def\tc{ink}\else\def\bc{soft!55}\def\tc{soft}\fi
+  \node[anchor=east, font=\scriptsize\bfseries, text=\tc] at (15.2,\y+0.13) {$t{+}\k$};
+  \draw[draw=line, line width=0.4pt] (15.27,\y) -- (17.97,\y);
+  \foreach \j/\h in {0/.05,1/.1,2/.04,3/.32,4/.08,5/.06,6/.42,7/.12,8/.05,9/.2,10/.07,11/.04,12/.09,13/.05,14/.14,15/.06,16/.04,17/.1,18/.05,19/.07,20/.04,21/.06,22/.05,23/.08} {
+    \pgfmathsetmacro{\hh}{\h*(1.0-0.12*(\k-1)) + 0.025*(\k-1)*mod(\j*7+\k,3)}
+    \fill[\bc] (15.31+\j*0.11,\y) rectangle ++(0.07,\hh);
+  }
+}
+\node[note] at (16.6,-5.37) {$t{+}2$ to $t{+}4$: used in training only};
+\node[box=hd, text width=36mm] (play) at (16.45,-6.42) {\textbf{sample} $\to$ buttons held at $t{+}1$\\[1pt]
+  {\scriptsize\color{soft} Up Down Left Right Jump Neutral\\[-2pt] Heavy Light Dodge Throw}};
+\draw[arr, draw=hd!80!black] (18.0,-3.0) -- (18.55,-3.0) |- (play.east);
+
+% ---------------------------------------------------------------- bottom: objective and attention window
+\draw[col] (0,-8.1) rectangle (9.2,-11.4);
+\node[title] at (0,-8.05) {Training};
+\node[anchor=north west, text width=87mm, align=left, inner sep=0pt] at (0.25,-8.35) {
+  Clips of 512 ticks (8 s), from both fighters' side of every match.\par\smallskip
+  \textbf{Imitation} of the teacher's buttons:\par\smallskip
+  \hfill$\mathcal{L}_{\text{copy}} = \tfrac{1}{2.5}\bigl(\mathrm{CE}_{t+1} + \tfrac12\textstyle\sum_{k=2}^{4}\mathrm{CE}_{t+k}\bigr)$\hfill\null\par\smallskip
+  \textbf{Attack fine-tune} (2,000 steps):\par\smallskip
+  \hfill$\mathcal{L} = \mathcal{L}_{\text{copy}} + 0.05\,\bigl(-A\,\log p(\text{an attack starts})\bigr)$\hfill\null\par\smallskip
+  {\scriptsize\color{soft} on the bot's own past presses: $A$ is $+1$ if it landed first and $-1$ if it was hit first (within 0.5 s)}};
+
+\draw[col] (9.9,-8.1) rectangle (18.8,-11.4);
+\node[title] at (9.9,-8.05) {Attention window};
+\begin{scope}[shift={(10.5,-8.75)}]
+  \def\c{0.15}
+  \foreach \i in {0,...,13} \foreach \j in {0,...,13} {
+    \pgfmathtruncatemacro{\ok}{(\j<=\i) && (\j>\i-4)}
+    \ifnum\ok=1 \fill[tf!70] (\j*\c,-\i*\c) rectangle ++(\c-0.025,-\c+0.025);
+    \else \fill[line!50] (\j*\c,-\i*\c) rectangle ++(\c-0.025,-\c+0.025); \fi
+  }
+  \node[font=\tiny, text=soft, anchor=south west, inner sep=1pt] at (0,0.02) {earlier $\leftarrow$ key tick $\rightarrow$ later};
+  \node[font=\tiny, text=soft, rotate=90, anchor=south, inner sep=1pt] at (-0.03,-1.05) {query tick};
+\end{scope}
+\node[anchor=north west, text width=56mm, align=left, inner sep=0pt] at (12.9,-8.65) {
+  Each layer attends to the last \textbf{128~ticks} ($\approx$2~s). Stacked, 8~layers reach $\approx$\textbf{16~s} back.\par\medskip
+  In play, one new token per tick: each layer caches its last 128 keys and values, so a step costs $\approx$4~ms on the Mac.};
+
+\node[anchor=north east, font=\scriptsize, text=soft] at (18.8,-11.5) {v5-512x8: 29.3M parameters};
+\end{tikzpicture}
+\end{document}

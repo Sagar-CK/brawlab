@@ -1,0 +1,55 @@
+\section{Planned result figures}
+\label{app:planned-figures}
+
+Every value, curve, seed point, and uncertainty interval below is invented to review the figure design. These are neither measurements nor forecasts. The axis values illustrate the analysis layout. Confirmation-run budgets will be set after the pilot. All panels use structured state; pixels and world models are deferred.
+
+The size-pilot learning curves are measured and appear in Section~\ref{sec:pilot}. Live size scores remain pending. The synthetic panels below cover the later stages.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{example-history-loss.pdf}\hfill
+\includegraphics[width=0.49\linewidth]{example-future-loss.pdf}
+\caption{Synthetic example, stage 2: imitation loss. The horizontal axis counts expert decision timestamps presented during training, including repeats. Left: next-action validation loss for each history. Right: unweighted loss for each future-action head at 128 ticks of history. Past history and future prediction offset are separate quantities.}
+\label{fig:example-loss}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{example-win-learning.pdf}\hfill
+\includegraphics[width=0.49\linewidth]{example-history-score.pdf}
+\caption{Synthetic example, stage 2: history and actual play. The left panel isolates learning per expert tick at the fixed chosen width. The right compares histories at a declared compute limit. Companion curves against GPU-hours show how the ranking changes with budget. The main score averages Hard, Extreme, and Chosen. Dots represent three training seeds; bands and whiskers illustrate uncertainty. Repeat short/long history at a second width to check interaction.}
+\label{fig:example-history}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{example-bot-ladder.pdf}
+\caption{Synthetic example, every stage: the full bot ladder. Rows are policies and columns are opponents; Top 3 averages Hard, Extreme, and Chosen. Easy remains visible, and Dummy is a diagnostic. The Chosen bot's reference scores are also invented. Reuse this layout for development and the sealed final evaluation.}
+\label{fig:example-ladder}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{example-architecture.pdf}\hfill
+\includegraphics[width=0.49\linewidth]{example-input-subsets.pdf}
+\caption{Synthetic example, stages 3--4: architecture, then inputs. Each architecture row changes one component of the same frozen size/history reference. Input removals use the subsequently selected full-state policy as their control. Zero means no change in the primary score. These are separate effects; evaluate any combination explicitly.}
+\label{fig:example-architecture}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{example-return-objective.pdf}\hfill
+\includegraphics[width=0.49\linewidth]{example-objective-cost.pdf}
+\caption{Synthetic example, stage 5: return-weighted imitation. Left: plain and weighted BC after identical exposure to the same examples. Right: learning curves against measured training GPU-hours on the same hardware, with evaluation cost excluded and reported separately. The curves' endpoints share exposure, not elapsed time.}
+\label{fig:example-training}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.49\linewidth]{example-ppo.pdf}\hfill
+\includegraphics[width=0.49\linewidth]{example-history-rl.pdf}
+\caption{Synthetic example, stage 6: PPO from the SFT base. Compare live score against newly collected real-game steps. The frozen SFT start is an initialization reference, not a compute-matched learning control. The right panel revisits short/long history after equal RL collection; retain each history's own SFT starting score and report training cost.}
+\label{fig:example-rl}
+\end{figure}
+
+The full bot ladder accompanies each comparison. Replace all invented values with measured runs and intervals from the paired evaluation protocol. Keep unsuccessful and inconclusive variants. These studies establish conditional comparisons under the chosen data, training length, and tuning allowance, rather than a universally best architecture.

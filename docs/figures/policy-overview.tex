@@ -1,0 +1,43 @@
+% Current action-policy loop; styling follows policy-v5.tex.
+% Build: tectonic docs/figures/policy-overview.tex
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1F2933}
+\definecolor{soft}{HTML}{66717F}
+\definecolor{line}{HTML}{C3CAD3}
+\definecolor{paper}{HTML}{F5F6F8}
+\definecolor{enc}{HTML}{0F8A7E}
+\definecolor{tf}{HTML}{3B5BDB}
+\definecolor{hd}{HTML}{E8590C}
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\small, color=ink,
+  >={Stealth[length=2mm,width=1.6mm]},
+  arr/.style={->, line width=0.7pt, draw=ink!75},
+  box/.style={draw=#1!75!black, fill=#1!9, rounded corners=3pt,
+    line width=0.6pt, minimum height=18mm, text width=28mm, align=center},
+  label/.style={font=\sffamily\scriptsize, text=soft}
+]
+\node[box=line] (state) at (0,0) {Game state\\and past controls};
+\node[box=enc] (encoder) at (4.1,0) {Pooled\\object encoder};
+\node[box=tf] (temporal) at (8.2,0) {Temporal\\transformer};
+\draw[arr] (state) -- (encoder);
+\draw[arr] (encoder) -- (temporal);
+\draw[draw=hd!75!black, fill=hd!9, rounded corners=3pt, line width=.6pt]
+  (10.8,-.9) rectangle (14.1,.9);
+\node[font=\sffamily\small] at (12.45,.52) {Action heads};
+\foreach \i/\txt in {0/1,1/2,2/3,3/4} {
+  \ifnum\i=0 \def\fc{hd!35}\def\tc{ink}\else\def\fc{paper}\def\tc{soft}\fi
+  \node[draw=line, fill=\fc, text=\tc, rounded corners=1pt,
+    minimum width=6mm, minimum height=6mm, inner sep=0pt, font=\scriptsize]
+    (head\txt) at (11.35+\i*.73,-.2) {$t{+}\txt$};
+}
+\draw[arr] (temporal) -- (10.8,0);
+\node[box=line, minimum height=12mm, text width=37mm] (game) at (6.2,-2.5) {Offline Brawlhalla};
+\draw[arr, draw=hd!80!black] (head1.south) |- node[pos=.65,below,label] {sample buttons} (game.east);
+\draw[arr] (game.west) -| (state.south);
+\end{tikzpicture}
+\end{document}

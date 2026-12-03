@@ -1,0 +1,482 @@
+% Brawl Lab: training history primer (rounds 0-17), for planning the write-up. Build: tectonic training-history.tex
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{1F2933}
+\definecolor{soft}{HTML}{66717F}
+\definecolor{rule}{HTML}{C3CAD3}
+\definecolor{paper}{HTML}{F5F6F8}
+\definecolor{enc}{HTML}{0F8A7E}
+\definecolor{tf}{HTML}{3B5BDB}
+\definecolor{hd}{HTML}{E8590C}
+\tikzset{
+  arch/.style={font=\sffamily\footnotesize, color=ink, >={Stealth[length=2mm,width=1.6mm]}},
+  arr/.style={->, line width=0.7pt, draw=ink!75},
+  col/.style={draw=rule, fill=paper, rounded corners=4pt, line width=0.6pt},
+  ttl/.style={font=\sffamily\small\bfseries, anchor=south west, inner sep=1pt},
+  size/.style={font=\sffamily\scriptsize, text=soft, anchor=south east, inner sep=1pt},
+  box/.style={draw=#1!75!black, fill=#1!9, rounded corners=2pt, line width=0.6pt, align=center, inner sep=3pt},
+  sub/.style={font=\sffamily\scriptsize, text=soft},
+}
+% Architecture diagrams: four columns (\cols{height}{x/title/size,...}), input rows (\inputs{\row{name}{numbers}{fields}}
+% and a transformer block (\transformer{layers}{MLP sizes}{heads}) that defines nodes att and mlp
+\newcommand{\cols}[2]{\foreach \x/\t/\n in {#2} {\draw[col] (\x,0) rectangle ++(4.05,-#1); \node[ttl] at (\x,0.08) {\t}; \node[size] at (\x+4.05,0.08) {\n};}}
+\newcommand{\inputs}[1]{\node[anchor=north west, text width=3.67cm, align=left, inner sep=0pt] at (0.18,-0.25) {#1};}
+\newcommand{\row}[3]{\textbf{#1}\hfill{\bfseries\color{soft}#2}\par\vspace{-1pt}{\scriptsize\color{soft}#3\par}\vspace{4pt}}
+\newcommand{\total}[2]{\vspace{2pt}{\color{rule}\hrule}\vspace{4pt}\textbf{Total} {\scriptsize\color{soft}#1}\hfill\textbf{#2}\par}
+\newcommand{\transformer}[3]{%
+  \draw[draw=tf!75!black, fill=tf!5, rounded corners=3pt, line width=0.7pt] (9.25,-0.6) rectangle (12.35,-4.1);
+  \node[font=\sffamily\Large\bfseries, text=tf!80!black] at (12.75,-0.95) {$\times$#1};
+  \node[box=tf, text width=2.7cm] (mlp) at (10.8,-1.6) {\textbf{MLP}\\[-1pt]{\scriptsize #2}};
+  \node[box=tf, text width=2.7cm] (att) at (10.8,-3.1) {\textbf{Attention}\\[-1pt]{\scriptsize #3, causal, last 128 ticks}};
+  \draw[arr] (att) -- (mlp);}
+\setlist{itemsep=2pt, topsep=4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.25}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+% One round: \round{number}{title}{date}, then \what, \why, \result, \learned
+\newcommand{\round}[3]{\subsection*{#1\quad #2 \hfill {\normalfont\small #3}}}
+\newcommand{\what}{\par\textbf{What.}~}
+\newcommand{\why}{\par\textbf{Why.}~}
+\newcommand{\result}{\par\textbf{Result.}~}
+\newcommand{\learned}{\par\textbf{Learned.}~}
+
+\title{\textbf{Brawl Lab: training history}\\[2pt]\large What we tried, why, and what happened (Oct 23 -- Nov 3, 2026)}
+\author{Sagar Chethan Kumar \quad Rohith Kanathur}
+\date{November 3, 2026}
+
+\begin{document}
+\maketitle
+\vspace{-1em}
+
+\section*{Model versions}
+\begin{tabularx}{\linewidth}{@{}l l L L L l@{}}
+\toprule
+\textbf{Version} & \textbf{Date} & \textbf{Input per tick} & \textbf{Network} & \textbf{Output} & \textbf{Wins} \\
+\midrule
+0 & Oct 23 & last 4 frames, 128$\times$72 pixels & small CNN; 168k (policy), 858k (frame predictor) & 14 buttons on or off & dropped \\
+v1--v2 & Oct 25 & 74 numbers: both fighters' position, velocity, damage, stocks, buttons & transformer, 3.2M; a fixed 128-tick window, recomputed in full every tick & 1 of 33 choices: the 32 most common combinations or ``other'' & 20\% vs Weak (2 of 10) \\
+v3--v4 & Oct 26 & 91 numbers + characters, stage, current moves; opponent's bot level removed & the same, 5.8M--93M & the same & 0\% vs Hard+ (0 of 30) \\
+\textbf{v5} & Oct 27 & full state, 917 numbers: adds items, projectiles, moving platforms & 29M; \textbf{sliding window}: each layer sees the last 128 ticks, a cache adds one tick per step, about 16\,s of memory & all 1,024 combinations, for each of the next 4 ticks & 1\% vs Hard+ (1 of 90) \\
+\bottomrule
+\end{tabularx}
+
+v5 is pretrained on 79,543 bot-vs-bot matches and is the \textbf{baseline}: every round below fine-tunes it, and the architecture stays fixed from here on.
+
+\section*{Training rounds (fine-tuning v5)}
+\begin{tabularx}{\linewidth}{@{}l l L l@{}}
+\toprule
+\textbf{Round} & \textbf{Date} & \textbf{What changed} & \textbf{Wins vs Hard+} \\
+\midrule
+1 & Oct 27--28 & DAgger vs matched control, 160 matches each & 1 vs 2 of 30 \\
+2 & Oct 29 & DAgger with fixed labels & 1\% vs 7\% (1 vs 6 of 90) \\
+3 & Oct 29--30 & 1,160 teacher matches & 6\% (5 of 90) \\
+4 & Oct 30 & Longer runs, heavier mix, 90M & no arena: overfit \\
+5 & Oct 30--31 & 3,160 then 7,744 teacher matches & 10--11\% (9--10 of 90) \\
+6 & Oct 31 & 9,827 teacher matches & 13\% (12 of 90) \\
+7 & Oct 31 & Reweight the loss toward threats or button changes & 9--10\% (8--9 of 90) \\
+8 & Oct 31 & Relabel punished attacks as ``keep holding'' & 3--4\% (3--4 of 90) \\
+9 & Oct 31 & \textbf{Attack-outcome fine-tune} (att05) & \textbf{19\% (17 of 90)} \\
+10 & Oct 31 & Its strength and length & 9--18\% (8--16 of 90) \\
+11 & Oct 31 & Fine-tune again on newer own matches; add the teacher's attacks & 11--14\% (19--25 of 180) \\
+12 & Oct 31 & 12,016 teacher matches; attack term for the whole run & 4--15\% (8--27 of 180) \\
+13 & Nov 1 & Attack-outcome fine-tune on the 12k model & 14\% (25 of 180) \\
+14 & Nov 1 & 15,806 teacher matches, then the attack-outcome fine-tune (\textbf{sft2-att05}) & \textbf{22\% (39 of 180)} \\
+15 & Nov 1 & Variants of the attack term; third list & sft2-att05 23\% (61 of 270) \\
+16 & Nov 1 & 22,754 teacher matches & 16--19\% (42--52 of 270) \\
+17 & Nov 2--3 & Fair re-test: every model on the same 270 & see round 17 \\
+\bottomrule
+\end{tabularx}
+
+\section*{Model names}
+\begin{tabularx}{\linewidth}{@{}l L@{}}
+\toprule
+\textbf{Name} & \textbf{Meaning} \\
+\midrule
+att05 & The \textbf{attack-outcome fine-tune}: 2,000 more steps with an extra loss term, at weight 0.05, that raises the chance of starting attacks that landed and lowers it for attacks that got punished. att01, att10, att20: the same at weights 0.01, 0.1, 0.2. \\
+sft, sft2, sft3 & v5 fine-tuned on teacher matches only: 12,016, 15,806 and 22,754 of them. \\
+sft2-att05 & sft2, then the attack-outcome fine-tune. The best model. \\
+r6-f25 & Round 6's model; f25 and f50: 25\% or 50\% of each training batch is teacher data, the rest bot-vs-bot. \\
+c1k & The 1,160-teacher-match model of round 3. \\
+oc20, oc60 & Round 8's relabelling, at weight 20 or 60. \\
+ctl, control & The same training without the change being tested. \\
+\bottomrule
+\end{tabularx}
+
+\section*{How to read the numbers}
+\begin{itemize}
+  \item \textbf{Wins} are against the three strongest bots (Hard, Extreme, Chosen), 30 matches per bot on one list of 90 matches (``list 1''), unless marked 180 (lists 1--2) or 270 (lists 1--3). A list fixes characters, stage, opponent and game seed, so every model on a list plays the same matches.
+  \item Lists differ by about 10 points for the same model (sft2-att05: 31\%, 12\%, 20\%). Compare numbers only within the same list or lists.
+  \item \textbf{Teacher} is the Chosen bot. It wins 88\% against Hard, 60\% against Extreme and 42\% against Chosen.
+  \item \textbf{Held-out loss} is imitation loss on teacher matches never trained on. Lower means better copying; it has not always meant more wins.
+\end{itemize}
+
+\section*{Threads}
+\begin{enumerate}
+  \item \textbf{DAgger vs behavior cloning} (rounds 1--2). The project's original question. DAgger never beat the matched control.
+  \item \textbf{More teacher data} (rounds 3--6, 12, 14, 16). Wins rose from 1\% to 13\% up to about 10k matches, then flattened while held-out loss kept falling.
+  \item \textbf{Changing the loss} (rounds 7--11, 13, 15). Reweighting and relabelling failed; a small reward-weighted term on attacks worked and is the main gain past imitation.
+  \item \textbf{Measuring fairly} (rounds 2, 15, 17). More matches per bot, then three lists, then every model on the same 270.
+\end{enumerate}
+
+% ---------------------------------------------------------------------------
+\section*{Before fine-tuning: building the base model}
+
+\round{0}{Pixel models}{Oct 23}
+\what A small image policy and a 3-step frame predictor (a first world model), trained on 2 recorded matches.
+\why The posts that started the project (HAL, Agima) learn from pixels.
+\result Lost to trivial baselines: always predicting each button's training frequency, and repeating the last frame.
+\learned With our data and compute, pixels add a vision problem on top of the control problem. We switched to the game state.
+
+\begin{center}
+\begin{tikzpicture}[arch]
+\cols{4.2}{0/Input/{}, 4.5/Image encoder/{}, 9.0/Body/{}, 13.5/Output head/{}}
+\inputs{\row{Frames}{12 ch}{last 4, 128\,$\times$\,72 RGB, stacked}
+  \row{Player}{2}{which fighter to control}
+  \row{Timing}{3}{gaps between the frames}}
+\node[box=enc, text width=3.4cm] (cnn) at (6.525,-1.2) {\textbf{3 conv layers}\\[-1pt]{\scriptsize 5$\times$5 $\to$ 24, 3$\times$3 $\to$ 48,\\ 3$\times$3 $\to$ 64, stride 2}};
+\node[box=enc, text width=3.4cm] (pool) at (6.525,-2.9) {\textbf{Pool + Linear}\\[-1pt]{\scriptsize 3$\times$4 grid, 768 $\to$ 128}};
+\node[box=tf, text width=3.0cm] (mlp) at (11.025,-1.2) {\textbf{MLP}\\[-1pt]{\scriptsize 133 $\to$ 128}};
+\node[box=tf, text width=3.0cm] (cat) at (11.025,-2.9) {\textbf{Concatenate}\\[-1pt]{\scriptsize 128 + 2 + 3 = 133}};
+\node[box=hd, text width=3.4cm] (head) at (15.525,-1.2) {\textbf{Linear}\\[-1pt]128 $\to$ 4 $\times$ 14};
+\node[sub, align=center, text width=3.7cm] at (15.525,-2.5) {on or off for each of 14 buttons, at 4 steps 64\,ms apart};
+\draw[arr, line width=1pt] (4.05,-1.2) -- (cnn.west);
+\draw[arr] (cnn) -- (pool);
+\draw[arr] (pool) -- (cat);
+\draw[arr] (4.05,-3.65) -- (11.025,-3.65) -- (cat.south);
+\node[sub, anchor=north] at (6.525,-3.7) {player and timing};
+\draw[arr] (cat) -- (mlp);
+\draw[arr] (mlp) -- (head);
+\end{tikzpicture}
+\captionof{figure}{Pixel policy, 168k parameters. Without extra weight on pressed buttons it predicted no buttons at all.}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[arch]
+\cols{4.2}{0/Input/{}, 4.5/Image encoder/{}, 9.0/Memory/{}, 13.5/Decoder/{}}
+\inputs{\row{Frames}{12 ch}{last 4, 128\,$\times$\,72 RGB, stacked}
+  \row{Controls}{29 each}{each button change since the last frame: both players' 14 buttons and how long they were held}}
+\node[box=enc, text width=3.4cm] (cnn) at (6.525,-1.2) {\textbf{3 conv layers}\\[-1pt]{\scriptsize same as the policy}};
+\node[box=enc, text width=3.4cm] (pool) at (6.525,-2.9) {\textbf{Pool + Linear}\\[-1pt]{\scriptsize 768 $\to$ 128}};
+\node[box=tf, text width=2.6cm] (gru) at (11.025,-1.2) {\textbf{GRU}, 128\\[-1pt]{\scriptsize reads the controls one change at a time}};
+\node[box=hd, text width=3.4cm] (dec) at (15.525,-1.2) {\textbf{Upsample}\\[-1pt]{\scriptsize Linear 128 $\to$ 32$\times$9$\times$16,\\ 3 transposed convs $\to$ 72$\times$128}};
+\node[box=hd, text width=3.4cm] (out) at (15.525,-2.9) {\textbf{Next frame}\\[-1pt]{\scriptsize last frame + 0.25 $\times$ upsampled}};
+\draw[arr, line width=1pt] (4.05,-1.2) -- (cnn.west);
+\draw[arr] (cnn) -- (pool);
+\draw[arr] (pool.east) -- (10.3,-2.9) -- (10.3,0 |- gru.south);
+\node[sub, anchor=north] at (10.3,-2.95) {starting memory};
+\draw[arr] (4.05,-3.65) -- (11.75,-3.65) -- (11.75,0 |- gru.south);
+\draw[arr] (gru) -- (dec);
+\draw[arr] (dec) -- (out);
+\end{tikzpicture}
+\captionof{figure}{Pixel world model, 858k parameters. Rolled forward 3 frames on its own predictions. Repeating the last real frame scored better, with or without the controls.}
+\end{center}
+
+\round{v1--v2}{State policy}{Oct 25}
+\what A causal transformer over both fighters' basic state. It reads a fixed window of the last 128 ticks (2\,s), with a learned vector for each position in the window, and recomputes the whole window for every decision. It predicts the next tick's buttons as one of the 32 most common combinations (or ``other''). v1 trained on all 451 game-hours of early bot data; v2 is the same model on 2 to 451 hours, as a data curve.
+\why Test whether imitating bot play from game state works at all, and how much data it needs.
+\result v1 won 20\% (2 of 10) vs Weak; 97\% of its lost lives were self-destructs. Validation loss flattened above about 128 game-hours.
+\learned It could not stay on the stage: it did not know its jumps, its recovery state or the stage.
+
+\begin{center}
+\begin{tikzpicture}[arch]
+\cols{4.4}{0/{Game state at tick $t$}/{}, 4.5/Encoder/{}, 9.0/Transformer/3.2M, 13.5/Output head/{}}
+\inputs{\row{Own fighter}{35}{position, velocity, damage, stocks, life state, buttons held, bot level}
+  \row{Opponent}{35}{the same fields}
+  \row{Gap}{4}{position and velocity difference}
+  \total{(62 ticks/s)}{74}}
+\node[box=enc, text width=3.2cm] (lin) at (6.525,-1.2) {\textbf{Linear} 74 $\to$ 256};
+\node[box=enc, text width=3.2cm] (pos) at (6.525,-3.1) {\textbf{+ position}\\[-1pt]{\scriptsize learned, one per slot of the 128-tick window}};
+\transformer{4}{256 $\to$ 1,024 $\to$ 256}{4 heads}
+\node[box=hd, text width=3.2cm] (head) at (15.525,-1.6) {\textbf{Linear}\\[-1pt]256 $\to$ 33};
+\node[sub, align=center, text width=3.7cm] at (15.525,-2.85) {the 32 most common button combinations, or ``other''; next tick only};
+\draw[arr, line width=1pt] (4.05,-1.2) -- (lin.west);
+\draw[arr] (lin) -- (pos);
+\draw[arr] (pos.east) -- (att.west);
+\draw[arr] (mlp.east) -- (head.west);
+\end{tikzpicture}
+\captionof{figure}{v1--v2, 3.2M parameters, 256 wide, 4 layers. Each tick's input is built from the controlled fighter's side.}
+\end{center}
+
+\round{v3--v4}{Richer inputs, size sweep}{Oct 26}
+\what v3 added each fighter's airborne state, jumps used, current move, dodge cooldown and knockback, plus learned embeddings for both characters, the stage and both current moves; it dropped the opponent's bot level, which an unseen opponent would not have. v4 added facing and the held weapon. Sizes 5.8M--93M.
+\why v1 lacked what it needed to recover, and a model that reads the opponent's bot level cannot face a human.
+\result Validation loss fell with size (table below). The 93M won 80\% vs Weak and Easy, 50\% vs Medium, 0\% (0 of 30) vs Hard and above. Self-destructs fell to 20\% of lost lives.
+\learned Bigger helped up to 93M, but the strongest bots stayed out of reach.
+
+\begin{center}
+\begin{tikzpicture}[arch]
+\cols{5.95}{0/{Game state at tick $t$}/{}, 4.5/Encoder/{}, 9.0/Transformer/{}, 13.5/Output head/{}}
+\inputs{\row{Own fighter}{38}{v1's fields + airborne, jumps used, move, dodge cooldown, knockback, facing, weapon}
+  \row{Own bot level}{11}{set to Chosen at play time}
+  \row{Opponent}{38}{the same fields, no bot level}
+  \row{Gap}{4}{position and velocity}
+  \row{Ids}{5}{characters, stage, moves}
+  \total{(plus 5 ids)}{91}}
+\node[box=enc, text width=3.2cm] (lin) at (6.525,-0.85) {\textbf{Linear} 91 $\to$ $W$};
+\node[box=enc, text width=3.2cm] (emb) at (6.525,-2.35) {\textbf{+ Embeddings}\\[-1pt]{\scriptsize characters (71), stage (14), moves (5,000)}};
+\node[box=enc, text width=3.2cm] (pos) at (6.525,-3.9) {\textbf{+ position}\\[-1pt]{\scriptsize learned, 128 slots}};
+\transformer{L}{$W \to 4W \to W$}{$W/64$ heads}
+\node[box=hd, text width=3.2cm] (head) at (15.525,-1.6) {\textbf{Linear}\\[-1pt]$W$ $\to$ 33};
+\node[sub, align=center, text width=3.7cm] at (15.525,-2.85) {as v1: 32 most common combinations or ``other''; next tick only};
+\draw[arr, line width=1pt] (4.05,-0.85) -- (lin.west);
+\draw[arr] (4.05,-4.25) -- (4.35,-4.25) |- (emb.west);
+\draw[arr] (lin) -- (emb);
+\draw[arr] (emb) -- (pos);
+\draw[arr] (pos.east) -- (9.1,-3.9) |- (att.west);
+\draw[arr] (mlp.east) -- (head.west);
+\end{tikzpicture}
+\captionof{figure}{v3--v4, shown with v4's inputs. The five ids are looked up as learned vectors and added to the projected input.}
+\end{center}
+
+\begin{center}
+\begin{tabular}{@{}l r r@{}}
+\toprule
+\textbf{Width $W$ $\times$ layers $L$} & \textbf{Parameters} & \textbf{Validation loss} \\
+\midrule
+256 $\times$ 4 & 5.8M & 0.200 \\
+384 $\times$ 6 & 14.6M & 0.174 \\
+512 $\times$ 8 & 30.5M & 0.169 \\
+768 $\times$ 12 & 93.1M & 0.161 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\round{v5}{Full state, pretraining at scale}{Oct 27}
+\what A new architecture. Inputs: the full game state (items, projectiles, moving platforms). Output: all 1,024 button combinations for each of the next 4 ticks. Attention: a sliding window with rotary positions, so each of the 8 layers sees the last 128 ticks and memory reaches about 16\,s, and a cache that adds one new tick per decision instead of recomputing 128. Pretrained on 79,543 bot-vs-bot matches (8,522 game-hours). Sizes 14M--208M.
+\why v1--v4 could see only 2\,s back, could not press combinations outside its 32, and recomputed 128 ticks per decision. v5 sees everything the bots see, can press any combination, and runs in real time (3.4\,ms per tick).
+\result The 29M had the best held-out loss; 90M and 208M were worse. 45\% (27 of 60) over all six bots; 1\% (1 of 90) on list 1 vs Hard+.
+\learned This 29M is the \textbf{baseline} every later round fine-tunes.
+
+\begin{center}
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize, color=ink, >={Stealth[length=2mm,width=1.6mm]},
+  arr/.style={->, line width=0.7pt, draw=ink!75},
+  col/.style={draw=rule, fill=paper, rounded corners=4pt, line width=0.6pt},
+  ttl/.style={font=\sffamily\small\bfseries, anchor=south west, inner sep=1pt},
+  size/.style={font=\sffamily\scriptsize, text=soft, anchor=south east, inner sep=1pt},
+  box/.style={draw=#1!75!black, fill=#1!9, rounded corners=2pt, line width=0.6pt, align=center, inner sep=3pt},
+  sub/.style={font=\sffamily\scriptsize, text=soft},
+]
+% columns
+\foreach \x/\t/\n in {0/{Game state at tick $t$}/{}, 4.5/Encoder/2.0M, 9.0/Transformer/25.2M, 13.5/Output head/2.1M} {
+  \draw[col] (\x,0) rectangle ++(4.05,-7.3);
+  \node[ttl] at (\x,0.08) {\t};
+  \node[size] at (\x+4.05,0.08) {\n};
+}
+
+% A: game state, one row per group with its size
+\foreach \y/\name/\what/\d in {
+  -0.25/Own fighter/{position, velocity, damage, move, buttons held}/182,
+  -1.4/Opponent/{the same fields}/182,
+  -2.2/Items {\normalfont\scriptsize($\le$6)}/{weapons, gadgets}/128,
+  -3.0/Powers {\normalfont\scriptsize($\le$4 each)}/{hitboxes, projectiles}/256,
+  -3.8/Platforms {\normalfont\scriptsize($\le$6)}/{moving platforms}/64,
+  -4.6/World/{spawn timers, clock}/17,
+  -5.4/Match/{characters, stage, own bot level}/88} {
+  \node[anchor=north west, text width=3.65cm, align=left, inner sep=0pt] at (0.18,\y) {\textbf{\name}\\[-1pt]{\scriptsize\color{soft}\what}};
+  \node[anchor=north east, font=\sffamily\footnotesize\bfseries, text=soft, inner sep=0pt] at (3.85,\y) {\d};
+}
+\draw[draw=rule] (0.18,-6.45) -- (3.85,-6.45);
+\node[anchor=north west, inner sep=0pt] at (0.18,-6.65) {\textbf{Total} {\scriptsize\color{soft}(62 ticks/s)}};
+\node[anchor=north east, font=\sffamily\footnotesize\bfseries, inner sep=0pt] at (3.85,-6.65) {917};
+\draw[arr, line width=1pt] (4.05,-3.35) -- (4.5,-3.35);
+
+% B: encoder
+\node[box=enc, text width=3.2cm] (set) at (6.4,-0.95) {\textbf{Sets}\\[-1pt]{\scriptsize items, powers, platforms:\\ one MLP per slot, then summed}};
+\node[box=enc, text width=3.2cm] (emb) at (6.4,-2.35) {\textbf{Embeddings}\\[-1pt]{\scriptsize moves, characters, stage}};
+\node[box=enc, text width=3.2cm] (num) at (6.4,-3.45) {\textbf{Numbers}\\[-1pt]{\scriptsize one-hot codes, raw values}};
+\draw[line width=2.4pt, draw=enc!75!black, line cap=round] (4.8,-4.45) -- (8.35,-4.45);
+\node[font=\sffamily\scriptsize, text=enc!75!black, anchor=north] at (6.4,-4.6) {concatenate: 917 numbers};
+\node[box=enc, text width=3.2cm] (lin) at (6.4,-6.3) {\textbf{Linear} 917 $\to$ 512};
+\draw[arr] (set.east) -- (8.35,-0.95) -- (8.35,-4.33);
+\draw[arr] (emb.east) -- (8.35,-2.35);
+\draw[arr] (num.south) -- (6.4,-4.33);
+\draw[arr] (6.4,-5.0) -- (lin.north);
+
+% C: transformer
+\draw[draw=tf!75!black, fill=tf!5, rounded corners=3pt, line width=0.7pt] (9.25,-0.6) rectangle (12.35,-4.5);
+\node[font=\sffamily\Large\bfseries, text=tf!80!black] at (12.7,-1.0) {$\times$8};
+\node[box=tf, text width=2.7cm] (mlp) at (10.8,-1.6) {\textbf{MLP}\\[-1pt]{\scriptsize 512\,$\to$\,2,048\,$\to$\,512}};
+\node[box=tf, text width=2.7cm] (att) at (10.8,-3.35) {\textbf{Attention}\\[-1pt]{\scriptsize 8 heads,\\ last 128 ticks}};
+\draw[arr] (att) -- (mlp);
+\foreach \i in {0,...,7} {
+  \ifnum\i=0 \def\fc{enc!35}\else\def\fc{white}\fi
+  \draw[draw=ink!45, fill=\fc, line width=0.5pt] (9.25+\i*0.42,-6.15) rectangle ++(0.3,-0.3);
+}
+\node[sub, anchor=north west, inner sep=0pt] at (9.2,-6.6) {$x_t$ new; earlier ticks cached};
+\draw[arr, line width=1pt] (lin.east) -- (9.2,-6.3);
+\draw[arr] (9.4,-6.15) -- (9.4,-5.2) -- (10.8,-5.2) -- (att.south);
+\draw[arr] (mlp.north) -- (10.8,-0.3) -- (13.25,-0.3) |- (13.8,-0.85);
+
+% D: output head
+\node[box=hd, text width=3.4cm] (head) at (15.55,-0.85) {\textbf{Linear}\\[-1pt]512 $\to$ 4 $\times$ 1,024};
+\node[sub, align=center, text width=3.7cm] at (15.55,-1.95) {probability of each of the 1,024 button combinations, for each of the next 4 ticks};
+\foreach \k/\y in {1/-3.05,2/-3.55,3/-4.05,4/-4.55} {
+  \ifnum\k=1 \def\bc{hd}\def\tc{ink}\else\def\bc{soft!55}\def\tc{soft}\fi
+  \node[anchor=east, font=\sffamily\scriptsize\bfseries, text=\tc] at (14.3,\y+0.12) {$t{+}\k$};
+  \draw[draw=rule, line width=0.4pt] (14.35,\y) -- (17.15,\y);
+  \foreach \j/\h in {0/.05,1/.1,2/.04,3/.3,4/.08,5/.06,6/.38,7/.12,8/.05,9/.2,10/.07,11/.04,12/.09,13/.05,14/.14,15/.06,16/.04,17/.1,18/.05,19/.07,20/.04,21/.06} {
+    \pgfmathsetmacro{\hh}{\h*(1.0-0.12*(\k-1)) + 0.025*(\k-1)*mod(\j*7+\k,3)}
+    \fill[\bc] (14.42+\j*0.125,\y) rectangle ++(0.08,\hh);
+  }
+}
+\node[sub] at (15.55,-4.9) {$t{+}2$ to $t{+}4$: training only};
+\node[box=hd, text width=3.45cm] (play) at (15.45,-6.25) {\textbf{sample}\\[-1pt] buttons held at $t{+}1$\\[1pt]{\scriptsize\color{soft} Up Down Left Right Jump\\ Neutral Heavy Light Dodge Throw}};
+\draw[arr, draw=hd!80!black] (17.2,-2.95) -- (17.42,-2.95) |- (play.east);
+\end{tikzpicture}
+\captionof{figure}{v5, 29.3M parameters. The encoder maps each tick to a 512-dimensional token. Each of the 8 pre-norm residual layers attends to the last 128 ticks (2\,s), for a receptive field of about 16\,s. At play time, a per-layer key/value cache lets the model process one new token per tick.}
+\end{center}
+
+% ---------------------------------------------------------------------------
+\section*{DAgger vs behavior cloning}
+
+\round{1}{DAgger, first try}{Oct 27--28}
+\what DAgger: the model plays 160 matches and the Chosen bot labels what it would press in each state. Matched control: 160 matches the Chosen bot plays itself, same schedule. Both fine-tuned 2,000 steps.
+\why The proposal's question: does labelling the model's own states beat more ordinary teacher data?
+\result Overall DAgger 45\% (27 of 60), control 53\% (32 of 60); vs Hard+ 1 and 2 of 30.
+\learned The labels were broken: the bot re-pressed a queued attack the model never carried out (light attack on 9.3\% of ticks vs 0.5--0.8\% in its own play).
+
+\round{2}{DAgger with fixed labels}{Oct 29}
+\what Cleared the stale attack (light attack in labels down to 1.1\%). 500-step fine-tunes; DAgger arm = DAgger data plus the control data, so the arms differ only in the DAgger share. Evaluation changed to 30 matches each vs Hard, Extreme, Chosen (list 1).
+\why Round 1 could not tell a bad method from bad labels; 10 matches per bot could not separate models.
+\result DAgger 1\% (1 of 90), control 7\% (6 of 90). Both gained about the same damage and stocks over the baseline.
+\learned DAgger adds nothing over the same amount of teacher data. DAgger models also jitter: 12.4 input changes per second vs 8.
+
+% ---------------------------------------------------------------------------
+\section*{More teacher data}
+
+\round{3}{1,160 teacher matches}{Oct 29--30}
+\what 999 more Chosen-bot matches. Fine-tunes for 500 and 2,000 steps, and a restart with no new data.
+\why Round 2's gain came from the teacher data, so try more of it; the restart checks that the gain isn't just extra training.
+\result 2,000 steps 6\% (5 of 90), 500 steps 3\% (3 of 90), restart only 4\% (4 of 90). Stocks taken per match 0.38 baseline, 1.16 at 2,000 steps.
+\learned The data causes the gain. Wins stay low: the gains are in offence, not survival.
+
+\round{4}{Longer, heavier mix, bigger}{Oct 30}
+\what On the same 1,160 matches: 4,000 and 8,000 steps, half of each batch teacher data, and the 90M.
+\why Squeeze more out of the data we had.
+\result Held-out loss got worse in every run (best stays 0.173). Not played in the arena.
+\learned 1,160 matches were used up. Run length has to match data size.
+
+\round{5}{3,160 and 7,744 teacher matches}{Oct 30--31, overnight}
+\what Six game copies collected the Chosen bot overnight (about 1,400 matches per hour). Fine-tunes with steps scaled to the data.
+\why Data was the only lever that had worked.
+\result Held-out loss 0.173 $\to$ 0.167 $\to$ 0.162. Wins 10--11\% (9--10 of 90).
+\learned Lower loss showed up as damage dealt, less as stocks or wins.
+
+\round{6}{9,827 teacher matches}{Oct 31}
+\what 2,083 more matches, same recipe.
+\why Continue the data curve.
+\result r6-f25: \textbf{13\% (12 of 90)}, held-out 0.1615. Hits dealt per minute 17.2 $\to$ 23.5 over rounds 3--6 (teacher 33.6); hits taken flat at about 36 (teacher 27).
+\learned More data improved attacking but not defence at all.
+
+% ---------------------------------------------------------------------------
+\section*{Changing the loss}
+
+\round{7}{Reweight the imitation loss}{Oct 31}
+\what Extra loss weight on ticks where the opponent is attacking nearby (tw3), or where the teacher changes buttons (cw2).
+\why 77\% of the loss sits on the 13\% of ticks where buttons change; the model may copy ``keep holding'' too well.
+\result tw3 9\% (8 of 90), cw2 10\% (9 of 90); held-out loss unchanged on the weighted ticks.
+\learned Reweighting doesn't help. Analysis: of the 2 extra openings per minute the model gives up vs the teacher, 1.2 come within 0.5\,s of its own attack. It attacks as often as the teacher but at the wrong moments.
+
+\round{8}{Relabel punished attacks}{Oct 31}
+\what Label each of the model's own attack presses by what follows in 0.5\,s: good (lands first) or bad (hit first). 1,560 of its own matches (outcome-1k). Bad presses relabelled as ``keep holding the previous buttons''.
+\why Teach when to attack, which imitation alone does not.
+\result 3\% (3 of 90) and 4\% (4 of 90).
+\learned The model went passive (6.9 input changes per second vs 7.9). A positive target on ``don't change'' teaches not acting.
+
+\round{9}{Attack-outcome fine-tune}{Oct 31}
+\what A policy-gradient term at labelled presses only: raise $p(\text{start an attack})$ where it landed, lower it where it got punished; weight 0.05, 2,000 steps on top of r6-f25. We call it \textbf{att05}: ``att'' for the attack term, ``05'' for its weight. Control: the same fine-tune without the term.
+\why Push on the attack decision without saying what to do instead.
+\result \textbf{att05 19\% (17 of 90)}, weight 0.01 16\% (14 of 90), control 9\% (8 of 90). Hit first on attacks 23\% $\to$ 16\%, the teacher's rate.
+\learned The first change beyond data that moved wins.
+
+\round{10}{Strength and length}{Oct 31}
+\what Weights 0.1 and 0.2, and 4,000 steps at 0.05. att05 and r6-f25 also on list 2.
+\why Find the best setting.
+\result 11\% (10 of 90), 9\% (8 of 90), 18\% (16 of 90). Over lists 1--2: att05 17\% (31 of 180), r6-f25 11\% (19 of 180).
+\learned Weight 0.05 for 2,000 steps is best; stronger drifts from the teacher.
+
+\round{11}{On-policy data and the teacher's presses}{Oct 31}
+\what Fine-tune att05 again on 900 newer matches of its own (iter); label the teacher's own presses too (teach); both.
+\why Start an improve-and-replay loop, and add the teacher's good attacks.
+\result 14\% (25 of 180), 12\% (11 of 90), 11\% (19 of 180).
+\learned Attacks landed more often (32--33\% first) but self-destructs rose. Stacking fine-tunes trades general play for attack choice; the loop was not started.
+
+\round{12}{12,016 teacher matches; loss for the whole run}{Oct 31}
+\what sft: the round 6 recipe on 12,016 matches. full-att02 and full-att05: the attack term for all 16,000 steps. ft-noair: att05 skipping airborne Heavy (a recovery, not an attack).
+\why Test data and the attack term together, and fix a labelling flaw.
+\result sft 15\% (27 of 180) with the best held-out loss yet (0.1603); full-att02 11\% (20 of 180), full-att05 4\% (8 of 180), ft-noair 10\% (18 of 180).
+\learned The attack term must be a short fine-tune at the end.
+
+\round{13}{Attack-outcome fine-tune on the 12k model}{Nov 1}
+\what att05's exact fine-tune on round 12's sft.
+\why Check that the fine-tune adds on top of a better base.
+\result 14\% (25 of 180); damage margin +36 and +65, stocks +0.12 and +0.22 over its base.
+\learned The fine-tune's gain replicates on a new base.
+
+\round{14}{15,806 teacher matches, then the attack-outcome fine-tune}{Nov 1}
+\what sft2: 25,500 steps on 15,806 teacher matches. sft2-att05: att05's fine-tune on it.
+\why Best base plus best fine-tune.
+\result sft2 13\% (23 of 180), held-out 0.1581. \textbf{sft2-att05 22\% (39 of 180)}: 31\% on list 1, 12\% on list 2.
+\learned Best model. Also found a collection bug: resumed collections had replayed 2,883 matches; removed before training.
+
+\round{15}{Variants of the attack term; a third list}{Nov 1}
+\what sc: centre the advantages per data source and skip recoveries. scn: also count attacks that neither land nor get hit as mildly bad. att05 and sft2-att05 on list 3.
+\why The model starts about 10 attacks a minute that land first, the teacher 14; and lists 1 and 2 disagreed by 19 points.
+\result sc 14\% (25 of 180), scn 17\% (31 of 180). Over 270: sft2-att05 23\% (61 of 270), att05 19\% (50 of 270).
+\learned No variant beat the plain recipe. One list of 90 is too noisy for fine-tune variants.
+
+\round{16}{22,754 teacher matches}{Nov 1}
+\what sft3 on every teacher match (36,500 steps), then sft3-att05. All on 270.
+\why Check whether the data curve continues.
+\result sft3 16\% (42 of 270), held-out 0.1555, the lowest yet; sft3-att05 19\% (52 of 270).
+\learned Past about 16k teacher matches, loss keeps falling and wins don't.
+
+% ---------------------------------------------------------------------------
+\section*{Measuring fairly}
+
+\round{17}{Every model on the same 270 matches}{Nov 2--3}
+\what The baseline on lists 2--3, sft2 on list 3, and a new control: sft2 fine-tuned for the same 2,000 steps on the same data with the attack term switched off.
+\why Rohith: the headline compared 61 of 270 with 1 of 90, and sft2-att05 differed from sft2 in extra steps and data as well as the loss.
+\result
+\begin{center}
+\begin{tabular}{@{}l l r@{}}
+\toprule
+\textbf{Model} & \textbf{What it adds} & \textbf{Wins (270 matches)} \\
+\midrule
+Baseline & pretrained only & 2\% (5 of 270) \\
+sft2 & + 15,806 teacher matches & 13\% (35 of 270) \\
+sft2, loss off & + 2,000 steps, same data & 13\% (35 of 270) \\
+sft2-att05 & + 2,000 steps with the attack term & \textbf{23\% (61 of 270)} \\
+\bottomrule
+\end{tabular}
+\end{center}
+sft2-att05 vs the loss-off model: +0.10 wins per match (se 0.03).
+\learned Teacher data gives about 11 points and the attack term about 10. Extra steps alone give nothing.
+
+% ---------------------------------------------------------------------------
+\section*{Open questions}
+\begin{itemize}
+  \item Variance across training runs is unmeasured: every model was trained once.
+  \item Rounds 2--14 compare models on 90 or 180 matches; only round 17's table is fully matched.
+  \item The model still lands far fewer hits than the teacher (about 10 vs 14 attacks a minute that land first).
+  \item Why DAgger models jitter (12 input changes per second).
+\end{itemize}
+
+\end{document}

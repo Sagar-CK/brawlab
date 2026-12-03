@@ -1,0 +1,31 @@
+{
+  "fixture": {
+    "setup_id": "development-5-04",
+    "seed": 1347110304,
+    "stage": "SmallRefineryDoors",
+    "legends": [
+      "azoth",
+      "tezca"
+    ],
+    "opponent_level": 5,
+    "policy_slot": 1,
+    "policy_rng_seed": 1347110305,
+    "difficulty": [
+      5,
+      8
+    ],
+    "benchmark": "development-size-pilot-20261115",
+    "match_limit_ms": 480000
+  },
+  "start_ms": 4800,
+  "end_ms": 14400,
+  "sources": {
+    "imitation": "runs/entity-32-20261124/diagnostics/adaptive-entity-07-001/BrawlhallaAirBoat5/matches/BrawlhallaAirBoat5-m000002-1795580381472.json",
+    "32": "runs/ppo-bots-20261128/eval-09/diagnostics/adaptive-ppo-001/BrawlhallaAirBoat6/matches/BrawlhallaAirBoat6-m000001-1795917740859.json",
+    "128": "runs/ppo-bots-20261128/eval128-09/diagnostics/adaptive-ppo-001/BrawlhallaAirBoat6/matches/BrawlhallaAirBoat6-m000001-1795930745163.json",
+    "256": "runs/ppo-bots-20261128/eval256-09/diagnostics/adaptive-ppo-001/BrawlhallaAirBoat6/matches/BrawlhallaAirBoat6-m000001-1795941801771.json",
+    "512": "runs/ppo-bots-20261128/eval512-09/diagnostics/adaptive-ppo-001/BrawlhallaAirBoat6/matches/BrawlhallaAirBoat6-m000001-1795973542023.json",
+    "1024": "runs/ppo-bots-20261128/eval1024-09/diagnostics/adaptive-ppo-rolling/BrawlhallaAirBoat6/matches/BrawlhallaAirBoat6-m000001-1796002140855.json",
+    "2048": "runs/ppo-bots-20261128/eval2048-09/diagnostics/adaptive-ppo-rolling/BrawlhallaAirBoat6/matches/BrawlhallaAirBoat6-m000001-1796053272821.json"
+  }
+}
