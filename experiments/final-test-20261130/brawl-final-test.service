@@ -1,0 +1,17 @@
+[Unit]
+Description=Compare selected imitation and PPO policies on the reserved Brawlhalla final bank
+After=brawl-ppo-offline-steam.service
+Requires=brawl-ppo-offline-steam.service
+StartLimitIntervalSec=1800
+StartLimitBurst=4
+
+[Service]
+Type=simple
+WorkingDirectory=%h/brawl-boat/final-test-20261130
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/sudo -n ip netns exec brawl-local-matches sudo -nu user -H env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONUNBUFFERED=1 /home/user/brawl-policy-env/bin/python /home/user/brawl-boat/final-test-20261130/evaluate.py
+Restart=on-failure
+RestartSec=40
+
+[Install]
+WantedBy=default.target

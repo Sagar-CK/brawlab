@@ -1,0 +1,450 @@
+{
+  "checkpoints": {
+    "imitation": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+    "ppo2048": "13d22cee912d67738c8db6965b537c98dc9f3cba3e430b3aa829bf5fa284b7e7"
+  },
+  "method": "50,000 bootstrap samples of setups within difficulty, keeping both fighter slots and both policies paired",
+  "summaries": {
+    "All": {
+      "imitation": {
+        "games": 700,
+        "points": 368.0,
+        "outcomes": {
+          "win": 361,
+          "draw": 14,
+          "loss": 325
+        },
+        "stocks_taken": 1230,
+        "stocks_lost": 1206,
+        "damage_dealt": 296.57742268021,
+        "damage_taken": 339.59102407774765,
+        "net_damage": -43.013601397537634,
+        "stock_margin": 0.03428571428571429
+      },
+      "ppo2048": {
+        "games": 700,
+        "points": 668.0,
+        "outcomes": {
+          "win": 663,
+          "draw": 10,
+          "loss": 27
+        },
+        "stocks_taken": 1993,
+        "stocks_lost": 399,
+        "damage_dealt": 490.5128098734016,
+        "damage_taken": 150.3882430210517,
+        "net_damage": 340.12456685234986,
+        "stock_margin": 2.277142857142857
+      },
+      "paired": {
+        "match_points": {
+          "difference": 300.0,
+          "low": 287.5,
+          "high": 312.0
+        },
+        "net_damage": {
+          "difference": 383.13816824988754,
+          "low": 369.5607759071616,
+          "high": 396.8930560345384
+        },
+        "stock_margin": {
+          "difference": 2.242857142857143,
+          "low": 2.157142857142857,
+          "high": 2.327142857142857
+        }
+      }
+    },
+    "Hard through Chosen": {
+      "imitation": {
+        "games": 300,
+        "points": 2.5,
+        "outcomes": {
+          "win": 2,
+          "draw": 1,
+          "loss": 297
+        },
+        "stocks_taken": 108,
+        "stocks_lost": 896,
+        "damage_dealt": 138.62469025717886,
+        "damage_taken": 554.710567841864,
+        "net_damage": -416.08587758468514,
+        "stock_margin": -2.6266666666666665
+      },
+      "ppo2048": {
+        "games": 300,
+        "points": 275.5,
+        "outcomes": {
+          "win": 275,
+          "draw": 1,
+          "loss": 24
+        },
+        "stocks_taken": 864,
+        "stocks_lost": 352,
+        "damage_dealt": 593.1965058872811,
+        "damage_taken": 302.67599248450676,
+        "net_damage": 290.5205134027744,
+        "stock_margin": 1.7066666666666668
+      },
+      "paired": {
+        "match_points": {
+          "difference": 273.0,
+          "low": 263.5,
+          "high": 282.0
+        },
+        "net_damage": {
+          "difference": 706.6063909874596,
+          "low": 683.8990328669807,
+          "high": 728.7613368403926
+        },
+        "stock_margin": {
+          "difference": 4.333333333333333,
+          "low": 4.176666666666667,
+          "high": 4.483333333333333
+        }
+      }
+    },
+    "Dummy": {
+      "imitation": {
+        "games": 100,
+        "points": 95.0,
+        "outcomes": {
+          "win": 91,
+          "draw": 8,
+          "loss": 1
+        },
+        "stocks_taken": 272,
+        "stocks_lost": 22,
+        "damage_dealt": 126.50420245886251,
+        "damage_taken": 1.311963,
+        "net_damage": 125.19223945886252,
+        "stock_margin": 2.5
+      },
+      "ppo2048": {
+        "games": 100,
+        "points": 95.5,
+        "outcomes": {
+          "win": 91,
+          "draw": 9,
+          "loss": 0
+        },
+        "stocks_taken": 232,
+        "stocks_lost": 4,
+        "damage_dealt": 100.15319408674242,
+        "damage_taken": 0.25775,
+        "net_damage": 99.89544408674243,
+        "stock_margin": 2.28
+      },
+      "paired": {
+        "match_points": {
+          "difference": 0.5,
+          "low": -2.0,
+          "high": 3.5
+        },
+        "net_damage": {
+          "difference": -25.296795372120094,
+          "low": -45.747261567684774,
+          "high": -6.355404197648653
+        },
+        "stock_margin": {
+          "difference": -0.22,
+          "low": -0.43,
+          "high": -0.02
+        }
+      }
+    },
+    "Weak": {
+      "imitation": {
+        "games": 100,
+        "points": 100.0,
+        "outcomes": {
+          "win": 100,
+          "draw": 0,
+          "loss": 0
+        },
+        "stocks_taken": 299,
+        "stocks_lost": 31,
+        "damage_dealt": 483.0591658416026,
+        "damage_taken": 96.52992606543475,
+        "net_damage": 386.5292397761678,
+        "stock_margin": 2.68
+      },
+      "ppo2048": {
+        "games": 100,
+        "points": 100.0,
+        "outcomes": {
+          "win": 100,
+          "draw": 0,
+          "loss": 0
+        },
+        "stocks_taken": 300,
+        "stocks_lost": 10,
+        "damage_dealt": 470.859409956895,
+        "damage_taken": 24.08926243951298,
+        "net_damage": 446.770147517382,
+        "stock_margin": 2.9
+      },
+      "paired": {
+        "match_points": {
+          "difference": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "net_damage": {
+          "difference": 60.24090774121415,
+          "low": 27.28116533793087,
+          "high": 94.32768276560641
+        },
+        "stock_margin": {
+          "difference": 0.22,
+          "low": 0.11,
+          "high": 0.33
+        }
+      }
+    },
+    "Easy": {
+      "imitation": {
+        "games": 100,
+        "points": 96.5,
+        "outcomes": {
+          "win": 96,
+          "draw": 1,
+          "loss": 3
+        },
+        "stocks_taken": 294,
+        "stocks_lost": 83,
+        "damage_dealt": 509.0043832967903,
+        "damage_taken": 222.46655839243485,
+        "net_damage": 286.5378249043555,
+        "stock_margin": 2.11
+      },
+      "ppo2048": {
+        "games": 100,
+        "points": 100.0,
+        "outcomes": {
+          "win": 100,
+          "draw": 0,
+          "loss": 0
+        },
+        "stocks_taken": 300,
+        "stocks_lost": 10,
+        "damage_dealt": 485.2825074070486,
+        "damage_taken": 39.61263172570323,
+        "net_damage": 445.6698756813454,
+        "stock_margin": 2.9
+      },
+      "paired": {
+        "match_points": {
+          "difference": 3.5,
+          "low": 0.5,
+          "high": 7.0
+        },
+        "net_damage": {
+          "difference": 159.13205077698984,
+          "low": 123.45877375343183,
+          "high": 196.86570715928102
+        },
+        "stock_margin": {
+          "difference": 0.79,
+          "low": 0.6,
+          "high": 0.99
+        }
+      }
+    },
+    "Medium": {
+      "imitation": {
+        "games": 100,
+        "points": 74.0,
+        "outcomes": {
+          "win": 72,
+          "draw": 4,
+          "loss": 24
+        },
+        "stocks_taken": 257,
+        "stocks_lost": 174,
+        "damage_dealt": 541.6001363926782,
+        "damage_taken": 392.69701756077205,
+        "net_damage": 148.90311883190614,
+        "stock_margin": 0.83
+      },
+      "ppo2048": {
+        "games": 100,
+        "points": 97.0,
+        "outcomes": {
+          "win": 97,
+          "draw": 0,
+          "loss": 3
+        },
+        "stocks_taken": 297,
+        "stocks_lost": 23,
+        "damage_dealt": 597.7050400012818,
+        "damage_taken": 80.73007952862542,
+        "net_damage": 516.9749604726563,
+        "stock_margin": 2.74
+      },
+      "paired": {
+        "match_points": {
+          "difference": 23.0,
+          "low": 16.0,
+          "high": 30.0
+        },
+        "net_damage": {
+          "difference": 368.0718416407503,
+          "low": 327.23689580531317,
+          "high": 409.46408052292446
+        },
+        "stock_margin": {
+          "difference": 1.91,
+          "low": 1.68,
+          "high": 2.14
+        }
+      }
+    },
+    "Hard": {
+      "imitation": {
+        "games": 100,
+        "points": 1.0,
+        "outcomes": {
+          "win": 1,
+          "draw": 0,
+          "loss": 99
+        },
+        "stocks_taken": 46,
+        "stocks_lost": 298,
+        "damage_dealt": 168.7551059814419,
+        "damage_taken": 548.7100333372199,
+        "net_damage": -379.95492735577807,
+        "stock_margin": -2.52
+      },
+      "ppo2048": {
+        "games": 100,
+        "points": 93.0,
+        "outcomes": {
+          "win": 93,
+          "draw": 0,
+          "loss": 7
+        },
+        "stocks_taken": 290,
+        "stocks_lost": 107,
+        "damage_dealt": 613.2129556556071,
+        "damage_taken": 279.282313649621,
+        "net_damage": 333.9306420059861,
+        "stock_margin": 1.83
+      },
+      "paired": {
+        "match_points": {
+          "difference": 92.0,
+          "low": 86.0,
+          "high": 97.0
+        },
+        "net_damage": {
+          "difference": 713.8855693617644,
+          "low": 670.3186852870655,
+          "high": 755.7008702081648
+        },
+        "stock_margin": {
+          "difference": 4.35,
+          "low": 4.04,
+          "high": 4.64
+        }
+      }
+    },
+    "Extreme": {
+      "imitation": {
+        "games": 100,
+        "points": 1.5,
+        "outcomes": {
+          "win": 1,
+          "draw": 1,
+          "loss": 98
+        },
+        "stocks_taken": 45,
+        "stocks_lost": 298,
+        "damage_dealt": 140.1599249248091,
+        "damage_taken": 553.5192648349523,
+        "net_damage": -413.35933991014326,
+        "stock_margin": -2.53
+      },
+      "ppo2048": {
+        "games": 100,
+        "points": 96.5,
+        "outcomes": {
+          "win": 96,
+          "draw": 1,
+          "loss": 3
+        },
+        "stocks_taken": 292,
+        "stocks_lost": 101,
+        "damage_dealt": 599.3661632654256,
+        "damage_taken": 279.4598989504824,
+        "net_damage": 319.90626431494326,
+        "stock_margin": 1.91
+      },
+      "paired": {
+        "match_points": {
+          "difference": 95.0,
+          "low": 91.0,
+          "high": 98.5
+        },
+        "net_damage": {
+          "difference": 733.2656042250866,
+          "low": 694.4061266719525,
+          "high": 770.2910926384737
+        },
+        "stock_margin": {
+          "difference": 4.44,
+          "low": 4.2,
+          "high": 4.67
+        }
+      }
+    },
+    "Chosen": {
+      "imitation": {
+        "games": 100,
+        "points": 0.0,
+        "outcomes": {
+          "win": 0,
+          "draw": 0,
+          "loss": 100
+        },
+        "stocks_taken": 17,
+        "stocks_lost": 300,
+        "damage_dealt": 106.95903986528559,
+        "damage_taken": 561.9024053534198,
+        "net_damage": -454.94336548813413,
+        "stock_margin": -2.83
+      },
+      "ppo2048": {
+        "games": 100,
+        "points": 86.0,
+        "outcomes": {
+          "win": 86,
+          "draw": 0,
+          "loss": 14
+        },
+        "stocks_taken": 282,
+        "stocks_lost": 144,
+        "damage_dealt": 567.0103987408107,
+        "damage_taken": 349.28576485341694,
+        "net_damage": 217.7246338873938,
+        "stock_margin": 1.38
+      },
+      "paired": {
+        "match_points": {
+          "difference": 86.0,
+          "low": 80.0,
+          "high": 92.0
+        },
+        "net_damage": {
+          "difference": 672.6679993755278,
+          "low": 636.7935428089563,
+          "high": 707.6240227163696
+        },
+        "stock_margin": {
+          "difference": 4.21,
+          "low": 3.96,
+          "high": 4.45
+        }
+      }
+    }
+  }
+}

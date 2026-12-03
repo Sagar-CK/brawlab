@@ -1,0 +1,86 @@
+{
+  "setups": 50,
+  "games_per_policy": 100,
+  "interval_method": "50,000 paired bootstrap samples of 50 setups, keeping both slots and both checkpoints together",
+  "checkpoints": {
+    "2048": {
+      "checkpoint_step": 67582,
+      "checkpoint_sha256": "13d22cee912d67738c8db6965b537c98dc9f3cba3e430b3aa829bf5fa284b7e7",
+      "optimizer_sha256": "dae4fc56b315e02a34cb329ee1ec555a1eb47319671f6e3fc9146646ea333dd0"
+    },
+    "4096": {
+      "checkpoint_step": 78104,
+      "checkpoint_sha256": "28dbda1e9ee330798cc7a8ce34b11014996b0bd9ebee821161b5a5973e4da281",
+      "optimizer_sha256": "b99d7cee8150ea480c9859fbf8fc5998385d50a3027727e7fea9912b5fbde039"
+    }
+  },
+  "training": {
+    "new_rounds": 256,
+    "games": 2048,
+    "actions": 21557578,
+    "updates": 10522,
+    "parity_samples": 429549,
+    "max_absolute_logp_error": 0.0006866455078125
+  },
+  "comparison": {
+    "2048": {
+      "win_rate": 0.84,
+      "match_points_per_game": 0.85,
+      "damage_dealt": 575.9549076068578,
+      "damage_taken": 359.7108681805686,
+      "net_damage": 216.2440394262893,
+      "stock_margin": 1.27,
+      "outcomes": {
+        "win": 84,
+        "draw": 2,
+        "loss": 14
+      }
+    },
+    "4096": {
+      "win_rate": 0.89,
+      "match_points_per_game": 0.89,
+      "damage_dealt": 552.0356165580448,
+      "damage_taken": 276.46745074083185,
+      "net_damage": 275.56816581721284,
+      "stock_margin": 1.73,
+      "outcomes": {
+        "win": 89,
+        "draw": 0,
+        "loss": 11
+      }
+    },
+    "paired": {
+      "win_rate": {
+        "difference": 0.05,
+        "low": -0.05,
+        "high": 0.15
+      },
+      "match_points_per_game": {
+        "difference": 0.04,
+        "low": -0.06,
+        "high": 0.14
+      },
+      "damage_dealt": {
+        "difference": -23.919291048813164,
+        "low": -50.77821201596515,
+        "high": 3.0919480334386167
+      },
+      "damage_taken": {
+        "difference": -83.24341743973677,
+        "low": -112.08396298627319,
+        "high": -54.84603731950702
+      },
+      "net_damage": {
+        "difference": 59.324126390923624,
+        "low": 23.22571831272004,
+        "high": 94.55559873169513
+      },
+      "stock_margin": {
+        "difference": 0.46,
+        "low": 0.15,
+        "high": 0.78
+      }
+    }
+  },
+  "parity_samples": 42603
+}
