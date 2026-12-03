@@ -1,0 +1,218 @@
+{
+  "results": {
+    "chosen-reference": {
+      "outcomes": {
+        "win": 60,
+        "loss": 10
+      },
+      "points": 60.0,
+      "by_level": {
+        "1": 10.0,
+        "3": 10.0,
+        "4": 10.0,
+        "5": 10.0,
+        "6": 9.0,
+        "7": 6.0,
+        "8": 5.0
+      }
+    },
+    "w256-h32-entity-s101-4h": {
+      "outcomes": {
+        "win": 38,
+        "loss": 31,
+        "draw": 1
+      },
+      "points": 38.5,
+      "by_level": {
+        "1": 9.0,
+        "3": 10.0,
+        "4": 10.0,
+        "5": 9.5,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      }
+    },
+    "w256-h32-entity-s101-4h-loose-weapons": {
+      "outcomes": {
+        "win": 34,
+        "loss": 36
+      },
+      "points": 34.0,
+      "by_level": {
+        "1": 10.0,
+        "3": 10.0,
+        "4": 10.0,
+        "5": 4.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      }
+    },
+    "w256-h32-entity-s101-4h-opponent-buttons": {
+      "outcomes": {
+        "win": 36,
+        "loss": 33,
+        "draw": 1
+      },
+      "points": 36.5,
+      "by_level": {
+        "1": 10.0,
+        "3": 10.0,
+        "4": 10.0,
+        "5": 6.5,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      }
+    }
+  },
+  "paired": {
+    "w256-h32-entity-s101-4h-loose-weapons": {
+      "w256-h32-entity-s101-4h": {
+        "score_difference": -0.06428571428571428,
+        "paired_95pct_interval": [
+          -0.10714285714285714,
+          -0.014285714285714285
+        ],
+        "higher": 1,
+        "equal": 63,
+        "lower": 6
+      },
+      "chosen-reference": {
+        "score_difference": -0.37142857142857144,
+        "paired_95pct_interval": [
+          -0.42857142857142855,
+          -0.3142857142857143
+        ],
+        "higher": 0,
+        "equal": 44,
+        "lower": 26
+      }
+    },
+    "w256-h32-entity-s101-4h-opponent-buttons": {
+      "w256-h32-entity-s101-4h": {
+        "score_difference": -0.02857142857142857,
+        "paired_95pct_interval": [
+          -0.07142857142857142,
+          0.014285714285714285
+        ],
+        "higher": 2,
+        "equal": 64,
+        "lower": 4
+      },
+      "chosen-reference": {
+        "score_difference": -0.3357142857142857,
+        "paired_95pct_interval": [
+          -0.37857142857142856,
+          -0.29285714285714287
+        ],
+        "higher": 0,
+        "equal": 46,
+        "lower": 24
+      }
+    }
+  },
+  "training": {
+    "w256-h32-entity-s101-4h": {
+      "step": 54573,
+      "targets_seen": 1348193064,
+      "checkpoint": "policy-step-0054573.pt",
+      "sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+      "median_decision_ms": 8.577947999583557
+    },
+    "w256-h32-entity-s101-4h-loose-weapons": {
+      "step": 55799,
+      "targets_seen": 1378480798,
+      "checkpoint": "policy-step-0055799.pt",
+      "sha256": "07f5b7e025395f3a95b84e360786c40d879fd10aabb81344c3ba1d1e2cca1dfb",
+      "median_decision_ms": 21.81770549941575
+    },
+    "w256-h32-entity-s101-4h-opponent-buttons": {
+      "step": 57345,
+      "targets_seen": 1416673938,
+      "checkpoint": "policy-step-0057345.pt",
+      "sha256": "2b5ff3cb5b3ed08254c8fced38a34f70e29cbdbf830f533d20af371474b9e3a9",
+      "median_decision_ms": 25.19137599961141
+    }
+  },
+  "verification": {
+    "w256-h32-entity-s101-4h": {
+      "sampled_inputs": 16204,
+      "applied_controls": 931763
+    },
+    "w256-h32-entity-s101-4h-loose-weapons": {
+      "sampled_inputs": 15879,
+      "applied_controls": 890312
+    },
+    "w256-h32-entity-s101-4h-opponent-buttons": {
+      "sampled_inputs": 15865,
+      "applied_controls": 888087
+    }
+  },
+  "weapon_encounters": {
+    "w256-h32-entity-s101-4h": {
+      "75": {
+        "encounters": 115,
+        "pickups": 46,
+        "unresolved": 1,
+        "censored": 0
+      },
+      "100": {
+        "encounters": 149,
+        "pickups": 66,
+        "unresolved": 1,
+        "censored": 0
+      },
+      "150": {
+        "encounters": 235,
+        "pickups": 130,
+        "unresolved": 0,
+        "censored": 0
+      }
+    },
+    "w256-h32-entity-s101-4h-loose-weapons": {
+      "75": {
+        "encounters": 493,
+        "pickups": 34,
+        "unresolved": 0,
+        "censored": 2
+      },
+      "100": {
+        "encounters": 605,
+        "pickups": 50,
+        "unresolved": 0,
+        "censored": 2
+      },
+      "150": {
+        "encounters": 771,
+        "pickups": 101,
+        "unresolved": 0,
+        "censored": 2
+      }
+    }
+  },
+  "matched_weapon_encounters": {
+    "75": {
+      "fixtures": 50,
+      "mean_pickup_rates": {
+        "w256-h32-entity-s101-4h": 0.4425238095238095,
+        "w256-h32-entity-s101-4h-loose-weapons": 0.0952849548112706
+      }
+    },
+    "100": {
+      "fixtures": 56,
+      "mean_pickup_rates": {
+        "w256-h32-entity-s101-4h": 0.5028061224489796,
+        "w256-h32-entity-s101-4h-loose-weapons": 0.14707673018293319
+      }
+    },
+    "150": {
+      "fixtures": 65,
+      "mean_pickup_rates": {
+        "w256-h32-entity-s101-4h": 0.6079318117779656,
+        "w256-h32-entity-s101-4h-loose-weapons": 0.21592977073203903
+      }
+    }
+  }
+}

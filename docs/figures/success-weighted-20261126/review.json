@@ -1,0 +1,188 @@
+{
+  "training": {
+    "seed": 101,
+    "train_matches": 32417,
+    "train_sha256": "067c9620828c7203de351be7b14cf56f27ccec04d68a56acdcc15ccc7ef351fc",
+    "matching_log_entries": 545,
+    "modal_call": "fc-01M8D3QXCF837VN07GDQK54V28",
+    "plain": {
+      "step": 54573,
+      "targets_seen": 1348193064,
+      "sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+      "saved_seconds": 14100.604596976
+    },
+    "weighted": {
+      "step": 54573,
+      "targets_seen": 1348193064,
+      "sha256": "69ec32a4e76dc19a0af6941331195b9eae958db0d5db041819f7e61c08c98d78",
+      "saved_seconds": 13183.838715128
+    }
+  },
+  "arena_version": "brawl-lab-arena-2d/b4352ef2a1c9",
+  "schedule_sha256": "a765c7b504cd6588cf88148132bb1e69efbed073fcec3c97b80aa847502324ad",
+  "decision_time_note": "The ordinary policy played on the original France VM and the weighted policy on its replacement.",
+  "audit": {
+    "plain": {
+      "sampled_inputs": 16204,
+      "applied_controls": 931763
+    },
+    "weighted": {
+      "sampled_inputs": 16189,
+      "applied_controls": 929793
+    }
+  },
+  "results": {
+    "plain": {
+      "games": 70,
+      "points": 38.5,
+      "stocks_taken": 131,
+      "stocks_lost": 116,
+      "stock_margin": 15,
+      "outcomes": {
+        "win": 38,
+        "loss": 31,
+        "draw": 1
+      },
+      "by_level": {
+        "1": {
+          "games": 10,
+          "points": 9,
+          "stocks_taken": 28,
+          "stocks_lost": 4,
+          "stock_margin": 24
+        },
+        "3": {
+          "games": 10,
+          "points": 10,
+          "stocks_taken": 30,
+          "stocks_lost": 1,
+          "stock_margin": 29
+        },
+        "4": {
+          "games": 10,
+          "points": 10,
+          "stocks_taken": 30,
+          "stocks_lost": 8,
+          "stock_margin": 22
+        },
+        "5": {
+          "games": 10,
+          "points": 9.5,
+          "stocks_taken": 28,
+          "stocks_lost": 13,
+          "stock_margin": 15
+        },
+        "6": {
+          "games": 10,
+          "points": 0,
+          "stocks_taken": 2,
+          "stocks_lost": 30,
+          "stock_margin": -28
+        },
+        "7": {
+          "games": 10,
+          "points": 0,
+          "stocks_taken": 8,
+          "stocks_lost": 30,
+          "stock_margin": -22
+        },
+        "8": {
+          "games": 10,
+          "points": 0,
+          "stocks_taken": 5,
+          "stocks_lost": 30,
+          "stock_margin": -25
+        }
+      },
+      "hard_extreme_chosen": {
+        "games": 30,
+        "points": 0,
+        "stocks_taken": 15,
+        "stocks_lost": 90,
+        "stock_margin": -75
+      },
+      "median_decision_ms": 8.577947999583557
+    },
+    "weighted": {
+      "games": 70,
+      "points": 37,
+      "stocks_taken": 126,
+      "stocks_lost": 115,
+      "stock_margin": 11,
+      "outcomes": {
+        "win": 37,
+        "loss": 33
+      },
+      "by_level": {
+        "1": {
+          "games": 10,
+          "points": 10,
+          "stocks_taken": 30,
+          "stocks_lost": 0,
+          "stock_margin": 30
+        },
+        "3": {
+          "games": 10,
+          "points": 10,
+          "stocks_taken": 30,
+          "stocks_lost": 3,
+          "stock_margin": 27
+        },
+        "4": {
+          "games": 10,
+          "points": 10,
+          "stocks_taken": 30,
+          "stocks_lost": 3,
+          "stock_margin": 27
+        },
+        "5": {
+          "games": 10,
+          "points": 7,
+          "stocks_taken": 26,
+          "stocks_lost": 19,
+          "stock_margin": 7
+        },
+        "6": {
+          "games": 10,
+          "points": 0,
+          "stocks_taken": 5,
+          "stocks_lost": 30,
+          "stock_margin": -25
+        },
+        "7": {
+          "games": 10,
+          "points": 0,
+          "stocks_taken": 3,
+          "stocks_lost": 30,
+          "stock_margin": -27
+        },
+        "8": {
+          "games": 10,
+          "points": 0,
+          "stocks_taken": 2,
+          "stocks_lost": 30,
+          "stock_margin": -28
+        }
+      },
+      "hard_extreme_chosen": {
+        "games": 30,
+        "points": 0,
+        "stocks_taken": 10,
+        "stocks_lost": 90,
+        "stock_margin": -80
+      },
+      "median_decision_ms": 15.13488749969838
+    }
+  },
+  "paired_match_points": {
+    "difference": -1.5,
+    "interval_95": [
+      -5.0,
+      2.0
+    ],
+    "higher": 2,
+    "equal": 65,
+    "lower": 3,
+    "method": "50,000 bootstrap samples of setups within each difficulty, keeping both fighter slots together."
+  }
+}

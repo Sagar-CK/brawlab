@@ -1,0 +1,11 @@
+{
+  "study": "loose-weapons-32-20261125",
+  "arm": "w256-h32-entity-s101-4h-loose-weapons",
+  "variant": "entity",
+  "input_ablation": "loose-weapons",
+  "model_dir": "w256-s101-h32-loose-weapons",
+  "transfer_app": "brawl-lab-loose-weapons-32-transfer",
+  "call_id": "fc-01M89CXWH4QJ4D7GSY61YC8A04",
+  "expires": 1795741547,
+  "policy_source_sha256": "e539a1ad409aa61b59621108059c4d347a3019e8891e4539dedf36dce8acce42"
+}

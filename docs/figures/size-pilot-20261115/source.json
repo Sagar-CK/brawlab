@@ -1,0 +1,23 @@
+{
+  "kind": "measured offline learning curves; no live scores",
+  "source": "outputs/size-pilot-20261115-comparison",
+  "record": "runs/size-pilot-20261115/comparison/offline-results.json",
+  "plan_sha256": "d718f57bb9b10a0a619333cffd666a24389328ece6cdec326ca5a311b6daf826",
+  "original_source_sha256": {
+    "loss-vs-allocation.svg": "043e4fb27b6ced1c1aba0a4255446885d10e3f9dd21f07277d562e7505d17c8b",
+    "loss-vs-exposure.svg": "f0202e74f677fd65705c9e426132488ded463b39d525af5d6469e9c1f273c0a1",
+    "endpoints.csv": "c376e33344e515ca32b365e3509409aa3d793267af9bf816d12dc239ee8927b1",
+    "data.json": "89eda24a59f9d63abcc74b2f51d3a64ad98ac35a1fbe812ce8b774a697667fe6"
+  },
+  "published_sha256": {
+    "data.json": "89eda24a59f9d63abcc74b2f51d3a64ad98ac35a1fbe812ce8b774a697667fe6",
+    "endpoints.csv": "c376e33344e515ca32b365e3509409aa3d793267af9bf816d12dc239ee8927b1",
+    "loss-vs-allocation.pdf": "1cc006cb0df3cf76ffb1071da3d0609a21827c4e8cf1ea4154c2894a7e755121",
+    "loss-vs-allocation.png": "970cc7dff148bc528c18d0a1f54d0cf0b30f1118b74967fcf1561a5f25704890",
+    "loss-vs-allocation.svg": "2aa460968544bf801298171c2f086f8dd111cb63ca78b699582bcd31050099d2",
+    "loss-vs-exposure.pdf": "a41fe49ef08b79388e6e610e465ea73b7dbcde4be536a5e856190a8c487906ea",
+    "loss-vs-exposure.png": "af7aa1bfff73edb81aa08ee360b89d346513a0d9d8313e429178b29e7a5ab085",
+    "loss-vs-exposure.svg": "c26dad6ac4047fd0241fefc45f6bdca6c40e64f03a516fde0c0f59043711a8b1"
+  },
+  "figure_style": "November 16 restyling with docs/figures/report_style.py; measurement data unchanged"
+}

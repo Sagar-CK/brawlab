@@ -1,0 +1,9 @@
+{
+  "study": "entity-32-20261124",
+  "arm": "w256-h32-entity-s101-4h",
+  "variant": "entity",
+  "model_dir": "w256-s101-h32-entity",
+  "transfer_app": "brawl-lab-entity-32-transfer",
+  "call_id": "fc-01M87XX7HQ1VYMTEXSJDEA88R1",
+  "expires": 1795672800
+}

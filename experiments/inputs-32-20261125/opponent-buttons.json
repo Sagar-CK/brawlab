@@ -1,0 +1,11 @@
+{
+  "study": "opponent-buttons-32-20261125",
+  "arm": "w256-h32-entity-s101-4h-opponent-buttons",
+  "variant": "entity",
+  "input_ablation": "opponent-buttons",
+  "model_dir": "w256-s101-h32-opponent-buttons",
+  "transfer_app": "brawl-lab-opponent-buttons-32-transfer",
+  "call_id": "fc-01M89CXWNC3MKS631G5HPHBDQ9",
+  "expires": 1795741547,
+  "policy_source_sha256": "e539a1ad409aa61b59621108059c4d347a3019e8891e4539dedf36dce8acce42"
+}

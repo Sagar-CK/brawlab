@@ -1,0 +1,55 @@
+{
+  "outcomes": {
+    "w256-h32-entity-s101-4h": {
+      "win": 38,
+      "loss": 31,
+      "draw": 1
+    },
+    "w256-h32-s101-4h": {
+      "win": 36,
+      "draw": 1,
+      "loss": 33
+    },
+    "chosen-reference": {
+      "win": 60,
+      "loss": 10
+    }
+  },
+  "sampled_decisions_checked": 16204,
+  "score_difference": 0.02857142857142857,
+  "paired_95pct_interval": [
+    -0.02142857142857143,
+    0.07142857142857142
+  ],
+  "higher": 4,
+  "equal": 64,
+  "lower": 2,
+  "paired_vs_chosen": {
+    "score_difference": -0.30714285714285716,
+    "paired_95pct_interval": [
+      -0.35,
+      -0.2642857142857143
+    ],
+    "higher": 0,
+    "equal": 48,
+    "lower": 22
+  },
+  "training": {
+    "w256-h32-entity-s101-4h": {
+      "step": 54573,
+      "targets_seen": 1348193064,
+      "checkpoint": "policy-step-0054573.pt",
+      "sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9"
+    },
+    "w256-h32-s101-4h": {
+      "step": 95169,
+      "targets_seen": 2351090949,
+      "checkpoint": "policy-step-0095169.pt",
+      "sha256": "370dd6a9918b33bb0b68986fdfbe73ccd97842e0d90b7ad321925ac4f0ed3c6d"
+    }
+  },
+  "median_decision_ms": {
+    "w256-h32-entity-s101-4h": 8.577947999583557,
+    "w256-h32-s101-4h": 5.411173013271764
+  }
+}

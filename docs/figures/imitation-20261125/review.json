@@ -1,0 +1,203 @@
+{
+  "results": {
+    "4": {
+      "training": {
+        "checkpoint": "policy-step-0054573.pt",
+        "sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+        "step": 54573,
+        "targets_seen": 1348193064
+      },
+      "audit": {
+        "sampled_inputs": 16204,
+        "applied_controls": 931763
+      },
+      "outcomes": {
+        "win": 38,
+        "loss": 31,
+        "draw": 1
+      },
+      "points": 38.5,
+      "by_level": {
+        "1": {
+          "points": 9,
+          "stock_margin": 24
+        },
+        "3": {
+          "points": 10,
+          "stock_margin": 29
+        },
+        "4": {
+          "points": 10,
+          "stock_margin": 22
+        },
+        "5": {
+          "points": 9.5,
+          "stock_margin": 15
+        },
+        "6": {
+          "points": 0,
+          "stock_margin": -28
+        },
+        "7": {
+          "points": 0,
+          "stock_margin": -22
+        },
+        "8": {
+          "points": 0,
+          "stock_margin": -25
+        }
+      },
+      "median_decision_ms": 8.577947999583557
+    },
+    "6": {
+      "training": {
+        "checkpoint": "policy-step-0081864.pt",
+        "sha256": "2fe3d04ca2c32c17cc1f335d083652fbb9f3d9c1c671eaccb0ae2df4c5e27de1",
+        "step": 81864,
+        "targets_seen": 2022399378
+      },
+      "audit": {
+        "sampled_inputs": 15749,
+        "applied_controls": 873794
+      },
+      "outcomes": {
+        "win": 37,
+        "loss": 33
+      },
+      "points": 37,
+      "by_level": {
+        "1": {
+          "points": 10,
+          "stock_margin": 28
+        },
+        "3": {
+          "points": 10,
+          "stock_margin": 27
+        },
+        "4": {
+          "points": 10,
+          "stock_margin": 26
+        },
+        "5": {
+          "points": 7,
+          "stock_margin": 7
+        },
+        "6": {
+          "points": 0,
+          "stock_margin": -26
+        },
+        "7": {
+          "points": 0,
+          "stock_margin": -25
+        },
+        "8": {
+          "points": 0,
+          "stock_margin": -29
+        }
+      },
+      "median_decision_ms": 7.053130249005335
+    },
+    "8": {
+      "training": {
+        "checkpoint": "policy-step-0111809.pt",
+        "sha256": "772c6da290a578fad9479770f496efdcbb974069311c9aa48e3757d8eadb626a",
+        "step": 111809,
+        "targets_seen": 2762172061
+      },
+      "audit": {
+        "sampled_inputs": 15942,
+        "applied_controls": 898436
+      },
+      "outcomes": {
+        "win": 37,
+        "loss": 31,
+        "draw": 2
+      },
+      "points": 38.0,
+      "by_level": {
+        "1": {
+          "points": 10,
+          "stock_margin": 30
+        },
+        "3": {
+          "points": 10,
+          "stock_margin": 28
+        },
+        "4": {
+          "points": 10,
+          "stock_margin": 25
+        },
+        "5": {
+          "points": 8.0,
+          "stock_margin": 10
+        },
+        "6": {
+          "points": 0,
+          "stock_margin": -23
+        },
+        "7": {
+          "points": 0,
+          "stock_margin": -28
+        },
+        "8": {
+          "points": 0,
+          "stock_margin": -26
+        }
+      },
+      "median_decision_ms": 7.1172044990817085
+    }
+  },
+  "paired": {
+    "4h_to_6h": {
+      "score_difference": -0.02142857142857143,
+      "paired_95pct_interval": [
+        -0.05714285714285714,
+        0.014285714285714285
+      ],
+      "higher": 2,
+      "equal": 65,
+      "lower": 3
+    },
+    "6h_to_8h": {
+      "score_difference": 0.014285714285714285,
+      "paired_95pct_interval": [
+        -0.014285714285714285,
+        0.05
+      ],
+      "higher": 2,
+      "equal": 67,
+      "lower": 1
+    },
+    "4h_to_8h": {
+      "score_difference": -0.007142857142857143,
+      "paired_95pct_interval": [
+        -0.02857142857142857,
+        0.02857142857142857
+      ],
+      "higher": 2,
+      "equal": 65,
+      "lower": 3
+    }
+  },
+  "paired_units": "fraction of 70 available match points",
+  "arena_version": "brawl-lab-arena-2d/b4352ef2a1c9",
+  "schedule_sha256": "a765c7b504cd6588cf88148132bb1e69efbed073fcec3c97b80aa847502324ad",
+  "policy": {
+    "model": {
+      "width": 256,
+      "layers": 8,
+      "heads": 8,
+      "history": 32,
+      "chunk": 4,
+      "entity_width": 256,
+      "entity_layers": 2,
+      "entity_heads": 8,
+      "variant": "entity"
+    },
+    "seed": 101,
+    "input_ablation": "none"
+  },
+  "decision_time_note": "The 4h checkpoint played on the original France VM. Both later checkpoints played on its replacement.",
+  "parent_sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+  "modal_call": "fc-01M8AQX46RRG89J8AE632VSC45"
+}

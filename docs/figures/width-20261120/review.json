@@ -1,0 +1,266 @@
+{
+  "controller": {
+    "state": "awaiting_review",
+    "accepted": 1050,
+    "total": 2450,
+    "started": 1795126289.8293777,
+    "updated": 1795173145.4948356,
+    "schedule_sha256": "68faaea9ba02a45d7ed884d382a013d737931a057e455f374423885c841ab216",
+    "review": "seed-101-width-comparison"
+  },
+  "scope": [
+    "w256-s101-4h",
+    "w512-s101-4h",
+    "chosen-reference"
+  ],
+  "verified_batches": 129,
+  "fixtures_per_arm": 350,
+  "games_per_difficulty_per_slot": 25,
+  "raw_records_rescored": 1050,
+  "checkpoints": {
+    "w256-s101-4h": {
+      "name": "w256-s101-4h",
+      "width": 256,
+      "training_seed": 101,
+      "endpoint_seconds": 14400,
+      "checkpoint": "runs/size-confirmation-v2-20261117/evaluation-checkpoints/w256-s101/policy-step-0099243.pt",
+      "sha256": "73522ebf071a2f1826d5dee39d013e5bcb387b9cc3657d3cf2508ceb15f6f45b",
+      "step": 99243,
+      "targets_seen": 2451736809
+    },
+    "w512-s101-4h": {
+      "name": "w512-s101-4h",
+      "width": 512,
+      "training_seed": 101,
+      "endpoint_seconds": 14400,
+      "checkpoint": "runs/size-confirmation-v2-20261117/evaluation-checkpoints/w512-s101/policy-step-0098933.pt",
+      "sha256": "26327a91bfce34696c95a8ec53e83900425ec5b22d0c7ad64791cddb9f9c0b40",
+      "step": 98933,
+      "targets_seen": 2444078443
+    },
+    "chosen-reference": {
+      "name": "chosen-reference",
+      "as_level": 8
+    }
+  },
+  "summary": {
+    "w256-s101-4h": {
+      "overall": {
+        "games": 350,
+        "wins": 174,
+        "draws": 7,
+        "losses": 169,
+        "match_points": 177.5
+      },
+      "hard_extreme_chosen": {
+        "games": 150,
+        "wins": 0,
+        "draws": 0,
+        "losses": 150,
+        "match_points": 0.0
+      },
+      "by_difficulty": {
+        "Dummy": {
+          "games": 50,
+          "wins": 46,
+          "draws": 4,
+          "losses": 0,
+          "match_points": 48.0
+        },
+        "Weak": {
+          "games": 50,
+          "wins": 48,
+          "draws": 0,
+          "losses": 2,
+          "match_points": 48.0
+        },
+        "Easy": {
+          "games": 50,
+          "wins": 49,
+          "draws": 0,
+          "losses": 1,
+          "match_points": 49.0
+        },
+        "Medium": {
+          "games": 50,
+          "wins": 31,
+          "draws": 3,
+          "losses": 16,
+          "match_points": 32.5
+        },
+        "Hard": {
+          "games": 50,
+          "wins": 0,
+          "draws": 0,
+          "losses": 50,
+          "match_points": 0.0
+        },
+        "Extreme": {
+          "games": 50,
+          "wins": 0,
+          "draws": 0,
+          "losses": 50,
+          "match_points": 0.0
+        },
+        "Chosen": {
+          "games": 50,
+          "wins": 0,
+          "draws": 0,
+          "losses": 50,
+          "match_points": 0.0
+        }
+      }
+    },
+    "w512-s101-4h": {
+      "overall": {
+        "games": 350,
+        "wins": 173,
+        "draws": 6,
+        "losses": 171,
+        "match_points": 176.0
+      },
+      "hard_extreme_chosen": {
+        "games": 150,
+        "wins": 1,
+        "draws": 0,
+        "losses": 149,
+        "match_points": 1.0
+      },
+      "by_difficulty": {
+        "Dummy": {
+          "games": 50,
+          "wins": 46,
+          "draws": 3,
+          "losses": 1,
+          "match_points": 47.5
+        },
+        "Weak": {
+          "games": 50,
+          "wins": 48,
+          "draws": 1,
+          "losses": 1,
+          "match_points": 48.5
+        },
+        "Easy": {
+          "games": 50,
+          "wins": 46,
+          "draws": 2,
+          "losses": 2,
+          "match_points": 47.0
+        },
+        "Medium": {
+          "games": 50,
+          "wins": 32,
+          "draws": 0,
+          "losses": 18,
+          "match_points": 32.0
+        },
+        "Hard": {
+          "games": 50,
+          "wins": 0,
+          "draws": 0,
+          "losses": 50,
+          "match_points": 0.0
+        },
+        "Extreme": {
+          "games": 50,
+          "wins": 0,
+          "draws": 0,
+          "losses": 50,
+          "match_points": 0.0
+        },
+        "Chosen": {
+          "games": 50,
+          "wins": 1,
+          "draws": 0,
+          "losses": 49,
+          "match_points": 1.0
+        }
+      }
+    },
+    "chosen-reference": {
+      "overall": {
+        "games": 350,
+        "wins": 294,
+        "draws": 1,
+        "losses": 55,
+        "match_points": 294.5
+      },
+      "hard_extreme_chosen": {
+        "games": 150,
+        "wins": 94,
+        "draws": 1,
+        "losses": 55,
+        "match_points": 94.5
+      },
+      "by_difficulty": {
+        "Dummy": {
+          "games": 50,
+          "wins": 50,
+          "draws": 0,
+          "losses": 0,
+          "match_points": 50.0
+        },
+        "Weak": {
+          "games": 50,
+          "wins": 50,
+          "draws": 0,
+          "losses": 0,
+          "match_points": 50.0
+        },
+        "Easy": {
+          "games": 50,
+          "wins": 50,
+          "draws": 0,
+          "losses": 0,
+          "match_points": 50.0
+        },
+        "Medium": {
+          "games": 50,
+          "wins": 50,
+          "draws": 0,
+          "losses": 0,
+          "match_points": 50.0
+        },
+        "Hard": {
+          "games": 50,
+          "wins": 37,
+          "draws": 0,
+          "losses": 13,
+          "match_points": 37.0
+        },
+        "Extreme": {
+          "games": 50,
+          "wins": 32,
+          "draws": 1,
+          "losses": 17,
+          "match_points": 32.5
+        },
+        "Chosen": {
+          "games": 50,
+          "wins": 25,
+          "draws": 0,
+          "losses": 25,
+          "match_points": 25.0
+        }
+      }
+    }
+  },
+  "comparison": "Width 512 minus width 256, paired by setup with both slots, resampled within difficulty. Intervals are conditional on these checkpoints.",
+  "resamples": 10000,
+  "bootstrap_seed": 20261117,
+  "primary": {
+    "difference_percentage_points": 0.6666666666666667,
+    "paired_95pct_interval_percentage_points": [
+      0.0,
+      2.0
+    ]
+  },
+  "all_levels": {
+    "difference_percentage_points": -0.4285714285714286,
+    "paired_95pct_interval_percentage_points": [
+      -3.1428571428571432,
+      2.2857142857142856
+    ]
+  }
+}

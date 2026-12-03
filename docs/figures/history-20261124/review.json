@@ -1,0 +1,27 @@
+{
+  "outcomes": {
+    "w256-h32-s101-4h": {
+      "win": 36,
+      "loss": 33,
+      "draw": 1
+    },
+    "w256-s101-4h": {
+      "win": 35,
+      "loss": 33,
+      "draw": 2
+    },
+    "chosen-reference": {
+      "win": 60,
+      "loss": 10
+    }
+  },
+  "sampled_decisions_checked": 16338,
+  "score_difference": 0.007142857142857143,
+  "paired_95pct_interval": [
+    -0.05,
+    0.06428571428571428
+  ],
+  "higher": 4,
+  "equal": 63,
+  "lower": 3
+}
