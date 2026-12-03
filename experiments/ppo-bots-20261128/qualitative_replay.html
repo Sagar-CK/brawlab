@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hard bot · Matched game replays</title>
+<style>
+:root{color-scheme:light;font:15px/1.45 system-ui,sans-serif;color:#192c3e;background:#f5f3ed}
+*{box-sizing:border-box}body{max-width:1350px;margin:0 auto;padding:32px clamp(12px,3vw,44px)}h1{font:500 clamp(29px,4vw,48px)/1.07 Georgia,serif;letter-spacing:-.045em;margin:0 0 8px}p{margin:0 0 18px;color:#475665}button,select{font:inherit;color:inherit;border:1px solid #c4ccc9;border-radius:6px;background:#fff;padding:7px 10px}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #278d82}label{display:flex;align-items:center;gap:7px}.filters,.transport{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.filters{margin:18px 0 20px}.panels{display:grid;grid-template-columns:1fr 1fr;gap:14px}article{min-width:0;background:white;border:1px solid #d4d9d5;border-radius:10px;overflow:hidden}article header{padding:9px 12px}article select{width:100%;font-weight:650;border:0;padding:4px;background:#fff}canvas{display:block;width:100%;height:auto;background:#122530}.transport{margin:17px 0 9px}.transport input{min-width:130px;flex:1;accent-color:#057f76}#play{min-width:86px;background:#194d50;color:white;border-color:#194d50}details{margin-top:18px;color:#435464}summary{cursor:pointer}details p{margin:8px 0;max-width:830px}.clock{font-variant-numeric:tabular-nums}#loading{color:#903b2a}@media(max-width:700px){body{padding-top:17px}.panels{grid-template-columns:1fr;gap:7px}article header{padding:3px 9px}canvas{max-height:32vh;object-fit:contain}.filters{gap:6px;margin:10px 0}.filters,.transport{font-size:13px}.transport{gap:6px;margin-top:8px}}
+</style>
+<h1>Fighting the Hard bot</h1><p>Two matched fixtures across PPO checkpoints. Gold follows the policy. Blue follows the bot.</p>
+<div class="filters"><label>Match <select id="fixture"></select></label><label>Align games at <select id="anchor"><option value="start">Match start</option><option value="contact">First damage</option><option value="first">First knockout</option><option value="last">Final knockout</option></select></label></div>
+<div class="panels"><article><header><select id="left" aria-label="Left policy"></select></header><canvas id="a" width="640" height="344"></canvas></article><article><header><select id="right" aria-label="Right policy"></select></header><canvas id="b" width="640" height="344"></canvas></article></div>
+<div class="transport"><button id="play">Play</button><input id="seek" type="range" aria-label="Match timeline" min="0" step="1" value="0"><span class="clock" id="elapsed"></span><label>Speed <select id="speed"><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label></div>
+<div id="loading" role="status">Loading the recordings…</div>
+<details><summary>How these games were selected and drawn</summary><p>Among the seven bot levels, Hard had the largest median increase in net damage (dealt minus taken) between imitation and PPO at 512 training games. Of its ten frozen matchups, these two ranked fifth and sixth by that paired increase. The same seed, fighter slot, stage and opponent are used at every checkpoint for a given matchup.</p><p>Positions, buttons, stocks and damage come from the scored games at 16 ms intervals. The drawing uses stage collision lines and position markers. An expanding ring shows recorded damage received. The panel clock is simulated match time. Choosing an event starts each recording two seconds before that event, then plays forward.</p></details>
+<script id="payload" type="application/json">__MATCH_DATA__</script>
+<script>
+const D=JSON.parse(document.querySelector('#payload').textContent), $=id=>document.getElementById(id);
+const gold='#ffc96d',blue='#6cdef0',ink='#f3f6ed',muted='#a4b8c0', bg='#132a35';
+const buttons=['Up','Down','Left','Right','Jump','Neutral','Heavy','Light','Dodge','Throw'];
+const label=n=>+n===0?'Imitation':'PPO · '+Number(n).toLocaleString('en-US')+' games';
+const clock=t=>Math.floor(Math.max(0,t)/60000)+':'+String(Math.floor(Math.max(0,t)/1000)%60).padStart(2,'0');
+const clamp=(n,l,h)=>Math.min(h,Math.max(l,n));
+function text(c,s,x,y,color=ink,size=16,weight=500,align='left'){
+ c.fillStyle=color;c.font=weight+' '+size+'px system-ui, sans-serif';c.textAlign=align;c.fillText(s,x,y);
+}
+async function unpack(g){
+ const blob=Uint8Array.from(atob(g.frames),c=>c.charCodeAt(0));
+ const stream=new Blob([blob]).stream().pipeThrough(new DecompressionStream('gzip'));
+ g.data=new Int32Array(await new Response(stream).arrayBuffer());delete g.frames;
+ if(g.data.length!==g.ticks*g.stride)throw Error('Incomplete replay');
+}
+function anchor(g,choice){return choice==='contact'?g.contact:choice==='first'?g.kos[0].tick:choice==='last'?g.kos.at(-1).tick:0}
+function paint(c,stage,g,tick){
+ const w=640,h=344,paneTop=36,paneBottom=258,paneH=paneBottom-paneTop;
+ const t=clamp(tick,0,g.ticks-1), get=(t,k)=>g.data[t*g.stride+k],roleColor=[gold,blue];
+ c.fillStyle=bg;c.fillRect(0,0,w,h);
+ c.fillStyle='#1e3944';c.fillRect(0,paneBottom,w,h-paneBottom);
+ const names=stage.names;
+ text(c,names[0],14,24,gold,17,680); text(c,names[1]+' · Hard',w-14,24,blue,17,650,'right');
+ text(c,clock(t*16),w/2,22,muted,15,500,'center');
+ const alive=(role,t)=>Boolean(get(t,role*8+5)&1)&&get(t,role*8+4)>0;
+ const pos=(role,t)=>[get(t,role*8),get(t,role*8+1)-45];
+ const [bx,by,bw,bh]=stage.bounds;
+ let pts=[0,1].filter(i=>alive(i,t)).map(i=>pos(i,t));
+ if(!pts.length)pts=[[bx+bw/2,by+bh/2]];
+ let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]), x0=Math.min(...xs), x1=Math.max(...xs), y0=Math.min(...ys), y1=Math.max(...ys);
+ const span=Math.min(bw*1.25,Math.max(1580,x1-x0+680,(y1-y0+350)*w/paneH));
+ const scale=w/span, cx=(x0+x1)/2, cy=(y0+y1)/2+20;
+ const project=(x,y)=>[(x-cx)*scale+w/2,(y-cy)*scale+paneTop+paneH/2];
+ c.save();c.beginPath();c.rect(0,paneTop,w,paneH);c.clip();
+ for(const [x,y,u,v,id,kind] of stage.segments){
+  let ox=0,oy=0;
+  if(id>=0){const j=stage.games[Object.keys(stage.games)[0]].platform_ids.indexOf(id),idx=16+j*3;
+   if(j<0||!get(t,idx))continue; ox=get(t,idx+1);oy=get(t,idx+2)}
+  const a=project(x+ox,y+oy), b=project(u+ox,v+oy);
+  if(kind!=='SoftCollision'&&kind!=='HardCollision')continue;
+  c.strokeStyle=kind==='SoftCollision'?'#78a49d':'#547478';c.lineWidth=kind==='SoftCollision'?3:4;
+  c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke();
+ }
+ for (const i of [1,0]){
+  if(!alive(i,t))continue;
+  const k=i*8,f=get(t,k+5),co=roleColor[i],tr=[];
+  const [x,y]=project(...pos(i,t));
+  for(let j=Math.max(0,t-18);j<=t;j+=2)if(alive(i,j)&&Math.hypot(...pos(i,j).map((v,n)=>v-pos(i,t)[n]))<700)tr.push(project(...pos(i,j)));
+  c.globalAlpha=.55;c.strokeStyle=co;c.lineWidth=3;c.beginPath();tr.forEach(([a,b],j)=>j?c.lineTo(a,b):c.moveTo(a,b));c.stroke();c.globalAlpha=1;
+  const damage=(get(t,k+3)-get(Math.max(0,t-15),k+3))/100;
+  if(damage>0){c.beginPath();c.arc(x,y,17,0,2*Math.PI);c.strokeStyle=co;c.lineWidth=2;c.stroke();text(c,'+'+Math.round(damage),x+16,y-13,co,13,700)}
+  c.fillStyle=co;c.beginPath();c.arc(x,y,8,0,2*Math.PI);c.fill();c.strokeStyle='#0b1a25';c.lineWidth=2;c.stroke();
+  const facing=(f&16)?-1:1;c.beginPath();c.moveTo(x+facing*4,y-3);c.lineTo(x+facing*10,y);c.lineTo(x+facing*4,y+3);c.fillStyle=co;c.fill();
+ }
+ c.restore();
+ for(const i of [0,1]){
+  const k=i*8,align=i?'right':'left',x=i?w-14:14,co=roleColor[i],stock=get(t,k+4),flags=get(t,k+5);
+  const status=(flags&8)?'Hitstun':(flags&4)?'Dodge':(flags&2)?'Attacking':'';
+  text(c,stock+' '+(stock===1?'stock':'stocks')+'  ·  '+(get(t,k+2)/100).toFixed(0)+' damage',x,279,co,17,650,align);
+  text(c,[g.gear[i][get(t,k+7)],status].filter(Boolean).join('  ·  '),x,302,ink,14,500,align);
+  const mask=get(t,k+6); let keys=buttons.filter((_,j)=>mask&(1<<j)).join(' + ');
+  text(c,keys||'—',x,327,muted,13,500,align);
+ }
+ const delta=(get(t,11)-get(t,3))/100;
+ if(t===g.ticks-1){c.fillStyle='#122630e8';c.fillRect(0,111,w,48);text(c,(g.points===1?'Policy wins':g.points===0?'Policy loses':'Draw')+'  ·  '+g.stocks.join('–')+' stocks',w/2,142,ink,23,650,'center')}
+ else if(g.kos.some(k=>k.tick<=t&&k.tick>=t-65)){
+  const ko=g.kos.filter(k=>k.tick<=t).at(-1);
+  text(c,names[ko.slot]+' loses a stock',w/2,56,ink,17,700,'center');
+ }
+ text(c,'Net '+(delta>=0?'+':'')+Math.round(delta),w/2,301,muted,13,600,'center');
+}
+let playing=false,position=0,last=0,total=0,ready=false;
+function config(){const stage=D.stages[+$('fixture').value];return [stage,[$('left').value,$('right').value].map(k=>stage.games[k])]}
+function origins(games){return games.map(g=>Math.max(0,anchor(g,$('anchor').value)-($('anchor').value==='start'?0:125)))}
+function redraw(){
+ const [stage,games]=config(), s=origins(games);
+ total=Math.max(...games.map((g,i)=>g.ticks-1-s[i]));position=clamp(position,0,total);
+ [$('a'),$('b')].forEach((cv,i)=>paint(cv.getContext('2d'),stage,games[i],Math.floor(position)+s[i]));
+ $('seek').max=total;$('seek').value=position;$('elapsed').textContent=clock(position*16)+' / '+clock(total*16);
+}
+function frame(ts){if(playing){if(last)position+=(ts-last)*Number($('speed').value)/16;
+ if(position>=total){position=total;playing=false;$('play').textContent='Play'}redraw()}last=ts;requestAnimationFrame(frame)}
+function reset(){position=0;last=0;redraw()}
+function opt(el,val,desc){el.add(new Option(desc,val))}
+window.replayReady=(async()=>{
+ for(const s of D.stages)await Promise.all(Object.values(s.games).map(unpack));
+ D.stages.forEach((s,i)=>opt($('fixture'),i,s.names.join(' vs. ')));
+ for(const n of D.checkpoints)for(const id of ['left','right'])opt($(id),n,label(n));
+ $('right').value=D.checkpoints.at(-1);
+ for(const k of ['fixture','anchor','left','right'])$(k).onchange=reset;
+ $('seek').oninput=e=>{position=+e.target.value;last=0;redraw()};
+ $('play').onclick=()=>{if(position>=total)position=0;playing=!playing;last=0;$('play').textContent=playing?'Pause':'Play';redraw()};
+ $('loading').hidden=true;ready=true;reset();requestAnimationFrame(frame);
+})().catch(e=>{$('loading').textContent='Replay could not load. '+e.message;throw e});
+</script></html>

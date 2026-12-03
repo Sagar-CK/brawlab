@@ -1,0 +1,3255 @@
+{
+  "parity_samples": 569760,
+  "applied_controls": 32649781,
+  "training_games": 2048,
+  "verified_archives": 310,
+  "evaluation_games": 420,
+  "policy_updates": 13009,
+  "environment_actions": 27441168,
+  "parent_sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+  "checkpoints": {
+    "32": {
+      "checkpoint_sha256": "ab6139976bcc423dd94b6f31cb1395dbfe26fa6004cd88c92e54eda3ab084333",
+      "points": 38.0,
+      "paired_difference": -0.5,
+      "paired_95_low": -4.0,
+      "paired_95_high": 3.0,
+      "hard_stock_margin": -69,
+      "imitation_hard_stock_margin": -75,
+      "wins": 37,
+      "draws": 2,
+      "losses": 31,
+      "points_by_level": {
+        "1": 10,
+        "3": 10,
+        "4": 9,
+        "5": 8.0,
+        "6": 0,
+        "7": 1,
+        "8": 0
+      }
+    },
+    "128": {
+      "checkpoint_sha256": "8aa986f7c0e5be7930adb1a9eec226e321ddee7a5f0f7b791d794fb57e3637bd",
+      "points": 40.5,
+      "paired_difference": 2.0,
+      "paired_95_low": 0.0,
+      "paired_95_high": 5.0,
+      "hard_stock_margin": -68,
+      "imitation_hard_stock_margin": -75,
+      "wins": 40,
+      "draws": 1,
+      "losses": 29,
+      "points_by_level": {
+        "1": 10,
+        "3": 10,
+        "4": 10,
+        "5": 9.5,
+        "6": 0,
+        "7": 1,
+        "8": 0
+      }
+    },
+    "256": {
+      "checkpoint_sha256": "d82e58da7dc100cd0e203ab2f0dfcead7b996eb814d82ac2cf0bfcb6803c1b53",
+      "points": 45,
+      "paired_difference": 6.5,
+      "paired_95_low": 2.5,
+      "paired_95_high": 10.5,
+      "hard_stock_margin": -44,
+      "imitation_hard_stock_margin": -75,
+      "wins": 45,
+      "draws": 0,
+      "losses": 25,
+      "points_by_level": {
+        "1": 10,
+        "3": 10,
+        "4": 10,
+        "5": 10,
+        "6": 2,
+        "7": 2,
+        "8": 1
+      }
+    },
+    "512": {
+      "checkpoint_sha256": "04383800dd09779c924f1237e502593e629d9509e88697817e04cde75f3bbc22",
+      "points": 50,
+      "paired_difference": 11.5,
+      "paired_95_low": 6.5,
+      "paired_95_high": 17.0,
+      "hard_stock_margin": -17,
+      "imitation_hard_stock_margin": -75,
+      "wins": 50,
+      "draws": 0,
+      "losses": 20,
+      "points_by_level": {
+        "1": 10,
+        "3": 10,
+        "4": 10,
+        "5": 10,
+        "6": 5,
+        "7": 3,
+        "8": 2
+      }
+    },
+    "1024": {
+      "checkpoint_sha256": "c27e171c3988ea226bbd19942faa93cedbe06def71a2b11c18d0fa516c84f0d1",
+      "points": 60,
+      "paired_difference": 21.5,
+      "paired_95_low": 18.0,
+      "paired_95_high": 25.5,
+      "hard_stock_margin": 16,
+      "imitation_hard_stock_margin": -75,
+      "wins": 60,
+      "draws": 0,
+      "losses": 10,
+      "points_by_level": {
+        "1": 10,
+        "3": 10,
+        "4": 10,
+        "5": 10,
+        "6": 8,
+        "7": 6,
+        "8": 6
+      }
+    },
+    "2048": {
+      "checkpoint_sha256": "13d22cee912d67738c8db6965b537c98dc9f3cba3e430b3aa829bf5fa284b7e7",
+      "points": 67,
+      "paired_difference": 28.5,
+      "paired_95_low": 25.0,
+      "paired_95_high": 32.0,
+      "hard_stock_margin": 45,
+      "imitation_hard_stock_margin": -75,
+      "wins": 67,
+      "draws": 0,
+      "losses": 3,
+      "points_by_level": {
+        "1": 10,
+        "3": 10,
+        "4": 10,
+        "5": 10,
+        "6": 9,
+        "7": 9,
+        "8": 9
+      }
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "actions": 82082,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 54615,
+      "parent_sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+      "checkpoint_sha256": "6e3739d03b9e75a4b2528048b4ade4a96b014d0b84d6e79a8790ccd62c7be62a",
+      "optimizer_sha256": "024c336b85f26f293c87bbd45b02490319090d1c5071ffdef9691367d46608bc",
+      "manifest_sha256": "2c729f8822c3294a13399cd6ec83d396ac2545bf4b258797cad936a3e0253d69"
+    },
+    {
+      "round": 2,
+      "actions": 111664,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 54671,
+      "parent_sha256": "6e3739d03b9e75a4b2528048b4ade4a96b014d0b84d6e79a8790ccd62c7be62a",
+      "checkpoint_sha256": "6be9d7ca56122687865c6e4c04a48c8c3c617673804021ae439b7c936f0464f3",
+      "optimizer_sha256": "bdd4a493a5dc39b2d0096c4d758dc75e7d40ec646959c9a96063c1e1039ba7c4",
+      "manifest_sha256": "32878eae204e10417e0a2de2a2275cd4cf8bb7fec97182bebebd040de57d6e7e"
+    },
+    {
+      "round": 3,
+      "actions": 93613,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 54717,
+      "parent_sha256": "6be9d7ca56122687865c6e4c04a48c8c3c617673804021ae439b7c936f0464f3",
+      "checkpoint_sha256": "158311c9516518b594bf455b414cb3ba503891c48827f47a49925030fc99b65d",
+      "optimizer_sha256": "e7b93822b212d2fb4f1518bbcf7cd8f8cc93cadb90bf0932a6dd6ab6ed449424",
+      "manifest_sha256": "0b122902d33f67dbc57861a30bc16dca29265ad83adb5256654cd4fe91c1f8f1"
+    },
+    {
+      "round": 4,
+      "actions": 106861,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 54771,
+      "parent_sha256": "158311c9516518b594bf455b414cb3ba503891c48827f47a49925030fc99b65d",
+      "checkpoint_sha256": "ab6139976bcc423dd94b6f31cb1395dbfe26fa6004cd88c92e54eda3ab084333",
+      "optimizer_sha256": "d53a9b321a5b887ef4d88a40725a6187eb6451ae78dce643cf743caac6c65a6b",
+      "manifest_sha256": "6baeee712f712b51f989fd47a042729250499ba39a6dfca4969b058c2e640f2d"
+    },
+    {
+      "round": 5,
+      "actions": 99322,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 54821,
+      "parent_sha256": "ab6139976bcc423dd94b6f31cb1395dbfe26fa6004cd88c92e54eda3ab084333",
+      "checkpoint_sha256": "f7191d51779a96f5eaf3e1f34a169e12514ca3191e2bd5f714bfc16573908c68",
+      "optimizer_sha256": "5e3e5de9ad07cc3fe5b3d7274376202395d184e2c059ab2eaa3b0806b2ca7567",
+      "manifest_sha256": "f9fee0797585c7fb019cc6ca303570413d35cec5778caecd5e646026df48bee9"
+    },
+    {
+      "round": 6,
+      "actions": 109530,
+      "games": 8,
+      "policy_updates": 35,
+      "checkpoint_step": 54856,
+      "parent_sha256": "f7191d51779a96f5eaf3e1f34a169e12514ca3191e2bd5f714bfc16573908c68",
+      "checkpoint_sha256": "378e788ad362d3a031bc2a95bac9d22c7e5bdb67bea68b8aafaa2f85ba89baf9",
+      "optimizer_sha256": "bd5822a536c2d735a796abb8ef43b090bc537147e89109f9f9dd481ac817a61e",
+      "manifest_sha256": "2290f63994c337e451afbfcb7259558500c0d5ef56e805c53c1107250e75d8a9"
+    },
+    {
+      "round": 7,
+      "actions": 100169,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 54906,
+      "parent_sha256": "378e788ad362d3a031bc2a95bac9d22c7e5bdb67bea68b8aafaa2f85ba89baf9",
+      "checkpoint_sha256": "19544b61dfb6b346b66fc9f347ae2b5e299d03e31a78d6ebb4aea3768554cab6",
+      "optimizer_sha256": "26c101c8efd50ff5f42ce38792aeeffdafbef79b254de20bace01b250e2dd3fc",
+      "manifest_sha256": "88d60bb3302237db2ab29de80f4748007af422ce2955db977c493487adf57ea8"
+    },
+    {
+      "round": 8,
+      "actions": 112608,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 54962,
+      "parent_sha256": "19544b61dfb6b346b66fc9f347ae2b5e299d03e31a78d6ebb4aea3768554cab6",
+      "checkpoint_sha256": "23bca68e7df6471c120960821a5082ece981fae7d7bedd6271e1294c235853e0",
+      "optimizer_sha256": "3b29f0e24d0056c6d1503aaca70fffdd89264515e2aabc934c0f985f008a073b",
+      "manifest_sha256": "98d155adb40477c482f163201e7e5d89243655b287e9f6062b667e8afac5ad8c"
+    },
+    {
+      "round": 9,
+      "actions": 91820,
+      "games": 8,
+      "policy_updates": 24,
+      "checkpoint_step": 54986,
+      "parent_sha256": "23bca68e7df6471c120960821a5082ece981fae7d7bedd6271e1294c235853e0",
+      "checkpoint_sha256": "1e8173b5f61f4dcab2719178343b2eee388626987be7ac559ff29364f54a4be9",
+      "optimizer_sha256": "2a91d0a2b56339b79b546a280e94244f68f8ed281e0476258682e08d3598c7c8",
+      "manifest_sha256": "0884a578f0bf3820f9d4f0b92f882c7b271ee72f0086dd08c39d8e98ef0ea1ab"
+    },
+    {
+      "round": 10,
+      "actions": 117465,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 55044,
+      "parent_sha256": "1e8173b5f61f4dcab2719178343b2eee388626987be7ac559ff29364f54a4be9",
+      "checkpoint_sha256": "d850042d662ea0583db4cc09ac95a1d25d1e91170cd18b0ba9823712af7528c4",
+      "optimizer_sha256": "9e503f06ec6658c2d1103cd9df3b689658f7dad143bd20386af9edd908bcbbdb",
+      "manifest_sha256": "8171932cf0af5f14279d0acff1fdce915346d0349105015fb8800960351aae06"
+    },
+    {
+      "round": 11,
+      "actions": 119864,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 55104,
+      "parent_sha256": "d850042d662ea0583db4cc09ac95a1d25d1e91170cd18b0ba9823712af7528c4",
+      "checkpoint_sha256": "5f5a7fab93c1d84f9bb89a8f09105fa1a3d865e7111b3b7781b6ab52d14b0f36",
+      "optimizer_sha256": "b350f2404a28561de84994f417ba97d179adfb2bcf3fcbb026d538dc926a470c",
+      "manifest_sha256": "a3a7950ed1ec56af25698421d85237a5a79d7cf0f5e6fab2ade931f7b4f91ed8"
+    },
+    {
+      "round": 12,
+      "actions": 101800,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 55154,
+      "parent_sha256": "5f5a7fab93c1d84f9bb89a8f09105fa1a3d865e7111b3b7781b6ab52d14b0f36",
+      "checkpoint_sha256": "7cf027bca3aaa5cb5a8362ec0cf3f3dee4cb1ba419f219adf62528aaa16a4c7e",
+      "optimizer_sha256": "e1ee80617cb5db3251717ac2129d03aed7cd3ff2151a44b9d0e8524828b8f575",
+      "manifest_sha256": "f43d8f23e9016abf0c02050d41f2fc8d76240dc129cd24761d99fa76fc9728a8"
+    },
+    {
+      "round": 13,
+      "actions": 105485,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 55206,
+      "parent_sha256": "7cf027bca3aaa5cb5a8362ec0cf3f3dee4cb1ba419f219adf62528aaa16a4c7e",
+      "checkpoint_sha256": "3a591c8e248b703337c0910bc34aea573050287320686438fd603cfa526f2132",
+      "optimizer_sha256": "0a9c6b60ebbd6ff53f153f481964519984ba8d752d718b545d561983f65c64f3",
+      "manifest_sha256": "f6630ea8dae1eae9d3e96e3aefd325db1e92accf0b768b0bf467ec0cd6999af4"
+    },
+    {
+      "round": 14,
+      "actions": 82368,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 55248,
+      "parent_sha256": "3a591c8e248b703337c0910bc34aea573050287320686438fd603cfa526f2132",
+      "checkpoint_sha256": "75bf55c0332af6249db71f65a1c93144deda605903181f2c922103ec9b7ee7ed",
+      "optimizer_sha256": "9073e5bffb8691968c03be08e93e071c9be35b859b509c5e6838c559537d1479",
+      "manifest_sha256": "d475407c1d3cfc241c2ddfda03786f19032beb38c504501a0d44f8e8d54565e9"
+    },
+    {
+      "round": 15,
+      "actions": 83293,
+      "games": 8,
+      "policy_updates": 26,
+      "checkpoint_step": 55274,
+      "parent_sha256": "75bf55c0332af6249db71f65a1c93144deda605903181f2c922103ec9b7ee7ed",
+      "checkpoint_sha256": "2442d3a37debd8bb3cb7cf0a1be33c967611785adef30ab2b63fe2cdefc57fe4",
+      "optimizer_sha256": "810ef49e83a8b108d5216dbc253e0b3047d258d989791f7bc226d6d227403293",
+      "manifest_sha256": "26b68a5b4551fa63055d019a696852407b32ef5a37bc08f7dddec19ab62e16a3"
+    },
+    {
+      "round": 16,
+      "actions": 103057,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 55326,
+      "parent_sha256": "2442d3a37debd8bb3cb7cf0a1be33c967611785adef30ab2b63fe2cdefc57fe4",
+      "checkpoint_sha256": "8aa986f7c0e5be7930adb1a9eec226e321ddee7a5f0f7b791d794fb57e3637bd",
+      "optimizer_sha256": "6ca2af3622cfe6ed8268674481661d974c06312e2765ec5613ef70a94e6a4b30",
+      "manifest_sha256": "3a90bfc3641d6907d087588d59064db09e0b233e82384a08fce852f71522193e"
+    },
+    {
+      "round": 17,
+      "actions": 107636,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 55380,
+      "parent_sha256": "8aa986f7c0e5be7930adb1a9eec226e321ddee7a5f0f7b791d794fb57e3637bd",
+      "checkpoint_sha256": "a907dfab3e75a2a66d5cd52013a3ee68a4b3f6687cd4eef09ef6da2d3c48b629",
+      "optimizer_sha256": "18a8853859ad6de7fd64466af5f5fc89e86cdda5dc70a51555befe5d56d9c19c",
+      "manifest_sha256": "f54d2545069185535ddf364771f2070b730b275c8743d4bd99fc1b4d39990c82"
+    },
+    {
+      "round": 18,
+      "actions": 127440,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 55444,
+      "parent_sha256": "a907dfab3e75a2a66d5cd52013a3ee68a4b3f6687cd4eef09ef6da2d3c48b629",
+      "checkpoint_sha256": "d3d064f346db265fb9ed5150748da1df14a051daed5f30f65d45a9db7c6b2ebe",
+      "optimizer_sha256": "530b2de09b74148c34b8b90cda31e2a3bcb0742c4291421de36c408a2b32bf51",
+      "manifest_sha256": "596cd6fa485e02b8ee6aadc8f90cc4b3274dc19fc78ef549d2fd91278b7e52c2"
+    },
+    {
+      "round": 19,
+      "actions": 107564,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 55498,
+      "parent_sha256": "d3d064f346db265fb9ed5150748da1df14a051daed5f30f65d45a9db7c6b2ebe",
+      "checkpoint_sha256": "cf69d4dfe3d8ec7462432939c76f2d4d80abee55be0be9ec99f6b5a61117893c",
+      "optimizer_sha256": "3d58e7d79a1bed58a09b7bfc2dc7038f9f19e81deb258d13abaf1be5ad77a3f7",
+      "manifest_sha256": "c7efc574688e3064b1d9739c2b88264bcc17714fe2fdb35f0ddbd450cc4c7f30"
+    },
+    {
+      "round": 20,
+      "actions": 92231,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 55544,
+      "parent_sha256": "cf69d4dfe3d8ec7462432939c76f2d4d80abee55be0be9ec99f6b5a61117893c",
+      "checkpoint_sha256": "b413795de133f2c0776fe533a527c42d25556ca911c2a6cbb4a439bcd61c5f50",
+      "optimizer_sha256": "c973deeccce4bccd7917ab876d29c9fce695279c9ec1d129b25206ba945f6579",
+      "manifest_sha256": "a5242f87af9e9a72f4baf5077cec6f21632c1bb1652a2bd5dc9d1d365d286912"
+    },
+    {
+      "round": 21,
+      "actions": 126139,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 55586,
+      "parent_sha256": "b413795de133f2c0776fe533a527c42d25556ca911c2a6cbb4a439bcd61c5f50",
+      "checkpoint_sha256": "ffd59ff552d467342abf37e0eee64a563a1e938f319a1bc66fb182b01db2bff0",
+      "optimizer_sha256": "078c8f6cb06e612368152bcb650bc7b52323ddfb8c14504411376b734a9cbc1e",
+      "manifest_sha256": "b4d9df63487cc2a51c5d113fa296959cdc1f894cc5efc7cd6018a65f9befd4a4"
+    },
+    {
+      "round": 22,
+      "actions": 131367,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 55650,
+      "parent_sha256": "ffd59ff552d467342abf37e0eee64a563a1e938f319a1bc66fb182b01db2bff0",
+      "checkpoint_sha256": "4f3089e1595f3c10b993f21b7d3f50a6ae10eeda391ce42bb3dcb4bab83c9769",
+      "optimizer_sha256": "968887db0a0c80eeef31fd377897aecebd0e33dcdde016fb53d16e626cf61dfd",
+      "manifest_sha256": "13ad4f05405834be0730fa2434f929bc73b2b2fb6af373d23b2a8694522d507f"
+    },
+    {
+      "round": 23,
+      "actions": 125438,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 55712,
+      "parent_sha256": "4f3089e1595f3c10b993f21b7d3f50a6ae10eeda391ce42bb3dcb4bab83c9769",
+      "checkpoint_sha256": "a9bdab5bf26a56fd2d2c02fd7f145b6fef233f8d6b2c2085f8de659612bc2fda",
+      "optimizer_sha256": "0196fc0e60989323b75bd05fa0ec58a04963cb6d2a51c17a1aa88071277359ea",
+      "manifest_sha256": "ecb1a070f810785a609cbd2f59d6de202cfe190f977f9a5f34c518a01b52bcce"
+    },
+    {
+      "round": 24,
+      "actions": 93616,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 55758,
+      "parent_sha256": "a9bdab5bf26a56fd2d2c02fd7f145b6fef233f8d6b2c2085f8de659612bc2fda",
+      "checkpoint_sha256": "e0b69ee5b372df9eb7fc1afb747a078d72561e12b10e6804787ffec168a1e874",
+      "optimizer_sha256": "9567b86c043578bd1a1fc18b039c40fe128d16b6f43d61328d757781710b34a2",
+      "manifest_sha256": "f5fc3636ee557bce13db12804e3a1f5a364871f22cbb82b28aa163de770856ab"
+    },
+    {
+      "round": 25,
+      "actions": 136781,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 55822,
+      "parent_sha256": "e0b69ee5b372df9eb7fc1afb747a078d72561e12b10e6804787ffec168a1e874",
+      "checkpoint_sha256": "53e9614b50d01ba978252b705cb101f0d0301b1f2cdcf562804ce84d8ab96248",
+      "optimizer_sha256": "d70245a9d8948ee42863a9c8ad6a6189596c5794a9855744bc921258471fef79",
+      "manifest_sha256": "490e531fde66474b18791d181e253196177149074464d3597770f9f6979e9e72"
+    },
+    {
+      "round": 26,
+      "actions": 152657,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 55886,
+      "parent_sha256": "53e9614b50d01ba978252b705cb101f0d0301b1f2cdcf562804ce84d8ab96248",
+      "checkpoint_sha256": "8133950c99964487aa3932789d5d7b09b86f7fecff0dbf5c74884cf4cc53daff",
+      "optimizer_sha256": "206600fcf7ef70be88ff3404c21446b72ab8407873879ffffc847689c5bae252",
+      "manifest_sha256": "4caf11bbadbed9b30609746519fca3b7b3b009fbbabb8fe65a4581646ecfb519"
+    },
+    {
+      "round": 27,
+      "actions": 117941,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 55944,
+      "parent_sha256": "8133950c99964487aa3932789d5d7b09b86f7fecff0dbf5c74884cf4cc53daff",
+      "checkpoint_sha256": "1e5b4dbff476088a178ecea8c2388e753be96f5bb8c0b3fa0a3a88a0fee26a26",
+      "optimizer_sha256": "5f1854e68d8c2beae282791494d8ef18033605e80228c776855d0e03b5349a47",
+      "manifest_sha256": "b43c8750c09abad3b5662526eef1616b9fa396aa79feff8c330eeebbe0177847"
+    },
+    {
+      "round": 28,
+      "actions": 117565,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 56002,
+      "parent_sha256": "1e5b4dbff476088a178ecea8c2388e753be96f5bb8c0b3fa0a3a88a0fee26a26",
+      "checkpoint_sha256": "f2cff4ad5e7bd6313a48cb5221afcc95f08dc5a64fdac483eb7183c974097e15",
+      "optimizer_sha256": "0e242afe38810c2b95f43c9e2b4ab6cd101a4d74c2afa89747a8108554764785",
+      "manifest_sha256": "cd978edb6c464953ec58aac96ede2c5e09eadacd6ef21e3894444502ed2c6af1"
+    },
+    {
+      "round": 29,
+      "actions": 84326,
+      "games": 8,
+      "policy_updates": 34,
+      "checkpoint_step": 56036,
+      "parent_sha256": "f2cff4ad5e7bd6313a48cb5221afcc95f08dc5a64fdac483eb7183c974097e15",
+      "checkpoint_sha256": "823eed712cf4ea8502bfc744950d9c7922abb9d4afd49f4fc289c0db567f3be4",
+      "optimizer_sha256": "e58cbb669849a9ff79993e441f18d0f97398fc249b14afd138adef5d4a360f16",
+      "manifest_sha256": "e376c4628b3e5a926c5963287c2376ed295bcd895cb901255d8231f50bde430f"
+    },
+    {
+      "round": 30,
+      "actions": 116702,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 56094,
+      "parent_sha256": "823eed712cf4ea8502bfc744950d9c7922abb9d4afd49f4fc289c0db567f3be4",
+      "checkpoint_sha256": "98c3d4b827457db4bf1e2ef1483e9b52f69b2af5a83f98a3259843276abf63c2",
+      "optimizer_sha256": "785f05aca9298a0757056d9d906108900b67e108b01b6e2c3e2654ee2a73bcbb",
+      "manifest_sha256": "e7fcecb3559c686de8bc1b66588d9f20b26458c7e53243aa07dfb25da5c247ad"
+    },
+    {
+      "round": 31,
+      "actions": 119799,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 56154,
+      "parent_sha256": "98c3d4b827457db4bf1e2ef1483e9b52f69b2af5a83f98a3259843276abf63c2",
+      "checkpoint_sha256": "db3c3fe186b40c9f13ff97ae6cb49b6e60dd16572cf7495b1f289218d504d967",
+      "optimizer_sha256": "f632839114f5df7b53e2da9dbada46012c7a6101d43be78bac6da3c8fa57a25e",
+      "manifest_sha256": "409806a34c36e3ad21453bd16f6b96c149fe0300a0d4c028259c205dbff49ea3"
+    },
+    {
+      "round": 32,
+      "actions": 121887,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 56214,
+      "parent_sha256": "db3c3fe186b40c9f13ff97ae6cb49b6e60dd16572cf7495b1f289218d504d967",
+      "checkpoint_sha256": "d82e58da7dc100cd0e203ab2f0dfcead7b996eb814d82ac2cf0bfcb6803c1b53",
+      "optimizer_sha256": "db23d71b865ffb34a940bf1a5a7a0add6e0f6b3491b828a54c45d72ed49ebd15",
+      "manifest_sha256": "fdd1cdda63382c95a485ac5a7a150f11bed3252b85bf7d92dce0b6f193b6eead"
+    },
+    {
+      "round": 33,
+      "actions": 106721,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 56268,
+      "parent_sha256": "d82e58da7dc100cd0e203ab2f0dfcead7b996eb814d82ac2cf0bfcb6803c1b53",
+      "checkpoint_sha256": "7747b391cbac74c9950efd3263526b6eebfff628fa07d069f195187587f17ef6",
+      "optimizer_sha256": "f44c7fd669e2d52dd6cebe1ae74c0fdce885fb10d1f19fae90cd554d075af0c3",
+      "manifest_sha256": "9e7f98ba006afab8792e5b4316588d015af9b4d8716f1cd1982180becc863aa7"
+    },
+    {
+      "round": 34,
+      "actions": 102847,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 56320,
+      "parent_sha256": "7747b391cbac74c9950efd3263526b6eebfff628fa07d069f195187587f17ef6",
+      "checkpoint_sha256": "38dd0c1018ba91bc16cef0254091d8e9526908484e5a27377a66c178ef35abb2",
+      "optimizer_sha256": "11770c138c72fab30ba536e3cf877428605bd1ed96baca4096d1a35d224ea462",
+      "manifest_sha256": "ff2cc295250e40e941cdb4c86413b34568e46f8da5f6e637fdc6c8997830098d"
+    },
+    {
+      "round": 35,
+      "actions": 106321,
+      "games": 8,
+      "policy_updates": 40,
+      "checkpoint_step": 56360,
+      "parent_sha256": "38dd0c1018ba91bc16cef0254091d8e9526908484e5a27377a66c178ef35abb2",
+      "checkpoint_sha256": "5c7f0aea86c0f0323e53028910ec3ed065fa113fc625bc159a925a1c9316ab61",
+      "optimizer_sha256": "db74cf80cb987e1f154b706c86db26bcc6d4ecafa6cd1f307e9c6b19652051b2",
+      "manifest_sha256": "f9477e8237863052519ff7181b98439b5ea49d76c3c267fbf03bd13f9dbeec1c"
+    },
+    {
+      "round": 36,
+      "actions": 113157,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 56416,
+      "parent_sha256": "5c7f0aea86c0f0323e53028910ec3ed065fa113fc625bc159a925a1c9316ab61",
+      "checkpoint_sha256": "3802f683219d01ad4cc66ebe856777f5d16380baea586ff1e3fac745a197f917",
+      "optimizer_sha256": "3b4c1d575430cda4165e283766ecc9cc13cff13c8d05063c530cd896f8ffc6db",
+      "manifest_sha256": "cf25dd37d0c4f3cf776e44b0a100f0bcd6a61dbd71adf7f142271601a6655feb"
+    },
+    {
+      "round": 37,
+      "actions": 104572,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 56468,
+      "parent_sha256": "3802f683219d01ad4cc66ebe856777f5d16380baea586ff1e3fac745a197f917",
+      "checkpoint_sha256": "4cf2056799dba43ebec3fca73241dd92da6e6745449f70272c504153493f7952",
+      "optimizer_sha256": "2b5030c261de87ef8001c0c7265a23e25e3aaa8932b6ccf683d75ed2b028c7f3",
+      "manifest_sha256": "85a74da1449f96b4f8215514e81000de8c8d4845392da56afd2eedd354e8728a"
+    },
+    {
+      "round": 38,
+      "actions": 79542,
+      "games": 8,
+      "policy_updates": 40,
+      "checkpoint_step": 56508,
+      "parent_sha256": "4cf2056799dba43ebec3fca73241dd92da6e6745449f70272c504153493f7952",
+      "checkpoint_sha256": "9fbbeb220a588f6a610b807c8430b4c32df1bf7387cc5dacea6eacf194ca4402",
+      "optimizer_sha256": "4ccc3f66d1a4f23aa56b81b1275c973f0f0c672bbb965281a5c37f3bd856c2d8",
+      "manifest_sha256": "4d23cd965e85925dd6134fc0ddde74c3a2961523760386620a21e7a3dcedbd4f"
+    },
+    {
+      "round": 39,
+      "actions": 112872,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 56564,
+      "parent_sha256": "9fbbeb220a588f6a610b807c8430b4c32df1bf7387cc5dacea6eacf194ca4402",
+      "checkpoint_sha256": "e08886abd0e1a5bb5a11335124d2768850e7a20feae3068cced5e9e95f9f6b0c",
+      "optimizer_sha256": "97c932c3e6955d27fa667f84d72ee214e0c1f8fef0b3dd38fb8855f3b4be5f27",
+      "manifest_sha256": "36334c920c8ad575180913156c5e5bb64f18e422bfcf9cc903e76b521e0504f2"
+    },
+    {
+      "round": 40,
+      "actions": 131930,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 56628,
+      "parent_sha256": "e08886abd0e1a5bb5a11335124d2768850e7a20feae3068cced5e9e95f9f6b0c",
+      "checkpoint_sha256": "862364c069bac37200da194ea73cd217931ee08ce7f3c1f075d86cf766d8ecce",
+      "optimizer_sha256": "9e53d60a3a13e8f6d3fae46d2661df9892324552c087d9fa39c4068d0b9bfbe5",
+      "manifest_sha256": "ebd78b484e95312e5f0972549cff41bff5d77b72a7aa714ae3fbf01a8f3009fc"
+    },
+    {
+      "round": 41,
+      "actions": 134347,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 56692,
+      "parent_sha256": "862364c069bac37200da194ea73cd217931ee08ce7f3c1f075d86cf766d8ecce",
+      "checkpoint_sha256": "3be80436be7a38baba267b6e4c6966b26620cc03c56cf1e4331cf3bbb907dc7d",
+      "optimizer_sha256": "2629caadd278c868b306b55ca038962757a0309be4ecb4848d2937ecff2d56b8",
+      "manifest_sha256": "ee9e2e4a5e698ec16ff19e6040e547f3b813710179090618e189467782047d59"
+    },
+    {
+      "round": 42,
+      "actions": 119269,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 56752,
+      "parent_sha256": "3be80436be7a38baba267b6e4c6966b26620cc03c56cf1e4331cf3bbb907dc7d",
+      "checkpoint_sha256": "d95ea0fa1b690c580fb2bc8d133f94469c2aadcea812f11e427e1392ae0fca93",
+      "optimizer_sha256": "37310c1d75bf7cb77f756a2e0579e612fa2399ab9e70fd1e76f4929c80438216",
+      "manifest_sha256": "2bd51592b90f6cb45e82a3c49205775287cd7314289c505c4ae686c7dd69f9d1"
+    },
+    {
+      "round": 43,
+      "actions": 118494,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 56812,
+      "parent_sha256": "d95ea0fa1b690c580fb2bc8d133f94469c2aadcea812f11e427e1392ae0fca93",
+      "checkpoint_sha256": "05603f426696d3c4c666a19e7888a3940b1b06e7fd2669874c5f1b4a05bd095d",
+      "optimizer_sha256": "f6946ff526b9e105668a59581d301484a70728cb136d8dcf67f9ae90065abe25",
+      "manifest_sha256": "edc863b446b628e0e15aceedc419fb25f9876a89f8232bf2b46449028e15af8b"
+    },
+    {
+      "round": 44,
+      "actions": 102659,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 56864,
+      "parent_sha256": "05603f426696d3c4c666a19e7888a3940b1b06e7fd2669874c5f1b4a05bd095d",
+      "checkpoint_sha256": "34554b1fc0be0c2037488beb12e087db45ad2af0a877b0210b5c6c7f7f426b60",
+      "optimizer_sha256": "48ba1ab4ffe52472bcd7dc471065c22c81446c1d7e3ec547aa3f5ac1ecb320a6",
+      "manifest_sha256": "e5e228d96722c1eab25f5676cc24f0e685456cee2b5718e62b28e2215c1fb741"
+    },
+    {
+      "round": 45,
+      "actions": 100630,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 56914,
+      "parent_sha256": "34554b1fc0be0c2037488beb12e087db45ad2af0a877b0210b5c6c7f7f426b60",
+      "checkpoint_sha256": "16a51f9fd200705a9706259c310f72c2ad181b2a1ae8fc31c016f643f01b5807",
+      "optimizer_sha256": "39b67a617a2bbb7d666398393501daf66e98fd6aeddebe4ea169b5d872ce6724",
+      "manifest_sha256": "088d329aedc6393134c64b38eeeb61ff660a77e9c46aedcf42138c3a668b260e"
+    },
+    {
+      "round": 46,
+      "actions": 120694,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 56974,
+      "parent_sha256": "16a51f9fd200705a9706259c310f72c2ad181b2a1ae8fc31c016f643f01b5807",
+      "checkpoint_sha256": "ec786ebe9c81db247b130d169d75cfe6e4fb2f608ee59a3aaf55eb1975c59093",
+      "optimizer_sha256": "8db3118798324c10a182a83b3eecffc8a31c5d32ec158627babf2d0796f304f0",
+      "manifest_sha256": "cfcbd7b0b3cacc861eec33f3eed94370034e91bc1095a96b9989f3f7451de8b0"
+    },
+    {
+      "round": 47,
+      "actions": 101392,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 57024,
+      "parent_sha256": "ec786ebe9c81db247b130d169d75cfe6e4fb2f608ee59a3aaf55eb1975c59093",
+      "checkpoint_sha256": "cd0c1a32618ec22e1c557a23a9a0374b88939b9719c2b351620702d371d90125",
+      "optimizer_sha256": "94b88825ebd91179aa7db98ea9de4753ae9abd4cfd712b034e5828f90fdf4f9e",
+      "manifest_sha256": "618f432c4609e6878aba656f015d9ceff12127a7d9abdc5bab6620022f111680"
+    },
+    {
+      "round": 48,
+      "actions": 119498,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 57084,
+      "parent_sha256": "cd0c1a32618ec22e1c557a23a9a0374b88939b9719c2b351620702d371d90125",
+      "checkpoint_sha256": "bdac1c9d8315f3b27aba3e65eb553fa7d8285c07d2c78578e576b1f12b613c54",
+      "optimizer_sha256": "6fed26c5ea05588108377dee36d35330496eb9092a2821bf3eaa0be4edb6b9a0",
+      "manifest_sha256": "e72e68ec79ac25102047c21dfde6aa731aa3acb277564a771d0896210f81ad7b"
+    },
+    {
+      "round": 49,
+      "actions": 120097,
+      "games": 8,
+      "policy_updates": 37,
+      "checkpoint_step": 57121,
+      "parent_sha256": "bdac1c9d8315f3b27aba3e65eb553fa7d8285c07d2c78578e576b1f12b613c54",
+      "checkpoint_sha256": "8bf46cfc775d7574c12573b4b526656b140132170877fc59af140fd100c5a94a",
+      "optimizer_sha256": "fcc8146d2371c888ced80dc7a1d1ad0f569391484af1be64a0890d0dd0611c25",
+      "manifest_sha256": "302583631a24f370ccbc3a4d0e9fb3fd08c4a20cba26d2f8ad5d55a2064e0105"
+    },
+    {
+      "round": 50,
+      "actions": 85669,
+      "games": 8,
+      "policy_updates": 44,
+      "checkpoint_step": 57165,
+      "parent_sha256": "8bf46cfc775d7574c12573b4b526656b140132170877fc59af140fd100c5a94a",
+      "checkpoint_sha256": "0bc2d1980bbcb6ef1dfd0d1f99f36c75e5680ca462720e567e17a3225bdbc4be",
+      "optimizer_sha256": "bdda10f581b28d1e079c78bff17375743228be7b1ac570fec3c5b7464b5643ab",
+      "manifest_sha256": "cb42e37f5fb8771c5b7b15c47574ef9d1bae5ef586125bdb23bee983c5eb3328"
+    },
+    {
+      "round": 51,
+      "actions": 103340,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 57217,
+      "parent_sha256": "0bc2d1980bbcb6ef1dfd0d1f99f36c75e5680ca462720e567e17a3225bdbc4be",
+      "checkpoint_sha256": "68ac1255e1bc3580568ab7b173edaaf33226ba70dffeb5e22c966eb4bc7e2a35",
+      "optimizer_sha256": "b322267537dd55e753a034167f8e53a6297da413094caad330c30bdc9d9259ca",
+      "manifest_sha256": "22aab6479f817c94dbe34202e34516ea872c9d5035bac16e1eedbbc80185c715"
+    },
+    {
+      "round": 52,
+      "actions": 112794,
+      "games": 8,
+      "policy_updates": 28,
+      "checkpoint_step": 57245,
+      "parent_sha256": "68ac1255e1bc3580568ab7b173edaaf33226ba70dffeb5e22c966eb4bc7e2a35",
+      "checkpoint_sha256": "27cc1ef150cb6591716b35d468eba8f3439c38fba8601cfe016d41b920a5335c",
+      "optimizer_sha256": "1944f5e6f5f9308f500db994104cd552089ff262ae41116f0c213ea8beb60d3e",
+      "manifest_sha256": "3a661a729398fb2027a5147c8f506a20a781fc11118ceae3a4e56eceecbd3ad5"
+    },
+    {
+      "round": 53,
+      "actions": 115182,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 57303,
+      "parent_sha256": "27cc1ef150cb6591716b35d468eba8f3439c38fba8601cfe016d41b920a5335c",
+      "checkpoint_sha256": "5e6838420057e0a4a62962fc4a6b8949d81e68350d30559d8662a2d4812f82d6",
+      "optimizer_sha256": "d38a417321b78ae902dcdb3116c5d7aa6bba85614b178555b7747aa4bfa66dd6",
+      "manifest_sha256": "449ca99e8b2e1c34c985250ec0c60bd86e7c7de8947b0bc2783b7283661792e1"
+    },
+    {
+      "round": 54,
+      "actions": 119214,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 57363,
+      "parent_sha256": "5e6838420057e0a4a62962fc4a6b8949d81e68350d30559d8662a2d4812f82d6",
+      "checkpoint_sha256": "e9ddf901a020127d031e9b34f96202e14b5b204b87e998afb109e2cfdc594943",
+      "optimizer_sha256": "07df66feee5cdfd632a18a1743a5fbdf9c4e15c68ebd70eb59c3638df7e55ff6",
+      "manifest_sha256": "3872e137331a7a62cbfec839cf89a6630b69f82d1a09411db1757730ef78167b"
+    },
+    {
+      "round": 55,
+      "actions": 110837,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 57419,
+      "parent_sha256": "e9ddf901a020127d031e9b34f96202e14b5b204b87e998afb109e2cfdc594943",
+      "checkpoint_sha256": "36c0230cc8ee4759dd8a673dd2f5db271f55a4c5c4af3d88715254c1403c5de7",
+      "optimizer_sha256": "76f35015f455f09d25aff66127db5851dec7f0048ae6b4dc21e93232fb8073ae",
+      "manifest_sha256": "4d4ecb4fb1aecd8fedcd9792d4383463e31e9f8511cf4cf3c4b857e3e5d3b7fb"
+    },
+    {
+      "round": 56,
+      "actions": 108285,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 57473,
+      "parent_sha256": "36c0230cc8ee4759dd8a673dd2f5db271f55a4c5c4af3d88715254c1403c5de7",
+      "checkpoint_sha256": "6ab74eba1a97a974885a98ecc56660de5447325f4707351f5cf75b3583c4b938",
+      "optimizer_sha256": "0d3defaaee5dd8d664ee6bdcc79fef1d18932775b2a93cbcc387bde5b11026e2",
+      "manifest_sha256": "0eb95dd3bd4cce9cdf50af20beb9054000aea67f9743dc688c09b87768162bc7"
+    },
+    {
+      "round": 57,
+      "actions": 103206,
+      "games": 8,
+      "policy_updates": 39,
+      "checkpoint_step": 57512,
+      "parent_sha256": "6ab74eba1a97a974885a98ecc56660de5447325f4707351f5cf75b3583c4b938",
+      "checkpoint_sha256": "7f831c928016cd1190aa255e60f83d08c4065e10c524f830959ca2d1dbc6782e",
+      "optimizer_sha256": "79eedc457c43f7e27b0fb480f997791c4f44bde64fa049af18869c5bec5fefa0",
+      "manifest_sha256": "ec92446799903cedd2fb78b1315b2d1966d523af3509a7d026e8f1485e5bc684"
+    },
+    {
+      "round": 58,
+      "actions": 98726,
+      "games": 8,
+      "policy_updates": 41,
+      "checkpoint_step": 57553,
+      "parent_sha256": "7f831c928016cd1190aa255e60f83d08c4065e10c524f830959ca2d1dbc6782e",
+      "checkpoint_sha256": "8b3fb54592f9d6bb50d1eed95826ce43a096733dd8bbd9426a02a6189a93a263",
+      "optimizer_sha256": "62666e96f22fde89f25cc6dd8a145edb7330c5cfb2d4ae99427a86c0f767b2b2",
+      "manifest_sha256": "2474c4c47c37829b6bc5d19fb175045bfa84e3131697e0b5ae6fe25dc2f91126"
+    },
+    {
+      "round": 59,
+      "actions": 137950,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 57603,
+      "parent_sha256": "8b3fb54592f9d6bb50d1eed95826ce43a096733dd8bbd9426a02a6189a93a263",
+      "checkpoint_sha256": "85b2176efb4a5c3325f9643f8b224f174f0ebffd90ecba8e5cdce0ed38d9d1ad",
+      "optimizer_sha256": "71b92266ca0f1f17dc028f930f4edf3fe1234382ea1636f706be22ee7ed8cd82",
+      "manifest_sha256": "956cd21672ffeb8d2a07e1fb612d6d22ef04c844054fdcc03a767a2dd4dcfb5f"
+    },
+    {
+      "round": 60,
+      "actions": 102305,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 57655,
+      "parent_sha256": "85b2176efb4a5c3325f9643f8b224f174f0ebffd90ecba8e5cdce0ed38d9d1ad",
+      "checkpoint_sha256": "93d958a3968ad90605322562c54c1f58908bec34520548a5e8634d435de196f4",
+      "optimizer_sha256": "cd51446b26315be6bc7d9592cf8e3804089565b669c84388e4e58abe44b76bc7",
+      "manifest_sha256": "b6c12b3fc726022580e9dafcd306981403b742547b21bd5ad5dc1e092df683eb"
+    },
+    {
+      "round": 61,
+      "actions": 119358,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 57715,
+      "parent_sha256": "93d958a3968ad90605322562c54c1f58908bec34520548a5e8634d435de196f4",
+      "checkpoint_sha256": "0aacd62e543f7c088417b9543fb76056b53c066e653a9827062aea9e342d3602",
+      "optimizer_sha256": "2c38786462d27e4d46ee751c46f9336deb76653e06f12c8440e539d7dcc3247d",
+      "manifest_sha256": "ee4fb463d54f2308869dcbaa113ae4eba6f8c2be9b0ba5afc113b8df36802399"
+    },
+    {
+      "round": 62,
+      "actions": 135769,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 57779,
+      "parent_sha256": "0aacd62e543f7c088417b9543fb76056b53c066e653a9827062aea9e342d3602",
+      "checkpoint_sha256": "b59a488b9b5a2ec567d3396dcb0ca6702dce00a7b8928b960ecbe4e194342ecf",
+      "optimizer_sha256": "f6f7e682c4287c13edafd862f79ef4175786679600f0a7b5cc377225784d24ae",
+      "manifest_sha256": "52922a684b59be0cb1542855b2e1a6931897f6b432d72431a24e7a12699327e8"
+    },
+    {
+      "round": 63,
+      "actions": 135122,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 57843,
+      "parent_sha256": "b59a488b9b5a2ec567d3396dcb0ca6702dce00a7b8928b960ecbe4e194342ecf",
+      "checkpoint_sha256": "345b3559906073978e2cd1dfc9d50229415b597b9baa6e097646d2a5890ee2a7",
+      "optimizer_sha256": "0fef15c5b2f51c38067432a440f6f41080102f0260dd26e93635af05a94f75bf",
+      "manifest_sha256": "68284551f862c903bf0ba13bbb6cc9c5a46a2e66f3051258bc8ddec8868ba59f"
+    },
+    {
+      "round": 64,
+      "actions": 122199,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 57903,
+      "parent_sha256": "345b3559906073978e2cd1dfc9d50229415b597b9baa6e097646d2a5890ee2a7",
+      "checkpoint_sha256": "04383800dd09779c924f1237e502593e629d9509e88697817e04cde75f3bbc22",
+      "optimizer_sha256": "490f180c6b60ff9d42297ede1ed762b67421560cc3da99dfef48a7f3fd05b2b8",
+      "manifest_sha256": "7d61c579cdcef4372d0ab0ddc9cd8c2efcdfc4d12f63cb15ab001951a4e9118e"
+    },
+    {
+      "round": 65,
+      "actions": 115179,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 57961,
+      "parent_sha256": "04383800dd09779c924f1237e502593e629d9509e88697817e04cde75f3bbc22",
+      "checkpoint_sha256": "25f043d82da5f3d38f038c92c2c1f5911ee99f5d2708f984d78cf0a5cc5bde8c",
+      "optimizer_sha256": "4a4769aeed41b475584fd2a1a00eee55ec97a2cda114809a173fdcb01cadda53",
+      "manifest_sha256": "74d54322caa9ce4140a016443d2d2fe6fa557f19848e87ca4d5df60615776a3f"
+    },
+    {
+      "round": 66,
+      "actions": 120787,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 58021,
+      "parent_sha256": "25f043d82da5f3d38f038c92c2c1f5911ee99f5d2708f984d78cf0a5cc5bde8c",
+      "checkpoint_sha256": "21ab3243eaeadc8829676cad7587fe86767867e5fa9a2e2c14cbf8a6a3e24f93",
+      "optimizer_sha256": "faf0b30cb1adc8e19dd440679bcc331a8ef1bf6df39ade1e415817e580980d05",
+      "manifest_sha256": "8b78bb18b0892058f58640ebf857b2ad6c8f1476a886ee5ec204915f082d43bd"
+    },
+    {
+      "round": 67,
+      "actions": 145021,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 58085,
+      "parent_sha256": "21ab3243eaeadc8829676cad7587fe86767867e5fa9a2e2c14cbf8a6a3e24f93",
+      "checkpoint_sha256": "c210819c309020970eb85a673cd7ec1d98712128d75cab69317f87ef0af768c6",
+      "optimizer_sha256": "fb95dfdba0ded3dc08cd6fd3dbfbc450c0155dc37284a1e5f0010976edf90e13",
+      "manifest_sha256": "7af5b4e07cb9027bd409093bc1fae16cd85e1e5cedde2538521caca1a1f3940f"
+    },
+    {
+      "round": 68,
+      "actions": 121138,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 58139,
+      "parent_sha256": "c210819c309020970eb85a673cd7ec1d98712128d75cab69317f87ef0af768c6",
+      "checkpoint_sha256": "33c897aa3364ca6586ca5c0248f4568655422930143840b06b79d6bcc6d06395",
+      "optimizer_sha256": "a1bbcc1aa7b4cdc7422e4b4d86f7158a2a2b767eee251ce4cac54fe59f2ee8db",
+      "manifest_sha256": "564a6eb4e4cbc71b760e5b88996a1dd76a94953bb0c89154130026df9731dc17"
+    },
+    {
+      "round": 69,
+      "actions": 168343,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 58203,
+      "parent_sha256": "33c897aa3364ca6586ca5c0248f4568655422930143840b06b79d6bcc6d06395",
+      "checkpoint_sha256": "8e94ade8caabfb6f73a42a570ef7ed371eb95c0bc801a3d5c73305e6a6839e30",
+      "optimizer_sha256": "74dba4820607ec894df1e3cdf5d477f2ef4583342cfe2432ec457528369f7b69",
+      "manifest_sha256": "7f5184b1f2034f660c4598221ce9fa877b2a90c8251853b6d9ae7333a8048ae4"
+    },
+    {
+      "round": 70,
+      "actions": 126990,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 58267,
+      "parent_sha256": "8e94ade8caabfb6f73a42a570ef7ed371eb95c0bc801a3d5c73305e6a6839e30",
+      "checkpoint_sha256": "d0d63474ecbcbbbd296abe573cc274bab4708e05820b6dd81ea705e49b5523ab",
+      "optimizer_sha256": "f1f9262c4840ed29ca9e67bfc3ea8b7e57099e9274881da7b5355e2dd7962fde",
+      "manifest_sha256": "7623c4ec5ec1464320c7f03c3f4df4cf28241b82f3565456d423d387129e5f28"
+    },
+    {
+      "round": 71,
+      "actions": 150757,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 58331,
+      "parent_sha256": "d0d63474ecbcbbbd296abe573cc274bab4708e05820b6dd81ea705e49b5523ab",
+      "checkpoint_sha256": "20a386872f1d36a538db6b11e5ff086220be8f4aa66497ade537c85b53818c47",
+      "optimizer_sha256": "483fb0a69c244eeab230d7dc50aef1edfb817b1ec1dbf66157ee475195cb6009",
+      "manifest_sha256": "da1c980cdeae82485137a91bd466d500e8a702c14c61f62f75e669e7a5f9bcdc"
+    },
+    {
+      "round": 72,
+      "actions": 101579,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 58381,
+      "parent_sha256": "20a386872f1d36a538db6b11e5ff086220be8f4aa66497ade537c85b53818c47",
+      "checkpoint_sha256": "2c855c2be0fc06131ede42a89c2cce36a241e6f8abca57e75356de969cf5e4db",
+      "optimizer_sha256": "5779d4e826bc6e604c52c414b5a7e9bab124bb2f099b26c5b09352260cf872fc",
+      "manifest_sha256": "631e15c7c023f789fb75f31c230f81e060c66f96e1f3e740e0fcdbf1669359d3"
+    },
+    {
+      "round": 73,
+      "actions": 124486,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 58443,
+      "parent_sha256": "2c855c2be0fc06131ede42a89c2cce36a241e6f8abca57e75356de969cf5e4db",
+      "checkpoint_sha256": "461c183fe77212037b1a7c520aaa3d714090fe0ca2418de5f4ffbe39a2561c45",
+      "optimizer_sha256": "9dd51ef58db147a1cc5a3602c01a1556798a0bfca583db121a6f40a11e4dff0b",
+      "manifest_sha256": "9360387a8f6420bace34482a4f24a5db7e950819a700a2297c432edd5d201cdf"
+    },
+    {
+      "round": 74,
+      "actions": 111906,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 58499,
+      "parent_sha256": "461c183fe77212037b1a7c520aaa3d714090fe0ca2418de5f4ffbe39a2561c45",
+      "checkpoint_sha256": "436192f11f044d82845cb84754f613c537646ae91264b7aa385b52a8d74828be",
+      "optimizer_sha256": "32abff3500771d9935fbcd361d611e0121a9e62f85d7615c613b3243841e3170",
+      "manifest_sha256": "a05b220c80384fe2e1b7656efe2d087ea59f2658977b2a540c784b3d6ab63533"
+    },
+    {
+      "round": 75,
+      "actions": 105190,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 58551,
+      "parent_sha256": "436192f11f044d82845cb84754f613c537646ae91264b7aa385b52a8d74828be",
+      "checkpoint_sha256": "f4ff79fab97027e7e88eaa23aa7e5da9a1cfc0fb31db1c57cb2be8b99aa04610",
+      "optimizer_sha256": "6c83f727c437156b5dfa7e32951db439ee980a4990e86d38338ee62579f6257f",
+      "manifest_sha256": "7ea1186b7cf2d49fc80c616a2d814649c520add18d1eff3210ef8d1d3982ea6b"
+    },
+    {
+      "round": 76,
+      "actions": 114969,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 58605,
+      "parent_sha256": "f4ff79fab97027e7e88eaa23aa7e5da9a1cfc0fb31db1c57cb2be8b99aa04610",
+      "checkpoint_sha256": "cc87d405461d9a16ec52c492d212609874a82cefd1ddcbb756a11df32817585f",
+      "optimizer_sha256": "9a5976b9036aafec601b330d8bab582967ddb887f18e238ad1de9d691293985f",
+      "manifest_sha256": "b0c7062387b9d4396ffcdd3b08dab8ac892478df81db43d81faa00c79dd610ea"
+    },
+    {
+      "round": 77,
+      "actions": 128035,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 58669,
+      "parent_sha256": "cc87d405461d9a16ec52c492d212609874a82cefd1ddcbb756a11df32817585f",
+      "checkpoint_sha256": "0e22988ff9bcebf177074506d07e5d752b6266a2955df6dcc2ad85dbfcf3e676",
+      "optimizer_sha256": "6aecd01d609aed0cf7bc5be3f3a33eb4de9c90cf5064474910972708d1f75827",
+      "manifest_sha256": "4b2f416553b5a7772cfb0e540db3718ea5ad26e07394709624dd84438652cdb8"
+    },
+    {
+      "round": 78,
+      "actions": 121858,
+      "games": 8,
+      "policy_updates": 41,
+      "checkpoint_step": 58710,
+      "parent_sha256": "0e22988ff9bcebf177074506d07e5d752b6266a2955df6dcc2ad85dbfcf3e676",
+      "checkpoint_sha256": "6109b6f370c5d1dd6f328687003d3c866ca3a5070c409206396b5f8fdd4e41ab",
+      "optimizer_sha256": "bfeabbdb25a672cdb8ee107684449f9c8e48f062e8d7443ac7ef3355345fb5ee",
+      "manifest_sha256": "278a3e4dbb63d338dd47e3cc3e1d50083855497370d2c6ce957d7dce6422357f"
+    },
+    {
+      "round": 79,
+      "actions": 109498,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 58764,
+      "parent_sha256": "6109b6f370c5d1dd6f328687003d3c866ca3a5070c409206396b5f8fdd4e41ab",
+      "checkpoint_sha256": "2101302dc30c184478c2d480d5e6c1fb9e710f93312099451be8eef4ca0bdd9d",
+      "optimizer_sha256": "c302b0773e76cd0a1eaf1c7abb8fd2f1571cda451ec880caf07b2c60f202691f",
+      "manifest_sha256": "7c717ad961ef7810a736bdf0eaf0bfc8ceb286a22254780543e2d2b7c5a16883"
+    },
+    {
+      "round": 80,
+      "actions": 113157,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 58820,
+      "parent_sha256": "2101302dc30c184478c2d480d5e6c1fb9e710f93312099451be8eef4ca0bdd9d",
+      "checkpoint_sha256": "8e50cfa8faebb9d08e98a097fb2004a90d2f4b4e64c3eb41b9755c020c70a2f9",
+      "optimizer_sha256": "6dbc3faff46fba33e768e9a8d4094a03103ded13b5c11fc6435164e68755ea17",
+      "manifest_sha256": "16b84bf1723e886ded5f7097504c0640d0e3429b6e879e41219dba8671776a21"
+    },
+    {
+      "round": 81,
+      "actions": 124555,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 58882,
+      "parent_sha256": "8e50cfa8faebb9d08e98a097fb2004a90d2f4b4e64c3eb41b9755c020c70a2f9",
+      "checkpoint_sha256": "f0b4ca25e423170d468c65232a2cf35705140ca9ce1888e7355b9ad1daa065be",
+      "optimizer_sha256": "98dfb5a741308bb545988a3a1d14d53e959b8ccfaa0c28f6ca2e583c67b94cca",
+      "manifest_sha256": "5aa4b46f91297a90cfddfd3c5372ba6b6e6e805e7f00d2a0f3cb7810b7243031"
+    },
+    {
+      "round": 82,
+      "actions": 106016,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 58936,
+      "parent_sha256": "f0b4ca25e423170d468c65232a2cf35705140ca9ce1888e7355b9ad1daa065be",
+      "checkpoint_sha256": "14e2379e75b696a4acb2e000de57804c60121a91a2eae78768be69ad32c72aa1",
+      "optimizer_sha256": "4b129e3e465c123d436cabb1621ba5010605642ed863e4b4deca47b77936a17c",
+      "manifest_sha256": "c5d9e1d5120b09803e2772ca828b291db86ec67806bb2a48c84f7c62f62bed1a"
+    },
+    {
+      "round": 83,
+      "actions": 129936,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 59000,
+      "parent_sha256": "14e2379e75b696a4acb2e000de57804c60121a91a2eae78768be69ad32c72aa1",
+      "checkpoint_sha256": "4803acc7e2d659b546bdad6aae0732c70d69a00c07b9d2ed4147e20ffc345e4b",
+      "optimizer_sha256": "969c645f82d7f72c34b31601e7c8cdff57e894501a6cb3be1b6c7406ba3c2f35",
+      "manifest_sha256": "ab13b29c4dc265db89bbbc1c6031986d944daead5067e5250def923f8839d812"
+    },
+    {
+      "round": 84,
+      "actions": 138131,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 59064,
+      "parent_sha256": "4803acc7e2d659b546bdad6aae0732c70d69a00c07b9d2ed4147e20ffc345e4b",
+      "checkpoint_sha256": "aed39ba76b8b7b6310abbb64d9f9a7e435cd2d5a2581baa934723dc51cbf4e5c",
+      "optimizer_sha256": "8fcfd3581682bf35a1651c1b8630baf347da487a7f7536dc80ea7bc9ab03c2fc",
+      "manifest_sha256": "6b1d11df9a6e0d958e0a473fdf03d172a8fa7a33c635f7eeffafd1eb0bdf7907"
+    },
+    {
+      "round": 85,
+      "actions": 103745,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 59116,
+      "parent_sha256": "aed39ba76b8b7b6310abbb64d9f9a7e435cd2d5a2581baa934723dc51cbf4e5c",
+      "checkpoint_sha256": "d821228b13684ad9ac7a6d52d0801bd6171d62d4d6c321eaa092859e5335f784",
+      "optimizer_sha256": "559ad14f663a3b451149afe68029c1927d5348e0866e241a889987f6ff4a6190",
+      "manifest_sha256": "82267477302e39980b0a77ac72d6b18e9617e9bab7a2b9b728f04457a2a7a3bb"
+    },
+    {
+      "round": 86,
+      "actions": 112608,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 59172,
+      "parent_sha256": "d821228b13684ad9ac7a6d52d0801bd6171d62d4d6c321eaa092859e5335f784",
+      "checkpoint_sha256": "4aa334a2db8f0f68ea3b3565180628e58ef280e403dcf0ddeadecbcf86855f3d",
+      "optimizer_sha256": "373799eb309b65590724f6daee84db1b90267b8ed52253e69d3c318103388416",
+      "manifest_sha256": "f76a019c2937c3e0a6f4f9aed425654eef34b52bb332d96102ee147b9e0b4f8f"
+    },
+    {
+      "round": 87,
+      "actions": 107288,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 59226,
+      "parent_sha256": "4aa334a2db8f0f68ea3b3565180628e58ef280e403dcf0ddeadecbcf86855f3d",
+      "checkpoint_sha256": "4af537e30b51bab22dda018c1da897e1d14e49f34a6473ddb76ee7b9328d6083",
+      "optimizer_sha256": "5a8afcaad51e526460048960e2340bc2e192fd129f443f77d7683e18ec87f37f",
+      "manifest_sha256": "5261a44a078b26b253001c0a8e0062b3f439e5bd79c779eb314f8e0a2a7d1c7d"
+    },
+    {
+      "round": 88,
+      "actions": 108197,
+      "games": 8,
+      "policy_updates": 39,
+      "checkpoint_step": 59265,
+      "parent_sha256": "4af537e30b51bab22dda018c1da897e1d14e49f34a6473ddb76ee7b9328d6083",
+      "checkpoint_sha256": "5bde1ac2cbca8c2a7db197ab56b42ca962f9ad18fcdf1abd4ea758ce0654ee57",
+      "optimizer_sha256": "6ea1489df891d37c49ec4526f1a17df4e234d5dbc3ac546618ee534e41aac9eb",
+      "manifest_sha256": "9f76685e5c8edcac901d4e2495b7f237b4a6774107b190bb2ee689bbfdafd262"
+    },
+    {
+      "round": 89,
+      "actions": 97584,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 59313,
+      "parent_sha256": "5bde1ac2cbca8c2a7db197ab56b42ca962f9ad18fcdf1abd4ea758ce0654ee57",
+      "checkpoint_sha256": "25bd7780af32de9b010c5c4629b5c76e8f3bbf066a05a11618a8afbd4cc6fd56",
+      "optimizer_sha256": "5bfc0f15e125b76373b7698468cd8bbd38511cd4dc758acc1929179bde0573af",
+      "manifest_sha256": "dd3a9bb7cd9714857888ec6e6ba514f36758e2b7293a743e4c2ecd0ef0cbc244"
+    },
+    {
+      "round": 90,
+      "actions": 110728,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 59369,
+      "parent_sha256": "25bd7780af32de9b010c5c4629b5c76e8f3bbf066a05a11618a8afbd4cc6fd56",
+      "checkpoint_sha256": "c22365d6164a979f94733f32cd42ac12f28fae03c7ac7f74bdab2f677478d657",
+      "optimizer_sha256": "83f8e116ba0928e3f31fcb5de4f8778dc5b67a6ea8ffc46bdb12261871ae74be",
+      "manifest_sha256": "2f8a75fe312952c3aef21f491b50e10521dcb41d73da09e5bd8d2b8e2d4e33d6"
+    },
+    {
+      "round": 91,
+      "actions": 106433,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 59423,
+      "parent_sha256": "c22365d6164a979f94733f32cd42ac12f28fae03c7ac7f74bdab2f677478d657",
+      "checkpoint_sha256": "05c0ad0d4d7e684451d9f1fe6ca614c21101b94434fb0243ce4e994ef81c78fd",
+      "optimizer_sha256": "0f51b291a47629db7239ca7122ad87365806a27a5934eddc54dad910172e1ade",
+      "manifest_sha256": "542725092e1b7ce4b0e99ffade5679816c2a93d03a05152366cc606fac1225b3"
+    },
+    {
+      "round": 92,
+      "actions": 133542,
+      "games": 8,
+      "policy_updates": 35,
+      "checkpoint_step": 59458,
+      "parent_sha256": "05c0ad0d4d7e684451d9f1fe6ca614c21101b94434fb0243ce4e994ef81c78fd",
+      "checkpoint_sha256": "c914f57123e20b283a06ecfc5f0297b90dcb4fa4712067f26cfa04fa4429fde8",
+      "optimizer_sha256": "fea6aaea126db0ca8acce20c40dd22804536bf2683be65702549750cc49b8182",
+      "manifest_sha256": "97162784e4db9e36601d3dc0431bb02b4f884a3e8c08c45ef42d0fa76e244f59"
+    },
+    {
+      "round": 93,
+      "actions": 135336,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 59522,
+      "parent_sha256": "c914f57123e20b283a06ecfc5f0297b90dcb4fa4712067f26cfa04fa4429fde8",
+      "checkpoint_sha256": "7e799715734402045d58b53610f480c482ac54643d6fc72ad6fb3e15f4d50e90",
+      "optimizer_sha256": "3a24d751018f599365ec213aca13b5fec809bbcf72843c36c1b1d77b65056c95",
+      "manifest_sha256": "4972fddea79ed22584a27c9821dd83ee997bf97543c8b7a4fc23513875fc95a5"
+    },
+    {
+      "round": 94,
+      "actions": 113955,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 59578,
+      "parent_sha256": "7e799715734402045d58b53610f480c482ac54643d6fc72ad6fb3e15f4d50e90",
+      "checkpoint_sha256": "db78f7be98b50248b409332a2f54607d49a4b1d9c5fefa6b0778484e9fce6e31",
+      "optimizer_sha256": "93b2b239019196c3ab6f3ab7227c6d2e0690d82e08e64305a80be54156b7c0d5",
+      "manifest_sha256": "03c0fda94869092e88c57ef434b3cbd8b11e25a743bf08639e850e2e6e0a581a"
+    },
+    {
+      "round": 95,
+      "actions": 111783,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 59634,
+      "parent_sha256": "db78f7be98b50248b409332a2f54607d49a4b1d9c5fefa6b0778484e9fce6e31",
+      "checkpoint_sha256": "b850ea60db293f4a1ced2d593e17bc5f131443814601e1125406e34fe7987ad3",
+      "optimizer_sha256": "e54eebac6258565f463086d1a6df4fee2c7bbf1a03e3f9fa39d921a29ce5c008",
+      "manifest_sha256": "a57b07f43ae9a13c07823e4e55ef7631efd9184028eb4e9818898fc781800a41"
+    },
+    {
+      "round": 96,
+      "actions": 142548,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 59698,
+      "parent_sha256": "b850ea60db293f4a1ced2d593e17bc5f131443814601e1125406e34fe7987ad3",
+      "checkpoint_sha256": "1904c0475be4abc2840cedff1af768582bb081421a120eb788a35b8336eaae88",
+      "optimizer_sha256": "5ecff640c2113de82947d2b7caf602f8f0269f7a65a328eb119480d1ed740dfa",
+      "manifest_sha256": "d1c16d10ac1dbfda78290235a59b2fdf39f2b6341f7c3deff4bc818cca8abba7"
+    },
+    {
+      "round": 97,
+      "actions": 84251,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 59740,
+      "parent_sha256": "1904c0475be4abc2840cedff1af768582bb081421a120eb788a35b8336eaae88",
+      "checkpoint_sha256": "9c7efb8bbb9a06faa88aced95ed710b7273bda9cbae96ae6d966837d51267eca",
+      "optimizer_sha256": "313a7efb9e072035b3d69529fc8add0a9be91826c30765a992d83594eae6fe84",
+      "manifest_sha256": "5e0c74650b3cf921901342b7904396729ea4fe2353bab9ce3e15ead46659d037"
+    },
+    {
+      "round": 98,
+      "actions": 140020,
+      "games": 8,
+      "policy_updates": 51,
+      "checkpoint_step": 59791,
+      "parent_sha256": "9c7efb8bbb9a06faa88aced95ed710b7273bda9cbae96ae6d966837d51267eca",
+      "checkpoint_sha256": "7a414c2424929771c0f1fb38aee7ef90f39e4e26060827fbb7a3ae037f6227e0",
+      "optimizer_sha256": "5b9abdfb62e70245f09f74bbd0ceef696a84f3dfa575fd7707486fdb4ac7db15",
+      "manifest_sha256": "b034f3fe89edfe0d0ea1675d05f55446a9c4a862abbfdc93ae7cad7fe201c30f"
+    },
+    {
+      "round": 99,
+      "actions": 95579,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 59839,
+      "parent_sha256": "7a414c2424929771c0f1fb38aee7ef90f39e4e26060827fbb7a3ae037f6227e0",
+      "checkpoint_sha256": "0e0996720ba2204ebd8e30d4c5f79eed6d9e0e8427e18f42aa36a8d675c34d04",
+      "optimizer_sha256": "d7061b1877affc911b231aec808c310a199ab2b1035bee95456e4c79a8d36e39",
+      "manifest_sha256": "54c7357980545aafc9d989e1a18c8eacdd1fce6e087e02afc0b3d030c16cc989"
+    },
+    {
+      "round": 100,
+      "actions": 130988,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 59893,
+      "parent_sha256": "0e0996720ba2204ebd8e30d4c5f79eed6d9e0e8427e18f42aa36a8d675c34d04",
+      "checkpoint_sha256": "118b8efdc87b0564de01d084e19c122625b3a40585aa51dc5d28a3e89eaac637",
+      "optimizer_sha256": "32c08cbc0d7122c5da1a0459904210b436118d0f44308f9d5409585d353a1b35",
+      "manifest_sha256": "c32289c6dd08a5e1dfd0102e6e1d6bb8b1a136a0752ebc003fad8b95a192dfdd"
+    },
+    {
+      "round": 101,
+      "actions": 135044,
+      "games": 8,
+      "policy_updates": 61,
+      "checkpoint_step": 59954,
+      "parent_sha256": "118b8efdc87b0564de01d084e19c122625b3a40585aa51dc5d28a3e89eaac637",
+      "checkpoint_sha256": "40a905bc5b5538bbb2d3c97b203ecfd56e292a435a5c71a7c1a99ed9b1216459",
+      "optimizer_sha256": "ba073e0c97e00ef8b98347d97c3af3b3b6e1d1ec1fdecd5d36e554511769a504",
+      "manifest_sha256": "24e0a9878a3434f7902be8e8e00c7ed44c5c245a95edacb7ca1d20535d4c8190"
+    },
+    {
+      "round": 102,
+      "actions": 100761,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 60004,
+      "parent_sha256": "40a905bc5b5538bbb2d3c97b203ecfd56e292a435a5c71a7c1a99ed9b1216459",
+      "checkpoint_sha256": "f64c4cc1c57133c988cc0a3c8db661788218f950198edb2ee906d07ea8ad4712",
+      "optimizer_sha256": "319b6918b4f9743816545fef4745607b087a92505f19a4ae7bbaaac143964a18",
+      "manifest_sha256": "00a213a859b48ca9aa6e4464b6b9a0f7ed810115564f8ffa0606113e3e52bd9e"
+    },
+    {
+      "round": 103,
+      "actions": 103107,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 60056,
+      "parent_sha256": "f64c4cc1c57133c988cc0a3c8db661788218f950198edb2ee906d07ea8ad4712",
+      "checkpoint_sha256": "7dd05d55fc78502e0a1cfe517a9510c6955e0fc2aa4eeb4cbb06af874b4b4089",
+      "optimizer_sha256": "67620ee42051160d3111f9bac72bc0da08646aec99e3582db4b77463fd038055",
+      "manifest_sha256": "f108a800ef74efe296753f51f4cd6e11ebecb6f67729071734bd92a76312bac8"
+    },
+    {
+      "round": 104,
+      "actions": 152456,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 60120,
+      "parent_sha256": "7dd05d55fc78502e0a1cfe517a9510c6955e0fc2aa4eeb4cbb06af874b4b4089",
+      "checkpoint_sha256": "c5f032010f163f1c3749985c3a208b878e57ddde864f9942ed9f26c3a47be3f3",
+      "optimizer_sha256": "c57510738dcff9cafc8f79b0e342c9e13f7003608c2268a37f6e466beadef8a5",
+      "manifest_sha256": "126282fd7a635784cfb54faebd037548c99c9736ea84dfa43f861dddc35ba6c4"
+    },
+    {
+      "round": 105,
+      "actions": 146538,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 60184,
+      "parent_sha256": "c5f032010f163f1c3749985c3a208b878e57ddde864f9942ed9f26c3a47be3f3",
+      "checkpoint_sha256": "841f42ec70b2a58b2e6e56e6dbeebcd58266fac6d8a8c974c235f35ef149fb81",
+      "optimizer_sha256": "5ea126998e82d3c3d24c9f5160f5f1fcf43c2b9995ce5b09a8bad473b43dc437",
+      "manifest_sha256": "9282126d35b1517fa552a12c8d9ca58b7af3bb3df24f041b9c3799de224154a9"
+    },
+    {
+      "round": 106,
+      "actions": 127728,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 60248,
+      "parent_sha256": "841f42ec70b2a58b2e6e56e6dbeebcd58266fac6d8a8c974c235f35ef149fb81",
+      "checkpoint_sha256": "060f8f7fc554988aa6977ed5c79b930963fb20f7cbda4cd03afa5b030e2a0b6e",
+      "optimizer_sha256": "fe5b9440192664c9589c50a1d64b13825b0d25b60ef9aba22b592a2117f840a6",
+      "manifest_sha256": "8689ca7f90dc96e5731f4e2a1cb895b9e2f2e630c58c8e49ff7ef1226e8fba2d"
+    },
+    {
+      "round": 107,
+      "actions": 109175,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 60302,
+      "parent_sha256": "060f8f7fc554988aa6977ed5c79b930963fb20f7cbda4cd03afa5b030e2a0b6e",
+      "checkpoint_sha256": "7f4f84236ef384f16d97c6113e08975318c049bc16c391c851bc290c244f2c68",
+      "optimizer_sha256": "d7688d2630282fe7da78292b64d4c7bb501f0be4436e370b9bc22e8df778860a",
+      "manifest_sha256": "2f1db4f7abda6a9f33731ed632d833f536395e6e6bb6d5afd6c09cdd62805be0"
+    },
+    {
+      "round": 108,
+      "actions": 132399,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 60366,
+      "parent_sha256": "7f4f84236ef384f16d97c6113e08975318c049bc16c391c851bc290c244f2c68",
+      "checkpoint_sha256": "8feec9db107aa84791e7d5de4b0173b28db3ad0e37d8207e5e427a22aa7b87ed",
+      "optimizer_sha256": "11eeec8267793cb5ea067f122aa38f64c6ab7d67f29b46709bf73f91c24f52c1",
+      "manifest_sha256": "4c711974df33df53348c65fef45eb223b66742571f1a33553118edf7865e58f5"
+    },
+    {
+      "round": 109,
+      "actions": 101417,
+      "games": 8,
+      "policy_updates": 45,
+      "checkpoint_step": 60411,
+      "parent_sha256": "8feec9db107aa84791e7d5de4b0173b28db3ad0e37d8207e5e427a22aa7b87ed",
+      "checkpoint_sha256": "6ba1e3a8c420ef44232638bb0ded54aa4f4d46c2ee025dca761dba854b617627",
+      "optimizer_sha256": "120001e7ca4fb96ee122aa3bb3156323b63525007bc5a228fd40c2f5e5449697",
+      "manifest_sha256": "dc226b02ecfa79866aaa4fdc596ec8f225e3f20ea6a60511e7db5a62f336f9e8"
+    },
+    {
+      "round": 110,
+      "actions": 131463,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 60475,
+      "parent_sha256": "6ba1e3a8c420ef44232638bb0ded54aa4f4d46c2ee025dca761dba854b617627",
+      "checkpoint_sha256": "3c3038a1f2f6e74a4dd611a61b09f06b8f27d2554b9565d96db564f72455d394",
+      "optimizer_sha256": "88157ea92b7c2b1ec3c15f24a61454d0168ace4fe8ef5ea01bbe3bd7a2a8227b",
+      "manifest_sha256": "1e2f81000709bac44b8b4da98c6684afcccfbe40aed45a2be2f73c3b2e9afc81"
+    },
+    {
+      "round": 111,
+      "actions": 105803,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 60527,
+      "parent_sha256": "3c3038a1f2f6e74a4dd611a61b09f06b8f27d2554b9565d96db564f72455d394",
+      "checkpoint_sha256": "24905816325740b3657c5b0e05bca82c59cc48efc4b5b274f1801e7b3bdebf0e",
+      "optimizer_sha256": "d12c8e1350d16dd936537e6f3b0cf803e3f41aa89a42dab724b568821aef7d5e",
+      "manifest_sha256": "28b860a97165ef23e3d6711d14acdb39c9bd456cecb9f3ef3da078588c895b1e"
+    },
+    {
+      "round": 112,
+      "actions": 108579,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 60573,
+      "parent_sha256": "24905816325740b3657c5b0e05bca82c59cc48efc4b5b274f1801e7b3bdebf0e",
+      "checkpoint_sha256": "e276a0e57a2944808dac71192884d3d9ca3820e3e7fc956331e797973d4f4fee",
+      "optimizer_sha256": "2ecc53f11f77cd59e1c6e21ba7662e21c03189cdec4db6d4f5b7f7ebc8988553",
+      "manifest_sha256": "978667c54207f1b4d798507897c6618431ef5f1414c38d76dd955cb638856c6d"
+    },
+    {
+      "round": 113,
+      "actions": 108052,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 60627,
+      "parent_sha256": "e276a0e57a2944808dac71192884d3d9ca3820e3e7fc956331e797973d4f4fee",
+      "checkpoint_sha256": "a12a291903e7e63d672e945d7fcfda0ef4985ee7ec991a869686cfa2f5d4bfd0",
+      "optimizer_sha256": "9302de72643e04ee6aea5738d9714e15b657a0ffbb52fc1d3da6590a7a06bff5",
+      "manifest_sha256": "7961c2725107e159053a97fea7b7aad66a98072311ada165f3923306e68ed89d"
+    },
+    {
+      "round": 114,
+      "actions": 113919,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 60683,
+      "parent_sha256": "a12a291903e7e63d672e945d7fcfda0ef4985ee7ec991a869686cfa2f5d4bfd0",
+      "checkpoint_sha256": "3bd468fc055fbbf4e8c7d8fdc10629f934f0eb569b8e74267566f1aa4de993ef",
+      "optimizer_sha256": "0cf35169043fd479414bcb685cf2a3e84901fda43962675fdcab2cab24670d0b",
+      "manifest_sha256": "779ce47eb89ff7b2af27074df067d034c8a23813e525229328b2ebc40d658153"
+    },
+    {
+      "round": 115,
+      "actions": 118917,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 60743,
+      "parent_sha256": "3bd468fc055fbbf4e8c7d8fdc10629f934f0eb569b8e74267566f1aa4de993ef",
+      "checkpoint_sha256": "59c8a5cccaac9220db996dc1779ed3af81961fde8c2974f9ae88b78c6c506c48",
+      "optimizer_sha256": "2dce8b8c6ed6b77ccd4ec97c19d4442b4076a5960df5617bc6db4275c6ccf105",
+      "manifest_sha256": "78e1b7a44089e690e627c0ab57e2f0c21e7d5007d24c319b2cf0985bfbab60f7"
+    },
+    {
+      "round": 116,
+      "actions": 92260,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 60789,
+      "parent_sha256": "59c8a5cccaac9220db996dc1779ed3af81961fde8c2974f9ae88b78c6c506c48",
+      "checkpoint_sha256": "4f15e70ed218871484d43c601ca3958f8bb314cc48e5f4ed5b21bdacec9d610e",
+      "optimizer_sha256": "d5121016c765d61540d2f6500b17c62836173231c7da8a822585bd6dbc9ac13f",
+      "manifest_sha256": "58dac651a08c4ec0a636e811faac860ccb9e99d79789e7f03007df1af4cdd92f"
+    },
+    {
+      "round": 117,
+      "actions": 113969,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 60845,
+      "parent_sha256": "4f15e70ed218871484d43c601ca3958f8bb314cc48e5f4ed5b21bdacec9d610e",
+      "checkpoint_sha256": "b8e7d30be9eda2da9924a709e4f373a09998a7d78ff383fb536f3ff54aa19254",
+      "optimizer_sha256": "0d8a2773248618e9c69fab4b0b35d24717b776ae06cf6e87304ca5575ec7076e",
+      "manifest_sha256": "616a741a975b697fd722a83b4277c7864685fab90f7079bd7ff49646e781975e"
+    },
+    {
+      "round": 118,
+      "actions": 94420,
+      "games": 8,
+      "policy_updates": 39,
+      "checkpoint_step": 60884,
+      "parent_sha256": "b8e7d30be9eda2da9924a709e4f373a09998a7d78ff383fb536f3ff54aa19254",
+      "checkpoint_sha256": "64182ccda7a762af7b738b4ccb820789b48d9976d543cfae72b6c139ab06e205",
+      "optimizer_sha256": "f38e8dce2c29799cc934461e45c67c76df6074ec780d20831184f912a6f0ecfb",
+      "manifest_sha256": "bea2a71929c9df3a82b712cb49eec101065fb66342cdd202b9c42b3d11f4d25c"
+    },
+    {
+      "round": 119,
+      "actions": 117129,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 60942,
+      "parent_sha256": "64182ccda7a762af7b738b4ccb820789b48d9976d543cfae72b6c139ab06e205",
+      "checkpoint_sha256": "6d82be2f82d2f41ebf9ac4416a2ccc18cb1ae6fac3f38051231a9d88bed9ef1d",
+      "optimizer_sha256": "0dc860365f36ddd0ed540499add504ead1109280a46acbd595c0f2e3f1726128",
+      "manifest_sha256": "f58ac17ddae156e8d919faeb4791be6c712202f3782bac42ebe8303f12ca76a7"
+    },
+    {
+      "round": 120,
+      "actions": 93458,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 60988,
+      "parent_sha256": "6d82be2f82d2f41ebf9ac4416a2ccc18cb1ae6fac3f38051231a9d88bed9ef1d",
+      "checkpoint_sha256": "b80cd8ba1f151f3b8687087ba3217fc4d589a4be5c0d20c4754b5af450da9ff0",
+      "optimizer_sha256": "4c740706a1a92ee5611c1ab239991618e966442bad67ec1a0f0e39dc1fc43dc3",
+      "manifest_sha256": "5f209287007ceb0b4bfe25f0583e93282b4cf20fbbaebc5ec137d5f1d0c8e658"
+    },
+    {
+      "round": 121,
+      "actions": 96181,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 61036,
+      "parent_sha256": "b80cd8ba1f151f3b8687087ba3217fc4d589a4be5c0d20c4754b5af450da9ff0",
+      "checkpoint_sha256": "8ddbbd99bdf1b11ea522f5784a8d18fd72c83bb8352073364920cb7386761c06",
+      "optimizer_sha256": "eef5e523d3d004588db684012acd69bdd37353b449ea16625ad920cd4a6c9c61",
+      "manifest_sha256": "79e8e016f4cc27f76fd9cab2701f26026ba7259e7c05fb2995be277943e8a7d8"
+    },
+    {
+      "round": 122,
+      "actions": 105334,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 61088,
+      "parent_sha256": "8ddbbd99bdf1b11ea522f5784a8d18fd72c83bb8352073364920cb7386761c06",
+      "checkpoint_sha256": "936e9a67e89a04e1e51549187b1dc94e46a7c419ca5b33875d4e142d765116e4",
+      "optimizer_sha256": "7411e896c3e75c066ddc2429c01d520c9e6d12fc1ad9ded98b1556187fd63441",
+      "manifest_sha256": "a23120e839ce3aef8753f7b8299e80607ee0db53a822db6a7bd7e9838b811dea"
+    },
+    {
+      "round": 123,
+      "actions": 106394,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 61142,
+      "parent_sha256": "936e9a67e89a04e1e51549187b1dc94e46a7c419ca5b33875d4e142d765116e4",
+      "checkpoint_sha256": "528b52f56a522dca4b23e1de79c59da002a41dd58fca34a3e44df8b7edbb7fbf",
+      "optimizer_sha256": "6e585b322e8b6a435ede29624015366220458ee62d322b99f720a01cc967bc65",
+      "manifest_sha256": "6a54c3d0866955c79987171bb017ba6127d7decef0e16e7970ef62aef942b3c3"
+    },
+    {
+      "round": 124,
+      "actions": 127740,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 61206,
+      "parent_sha256": "528b52f56a522dca4b23e1de79c59da002a41dd58fca34a3e44df8b7edbb7fbf",
+      "checkpoint_sha256": "93c54e5ae65ea8d4b2eb40f4c86a86c7d664360b9190c72a8511bedc41f1279a",
+      "optimizer_sha256": "86e112e8378f2fa8c2ba581e0af16658d8ed586172ce22c126d108169267c31d",
+      "manifest_sha256": "1865a75c96512fe73280b0b46b956e226ca42eb3897bbb0d4672619cbbae1570"
+    },
+    {
+      "round": 125,
+      "actions": 96785,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 61254,
+      "parent_sha256": "93c54e5ae65ea8d4b2eb40f4c86a86c7d664360b9190c72a8511bedc41f1279a",
+      "checkpoint_sha256": "1f3247500e00e9a3dc833fe71a1c0fa14f6c34f84ac86d5c764c57ce879d15bc",
+      "optimizer_sha256": "e9cdfaacdb1f64d3bf43d133ee7218f971b6451d170c1d5e4bf237c555278d51",
+      "manifest_sha256": "3155d0c86ad98d92583c31bb5d01b13b04ec5c1496aa82f7a639cdbdb502b423"
+    },
+    {
+      "round": 126,
+      "actions": 94231,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 61302,
+      "parent_sha256": "1f3247500e00e9a3dc833fe71a1c0fa14f6c34f84ac86d5c764c57ce879d15bc",
+      "checkpoint_sha256": "b038bce5f887f506db303fd43d8fe2f92c546f4675f9ad08382b1588926a5726",
+      "optimizer_sha256": "3d9f419fd84d7d4f0ee463303a5b7793c7a13ad78ebdb9efd76895c0505a0cf6",
+      "manifest_sha256": "9aa2c4a9dd1afbe496644f8a601c5cf75514e2ab17b954f5309ac72be98db74f"
+    },
+    {
+      "round": 127,
+      "actions": 102210,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 61354,
+      "parent_sha256": "b038bce5f887f506db303fd43d8fe2f92c546f4675f9ad08382b1588926a5726",
+      "checkpoint_sha256": "303f47f83c93d6be0d44eccf5179ed2d2bc6e6f6961fff1f823cc37943ab2aa6",
+      "optimizer_sha256": "421127f2cc2a9c9cec6adde3a824735e8f19e3e8f7176a12f1645353c399355a",
+      "manifest_sha256": "ede9b0e522dff23c5e2ff6ed3f479e4f9c0576b68b9142683da2aefba089b88d"
+    },
+    {
+      "round": 128,
+      "actions": 79241,
+      "games": 8,
+      "policy_updates": 40,
+      "checkpoint_step": 61394,
+      "parent_sha256": "303f47f83c93d6be0d44eccf5179ed2d2bc6e6f6961fff1f823cc37943ab2aa6",
+      "checkpoint_sha256": "c27e171c3988ea226bbd19942faa93cedbe06def71a2b11c18d0fa516c84f0d1",
+      "optimizer_sha256": "93509596605f74fc5c016a54c4ac20f294664333060d0cc00609857ce4f64e84",
+      "manifest_sha256": "1a20e32f803e7621523cf8f3681b6378057aef9c45255f4cf09399690536b6f1"
+    },
+    {
+      "round": 129,
+      "actions": 139496,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 61458,
+      "parent_sha256": "c27e171c3988ea226bbd19942faa93cedbe06def71a2b11c18d0fa516c84f0d1",
+      "checkpoint_sha256": "8b17972465445c5530580b94970b298a4679d7121c359c1cc3fe254f59f859ab",
+      "optimizer_sha256": "b9ef3a7be4d367fd6a3dcf1c54c8c817fb444682213adda1277f52efd5abb22e",
+      "manifest_sha256": "4de170fcd649f90c729a54664c341f7c9ad11b23696fe984ef9c926c8a36393e"
+    },
+    {
+      "round": 130,
+      "actions": 91287,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 61504,
+      "parent_sha256": "8b17972465445c5530580b94970b298a4679d7121c359c1cc3fe254f59f859ab",
+      "checkpoint_sha256": "667e86c59ef76379fe27eb3b5f5b704b853773153c22d82db5b9b4e50f03e1cb",
+      "optimizer_sha256": "1d3dff464ad56b73da31667f31855ca4a78a93d72eb58e3ca7ef1044be6404da",
+      "manifest_sha256": "7f75eac54b07cc9fd62bfa7a449fa24cf830b409f44a2350553db46a3eb01875"
+    },
+    {
+      "round": 131,
+      "actions": 100093,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 61554,
+      "parent_sha256": "667e86c59ef76379fe27eb3b5f5b704b853773153c22d82db5b9b4e50f03e1cb",
+      "checkpoint_sha256": "358b28b136c5238e9894f7485d8f4347d9c8df709299df83aebb9a63f088fbee",
+      "optimizer_sha256": "508e0b48926474eb5a274f6a82bca2cc397273830cc04c043a885f6690f979f7",
+      "manifest_sha256": "ea9cff2493232947d5ad5b93d38f331191a2bba11e13d1b94410716c57b8ffe4"
+    },
+    {
+      "round": 132,
+      "actions": 90847,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 61600,
+      "parent_sha256": "358b28b136c5238e9894f7485d8f4347d9c8df709299df83aebb9a63f088fbee",
+      "checkpoint_sha256": "da5b2e996b998aa4011fc840b15bab8ada9c6f6178781411917ad3b8f88bc331",
+      "optimizer_sha256": "a6f0f3ea8bc84763763b318af54c45cb572c340dd0097b9063c6d816cea44ff6",
+      "manifest_sha256": "f88a025943e1dd9c94ef5b43dbf14947db531a2816e7964f28c0a99727763bdf"
+    },
+    {
+      "round": 133,
+      "actions": 120325,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 61660,
+      "parent_sha256": "da5b2e996b998aa4011fc840b15bab8ada9c6f6178781411917ad3b8f88bc331",
+      "checkpoint_sha256": "0c3c316cc4054e2421aae0271ef22aa45c30b71efadf1c0f8e358456666b5383",
+      "optimizer_sha256": "2369f5e4dc3e20906227808d919ccd93b2ac403889345426721c0b06bf9a6d0d",
+      "manifest_sha256": "25e29aaa5868b4c523d78bda0a71dff5cf1094bf82f3d094dc1fd9671131d291"
+    },
+    {
+      "round": 134,
+      "actions": 110500,
+      "games": 8,
+      "policy_updates": 49,
+      "checkpoint_step": 61709,
+      "parent_sha256": "0c3c316cc4054e2421aae0271ef22aa45c30b71efadf1c0f8e358456666b5383",
+      "checkpoint_sha256": "4442d8650a4377841e46edbf8c32f50f64c2dd8b35e0c8cb4bdb126bfef7dd4b",
+      "optimizer_sha256": "5839ce9daecd3ddb9c39f06acec5b46d6bbe951be7d76ec7d560ff00a7a0c099",
+      "manifest_sha256": "89e1632aad53480cbfd6d9b08076f2c455a6fe032fee8873a29dd82166d13b6e"
+    },
+    {
+      "round": 135,
+      "actions": 102347,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 61761,
+      "parent_sha256": "4442d8650a4377841e46edbf8c32f50f64c2dd8b35e0c8cb4bdb126bfef7dd4b",
+      "checkpoint_sha256": "8e2667058fe64b241a95b96eef23a1299cb7b356d21f36dd4e9d90d095b7dac0",
+      "optimizer_sha256": "545c36efa66722d6f56db08e6e6eaf24b8bfde3009688ca866a63e0cc946ad11",
+      "manifest_sha256": "49c6f6e0e660d7081b5bb772650b11dfa40a92321f966bd30035c82647b39a70"
+    },
+    {
+      "round": 136,
+      "actions": 100529,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 61811,
+      "parent_sha256": "8e2667058fe64b241a95b96eef23a1299cb7b356d21f36dd4e9d90d095b7dac0",
+      "checkpoint_sha256": "964878c5c6df7984d9cda095cd8cdb3d6a11b694ed3d7580b3740084afb5f946",
+      "optimizer_sha256": "ca5397ec1e52a3ef15b16ac5ffacf7f2724fcddcb82d21418dfb03fc345f0d07",
+      "manifest_sha256": "a1c32e8888bd1776b5c08be095d43eefc522c218d002703f8e6b65d1e4725340"
+    },
+    {
+      "round": 137,
+      "actions": 88526,
+      "games": 8,
+      "policy_updates": 44,
+      "checkpoint_step": 61855,
+      "parent_sha256": "964878c5c6df7984d9cda095cd8cdb3d6a11b694ed3d7580b3740084afb5f946",
+      "checkpoint_sha256": "e0df580b7f23a815e804fd2149fe84f35208c55e6ddfc0c36da5af2e8042b910",
+      "optimizer_sha256": "512cc78c867253412da4b5c2bc5b5f403120a8607419fbb4a44d7b427bbd8ca0",
+      "manifest_sha256": "7d2650b09718d75445e5aca265d8a63ee2f27a61f530afef1c27fdb89f471f74"
+    },
+    {
+      "round": 138,
+      "actions": 119839,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 61915,
+      "parent_sha256": "e0df580b7f23a815e804fd2149fe84f35208c55e6ddfc0c36da5af2e8042b910",
+      "checkpoint_sha256": "a4620d2f10eb15b5d724d09cef4da41deb10448c2c3d6b21d7da455f01dc5310",
+      "optimizer_sha256": "230cd7a8674bba164f787a26110d2972262f008ee506961b82e54a22fca6579f",
+      "manifest_sha256": "d41b2a92365006a548db61cca7e8708ebe7e59d19c1d18b26529f888c8f75bac"
+    },
+    {
+      "round": 139,
+      "actions": 116692,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 61973,
+      "parent_sha256": "a4620d2f10eb15b5d724d09cef4da41deb10448c2c3d6b21d7da455f01dc5310",
+      "checkpoint_sha256": "9a2a844e4482688f3b5c54ff8aabd8441071d1bd2817853687d61f5461b7c1f0",
+      "optimizer_sha256": "ad5d16f8eda925f681d368091749ef79f2ed3a5da8ffe632dbf2e23d86d9c9e8",
+      "manifest_sha256": "522f9d60cfef88365d8883443f868a27d58ca0aa047f74bc92f951c7e8530578"
+    },
+    {
+      "round": 140,
+      "actions": 119054,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 62033,
+      "parent_sha256": "9a2a844e4482688f3b5c54ff8aabd8441071d1bd2817853687d61f5461b7c1f0",
+      "checkpoint_sha256": "06bb34d2caf2c4199b68d5082a4a0f288d5ff8159f21fca53c61ca00f6ec255b",
+      "optimizer_sha256": "dc75d38f103e732a2bb8c790250bc7b09d19b2729aa75ee8b1360c0791605124",
+      "manifest_sha256": "ed5f5c69a8f62c168816aa07afeab999000259a972a05f89a2679aafbab9eb52"
+    },
+    {
+      "round": 141,
+      "actions": 105046,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 62085,
+      "parent_sha256": "06bb34d2caf2c4199b68d5082a4a0f288d5ff8159f21fca53c61ca00f6ec255b",
+      "checkpoint_sha256": "5de7c60b9514e858a48238a4272511f9a62b566d4f965e9767b370c34583545e",
+      "optimizer_sha256": "08cafc8ce5fb529561df17da3551423571d599aa157336a34e62f2b929f37f97",
+      "manifest_sha256": "7b8be637d3c3634dda437647c400e455d22b073cffa569e57ca95c7389a187dd"
+    },
+    {
+      "round": 142,
+      "actions": 123143,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 62147,
+      "parent_sha256": "5de7c60b9514e858a48238a4272511f9a62b566d4f965e9767b370c34583545e",
+      "checkpoint_sha256": "a4380d931058f4a8b8a3f30df2bf4d8c9d259895c70a38b0e22b4f6550c25e9f",
+      "optimizer_sha256": "cdde06f42b3be02f64261976d35e3fa087980b8099c22c42d9f9dae12adab331",
+      "manifest_sha256": "852345b72fbaf42d0d98afab11d2f5627382d39cbaa3c11aa70481de492f6ddd"
+    },
+    {
+      "round": 143,
+      "actions": 125363,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 62209,
+      "parent_sha256": "a4380d931058f4a8b8a3f30df2bf4d8c9d259895c70a38b0e22b4f6550c25e9f",
+      "checkpoint_sha256": "e3a80d957e9599df57c2f067608e8a14cea668910b00fb71e20c5fd9cab7f8bb",
+      "optimizer_sha256": "6ba11f1c59eb69e7155efd619d9a45b5c69fac5980f32bad6f0961714157cdea",
+      "manifest_sha256": "5b3fa375b6beddb9cc72a06beb79c12f6bf0fed5641a201d5d6725f7eb98743e"
+    },
+    {
+      "round": 144,
+      "actions": 95722,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 62257,
+      "parent_sha256": "e3a80d957e9599df57c2f067608e8a14cea668910b00fb71e20c5fd9cab7f8bb",
+      "checkpoint_sha256": "076cf6c16d9b41484814bc0fbbad4e3dc6bf79130edd8f22895d80a8e0ce2eaa",
+      "optimizer_sha256": "588f1ae27b8b0573a49c4d52016ce40bb781bb9df740a616d3e79c8d12c126b7",
+      "manifest_sha256": "cb0e306bb852724da1c57c9a99f4a31ce8a4dedb3713df28dfab7f4c7e33a3df"
+    },
+    {
+      "round": 145,
+      "actions": 110941,
+      "games": 8,
+      "policy_updates": 30,
+      "checkpoint_step": 62287,
+      "parent_sha256": "076cf6c16d9b41484814bc0fbbad4e3dc6bf79130edd8f22895d80a8e0ce2eaa",
+      "checkpoint_sha256": "77f070b12216862cacacd60d92054674db4630571f3c960bfe500ef7c239e7d9",
+      "optimizer_sha256": "e0ab810be1e13e54863e31d61a79a45efe9207ae5282d14ce2a081cdbbbafc00",
+      "manifest_sha256": "fe67ef5cc2f3839a438e20b6cc17adce1ba6bc123233bbb112174aedf1472a19"
+    },
+    {
+      "round": 146,
+      "actions": 110618,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 62343,
+      "parent_sha256": "77f070b12216862cacacd60d92054674db4630571f3c960bfe500ef7c239e7d9",
+      "checkpoint_sha256": "047950ca0d0e65df3b465cc94a6338c857eaddc787361d7a9c0eee8a2d74abed",
+      "optimizer_sha256": "573b0ef403c608faf7f6a4a4cd19f1a21fb38ef00394364a2a0fa9c276c210db",
+      "manifest_sha256": "20185cd950da359c1c1146c33e05861a80bde73f7e7a8c8c52429890d3e28c1e"
+    },
+    {
+      "round": 147,
+      "actions": 99251,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 62393,
+      "parent_sha256": "047950ca0d0e65df3b465cc94a6338c857eaddc787361d7a9c0eee8a2d74abed",
+      "checkpoint_sha256": "51e0d05e92aec263b4660ef194672010eef1406958dbff24bb227c2feee71462",
+      "optimizer_sha256": "d95c42a80bc1753cbbb1b4bcc7da8bd8bdac5fe5eb802792d69fd9a83c1142d2",
+      "manifest_sha256": "afdb2150bdb7f92a12fa9a3de51ff87f2f594d696300f4b125d4be63e1505a3f"
+    },
+    {
+      "round": 148,
+      "actions": 115008,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 62451,
+      "parent_sha256": "51e0d05e92aec263b4660ef194672010eef1406958dbff24bb227c2feee71462",
+      "checkpoint_sha256": "e94dffdc1a42099dca868aba6c9077c2b0d05f21b18c80a300266868abab4dc6",
+      "optimizer_sha256": "dde9413a6d5a87818bcbb0e4667b7ca4378be9d375c945087181ba3000b1acbe",
+      "manifest_sha256": "675d9f7895c8cd0ee20843c43542bf6bc57db8cd1be9a67b8d49a0efe354eed0"
+    },
+    {
+      "round": 149,
+      "actions": 102105,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 62503,
+      "parent_sha256": "e94dffdc1a42099dca868aba6c9077c2b0d05f21b18c80a300266868abab4dc6",
+      "checkpoint_sha256": "effd39c466d700192687ebf2e03bf9afebdf4c69fa062deaed8b233b7b74495a",
+      "optimizer_sha256": "71cac55cbfd49b6bb12e55d601aba8f0f78c597df3d22c464c3b17bdeec781dc",
+      "manifest_sha256": "cc7814a4d09dcd167633b77d924974c3f817bf6149cab0727367439bf2a7cb22"
+    },
+    {
+      "round": 150,
+      "actions": 102587,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 62555,
+      "parent_sha256": "effd39c466d700192687ebf2e03bf9afebdf4c69fa062deaed8b233b7b74495a",
+      "checkpoint_sha256": "b0fc4366dc0888116ccdeda10761742a6aea65662692dee0d0e73809525ccc66",
+      "optimizer_sha256": "8e89802701129a46d966857472323007545264002d9684c44e9cc992a113bd01",
+      "manifest_sha256": "3ef25aba3d7f5d8e0dc97482c9e8ef75524f6ffa6528330948c2680f5084a1f0"
+    },
+    {
+      "round": 151,
+      "actions": 106698,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 62609,
+      "parent_sha256": "b0fc4366dc0888116ccdeda10761742a6aea65662692dee0d0e73809525ccc66",
+      "checkpoint_sha256": "94b7d20443e5db656403068439f12dc6b6d66417c09259a3d03aca7c18f464f1",
+      "optimizer_sha256": "56afdaeb718aa0c03416909231e387359fc5da0a0da1a601fa1998978831dfa2",
+      "manifest_sha256": "705658385fa04d212311558e7a585e6160bd4571ccfea98af685188ce26ddf5a"
+    },
+    {
+      "round": 152,
+      "actions": 96801,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 62657,
+      "parent_sha256": "94b7d20443e5db656403068439f12dc6b6d66417c09259a3d03aca7c18f464f1",
+      "checkpoint_sha256": "2fb12315eac554f3ddf71d1551e9e04c198b1dda044a910a34c85ade12336282",
+      "optimizer_sha256": "9977f702c1bbbf2f50117032d2a7eec810df16a8576c7cadd41e3e641f7c06f1",
+      "manifest_sha256": "014368f8d50039c475ccaa22cfd44a4f020b4ff8c6327ea87f19d32760fc7a4c"
+    },
+    {
+      "round": 153,
+      "actions": 123864,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 62719,
+      "parent_sha256": "2fb12315eac554f3ddf71d1551e9e04c198b1dda044a910a34c85ade12336282",
+      "checkpoint_sha256": "2ca3dc641bf0413698245c751d8d640a63356b84a0cfcc4d6714890cdbc4f52f",
+      "optimizer_sha256": "a986034084e2a9d6c738ed44ad998e13a3f351e177da78c033546e9fa1fcd381",
+      "manifest_sha256": "5d5c134b5ced870cfff8881b2f66525200286be907ec4a10b2088d6808bd3b9b"
+    },
+    {
+      "round": 154,
+      "actions": 107198,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 62773,
+      "parent_sha256": "2ca3dc641bf0413698245c751d8d640a63356b84a0cfcc4d6714890cdbc4f52f",
+      "checkpoint_sha256": "ee837bc2862d1fe3f19fa2eded91ed57e6fb3b2b3f4dce224b73ce0826ae5706",
+      "optimizer_sha256": "2502b2422623f19b7f9a20d9b0775372e1f686e216fca744d12d66fc0d02e4c5",
+      "manifest_sha256": "27fc323361ce7441071491b74da299402624320ce6691b09a9997e9e1acc47c3"
+    },
+    {
+      "round": 155,
+      "actions": 106354,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 62827,
+      "parent_sha256": "ee837bc2862d1fe3f19fa2eded91ed57e6fb3b2b3f4dce224b73ce0826ae5706",
+      "checkpoint_sha256": "6af13356b10002f2ea2ab728f6e864ec1f59b29cac47be5cefa744c9a08985b7",
+      "optimizer_sha256": "371b90f39742826bb3eb2212db495b1a7d799a0248165a930ef4b18602d798a6",
+      "manifest_sha256": "61e06efd4b53959c5c8d9fc708b5ec9b754d98f0b5b17b4a394952e5fb2d2697"
+    },
+    {
+      "round": 156,
+      "actions": 94951,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 62875,
+      "parent_sha256": "6af13356b10002f2ea2ab728f6e864ec1f59b29cac47be5cefa744c9a08985b7",
+      "checkpoint_sha256": "0b5261c056daf059b874fa2d6540c0db10815d5775274ff932f2a54f3e16ccdf",
+      "optimizer_sha256": "c72ffed9618d7b67f2e423c0062017b9605f782418977bbc3dcf6a6bd7802f4e",
+      "manifest_sha256": "894f453cea032759634d8694afeda5594a35b88a252fa035b85f9970398d5ee3"
+    },
+    {
+      "round": 157,
+      "actions": 79560,
+      "games": 8,
+      "policy_updates": 40,
+      "checkpoint_step": 62915,
+      "parent_sha256": "0b5261c056daf059b874fa2d6540c0db10815d5775274ff932f2a54f3e16ccdf",
+      "checkpoint_sha256": "887d42bb3447f27d68eca265ba8fb218c5b3330164c08b57f53d78b3a9e4c944",
+      "optimizer_sha256": "29620e0ba3c212b41b8c38d592d02973889ea0040cdeb832b8b849cd3fef41d9",
+      "manifest_sha256": "6b1bf04396088221f2f48e49a44b411791c3cbb4b06297be4269a68a95455e48"
+    },
+    {
+      "round": 158,
+      "actions": 118843,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 62975,
+      "parent_sha256": "887d42bb3447f27d68eca265ba8fb218c5b3330164c08b57f53d78b3a9e4c944",
+      "checkpoint_sha256": "25c2a2d7422fefca23ac0b3151a7361234a009a27e497a0f23c3c03ff13ff7fc",
+      "optimizer_sha256": "1d7e95feabc2cb4e4bc2603212b74a0e8ec1f968c17d0ac374a79a367ddfacba",
+      "manifest_sha256": "9a7915bad948fb95922a0fc8036f8f71b32c2c45fa3ce2b332a096d7589d2835"
+    },
+    {
+      "round": 159,
+      "actions": 120812,
+      "games": 8,
+      "policy_updates": 41,
+      "checkpoint_step": 63016,
+      "parent_sha256": "25c2a2d7422fefca23ac0b3151a7361234a009a27e497a0f23c3c03ff13ff7fc",
+      "checkpoint_sha256": "e81832157b0a75b074578d4e63533c6f3b0029bbc4e047035a458b58394c2878",
+      "optimizer_sha256": "93c6b235dbf311bb6ceda4ad3dddd3c75ab516e2918d2cdcc84f26ebfd19a194",
+      "manifest_sha256": "937d63f83a8066e7e6273409082b55b279274a23e3f4c386ce4a1ced2868fdb1"
+    },
+    {
+      "round": 160,
+      "actions": 116264,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 63074,
+      "parent_sha256": "e81832157b0a75b074578d4e63533c6f3b0029bbc4e047035a458b58394c2878",
+      "checkpoint_sha256": "89b0e57c556cefc4bfeb4fc01aa506ddda614fe04a0e6de7ae089f3aee7b4c32",
+      "optimizer_sha256": "5e3c1d09933a326edab4183bdeeec5f78c7dcc752056b0585b99e74c3750990f",
+      "manifest_sha256": "813aa4e670c2a9150f6599c0d89efe572d14223aa39917994a82cd687b63d7d2"
+    },
+    {
+      "round": 161,
+      "actions": 112124,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 63130,
+      "parent_sha256": "89b0e57c556cefc4bfeb4fc01aa506ddda614fe04a0e6de7ae089f3aee7b4c32",
+      "checkpoint_sha256": "f6c18ec25c12237ed73b004efd12ebdf9c6bbee9460ecc6a88fb8a210bd7c856",
+      "optimizer_sha256": "fa78d0c464ebdd3c8b37a0da47263374da9c8231bdf2f0d0ae5a8a552d5f6f26",
+      "manifest_sha256": "dd4717c1632269b8290e0632e7a7a6176fde3a8a3f9cda8cf37af3b867e527c6"
+    },
+    {
+      "round": 162,
+      "actions": 107615,
+      "games": 8,
+      "policy_updates": 54,
+      "checkpoint_step": 63184,
+      "parent_sha256": "f6c18ec25c12237ed73b004efd12ebdf9c6bbee9460ecc6a88fb8a210bd7c856",
+      "checkpoint_sha256": "6ebc8accc691fbae8ecc0b7f3000b47d2d3045325ed23ca3c07ae02e82402b4b",
+      "optimizer_sha256": "da526b2f2489a9ad8989379fe9f8a24f71650680da8b0e7a8d96d5d9d080d626",
+      "manifest_sha256": "11301e0ad5163c2703d784362586d12d947e252d9183517ceaf78e6488983cf8"
+    },
+    {
+      "round": 163,
+      "actions": 93888,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 63232,
+      "parent_sha256": "6ebc8accc691fbae8ecc0b7f3000b47d2d3045325ed23ca3c07ae02e82402b4b",
+      "checkpoint_sha256": "50171537e0892c8e52d7dbd344862f965c055646f778bb37cbc14d5e263b3af3",
+      "optimizer_sha256": "d87c2554b27a462a88709b3dd3c82990019d3cc4455a3796a89475e61a44de5d",
+      "manifest_sha256": "93609d7850af9fe81fcd6ebf9acf914f375ed00cd8f5a6903f40ecd3206b4138"
+    },
+    {
+      "round": 164,
+      "actions": 76453,
+      "games": 8,
+      "policy_updates": 38,
+      "checkpoint_step": 63270,
+      "parent_sha256": "50171537e0892c8e52d7dbd344862f965c055646f778bb37cbc14d5e263b3af3",
+      "checkpoint_sha256": "c32135ce0cb8a40c7656821503ef597a8690b699a11a17425aec6e115a75a923",
+      "optimizer_sha256": "9bf6afee507fa0e9687d3951ff055ade861d0b66e8fab4b661aae1d992773904",
+      "manifest_sha256": "3877596f09f76fa69cb55bf91ef2dce1667b31a6d4b69e6e86fb2087f1eea1ce"
+    },
+    {
+      "round": 165,
+      "actions": 110154,
+      "games": 8,
+      "policy_updates": 38,
+      "checkpoint_step": 63308,
+      "parent_sha256": "c32135ce0cb8a40c7656821503ef597a8690b699a11a17425aec6e115a75a923",
+      "checkpoint_sha256": "94e2da6a2ebbcad02c14300475dfc155d11aa568484a67da2e5987009d0e67ce",
+      "optimizer_sha256": "93ae0e5a20aa0a9134dca607c61b29c83a263ececb05575eaedb54572b9aa7bc",
+      "manifest_sha256": "b069c66916e2adbbb4e0a0a17357db7eb811abd7d3351871023024756f68677b"
+    },
+    {
+      "round": 166,
+      "actions": 121880,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 63368,
+      "parent_sha256": "94e2da6a2ebbcad02c14300475dfc155d11aa568484a67da2e5987009d0e67ce",
+      "checkpoint_sha256": "5613d1b5cd50ff96d934cc8710db32bc4c3ce4ecd93e84206123e5b7dba3d267",
+      "optimizer_sha256": "7260beb350fa22a297ddc66f0960cdbe29372340cf2949e9d7e3e34ed0893929",
+      "manifest_sha256": "947d79a30d6a27ec88fd046de077760e46084255488c08c56739b8db4325b6e3"
+    },
+    {
+      "round": 167,
+      "actions": 99654,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 63418,
+      "parent_sha256": "5613d1b5cd50ff96d934cc8710db32bc4c3ce4ecd93e84206123e5b7dba3d267",
+      "checkpoint_sha256": "d5b6e5326cb87e99836add70a78c4e9870517531bd65c1c97d8ea84b2539d077",
+      "optimizer_sha256": "58e1cd8e0962899f27374df7e60cb27b46d419719bd8b14030196917f7a82c63",
+      "manifest_sha256": "6b9f1b7db4d4fcf1763ae495427d235f615a06d2d1183f263489bea89b9a81bb"
+    },
+    {
+      "round": 168,
+      "actions": 98342,
+      "games": 8,
+      "policy_updates": 35,
+      "checkpoint_step": 63453,
+      "parent_sha256": "d5b6e5326cb87e99836add70a78c4e9870517531bd65c1c97d8ea84b2539d077",
+      "checkpoint_sha256": "cc404e53474d572991e8ccb907832c57925beb52bf176c845a02a73ef49b8538",
+      "optimizer_sha256": "93e6d3c5e0e8d4ead7dc12b2514c705dc0e1bd4b0351b22e355ab3478b35e7f0",
+      "manifest_sha256": "7f2ee8cc10faef2cde9dc4e94f6c1623c1281db5d7bd7a62b263dba2aec03221"
+    },
+    {
+      "round": 169,
+      "actions": 95277,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 63501,
+      "parent_sha256": "cc404e53474d572991e8ccb907832c57925beb52bf176c845a02a73ef49b8538",
+      "checkpoint_sha256": "8a299fb3a0abba9f4751bb9c0fa3b609fdbae64ea3580f93a0ec659deb376a8d",
+      "optimizer_sha256": "ec3e2b25c94ca6ca3656c35bfe025ee488e3feefe6dcb6ededd627a6b6740aaa",
+      "manifest_sha256": "e5e4007e1ea829275a5846179ab05cfa023dcd1a15bd0b71c1f42ed5b121a532"
+    },
+    {
+      "round": 170,
+      "actions": 90525,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 63547,
+      "parent_sha256": "8a299fb3a0abba9f4751bb9c0fa3b609fdbae64ea3580f93a0ec659deb376a8d",
+      "checkpoint_sha256": "9766596859665a276281ba2771cf02446d2254a3e124efd501ceb7e95f3897d3",
+      "optimizer_sha256": "2fd3596812aafa0c8afd01e1fe6c42416aa1ba1f5683a1e45d58a0f537f541df",
+      "manifest_sha256": "fc36d52080b088cc8f8e09d70188fdef0d8ce236ac12d39c313d30ebc77ef0a3"
+    },
+    {
+      "round": 171,
+      "actions": 104984,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 63599,
+      "parent_sha256": "9766596859665a276281ba2771cf02446d2254a3e124efd501ceb7e95f3897d3",
+      "checkpoint_sha256": "906c7941bc150927fe6c1fdaf74e22b8fe58782fe3eaaca58ce8495233e4c32e",
+      "optimizer_sha256": "c38c0ad63ebd07fdd2f20ee7b4804619993fc8e7fff334ae069d8b855f8ac19b",
+      "manifest_sha256": "09acee6a4b475740f21c67b420052452eee5e0edca1533670cbbcc6df9dc15ed"
+    },
+    {
+      "round": 172,
+      "actions": 98525,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 63649,
+      "parent_sha256": "906c7941bc150927fe6c1fdaf74e22b8fe58782fe3eaaca58ce8495233e4c32e",
+      "checkpoint_sha256": "6ed9bf0a3fa6ffdadae22b20ca7bc048be3d428c79bb50170962f404014901a0",
+      "optimizer_sha256": "87f9c5bde03ff455769a34f72bb73db8f17728c3e37d85dc69783ee986436c72",
+      "manifest_sha256": "4bf53035296255398ef79db6acb1f35f0486d60fe5c3a80f9c1b1405b472e263"
+    },
+    {
+      "round": 173,
+      "actions": 94233,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 63697,
+      "parent_sha256": "6ed9bf0a3fa6ffdadae22b20ca7bc048be3d428c79bb50170962f404014901a0",
+      "checkpoint_sha256": "ced13ab4dbf4e30d0d5818e968cf73c789d7386cf291f05dc0037718d5bcf157",
+      "optimizer_sha256": "c1d4f7af6993457f2d032bafb4538913ce2e8ce2ab62e7fde6d02385edfea60c",
+      "manifest_sha256": "1f51d1ae54c7915cc3b3f0ccad04a40a6ec2eacb3826f535f8688f1ac07b3097"
+    },
+    {
+      "round": 174,
+      "actions": 115442,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 63755,
+      "parent_sha256": "ced13ab4dbf4e30d0d5818e968cf73c789d7386cf291f05dc0037718d5bcf157",
+      "checkpoint_sha256": "133c79a65374b9ecdd46c1fd2ede2f5cd244c10225e0b303bd5c883538809eea",
+      "optimizer_sha256": "d0df33e41115cac844c2775488729a90e382e7729e6fbc381bec8fcd7fdc6134",
+      "manifest_sha256": "63d963014859467c1ab8ae2367984b2154e0f10c094a48a800c60be7050025b2"
+    },
+    {
+      "round": 175,
+      "actions": 91642,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 63801,
+      "parent_sha256": "133c79a65374b9ecdd46c1fd2ede2f5cd244c10225e0b303bd5c883538809eea",
+      "checkpoint_sha256": "8f3a54f3b8fd2786a48a6762fc5539e6ae4569b66840b443755b9737003926c9",
+      "optimizer_sha256": "7c3760935a95990893c47c90714cc9c812b21be21dcada111844906191d8a4e6",
+      "manifest_sha256": "7c74a0455c64508b29142c5d759510b58cd46e071a2035ce6221acc6cab9a0f1"
+    },
+    {
+      "round": 176,
+      "actions": 105838,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 63853,
+      "parent_sha256": "8f3a54f3b8fd2786a48a6762fc5539e6ae4569b66840b443755b9737003926c9",
+      "checkpoint_sha256": "9809e1b73a4f694d4d9d5112bf1a8de919a4f041e804e320cc2bb553f2dd0a78",
+      "optimizer_sha256": "72068966dca17f7027b6a955c18057051ff3dd9b6542b52e079ef0b949167388",
+      "manifest_sha256": "0dc1888500b795674f19edb49bae58e1df6037dc0025f9da9bf0ab1c37016bef"
+    },
+    {
+      "round": 177,
+      "actions": 104612,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 63905,
+      "parent_sha256": "9809e1b73a4f694d4d9d5112bf1a8de919a4f041e804e320cc2bb553f2dd0a78",
+      "checkpoint_sha256": "745d84669c695370550876714814f28e7929d4dca962f6dc8cd580b96af152aa",
+      "optimizer_sha256": "974192f9f4ee6584d738155f0c14443035304a01f353172a70b492cf5b6375e6",
+      "manifest_sha256": "13cd5748d9ce3df4a567f3098ade4f385c9e8e9019278feff46f086a5032e914"
+    },
+    {
+      "round": 178,
+      "actions": 122250,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 63947,
+      "parent_sha256": "745d84669c695370550876714814f28e7929d4dca962f6dc8cd580b96af152aa",
+      "checkpoint_sha256": "42c281c126aa37292c80bf856fe0b0e99d71f5babd348c363782207f1dcbac27",
+      "optimizer_sha256": "053af6d2e7f12c171013bf3d1ace223d2162175ebbf8449172bcdcdbb848d9f8",
+      "manifest_sha256": "d696b5f93d198313f8bdeea49bcfecd26debfedb9c2cf4b9ceb2fadbb1f842ce"
+    },
+    {
+      "round": 179,
+      "actions": 98581,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 63997,
+      "parent_sha256": "42c281c126aa37292c80bf856fe0b0e99d71f5babd348c363782207f1dcbac27",
+      "checkpoint_sha256": "e41581d34dd8156975ec8d2ade4b0acf55985eafeeac366059eed90bcdd13618",
+      "optimizer_sha256": "e034125afd778b43fa0a09ecc0858c6fa7124decc65200101470f6d937408bff",
+      "manifest_sha256": "770351cc543fba1dfb8f3e82e00f73c48f7b38ba6cab43b1c85ea69e8f7edb67"
+    },
+    {
+      "round": 180,
+      "actions": 114142,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 64053,
+      "parent_sha256": "e41581d34dd8156975ec8d2ade4b0acf55985eafeeac366059eed90bcdd13618",
+      "checkpoint_sha256": "7c8ca9297842746dd301ad0cf7654851f6ec1a3bd612ff61fb05996b7b666404",
+      "optimizer_sha256": "0a987989c6e263eea22ae2f684b88eadce62e48ee5b9dc05089c77e7798cd901",
+      "manifest_sha256": "e4bc70a01a2bfb96f16398db54f85548f04b503740df8d4235f7c73da0090206"
+    },
+    {
+      "round": 181,
+      "actions": 118521,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 64113,
+      "parent_sha256": "7c8ca9297842746dd301ad0cf7654851f6ec1a3bd612ff61fb05996b7b666404",
+      "checkpoint_sha256": "0261fbe4c4273affdaba014715f1a9a232a4dade66a88fdc3129470cd67c6695",
+      "optimizer_sha256": "9a6e68de494a9300b37fb7a7bee10b95655048add818005342acc9f1aed232d9",
+      "manifest_sha256": "61b23701b291a7947b90b7053e8d67168c1e332c5a4cbc96e3c5f31b56d2d081"
+    },
+    {
+      "round": 182,
+      "actions": 103432,
+      "games": 8,
+      "policy_updates": 35,
+      "checkpoint_step": 64148,
+      "parent_sha256": "0261fbe4c4273affdaba014715f1a9a232a4dade66a88fdc3129470cd67c6695",
+      "checkpoint_sha256": "9c411a695d895b971564ebf354b7955f86fdadd6bd1c1d5eaa8aac865222ba85",
+      "optimizer_sha256": "d60f3445904f93ad9d42ccfab8a40c9b15efd5b39452f5cd51faab483eb812e7",
+      "manifest_sha256": "3ceb0b4c294790ebcbb122da17c2f37524e062f2d0381d538940e87893bd7b4c"
+    },
+    {
+      "round": 183,
+      "actions": 104690,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 64200,
+      "parent_sha256": "9c411a695d895b971564ebf354b7955f86fdadd6bd1c1d5eaa8aac865222ba85",
+      "checkpoint_sha256": "98fcb061695be56164bca02c948031e3fd1719abeb9371c6c7fc69448147be37",
+      "optimizer_sha256": "7979fc15942ef11eb37462a0ab2030d453ec02ec326f516913725ec05095720a",
+      "manifest_sha256": "3befca46d828d5962a510d27a24f23ce295cfab8f00f8f30bdbc62befdbec493"
+    },
+    {
+      "round": 184,
+      "actions": 102688,
+      "games": 8,
+      "policy_updates": 45,
+      "checkpoint_step": 64245,
+      "parent_sha256": "98fcb061695be56164bca02c948031e3fd1719abeb9371c6c7fc69448147be37",
+      "checkpoint_sha256": "d758af1534b6fa8e8249eea2ce7f07ebca4399a1eb1255119e1a1b307c6d4d89",
+      "optimizer_sha256": "b06e36d0c13e8ece0c3171a2113aea8a72957a7eeb3146bbe54220dc5bb9ebee",
+      "manifest_sha256": "53b8f75d2b4f293e15c20d9677c22863361e8a21def5308ce5b4a76c34e5a8d9"
+    },
+    {
+      "round": 185,
+      "actions": 105451,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 64297,
+      "parent_sha256": "d758af1534b6fa8e8249eea2ce7f07ebca4399a1eb1255119e1a1b307c6d4d89",
+      "checkpoint_sha256": "db4695fdb3e2955cbe95e24e8aaa5d652c1474fb0b9e0d0cd5e746c398fc7a49",
+      "optimizer_sha256": "68b3a3134727f050c84f3a8a18310db599b6747b498a914e9c2c06088122358f",
+      "manifest_sha256": "349db462c9c9f71d1d0962ac3b563c11941eabb46cb99be00cfe56ac21fe53d3"
+    },
+    {
+      "round": 186,
+      "actions": 100442,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 64347,
+      "parent_sha256": "db4695fdb3e2955cbe95e24e8aaa5d652c1474fb0b9e0d0cd5e746c398fc7a49",
+      "checkpoint_sha256": "ddcc90688c37db3cf2a56b786836dfb262c7e2c0ec909e88de1787302f995c93",
+      "optimizer_sha256": "33522270636fa72170f4ab0cc01e30fabad975bf83d733bcc98d94171dfa0412",
+      "manifest_sha256": "f933b2c0c023433594ddd366e8795320e6fa85506c91cce425cf565e234821a3"
+    },
+    {
+      "round": 187,
+      "actions": 94446,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 64395,
+      "parent_sha256": "ddcc90688c37db3cf2a56b786836dfb262c7e2c0ec909e88de1787302f995c93",
+      "checkpoint_sha256": "9cef21e7f38892c3511ffebda2f4b11c2b6612acd20956cfd3137e99e7ea3f6b",
+      "optimizer_sha256": "984fe1b1bfa77fc52905aa4e683e2ffd7b708b5f6e45309314a2787371ad447f",
+      "manifest_sha256": "929545cf51bacd44cd02978b1190d288999f1520757dfba4e22eaf148190fd67"
+    },
+    {
+      "round": 188,
+      "actions": 147201,
+      "games": 8,
+      "policy_updates": 61,
+      "checkpoint_step": 64456,
+      "parent_sha256": "9cef21e7f38892c3511ffebda2f4b11c2b6612acd20956cfd3137e99e7ea3f6b",
+      "checkpoint_sha256": "11535191647aa85001c2fc94555a372b5ca73cca00d38a09f57916bfc670690f",
+      "optimizer_sha256": "0b54a79b2c1af85f21e8dbc0d0e12548ff89dbb8f55539cabc22c881f83d8e45",
+      "manifest_sha256": "c26b1a6e7a55a4e72e27116f408968b72b28c4d12410be14057118e791b85da8"
+    },
+    {
+      "round": 189,
+      "actions": 119508,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 64516,
+      "parent_sha256": "11535191647aa85001c2fc94555a372b5ca73cca00d38a09f57916bfc670690f",
+      "checkpoint_sha256": "a66ef6d3b771118aeaedaec7ffe69f76c82ace3e253a07005d75fef96435c72d",
+      "optimizer_sha256": "778156d11ac70b979703e07fa8abb8af3bc7bf3d74d2c1323d2628656c37587f",
+      "manifest_sha256": "89ba263d0895f0eadfae2616256a7ef4a4d6749a36851553d52323ef86bc4c18"
+    },
+    {
+      "round": 190,
+      "actions": 83518,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 64558,
+      "parent_sha256": "a66ef6d3b771118aeaedaec7ffe69f76c82ace3e253a07005d75fef96435c72d",
+      "checkpoint_sha256": "9e8fb95d9a6b79cd99cab3eacba4eeffa0ccf16a9836de6cd050cccc74fbf592",
+      "optimizer_sha256": "3ec1cd08ca5a9639021ed3a342cf9339bcd3947500c3c7818c13916fc567fc31",
+      "manifest_sha256": "f844e7ae918a3bca8fefe4ec167db98ff326e46f82403fd607bfb922ad3bf155"
+    },
+    {
+      "round": 191,
+      "actions": 109885,
+      "games": 8,
+      "policy_updates": 51,
+      "checkpoint_step": 64609,
+      "parent_sha256": "9e8fb95d9a6b79cd99cab3eacba4eeffa0ccf16a9836de6cd050cccc74fbf592",
+      "checkpoint_sha256": "84e2e1187c5ac1b85a00145e643da387bb91a0c68958cae2e68ee4ae0ecc1d04",
+      "optimizer_sha256": "d7d7072a40460a3867382805682e4237b1cff4238152223b8872a0d563fc9791",
+      "manifest_sha256": "e76bfcffdf8711c3f36f0e71c22a4de7730922b32167727960eba7a0a6de487c"
+    },
+    {
+      "round": 192,
+      "actions": 87634,
+      "games": 8,
+      "policy_updates": 44,
+      "checkpoint_step": 64653,
+      "parent_sha256": "84e2e1187c5ac1b85a00145e643da387bb91a0c68958cae2e68ee4ae0ecc1d04",
+      "checkpoint_sha256": "ac00e2794fc595cf58b73370679e1cdd0ec56882b97f33cc528dd106b5bf9d63",
+      "optimizer_sha256": "d80270c5c3c7bf90aedf31682cdaddc44e3d4f7719f90221812f6dc0c6a75560",
+      "manifest_sha256": "d46a515ea4c6c7faa6d8615d3c82fd5903358efbc34cf317f4f08791000e6d0f"
+    },
+    {
+      "round": 193,
+      "actions": 92592,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 64699,
+      "parent_sha256": "ac00e2794fc595cf58b73370679e1cdd0ec56882b97f33cc528dd106b5bf9d63",
+      "checkpoint_sha256": "33ad84d002f191ff8a45ef27f2d4f2c980aff7161ded2ac046308931a7530d5c",
+      "optimizer_sha256": "6ce48f7b92858c6c18692b2fac8dd5557fa9a19094cbff596822450e79bccd24",
+      "manifest_sha256": "2b49d9f0bc1013611aa5dd35a83b7f059511378aea651da3ce5bdb1733b57dbd"
+    },
+    {
+      "round": 194,
+      "actions": 122666,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 64761,
+      "parent_sha256": "33ad84d002f191ff8a45ef27f2d4f2c980aff7161ded2ac046308931a7530d5c",
+      "checkpoint_sha256": "863b264872fbb00048441b7203db9c29b0a636547081ac7f87bdb83b0e891022",
+      "optimizer_sha256": "3a22559424173cd6a6653bff01de6aaa6ab992982e770ee8d92e424d03246da8",
+      "manifest_sha256": "e2fa660d738292d36b9677b1574480fe9f60f94813652d1e8a15dd05abb98faf"
+    },
+    {
+      "round": 195,
+      "actions": 89076,
+      "games": 8,
+      "policy_updates": 34,
+      "checkpoint_step": 64795,
+      "parent_sha256": "863b264872fbb00048441b7203db9c29b0a636547081ac7f87bdb83b0e891022",
+      "checkpoint_sha256": "c9105bec9e753f4f905803780cbc1b6cbe91af3602fbc2400ce0cf0a41cbbfae",
+      "optimizer_sha256": "d15d465d9422e557b7d9e1543fd7f6d92b0725672f053d949538ed0116cbd52a",
+      "manifest_sha256": "444320c829a8020d7b10a1485d279d3c380d340630ea227a34fe87a7347c0f35"
+    },
+    {
+      "round": 196,
+      "actions": 129736,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 64859,
+      "parent_sha256": "c9105bec9e753f4f905803780cbc1b6cbe91af3602fbc2400ce0cf0a41cbbfae",
+      "checkpoint_sha256": "fcf8c7a32e371d121171001506d8f05d17cc40a5bca4d6500ff68f902b7f5bb9",
+      "optimizer_sha256": "3f0c5e4a77ffaae29bb232598258774f0c391a12935bcfef339791566b1d303c",
+      "manifest_sha256": "c46194ee281a255cd0812c30b41edd67ab0259a573db2773125338c18f8c6f4c"
+    },
+    {
+      "round": 197,
+      "actions": 93796,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 64907,
+      "parent_sha256": "fcf8c7a32e371d121171001506d8f05d17cc40a5bca4d6500ff68f902b7f5bb9",
+      "checkpoint_sha256": "f400bce1c7377875e9f649489f24ce95a54f5d4a412d9e9d228e4748fab0df60",
+      "optimizer_sha256": "1be7556d00ab8e44ba05f26e42cf679a20e9daf60a6b093db36baa8ab253deee",
+      "manifest_sha256": "04ead82e21606ced414cc8938723189b0274eb96d2ce64bbcfd2416c798ab2f9"
+    },
+    {
+      "round": 198,
+      "actions": 77870,
+      "games": 8,
+      "policy_updates": 40,
+      "checkpoint_step": 64947,
+      "parent_sha256": "f400bce1c7377875e9f649489f24ce95a54f5d4a412d9e9d228e4748fab0df60",
+      "checkpoint_sha256": "17f93ab7a962252dc01a1a224732566e0bfa6a0b2609cd9d519ee5c5f0c7b0a8",
+      "optimizer_sha256": "fcd51d95071e983cf609c81da0be0bd8cc4634234d188faea8c8eb097c73cf3c",
+      "manifest_sha256": "5ad27cb5e61765e14902a90ca1b00130b07416c001261daa5a1202452ee26dbb"
+    },
+    {
+      "round": 199,
+      "actions": 98422,
+      "games": 8,
+      "policy_updates": 49,
+      "checkpoint_step": 64996,
+      "parent_sha256": "17f93ab7a962252dc01a1a224732566e0bfa6a0b2609cd9d519ee5c5f0c7b0a8",
+      "checkpoint_sha256": "f4988cd38406e56e65849a6d8f80d439bc3be4f319e15ffd9a0e2f6f1ef40ab2",
+      "optimizer_sha256": "f16581668fd5ca5c52f49a6c861b346d6c4230b2c3e2efbc2018fc01f59b4e69",
+      "manifest_sha256": "64181e612dfb5539be610cc46ffe804fe4eb114a59919ace1b2431d15b42cfe7"
+    },
+    {
+      "round": 200,
+      "actions": 118023,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 65054,
+      "parent_sha256": "f4988cd38406e56e65849a6d8f80d439bc3be4f319e15ffd9a0e2f6f1ef40ab2",
+      "checkpoint_sha256": "2f5383fa9458ee92bff439a49f979cd4c94af8fda9fc52cdb6f6faf64fac6f0d",
+      "optimizer_sha256": "deff0f192e24a03065fc4aeb34e3af367b82911a7f4eaba70463eb5c3e6472b2",
+      "manifest_sha256": "1e6ef038ef55c24fe59e5ffcb09ea06b27a20b4f43a2fbbdfce18fa05d7d1c87"
+    },
+    {
+      "round": 201,
+      "actions": 113040,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 65110,
+      "parent_sha256": "2f5383fa9458ee92bff439a49f979cd4c94af8fda9fc52cdb6f6faf64fac6f0d",
+      "checkpoint_sha256": "d63b1e407f41cabb897330e887baf5b9a2286e74ec6609b6cbf1f8e9d0a3d809",
+      "optimizer_sha256": "62b2e6eae246e80d65bfc6ad89f781b8da2c5fdd6b8fa4ef9c136ed815458a91",
+      "manifest_sha256": "5287735627a938102e3773a35a47f6b6e2ff7e33b295237d989a2474dc7f685b"
+    },
+    {
+      "round": 202,
+      "actions": 98731,
+      "games": 8,
+      "policy_updates": 41,
+      "checkpoint_step": 65151,
+      "parent_sha256": "d63b1e407f41cabb897330e887baf5b9a2286e74ec6609b6cbf1f8e9d0a3d809",
+      "checkpoint_sha256": "22f8841d4d804ae49fa787a7eb229c73f771ea3fa14cc4f8ce5096f46126b2eb",
+      "optimizer_sha256": "67b0590fe4ef702bce37052242233c2c1cad4ff60ff00b112082aa59e538d76c",
+      "manifest_sha256": "5c5ac5d25f054823f153c43c6091213e354d00e2bab29c72389f0c14140f0364"
+    },
+    {
+      "round": 203,
+      "actions": 121753,
+      "games": 8,
+      "policy_updates": 60,
+      "checkpoint_step": 65211,
+      "parent_sha256": "22f8841d4d804ae49fa787a7eb229c73f771ea3fa14cc4f8ce5096f46126b2eb",
+      "checkpoint_sha256": "33d0b73a36c79879a34d0036414ed26a4f9c7154b1609b5b4d5848404d980b49",
+      "optimizer_sha256": "c7f9f25d8f8621b7bb68cf5c0c8eb4134916615f87b929abbf26daa1e752f96b",
+      "manifest_sha256": "8472190db2f672150c3deae334ea738cdb678c3867c38538d7699ce72628ba16"
+    },
+    {
+      "round": 204,
+      "actions": 100997,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 65261,
+      "parent_sha256": "33d0b73a36c79879a34d0036414ed26a4f9c7154b1609b5b4d5848404d980b49",
+      "checkpoint_sha256": "e021eae387580d06437f9fbd91a9f5575b6bc5b90fdd7c2ede31eb8c6c38b6f0",
+      "optimizer_sha256": "a17df11d158233f5ae3a6acf072b3e5b3345b842302bdcf16b8be5a71197eda1",
+      "manifest_sha256": "be6819505ab1d444914ec2985c479d6791deb1dc42a793beca647d54521f6bac"
+    },
+    {
+      "round": 205,
+      "actions": 85579,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 65303,
+      "parent_sha256": "e021eae387580d06437f9fbd91a9f5575b6bc5b90fdd7c2ede31eb8c6c38b6f0",
+      "checkpoint_sha256": "1f3fb9bd412053c2fc66dd3f44821e3841ec0ee1e39a63e7cac4ce0af96cb987",
+      "optimizer_sha256": "b18e019722742fa5a15332aac28d48c66834034555562d78bf847d6b1c604eae",
+      "manifest_sha256": "8025ac5cc95d346be6f11ddfd3d486cc0451055e571783f1490c6bfef6c43fd7"
+    },
+    {
+      "round": 206,
+      "actions": 91278,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 65349,
+      "parent_sha256": "1f3fb9bd412053c2fc66dd3f44821e3841ec0ee1e39a63e7cac4ce0af96cb987",
+      "checkpoint_sha256": "10574658654455952d11652cfba2312de1a06ec5011789d151e2c14dd81c5780",
+      "optimizer_sha256": "d5694663874591bfb145dddb053adc279216b2c7e1d9b5d6e5469a9134fb9841",
+      "manifest_sha256": "559c4be6e6ba9e55a46055b162f7191ff45529b182d876ed92952b059004b288"
+    },
+    {
+      "round": 207,
+      "actions": 123332,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 65411,
+      "parent_sha256": "10574658654455952d11652cfba2312de1a06ec5011789d151e2c14dd81c5780",
+      "checkpoint_sha256": "a02f2c7626bd405ee131f5d2a9f29f567d20daa8193d8a561fa15f16fb0211be",
+      "optimizer_sha256": "616c05dd2314f9b080919a6fbb1f69887b0ea263fa4bdeda341e424ffdfd6dd6",
+      "manifest_sha256": "0702c70963f07e01c485c2bfb3a0f20eb6106cd259665d7fd6f0a721fa6b74ca"
+    },
+    {
+      "round": 208,
+      "actions": 100578,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 65461,
+      "parent_sha256": "a02f2c7626bd405ee131f5d2a9f29f567d20daa8193d8a561fa15f16fb0211be",
+      "checkpoint_sha256": "8fac0bb13f0a280963025feef0d7ddf2124a5ca70a2b57e38f7101000f9fdb5f",
+      "optimizer_sha256": "2c444376afd86563640ca210b8df4c9c54d75cfb623b1e57bee3d5fd5591ad06",
+      "manifest_sha256": "e2c74f821196f9df3ceeacdf66125902d4c6e13eac1646d2ef322a622e6b79c1"
+    },
+    {
+      "round": 209,
+      "actions": 87005,
+      "games": 8,
+      "policy_updates": 44,
+      "checkpoint_step": 65505,
+      "parent_sha256": "8fac0bb13f0a280963025feef0d7ddf2124a5ca70a2b57e38f7101000f9fdb5f",
+      "checkpoint_sha256": "3a4219b5d27358058b87a041fa0d780ccd1fd496ab5b4a10fb74eb73c84ff960",
+      "optimizer_sha256": "0a56db71cf1e656fb59a9f49337c5c906ff7a9df8ae8bf1e1e076596e60cec8a",
+      "manifest_sha256": "1e3c92f1e895ab0e43d76f75d2b2b1e6f9ed00ff4f095b2567c587ea7fc53b5d"
+    },
+    {
+      "round": 210,
+      "actions": 96410,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 65553,
+      "parent_sha256": "3a4219b5d27358058b87a041fa0d780ccd1fd496ab5b4a10fb74eb73c84ff960",
+      "checkpoint_sha256": "f017ba187abba337db2661e2c3f89cfb9f99bf93b6be0a9f6c79297b335f4e8f",
+      "optimizer_sha256": "affff0a4fc689b75fa832856a66849a1e4e590b3f3f9640df369b64baa1c8375",
+      "manifest_sha256": "188e672332f8e923c6e7d2d47f65b7510b747c1244ae3807b9f1c95b8fba46e1"
+    },
+    {
+      "round": 211,
+      "actions": 85968,
+      "games": 8,
+      "policy_updates": 38,
+      "checkpoint_step": 65591,
+      "parent_sha256": "f017ba187abba337db2661e2c3f89cfb9f99bf93b6be0a9f6c79297b335f4e8f",
+      "checkpoint_sha256": "e61c257ca8349248b12d2c8117bb981310ab597a86cf14b0e9e93aeeb1dce4d1",
+      "optimizer_sha256": "d0055b9fc6ebcf75edf4c68deeb7be7805daf5778f69d25ab3bc95a42a84dbc8",
+      "manifest_sha256": "58d9d8a7d2410f91c338628d0bc69022abaf59421df0e9ed43e6e4ca58753e6b"
+    },
+    {
+      "round": 212,
+      "actions": 72892,
+      "games": 8,
+      "policy_updates": 25,
+      "checkpoint_step": 65616,
+      "parent_sha256": "e61c257ca8349248b12d2c8117bb981310ab597a86cf14b0e9e93aeeb1dce4d1",
+      "checkpoint_sha256": "d4f677b72171ae6840270ca1d0fd695437a5b3ac61fafae84c2c08f7bbfe98c1",
+      "optimizer_sha256": "ba47aec01e954b4949ed2def8a2c491206594213f313f8e54b89de5fb5bdb8d7",
+      "manifest_sha256": "c83f0d46abbe2dca2c708dc822549934f9cbbb176664e56c1aa9df364fe3927d"
+    },
+    {
+      "round": 213,
+      "actions": 88902,
+      "games": 8,
+      "policy_updates": 44,
+      "checkpoint_step": 65660,
+      "parent_sha256": "d4f677b72171ae6840270ca1d0fd695437a5b3ac61fafae84c2c08f7bbfe98c1",
+      "checkpoint_sha256": "4cd9196de159e91bbc2a19ed54e2e1801450ca70127a3758e9e13bcd6c2b1217",
+      "optimizer_sha256": "dd9817471985590d0158c836bafe5d7ffd7da80701dac64d24ffff7fd14da39f",
+      "manifest_sha256": "6af27e65c170f01f5e93d502d697be029633a7ee8fb11bfeb4964b6e7b996a19"
+    },
+    {
+      "round": 214,
+      "actions": 130873,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 65724,
+      "parent_sha256": "4cd9196de159e91bbc2a19ed54e2e1801450ca70127a3758e9e13bcd6c2b1217",
+      "checkpoint_sha256": "42b97480d48102edc4187e7b90cdf8ed6f83b7c7fa1ec6210da4f44dc18ba91d",
+      "optimizer_sha256": "4efe120fc07171b58369588c8cb51b390ca7b3f158a2e2a73458603141b10d79",
+      "manifest_sha256": "54f425b48174e8bb325157acf75954c6717562ee638d926d311db295592f7473"
+    },
+    {
+      "round": 215,
+      "actions": 83089,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 65766,
+      "parent_sha256": "42b97480d48102edc4187e7b90cdf8ed6f83b7c7fa1ec6210da4f44dc18ba91d",
+      "checkpoint_sha256": "64776591cf4434acd80a2ee5657f556cce3b2f238237c88aa52d9e9fabbe677a",
+      "optimizer_sha256": "cecf49007dc4e72c21f5074b8cb0e20e1787a7cfbe4a23ce80eae5a4bb014bde",
+      "manifest_sha256": "39da278a59c155a002b4f4e1a13caee973109a06f09cbe5a7b25ba30898eb1c6"
+    },
+    {
+      "round": 216,
+      "actions": 134377,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 65830,
+      "parent_sha256": "64776591cf4434acd80a2ee5657f556cce3b2f238237c88aa52d9e9fabbe677a",
+      "checkpoint_sha256": "3a09bd77d8be6363405a3b5438a5f3fd9fa7f808fbc50a38cc66a1a2236f0d5a",
+      "optimizer_sha256": "8a2d763dacade1627ca5e8129534f79fee5c0ce92d5ef53a71ddae713d1fe1de",
+      "manifest_sha256": "220a0860b5b9f9868ec57f23bbe75f528cff9b9c80209f40a21a52514f7ef0cf"
+    },
+    {
+      "round": 217,
+      "actions": 128561,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 65894,
+      "parent_sha256": "3a09bd77d8be6363405a3b5438a5f3fd9fa7f808fbc50a38cc66a1a2236f0d5a",
+      "checkpoint_sha256": "a376b820be823fd3f7321c0c42da96ba72e97e6303416baa12c256ca306a9c1f",
+      "optimizer_sha256": "095ebb0430e9de6f7c5db32efc5efda9a167803ec7006993de064ca0c0ca67e3",
+      "manifest_sha256": "a53914b378058bee07f62a0c80419056e1d891521aecd5d0e956a6c431aa9cc9"
+    },
+    {
+      "round": 218,
+      "actions": 102989,
+      "games": 8,
+      "policy_updates": 30,
+      "checkpoint_step": 65924,
+      "parent_sha256": "a376b820be823fd3f7321c0c42da96ba72e97e6303416baa12c256ca306a9c1f",
+      "checkpoint_sha256": "eed2cb1d9e7c1f44654bb93393b9bc5bb0cad9ae568509ac2549d7cf4eb63be1",
+      "optimizer_sha256": "0d235ae4ff19e0eaef329bf025d8938b70a48ba8e8e551dc9cd7fd4c5396bc1d",
+      "manifest_sha256": "bfd7867cb25d4777b4ae977487ef842336206ff629d77941f6191e97493ce845"
+    },
+    {
+      "round": 219,
+      "actions": 96050,
+      "games": 8,
+      "policy_updates": 31,
+      "checkpoint_step": 65955,
+      "parent_sha256": "eed2cb1d9e7c1f44654bb93393b9bc5bb0cad9ae568509ac2549d7cf4eb63be1",
+      "checkpoint_sha256": "4a089ae107ae6034d9a9b540e4b4bac06abd8845908ce870bcdf11fd12717572",
+      "optimizer_sha256": "16702d49a442f178876b6962da29816d4614912b4b3b939339e19b72ddeb6da3",
+      "manifest_sha256": "352d060bd3b1c481dde2b3171db6d7afea06b11a3cf1fbc0e8087881b892812d"
+    },
+    {
+      "round": 220,
+      "actions": 104204,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 66007,
+      "parent_sha256": "4a089ae107ae6034d9a9b540e4b4bac06abd8845908ce870bcdf11fd12717572",
+      "checkpoint_sha256": "f1f6600a63d8ed8ecf84c78bde2d10ad4d3cc7a1533763ccd5dc224671a2a737",
+      "optimizer_sha256": "5365ee344fdf38705e710e32ec9cef44ecb53641e7bd122da14932b199449811",
+      "manifest_sha256": "a44f224f9a82b1664a130fb20a01a15b8b5590011c58347c055fc7174d9b58c6"
+    },
+    {
+      "round": 221,
+      "actions": 97361,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 66055,
+      "parent_sha256": "f1f6600a63d8ed8ecf84c78bde2d10ad4d3cc7a1533763ccd5dc224671a2a737",
+      "checkpoint_sha256": "30903883c4e165210ff6aa4f00b57ed729809e2ea356f901b142c0028bde0bb4",
+      "optimizer_sha256": "a13df81691d6a121e5a411e7f61f36669404930f42be439f04f1e5d91932cff2",
+      "manifest_sha256": "1ee7ede1b7807948a9a42fca2e924e8475982cd96a9f2e4ef57a80ddac068cb2"
+    },
+    {
+      "round": 222,
+      "actions": 90443,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 66101,
+      "parent_sha256": "30903883c4e165210ff6aa4f00b57ed729809e2ea356f901b142c0028bde0bb4",
+      "checkpoint_sha256": "61f7f294b95ad2b8b56618dbde576d8fc946f0625b284a6ebc5c096cc1ca68f7",
+      "optimizer_sha256": "bdb32a2d1893bcaefe0a001bc592b9fac85223451b325248df51985c5667d4bd",
+      "manifest_sha256": "910d159bf582e22d388bcdbbf67478121bd8cc84accaf0517537ebaed11312b9"
+    },
+    {
+      "round": 223,
+      "actions": 73531,
+      "games": 8,
+      "policy_updates": 19,
+      "checkpoint_step": 66120,
+      "parent_sha256": "61f7f294b95ad2b8b56618dbde576d8fc946f0625b284a6ebc5c096cc1ca68f7",
+      "checkpoint_sha256": "88a0c33860f4b8f33c8d759e6d7ff00469fa37364020378d71f6c81841c0531f",
+      "optimizer_sha256": "2c5c698ee0cc9a2c7bbd2fbdf592bf8ebaf0902f9ff4c561f0e62fac413758c3",
+      "manifest_sha256": "ab6155b0d233d8f0985f3c0ef0613474031eed0a59383ea58bb7a34dd61c01ba"
+    },
+    {
+      "round": 224,
+      "actions": 105877,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 66172,
+      "parent_sha256": "88a0c33860f4b8f33c8d759e6d7ff00469fa37364020378d71f6c81841c0531f",
+      "checkpoint_sha256": "7da4872b118a17f039639f3ff8079f44e77452899355604731aa703979c0d6be",
+      "optimizer_sha256": "f6ec25b206f2966e013ec81248f50e0b92092dbe516bdbc1fa24f329a7d10edd",
+      "manifest_sha256": "5f137084efa5db6c2f0d082e9f70e5c9238a59b64762fdd385b81004c1b636e7"
+    },
+    {
+      "round": 225,
+      "actions": 87556,
+      "games": 8,
+      "policy_updates": 44,
+      "checkpoint_step": 66216,
+      "parent_sha256": "7da4872b118a17f039639f3ff8079f44e77452899355604731aa703979c0d6be",
+      "checkpoint_sha256": "dc38a7f3ad62a956b2c93890dcec3db2f5c2dc85025c45a09272cc8732787eef",
+      "optimizer_sha256": "8dc897866f866a0db72fadbe27fd6ea419d583a18abedf21ffab7719e28ce97e",
+      "manifest_sha256": "3a3748431a7fa3e7859b14780ec08bfc4fbbfc3c8d5b270eb9bc181ba88b882c"
+    },
+    {
+      "round": 226,
+      "actions": 101714,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 66266,
+      "parent_sha256": "dc38a7f3ad62a956b2c93890dcec3db2f5c2dc85025c45a09272cc8732787eef",
+      "checkpoint_sha256": "46800b1b1d8a910602aea3ece4a2d9b01ee45eef0ffbdcd66d0977f25a2c1a7d",
+      "optimizer_sha256": "f5296387a5eb5512795c18460f50c90dbbd67a2753a8c863928bb65a4d15b52f",
+      "manifest_sha256": "ea1baa622b2c3dce3798de490d06a8ee124f4357b987716b71dde6ecb5a4c74a"
+    },
+    {
+      "round": 227,
+      "actions": 95139,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 66314,
+      "parent_sha256": "46800b1b1d8a910602aea3ece4a2d9b01ee45eef0ffbdcd66d0977f25a2c1a7d",
+      "checkpoint_sha256": "1ed6c5b880ae8c90fe74e167b75c46c9cd324815ecf45046a888c419493d3555",
+      "optimizer_sha256": "42660d4b731fb7e0b1cee5bee583a28e4f0fedf64d0bbb6bb78ab348b17c73cb",
+      "manifest_sha256": "7854a59271e25b71ff92044d120bae4e17f373887518cc42b90cba1df23288e9"
+    },
+    {
+      "round": 228,
+      "actions": 80143,
+      "games": 8,
+      "policy_updates": 40,
+      "checkpoint_step": 66354,
+      "parent_sha256": "1ed6c5b880ae8c90fe74e167b75c46c9cd324815ecf45046a888c419493d3555",
+      "checkpoint_sha256": "d95ce2e27e3f203e2830381d838745c4496677a9a528da81e23694b5d8c93378",
+      "optimizer_sha256": "940943120fb35cdb43db502836ee2ee5ca286564a26888d412d901c1e1745dda",
+      "manifest_sha256": "e18413898c39f723c5161881a23fa5bc29cc1f38fdd5d7390bcb49d8b3fa7298"
+    },
+    {
+      "round": 229,
+      "actions": 71005,
+      "games": 8,
+      "policy_updates": 36,
+      "checkpoint_step": 66390,
+      "parent_sha256": "d95ce2e27e3f203e2830381d838745c4496677a9a528da81e23694b5d8c93378",
+      "checkpoint_sha256": "8893dd48fb1f2578d10de3077f5d22425161ef66ae7be52164630f892695f765",
+      "optimizer_sha256": "27d8f72765d3d0d3bf27608136fce2296dd243127df53755043956fbb79b9a0b",
+      "manifest_sha256": "891f9905205cf7a90a2e65a45ca5aab8a3604c470dcde8ec766a5814cd299baa"
+    },
+    {
+      "round": 230,
+      "actions": 94752,
+      "games": 8,
+      "policy_updates": 48,
+      "checkpoint_step": 66438,
+      "parent_sha256": "8893dd48fb1f2578d10de3077f5d22425161ef66ae7be52164630f892695f765",
+      "checkpoint_sha256": "2a6f41497e085a5ad4084dff6f8da9491cfdcca01e2fc6038b8bcf8e387bf916",
+      "optimizer_sha256": "5034e48582288a5cdfe8f30f00459bbee51ee75ac7afa7ea022ba9f031b95cc8",
+      "manifest_sha256": "27a90f9a5407187892ce9e0f3b16f9ef128b37ef85b8ac46cdab74b3146c3a7d"
+    },
+    {
+      "round": 231,
+      "actions": 65225,
+      "games": 8,
+      "policy_updates": 34,
+      "checkpoint_step": 66472,
+      "parent_sha256": "2a6f41497e085a5ad4084dff6f8da9491cfdcca01e2fc6038b8bcf8e387bf916",
+      "checkpoint_sha256": "7393e6a6b78c17820bfa99567adbc6df9f2f2e1ea1ac2145014cf037c81c391f",
+      "optimizer_sha256": "5d6937299b46db9ea3c752b005acf2725586baad109fb3270a60456f27159dfc",
+      "manifest_sha256": "30cadbfff0d20a96b8cb80e1a2492595e35372be0084265e7c4ee108fd22619b"
+    },
+    {
+      "round": 232,
+      "actions": 93180,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 66518,
+      "parent_sha256": "7393e6a6b78c17820bfa99567adbc6df9f2f2e1ea1ac2145014cf037c81c391f",
+      "checkpoint_sha256": "312951afe0ffef2acba72aa022554bd1eaadb1520288d846829beecad97d16ab",
+      "optimizer_sha256": "fe4cb3da4eb1977dc74d1cc124ca90fecd47377db75c334e3a83549bd160a753",
+      "manifest_sha256": "a10a67487728eaf2edc235a88cfaeeea005644a88f92949719a40196934ef3ad"
+    },
+    {
+      "round": 233,
+      "actions": 83231,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 66560,
+      "parent_sha256": "312951afe0ffef2acba72aa022554bd1eaadb1520288d846829beecad97d16ab",
+      "checkpoint_sha256": "a45a0f76a0b67f31e8e5d91323b19f5c545cd2fb9c4e0eafb78290d0e04fd1ae",
+      "optimizer_sha256": "81a6ef2b95009b529d1daf41ef7b44f7b222a0783fdafa92edf3c4cfb078601f",
+      "manifest_sha256": "807c47c880242553096bb845da0e789446b44f15bfd1d1f61b5ae16a16268be0"
+    },
+    {
+      "round": 234,
+      "actions": 104643,
+      "games": 8,
+      "policy_updates": 52,
+      "checkpoint_step": 66612,
+      "parent_sha256": "a45a0f76a0b67f31e8e5d91323b19f5c545cd2fb9c4e0eafb78290d0e04fd1ae",
+      "checkpoint_sha256": "fe4e74e6cc4c5c170445f63b5ed8712b91a7d69fbe6afd1ef0a2c728d29690ee",
+      "optimizer_sha256": "ba34f2aee6ad6b281a2030a28787d1dc5e53c240c3d64b7511ad09c4dd0c2c5c",
+      "manifest_sha256": "544c3ba8678e8401feb22bfe2e777fe05edab5d3a3cc86ace0b0e4f1e4eda0aa"
+    },
+    {
+      "round": 235,
+      "actions": 71064,
+      "games": 8,
+      "policy_updates": 36,
+      "checkpoint_step": 66648,
+      "parent_sha256": "fe4e74e6cc4c5c170445f63b5ed8712b91a7d69fbe6afd1ef0a2c728d29690ee",
+      "checkpoint_sha256": "4a0e123e01ca0911f1efe5d74c085c582d39acf885acabb2b36b4368e466b2c9",
+      "optimizer_sha256": "749fff07d5d1fab42404c526185d0cfda821261a33b6b7c64083fb1621f6d660",
+      "manifest_sha256": "fab75959392f4784cae88355cd96bb0893ee2f9c3b5b264704274755763bf04e"
+    },
+    {
+      "round": 236,
+      "actions": 82355,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 66690,
+      "parent_sha256": "4a0e123e01ca0911f1efe5d74c085c582d39acf885acabb2b36b4368e466b2c9",
+      "checkpoint_sha256": "3dcf5d2e2ef1bf40515119d2b148c1dcad9bf0dbbdadeed92794a95e51d43a99",
+      "optimizer_sha256": "eca39f12a592d4ae3bffc16882d61b8e3daf3854f437fd91d730f9176819d38d",
+      "manifest_sha256": "655f43796c23d68b7319236891d13cd66e5fb4818bfe3adcde2a162d67616508"
+    },
+    {
+      "round": 237,
+      "actions": 73075,
+      "games": 8,
+      "policy_updates": 36,
+      "checkpoint_step": 66726,
+      "parent_sha256": "3dcf5d2e2ef1bf40515119d2b148c1dcad9bf0dbbdadeed92794a95e51d43a99",
+      "checkpoint_sha256": "964242093a5531735b7dcf594493b691415af34d535452505306d3941c2a8425",
+      "optimizer_sha256": "c2689fc51eea4e97ceaf3527cd89297c2afbf52cc728a714197d6b80bb483ab8",
+      "manifest_sha256": "24978737e248720dfa78ad80dd461a5fe9340c01797378463792083f18fd01a0"
+    },
+    {
+      "round": 238,
+      "actions": 83001,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 66768,
+      "parent_sha256": "964242093a5531735b7dcf594493b691415af34d535452505306d3941c2a8425",
+      "checkpoint_sha256": "86d811c0afd055c876f447b8094965531e2539b5b965c7cb302602aa40403be0",
+      "optimizer_sha256": "0bad20e6924c2069508527380512a12060487238467b637cb23cd6d228f0f39c",
+      "manifest_sha256": "4c0960a0f6267b8efccc2ac5ab4200c330ba20319a25a705d31054459c0d1a15"
+    },
+    {
+      "round": 239,
+      "actions": 117604,
+      "games": 8,
+      "policy_updates": 58,
+      "checkpoint_step": 66826,
+      "parent_sha256": "86d811c0afd055c876f447b8094965531e2539b5b965c7cb302602aa40403be0",
+      "checkpoint_sha256": "434f50adddda0f5f0666b458b1f89ea0dead1463b728dfcbdf9822026edfd8d7",
+      "optimizer_sha256": "ce21e4dfdf5671b2145629816a2a875f2a90a1c7dea439694136c9e3ecec6883",
+      "manifest_sha256": "004fffb595c94d09a0c15a7a00bb327b3d505614de835a40fb6aab7bcf30703e"
+    },
+    {
+      "round": 240,
+      "actions": 81196,
+      "games": 8,
+      "policy_updates": 40,
+      "checkpoint_step": 66866,
+      "parent_sha256": "434f50adddda0f5f0666b458b1f89ea0dead1463b728dfcbdf9822026edfd8d7",
+      "checkpoint_sha256": "3a21789954cfbce905e0a383263a4b2c811a11b97f22f7317d1a8150bd64e5fe",
+      "optimizer_sha256": "d7de9a510a817e9df7ba391e851ac78c62905c144664dd4c465ff3abf8f75746",
+      "manifest_sha256": "bd72f8e900ef206627336b1c788f9d55e970d6bcbd99a54756c6edf9e10a3f49"
+    },
+    {
+      "round": 241,
+      "actions": 92319,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 66912,
+      "parent_sha256": "3a21789954cfbce905e0a383263a4b2c811a11b97f22f7317d1a8150bd64e5fe",
+      "checkpoint_sha256": "364dc8c3afff361abd04bfa8eb19fba9828bc557241e133f992387a04f4aaa82",
+      "optimizer_sha256": "0375c246a733e3e93e0a7182b3e9b2777abb51cc8b36d2fa3fe31a55ed918f2a",
+      "manifest_sha256": "3252aa41f63e402ece6c0e68e0c623ccb867e9665938a7f060db912f18fd996e"
+    },
+    {
+      "round": 242,
+      "actions": 100486,
+      "games": 8,
+      "policy_updates": 50,
+      "checkpoint_step": 66962,
+      "parent_sha256": "364dc8c3afff361abd04bfa8eb19fba9828bc557241e133f992387a04f4aaa82",
+      "checkpoint_sha256": "b5dd63fb7899e2021887be91fb0d760c1626fd136e22f5b5294428f219463262",
+      "optimizer_sha256": "ef8f14de5de58061d4b12d8f7c395489f29b064baed46ec1c6aab40878ea193a",
+      "manifest_sha256": "638df8a9480fcea37972e1cf6ae2d361e78188db700f04fc326a4411896046e4"
+    },
+    {
+      "round": 243,
+      "actions": 95456,
+      "games": 8,
+      "policy_updates": 34,
+      "checkpoint_step": 66996,
+      "parent_sha256": "b5dd63fb7899e2021887be91fb0d760c1626fd136e22f5b5294428f219463262",
+      "checkpoint_sha256": "204d11df71a553246ba24334c1a35da2e96db7b75b24420e1bca934ca2ce7a17",
+      "optimizer_sha256": "39ec5df036db1833fc74690305f8b9fee37d6d74a7b97524e64400fdb0bf7b5c",
+      "manifest_sha256": "e27caef9db2a44b61bdcd820a2d02e8fdf04e5fa0c48f69121ddc2b9d39e7d9e"
+    },
+    {
+      "round": 244,
+      "actions": 71346,
+      "games": 8,
+      "policy_updates": 36,
+      "checkpoint_step": 67032,
+      "parent_sha256": "204d11df71a553246ba24334c1a35da2e96db7b75b24420e1bca934ca2ce7a17",
+      "checkpoint_sha256": "90be89d1acd740aba853541c929e031c4703d3381437cb8d19c922503e8fc7f1",
+      "optimizer_sha256": "84e7ce23146227c0208570647e9b9b69ec4acb466e83855740a215e5180d4653",
+      "manifest_sha256": "dbf32dd196b261f416646f99b1952f138658b0b4a61d629b349a2e192e826898"
+    },
+    {
+      "round": 245,
+      "actions": 127019,
+      "games": 8,
+      "policy_updates": 64,
+      "checkpoint_step": 67096,
+      "parent_sha256": "90be89d1acd740aba853541c929e031c4703d3381437cb8d19c922503e8fc7f1",
+      "checkpoint_sha256": "44523932a4e654d7828cce4de222fe08c7e261ba1abc94d84976af26a8310e0a",
+      "optimizer_sha256": "6c211f80825edefabd55077fcfd9083e2e7c99221cd6402fbde1c1da37f8efd6",
+      "manifest_sha256": "cf37be4f1ec67fcac0fe148fc9dd3b6785b093cb8002a81fb2b1e3afa628acb5"
+    },
+    {
+      "round": 246,
+      "actions": 122479,
+      "games": 8,
+      "policy_updates": 62,
+      "checkpoint_step": 67158,
+      "parent_sha256": "44523932a4e654d7828cce4de222fe08c7e261ba1abc94d84976af26a8310e0a",
+      "checkpoint_sha256": "8d02b001cc622a59ade87f2182555f3caa77cbcf9e1a75805f8fa40328d5dcad",
+      "optimizer_sha256": "8bee7a8e35ccc4fab345586d7e42728ab3fda1d5e5c03519eef519e40caf78d1",
+      "manifest_sha256": "905eab1f98a2a4019cf4f69de8f2ef3bf0b67e07b3cd6d9755a440dff2ef5c4e"
+    },
+    {
+      "round": 247,
+      "actions": 110333,
+      "games": 8,
+      "policy_updates": 56,
+      "checkpoint_step": 67214,
+      "parent_sha256": "8d02b001cc622a59ade87f2182555f3caa77cbcf9e1a75805f8fa40328d5dcad",
+      "checkpoint_sha256": "36c7e4eef1d3dd2e03735db59b0fc194e9f0e5f1eec614ca7d670438b8d365a0",
+      "optimizer_sha256": "7eba496a7c573ed35392855616d6c84cfd8f9584f00f9362ae67344892460e88",
+      "manifest_sha256": "b23df2c7fae2ae6b80a54c4404a4b69ee8d122883361efbb797b14d74310ee67"
+    },
+    {
+      "round": 248,
+      "actions": 73079,
+      "games": 8,
+      "policy_updates": 30,
+      "checkpoint_step": 67244,
+      "parent_sha256": "36c7e4eef1d3dd2e03735db59b0fc194e9f0e5f1eec614ca7d670438b8d365a0",
+      "checkpoint_sha256": "f5a969f0551f40d6cb86160da0e844abc27a99a2a61fd8721da683cc9c84d2fe",
+      "optimizer_sha256": "2a12d62731cbb68bbd05fee4057074ba66a4d39103649a85cf8fe71b50b5933a",
+      "manifest_sha256": "c2604ebc9baddd571f3ae455965ad7edb17ffc2a109ce8a2d164a23af2f702ad"
+    },
+    {
+      "round": 249,
+      "actions": 88267,
+      "games": 8,
+      "policy_updates": 44,
+      "checkpoint_step": 67288,
+      "parent_sha256": "f5a969f0551f40d6cb86160da0e844abc27a99a2a61fd8721da683cc9c84d2fe",
+      "checkpoint_sha256": "0d34aa86923de63a21abb178a7f142e40ef796cf02d85c237491ebb38033e421",
+      "optimizer_sha256": "2ac06d6db1be963b71027dc4be54092eb9b68587cb706ddfc0201c2ba037ca3c",
+      "manifest_sha256": "e41eb65cfe72d1adb5b45e3764cb6a6f4fa562e50ff5dcd70cc40fbdbeeb5522"
+    },
+    {
+      "round": 250,
+      "actions": 89944,
+      "games": 8,
+      "policy_updates": 46,
+      "checkpoint_step": 67334,
+      "parent_sha256": "0d34aa86923de63a21abb178a7f142e40ef796cf02d85c237491ebb38033e421",
+      "checkpoint_sha256": "0d60d22885cdf1f04958f73bf0598a6dc4a45dd6610101779eb8db915fc256b1",
+      "optimizer_sha256": "e5dfe9651a2e563bad5d489d4dee17f0d627f73f18804e9d627991abb392f720",
+      "manifest_sha256": "7bfcd58a5b1e9b291bf79b6dc25df0eadf3f12c4daaf8edf7c68d7d4ec5b940e"
+    },
+    {
+      "round": 251,
+      "actions": 83485,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 67376,
+      "parent_sha256": "0d60d22885cdf1f04958f73bf0598a6dc4a45dd6610101779eb8db915fc256b1",
+      "checkpoint_sha256": "2e6c25f5cc28930a32625872b4455e8c15021f4d1ce93dd30b391229924053ba",
+      "optimizer_sha256": "673c27d25b3b5b07c159be85118c6fe55c80dc89c69abdec73711e5455064f54",
+      "manifest_sha256": "e26bb446cd8f00b421c99bcb551ec919985d61d5defa6cb28a34e576b5eaaef3"
+    },
+    {
+      "round": 252,
+      "actions": 90012,
+      "games": 8,
+      "policy_updates": 37,
+      "checkpoint_step": 67413,
+      "parent_sha256": "2e6c25f5cc28930a32625872b4455e8c15021f4d1ce93dd30b391229924053ba",
+      "checkpoint_sha256": "94b870b564b14779a7c5a0640934a0b8c7b8ec4ef9b7636da325feed5b0176d4",
+      "optimizer_sha256": "11bd218fbd29a05ac039deab5c3c7cf7bef13887f8d2011a90a20baa3734a4ac",
+      "manifest_sha256": "d69e9e0c4a0a96d276534a7466a4c3042638494cb577204ef7a995f57c69e2ce"
+    },
+    {
+      "round": 253,
+      "actions": 82160,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 67455,
+      "parent_sha256": "94b870b564b14779a7c5a0640934a0b8c7b8ec4ef9b7636da325feed5b0176d4",
+      "checkpoint_sha256": "cc37573aeb3b090afa4fdbd1f085481cf242e5291bfd1320d546319aa9606e69",
+      "optimizer_sha256": "a1ff685454230fe3054eb109d68c055b87281439306d74a13926e5ed2fa73f8b",
+      "manifest_sha256": "860c2e79bd2bdcf3cb83db376e8048d5370804092bb80bd167ac974f4af1cfaa"
+    },
+    {
+      "round": 254,
+      "actions": 84654,
+      "games": 8,
+      "policy_updates": 42,
+      "checkpoint_step": 67497,
+      "parent_sha256": "cc37573aeb3b090afa4fdbd1f085481cf242e5291bfd1320d546319aa9606e69",
+      "checkpoint_sha256": "6065f5772d00ed0b99826a3afd2d81acb797c57729e6006d94c58f946512aa93",
+      "optimizer_sha256": "8d7d69b78e39303e47143bed3b8eca47c49f3a020b272cffef75e8f8708758ea",
+      "manifest_sha256": "9209568a66678488e6cb36234a660045359e0bc597552f1f0ff6679bf09575bf"
+    },
+    {
+      "round": 255,
+      "actions": 75276,
+      "games": 8,
+      "policy_updates": 38,
+      "checkpoint_step": 67535,
+      "parent_sha256": "6065f5772d00ed0b99826a3afd2d81acb797c57729e6006d94c58f946512aa93",
+      "checkpoint_sha256": "e7f4a3cc7a43f007f3e8425d0449b06de93dc39c4d63278411ace8c323cada83",
+      "optimizer_sha256": "ab424c0b8139b0477e5bb472fffbaf3225c3e5942b4714dd86d6d1138268bd59",
+      "manifest_sha256": "ef0b674dc56843bb458b0a66f2995752f3a00b31def095763842f53c3a449c54"
+    },
+    {
+      "round": 256,
+      "actions": 107814,
+      "games": 8,
+      "policy_updates": 47,
+      "checkpoint_step": 67582,
+      "parent_sha256": "e7f4a3cc7a43f007f3e8425d0449b06de93dc39c4d63278411ace8c323cada83",
+      "checkpoint_sha256": "13d22cee912d67738c8db6965b537c98dc9f3cba3e430b3aa829bf5fa284b7e7",
+      "optimizer_sha256": "dae4fc56b315e02a34cb329ee1ec555a1eb47319671f6e3fc9146646ea333dd0",
+      "manifest_sha256": "f32f247adc354e8d615bac3cf05d2769f04cb67ee242ef649f02afafff16c7f9"
+    }
+  ],
+  "training_seed": 101,
+  "runtime": {
+    "training": {
+      "dense": {
+        "rounds": 35,
+        "round_mean_minutes": 9.075239512466249,
+        "games_mean_minutes": 7.011249685401008,
+        "all_eight_median_ticks_per_s": 472.419908777216,
+        "rounds_with_rate": 35
+      },
+      "active_entities": {
+        "rounds": 36,
+        "round_mean_minutes": 6.718658800919851,
+        "games_mean_minutes": 4.501924521172488,
+        "all_eight_median_ticks_per_s": 677.3639106448779,
+        "rounds_with_rate": 36
+      },
+      "active_entities_tick_packer": {
+        "rounds": 57,
+        "round_mean_minutes": 6.804419960404,
+        "games_mean_minutes": 4.559800542655744,
+        "all_eight_median_ticks_per_s": 662.1182767952131,
+        "rounds_with_rate": 57
+      },
+      "rounds_129_to_256": {
+        "rounds": 128,
+        "round_mean_minutes": 6.225078610920658,
+        "all_eight_median_ticks_per_s": 626.0733678922554,
+        "rounds_with_rate": 128,
+        "median_of_game_policy_ms_median": 6.329559000732843
+      }
+    },
+    "training_rate_method": "Median across rounds of combined recorded ticks per wall second while all eight games advanced, after the first 128 ticks. Round times include playing, packing and the optimizer update.",
+    "evaluation_1024": {
+      "games": 70,
+      "lanes": 8,
+      "start_unix": 1796000301.6311314,
+      "last_accept_unix": 1796002312.513792,
+      "seconds": 2010.882660627365,
+      "method": "First fixture start through acceptance of the last fixture."
+    },
+    "evaluation_2048": {
+      "games": 70,
+      "lanes": 8,
+      "start_unix": 1796051889.5629568,
+      "last_accept_unix": 1796053584.077118,
+      "seconds": 1694.5141611099243,
+      "method": "First fixture start through acceptance of the last fixture.",
+      "median_of_game_policy_ms_median": 8.030878518184181,
+      "median_of_game_policy_ms_p95": 12.161190828192048
+    }
+  },
+  "evaluation_schedule_sha256": "a765c7b504cd6588cf88148132bb1e69efbed073fcec3c97b80aa847502324ad",
+  "paired_to_earlier_checkpoints": {
+    "512": {
+      "0": {
+        "points_delta": 11.5,
+        "paired_95_low": 6.5,
+        "paired_95_high": 17.0,
+        "net_damage_gain_and_95": [
+          195.09640396979876,
+          154.03643391448352,
+          237.55392667559127
+        ],
+        "hard_net_damage_gain_and_95": [
+          334.0870521547193,
+          253.2913316055438,
+          417.8687410554425
+        ]
+      },
+      "32": {
+        "points_delta": 12.0,
+        "paired_95_low": 7.0,
+        "paired_95_high": 18.0,
+        "net_damage_gain_and_95": [
+          186.51156663579903,
+          141.53431796967504,
+          232.04071832568084
+        ],
+        "hard_net_damage_gain_and_95": [
+          304.8850460863476,
+          216.25398895361033,
+          396.1070745313237
+        ]
+      },
+      "128": {
+        "points_delta": 9.5,
+        "paired_95_low": 5.5,
+        "paired_95_high": 13.5,
+        "net_damage_gain_and_95": [
+          150.9798609964617,
+          103.84164359853007,
+          195.168964487748
+        ],
+        "hard_net_damage_gain_and_95": [
+          262.684693069705,
+          165.86402799929596,
+          349.81477307082275
+        ]
+      },
+      "256": {
+        "points_delta": 5.0,
+        "paired_95_low": 0.0,
+        "paired_95_high": 10.0,
+        "net_damage_gain_and_95": [
+          75.85576383564377,
+          35.02669377481863,
+          117.6391515674724
+        ],
+        "hard_net_damage_gain_and_95": [
+          142.81072266561492,
+          64.30285200988057,
+          224.4836027661075
+        ]
+      }
+    },
+    "1024": {
+      "0": {
+        "points_delta": 21.5,
+        "paired_95_low": 18.0,
+        "paired_95_high": 25.5,
+        "net_damage_gain_and_95": [
+          277.34571204189353,
+          242.56695252146355,
+          312.30529567456705
+        ],
+        "hard_net_damage_gain_and_95": [
+          508.13951162150795,
+          449.21048039805635,
+          567.7511119565676
+        ]
+      },
+      "32": {
+        "points_delta": 22.0,
+        "paired_95_low": 18.0,
+        "paired_95_high": 26.0,
+        "net_damage_gain_and_95": [
+          268.76087470789383,
+          232.28757019053216,
+          305.0247979132524
+        ],
+        "hard_net_damage_gain_and_95": [
+          478.93750555313625,
+          418.02940968842086,
+          539.2409655226014
+        ]
+      },
+      "128": {
+        "points_delta": 19.5,
+        "paired_95_low": 15.5,
+        "paired_95_high": 23.5,
+        "net_damage_gain_and_95": [
+          233.22916906855644,
+          203.99807930036565,
+          261.1407564797005
+        ],
+        "hard_net_damage_gain_and_95": [
+          436.7371525364936,
+          379.16734605960926,
+          491.8265929386522
+        ]
+      },
+      "256": {
+        "points_delta": 15.0,
+        "paired_95_low": 10.0,
+        "paired_95_high": 20.0,
+        "net_damage_gain_and_95": [
+          158.10507190773856,
+          122.18876743877263,
+          191.92842402087132
+        ],
+        "hard_net_damage_gain_and_95": [
+          316.8631821324035,
+          246.57095802820692,
+          382.52529639664357
+        ]
+      },
+      "512": {
+        "points_delta": 10.0,
+        "paired_95_low": 3.0,
+        "paired_95_high": 16.0,
+        "net_damage_gain_and_95": [
+          82.24930807209476,
+          32.97458293092664,
+          127.13529267031096
+        ],
+        "hard_net_damage_gain_and_95": [
+          174.0524594667886,
+          71.73116641950061,
+          263.08694144869975
+        ]
+      }
+    },
+    "2048": {
+      "0": {
+        "points_delta": 28.5,
+        "paired_95_low": 25.0,
+        "paired_95_high": 32.0,
+        "net_damage_gain_and_95": [
+          366.2001751997103,
+          320.266064921434,
+          408.87586423522964
+        ],
+        "hard_net_damage_gain_and_95": [
+          709.2172987093301,
+          623.474665986342,
+          786.8278702140906
+        ]
+      },
+      "32": {
+        "points_delta": 29.0,
+        "paired_95_low": 24.0,
+        "paired_95_high": 34.0,
+        "net_damage_gain_and_95": [
+          357.6153378657106,
+          316.11621808842654,
+          393.1265728854847
+        ],
+        "hard_net_damage_gain_and_95": [
+          680.0152926409584,
+          589.1243006867983,
+          756.1836154752833
+        ]
+      },
+      "128": {
+        "points_delta": 26.5,
+        "paired_95_low": 23.0,
+        "paired_95_high": 29.5,
+        "net_damage_gain_and_95": [
+          322.0836322263733,
+          287.30688977995845,
+          355.55526559307174
+        ],
+        "hard_net_damage_gain_and_95": [
+          637.8149396243157,
+          576.7890315768524,
+          697.3990021272317
+        ]
+      },
+      "256": {
+        "points_delta": 22.0,
+        "paired_95_low": 17.0,
+        "paired_95_high": 26.0,
+        "net_damage_gain_and_95": [
+          246.95953506555534,
+          203.25866440676236,
+          289.6695298075736
+        ],
+        "hard_net_damage_gain_and_95": [
+          517.9409692202256,
+          429.9965778282471,
+          601.1884271978781
+        ]
+      },
+      "512": {
+        "points_delta": 17.0,
+        "paired_95_low": 11.0,
+        "paired_95_high": 23.0,
+        "net_damage_gain_and_95": [
+          171.10377122991162,
+          126.17876785145673,
+          218.36324060922814
+        ],
+        "hard_net_damage_gain_and_95": [
+          375.1302465546107,
+          292.78119670444903,
+          464.41998677886
+        ]
+      },
+      "1024": {
+        "points_delta": 7.0,
+        "paired_95_low": 2.0,
+        "paired_95_high": 12.0,
+        "net_damage_gain_and_95": [
+          88.85446315781684,
+          52.103120377348546,
+          125.22052213067218
+        ],
+        "hard_net_damage_gain_and_95": [
+          201.07778708782214,
+          126.80986801090593,
+          274.3443877622499
+        ]
+      }
+    }
+  },
+  "verification_at_2048": {
+    "final_optimizer_sha256": "dae4fc56b315e02a34cb329ee1ec555a1eb47319671f6e3fc9146646ea333dd0",
+    "wandb": {
+      "training_run": "ppob2048",
+      "training_games_at_evaluation": 2048,
+      "score": 67,
+      "evaluation_games": 70,
+      "checkpoint": "13d22cee912d67738c8db6965b537c98dc9f3cba3e430b3aa829bf5fa284b7e7",
+      "damage_analysis_run": "dmgstg01",
+      "damage_summary_rows": 207,
+      "figure_sha256": "87a25919624c1fa7d7d8f1f6d16734ca335603951bb4fdceb32587b3da511b6c"
+    }
+  }
+}

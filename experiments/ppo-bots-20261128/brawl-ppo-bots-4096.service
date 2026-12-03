@@ -1,0 +1,18 @@
+[Unit]
+Description=Continue PPO from 2,048 through 4,096 games, then compare against Chosen
+After=brawl-ppo-offline-steam.service
+Requires=brawl-ppo-offline-steam.service
+StartLimitIntervalSec=3600
+StartLimitBurst=4
+
+[Service]
+Type=simple
+WorkingDirectory=%h/brawl-boat/ppo-bots-20261128
+Environment=PYTHONUNBUFFERED=1
+ExecCondition=/usr/bin/test ! -f %h/brawl-boat/ppo-bots-20261128/through-4096-complete
+ExecStart=%h/brawl-policy-env/bin/python %h/brawl-boat/ppo-bots-20261128/controller_4096.py
+Restart=on-failure
+RestartSec=45
+
+[Install]
+WantedBy=default.target
