@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brawl Lab calibration</title>
+<style>
+body{font:16px system-ui;background:#111722;color:#e8edf5;margin:32px;max-width:1100px}h1{font-size:28px}
+button,select,input{font:inherit;padding:9px;border-radius:7px;border:1px solid #637086;background:#202b3c;color:inherit;margin:5px}
+button{cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}canvas{max-width:100%;border:1px solid #718096;touch-action:none;cursor:crosshair}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.muted{color:#b8c5d6}#status{min-height:28px;color:#93e0b7}li{margin:7px 0}code{color:#9ad5ff}
+</style>
+<h1>Calibrate game outcomes</h1>
+<p>Load saved game images, select a fixed region, and label examples. Images stay in this page. This editor does not connect to Brawlhalla or capture your screen.</p>
+<p class="muted">Use images from one fixed window size and HUD layout. For each region, reuse exactly the same rectangle across every image. Include varied examples and later check separate held-out images before enabling collection.</p>
+<div class="row"><label>Saved screenshot <input type="file" id="file" accept="image/png,image/jpeg"></label>
+<label>Region <select id="region"><option value="phase">Match/result indicator</option><option value="stock_1">Player 1 stock count</option><option value="stock_2">Player 2 stock count</option></select></label>
+<label>Label <select id="label"></select></label></div>
+<div class="row"><button id="add" disabled>Add example</button><button id="clear">Redraw region</button><button id="download" disabled>Download calibration.json</button></div>
+<p id="status" role="status">Load a saved image, then drag a rectangle.</p>
+<canvas id="canvas" width="512" height="288"></canvas>
+<p class="muted">Phase labels: <code>match</code>, <code>win_1</code>, <code>win_2</code>, optional <code>draw</code>. Stock labels are counts from 0 to 9. Capture each stock count that can occur. Select only the count, excluding moving backgrounds and changing damage colors.</p>
+<ul id="examples"></ul>
+<script>
+'use strict';
+const canvas=document.getElementById('canvas'),ctx=canvas.getContext('2d');
+const region=document.getElementById('region'),label=document.getElementById('label'),status=document.getElementById('status');
+const add=document.getElementById('add'),download=document.getElementById('download');
+let image=null,start=null,boxes={},templates=[],frameSize=null;
+function labels(){label.replaceChildren();let choices=region.value==='phase'?['match','win_1','win_2','draw']:Array.from({length:10},(_,i)=>String(i));for(const v of choices){let o=document.createElement('option');o.value=v;o.textContent=v;label.appendChild(o);}draw();}
+function draw(){ctx.clearRect(0,0,canvas.width,canvas.height);if(image)ctx.drawImage(image,0,0);let b=boxes[region.value];if(b){ctx.strokeStyle='#43f5ae';ctx.lineWidth=2;ctx.strokeRect(...b);}add.disabled=!image||!b;download.disabled=!templates.length;}
+function point(e){let r=canvas.getBoundingClientRect();return [Math.max(0,Math.min(canvas.width,Math.round((e.clientX-r.left)*canvas.width/r.width))),Math.max(0,Math.min(canvas.height,Math.round((e.clientY-r.top)*canvas.height/r.height)))];}
+region.onchange=labels;
+document.getElementById('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;let bitmap=await createImageBitmap(f);if(frameSize&&(bitmap.width!==frameSize[0]||bitmap.height!==frameSize[1])){bitmap.close();status.textContent='Image size differs from previous examples. Use the same capture resolution.';return;}if(image)image.close();image=bitmap;frameSize=[image.width,image.height];canvas.width=image.width;canvas.height=image.height;draw();status.textContent='Image loaded. Select a rectangle or reuse the existing region.';};
+canvas.onpointerdown=e=>{if(!image||templates.some(t=>t.region===region.value))return;start=point(e);canvas.setPointerCapture(e.pointerId);};
+canvas.onpointerup=e=>{if(!start)return;let p=point(e),x=Math.min(start[0],p[0]),y=Math.min(start[1],p[1]),w=Math.abs(p[0]-start[0]),h=Math.abs(p[1]-start[1]);start=null;if(w&&h)boxes[region.value]=[x,y,w,h];draw();};
+document.getElementById('clear').onclick=()=>{if(templates.some(t=>t.region===region.value)){status.textContent='Remove this region’s examples before changing its rectangle.';return;}delete boxes[region.value];draw();};
+function list(){let ul=document.getElementById('examples');ul.replaceChildren();templates.forEach((t,i)=>{let li=document.createElement('li');li.textContent=`${t.region}: ${t.label} at [${t.box.join(', ')}] `;let b=document.createElement('button');b.textContent='Remove';b.onclick=()=>{templates.splice(i,1);list();draw();};li.appendChild(b);ul.appendChild(li);});}
+add.onclick=()=>{let b=boxes[region.value];if(!image||!b)return;let crop=document.createElement('canvas');crop.width=b[2];crop.height=b[3];crop.getContext('2d').drawImage(image,...b,0,0,b[2],b[3]);templates.push({region:region.value,label:label.value,box:[...b],png:crop.toDataURL('image/png').split(',')[1]});list();draw();status.textContent='Example added. Load another saved image to label the same region.';};
+download.onclick=()=>{let data={schema_version:1,frame_size:frameSize,max_error:0.06,min_margin:0.01,templates};let url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=url;a.download='calibration.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Downloaded. Validate on held-out images; the default thresholds are starting values.';};
+labels();
+</script></html>

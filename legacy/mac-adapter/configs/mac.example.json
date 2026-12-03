@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "bindings": {
+    "player_1": {"left": "a", "right": "d", "down": "s", "jump": "w", "light": "j", "heavy": "k", "dodge": "l"},
+    "player_2": {"left": "left", "right": "right", "down": "down", "jump": "up", "light": "c", "heavy": "x", "dodge": "z"}
+  },
+  "actions": [[], ["left"], ["right"], ["jump"], ["left", "jump"], ["right", "jump"], ["light"], ["heavy"], ["dodge"], ["left", "light"], ["right", "light"], ["down", "light"]],
+  "action_ms": 100,
+  "capture_width": 512,
+  "image_size": [128, 72],
+  "frame_stack": 4,
+  "initial_stocks": 3,
+  "max_episode_steps": 1800,
+  "terminal_bonus": 3.0,
+  "max_step_seconds": 2.0,
+  "calibration": "calibration.json",
+  "calibration_reviewed": false,
+  "controls_verified": false,
+  "two_player_routing_verified": false,
+  "reset_recipe": [],
+  "reset_confirmations": 3,
+  "reset_timeout_seconds": 15
+}
+

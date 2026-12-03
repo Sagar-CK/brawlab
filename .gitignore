@@ -1,0 +1,23 @@
+# Local data, runs and checkpoints (large or private; never committed)
+/data/
+/runs/
+/checkpoints/
+*.pt
+*.tar.gz
+
+# Build output and dependencies
+.build/
+.swiftpm/
+legacy/mac-adapter/bin/
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Misc
+.DS_Store
+*.log
+.env
+.env.*
