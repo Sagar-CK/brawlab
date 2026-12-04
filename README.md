@@ -162,6 +162,18 @@ We froze the rule and ran it on 84 bank games, a third of them played by PPO 4,0
 
 One development result did not repeat. PPO 4,096’s attack probability at 800 units was 0.72 times imitation’s on the development games (0.60 to 0.82) and 0.94 times on the bank (0.72 to 1.11).
 
+## Why does PPO sometimes struggle against Dummy?
+
+PPO-4,096 won all 100 games against Easy and 88 against Dummy on the reopened bank. On ten development games shared with the built-in Chosen bot, PPO actually reached Dummy sooner in every opening. The difference appeared after respawn. Across their respective 100-game samples, PPO took 11 of 41 Dummy lives spent on high platforms. Chosen took 47 of 51. Near the floor both took every life.
+
+![PPO movement during six windows of one game against Dummy, before and after Dummy respawned on a high platform](docs/figures/fight-paths/dummy-respawn.png)
+
+**Figure 9. A win with 404 seconds of missed contact after respawn.** PPO hit Dummy on the floor and took its first life. After Dummy respawned above the gap on Small Grumpy Temple, PPO spent the remaining 404 seconds without landing another hit. Each panel traces six seconds. The orange diamond marks Dummy at the end of the window. [Matched opening paths, selection and per-life counts](docs/figures/fight-paths/README.md#getting-to-dummy)
+
+![PPO sweeps Chosen from one slot and trades knockouts from the other](docs/figures/fight-paths/chosen-fights.png)
+
+**Figure 10. The same two fighters played from opposite slots.** Each panel follows PPO (blue) and Chosen (gray) for the six seconds before PPO took a life. Below each fight, blue dots mark PPO's knockouts and gray dots mark Chosen's. [Game selection and recorded paths](docs/figures/fight-paths/README.md#a-sweep-and-a-last-stock-win)
+
 ## Data and reproduction
 
 The [original per-game scores](docs/figures/final-test-20261130/matches.csv) and the [4,096-game checkpoint’s scores](docs/figures/reopened-bank/ppo4096-matches.csv) join on `setup_id` and `policy_slot`. The [evaluation plan](experiments/ppo4096-followup-20261202/evaluation.json) pins the checkpoint, fixture bank and original scores by SHA-256. The [audit](experiments/ppo4096-followup-20261202/report_bank.py) checks the archived recordings and computes the paired intervals.

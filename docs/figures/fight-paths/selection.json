@@ -1,0 +1,340 @@
+{
+  "dummy": [
+    {
+      "setup": [
+        "development-1-03",
+        0
+      ],
+      "stage": "SmallFangwild",
+      "distance_difference": -20460.073050444786,
+      "selected": false,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0009-remaining-chosen-reference/matches/BrawlhallaAirE1-m000010-1794809463462.json",
+          "header_sha256": "a473727720c66b35574f1b8196b01c400a6917981b947e050be3e5dbf2860264",
+          "raw_sha256": "24b0999beb42e6a4350b963f0435b9a8b74e641e13365b300e4efd8ba151a0c5",
+          "seconds": 42.224,
+          "path_world_units": 22132.211464396787
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-07/diagnostics/rolling/BrawlhallaAirBoat3/matches/BrawlhallaAirBoat3-m000001-1796401334539.json",
+          "header_sha256": "9bc3ed33011bd01d42d66172c129640b443635fe7e24faf6941d891ec59003af",
+          "raw_sha256": "a2af128fd91103692b154f8574ce09473fcd04a53502ef758e8129a491365f4e",
+          "seconds": 8.528,
+          "path_world_units": 1672.138413952
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-04",
+        0
+      ],
+      "stage": "SmallFortress",
+      "distance_difference": -12400.25066972499,
+      "selected": false,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0010-remaining-chosen-reference/matches/BrawlhallaAirE1-m000004-1794810017756.json",
+          "header_sha256": "31ed8b67f8f5963de36dc1c861a0cab8a0a94795698c6e8da0d5785cd2dd5fc2",
+          "raw_sha256": "be4eff6dee9020b3ecb9d0c97b59f6752f882a42ef9c53f68e710a0bf98b2493",
+          "seconds": 28.576,
+          "path_world_units": 14205.96944847699
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-09/diagnostics/rolling/BrawlhallaAirBoat1/matches/BrawlhallaAirBoat1-m000001-1796401654059.json",
+          "header_sha256": "2eb1a775e75cf9c2aceeb033195c4799602ba3a18f7f2280f6a21fd8597394e1",
+          "raw_sha256": "a488368714658f9f855bcf857ee09d4d6f8793836a4be5917f0d2dad4e249d21",
+          "seconds": 8.672,
+          "path_world_units": 1805.7187787520002
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-04",
+        1
+      ],
+      "stage": "SmallFortress",
+      "distance_difference": -4555.054632617586,
+      "selected": true,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0010-remaining-chosen-reference/matches/BrawlhallaAirE1-m000005-1794810030380.json",
+          "header_sha256": "c5c775c245bab1ef2bfeaf7c928e8a365b2d027bc8e7dc10746b7495adc3fba4",
+          "raw_sha256": "7124080bf5e77d473ba2893c4843b0ec53d1c6b49ba19af717b0c2fca0c60bf7",
+          "seconds": 11.008,
+          "path_world_units": 6373.5113733535845
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-09/diagnostics/rolling/BrawlhallaAirBoat2/matches/BrawlhallaAirBoat2-m000001-1796401604696.json",
+          "header_sha256": "a8df132d8689c3c312dbe11797d7a7024f059e659c395c42329526b0bce643ce",
+          "raw_sha256": "b6c598b16ed07592f2532699c055f6b726cb98257f32790b7e474ccd294eeda1",
+          "seconds": 7.872,
+          "path_world_units": 1818.4567407359978
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-01",
+        1
+      ],
+      "stage": "SmallDragon",
+      "distance_difference": -1320.9143684464414,
+      "selected": false,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0007-remaining-chosen-reference/matches/BrawlhallaAirE1-m000010-1794808343577.json",
+          "header_sha256": "2c600d60c22544dcf3cf25173f0524c2ce5ea5f561d5a13bac0d39ee1f9226c1",
+          "raw_sha256": "47dca5d5400674e0d223d39444e44e95196e4db006c40449af8edb69245f99aa",
+          "seconds": 11.408,
+          "path_world_units": 3174.3486328634785
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-03/diagnostics/rolling/BrawlhallaAirBoat8/matches/BrawlhallaAirBoat8-m000001-1796400785292.json",
+          "header_sha256": "a41a41b41b7c225ad6b837fd8b807a8d068158f60387f0d566057d4138f366f4",
+          "raw_sha256": "f3942baa4857c4a3b927a7f3b802d9142a766f05dca44ff8d970e12e8b767612",
+          "seconds": 8.096,
+          "path_world_units": 1853.4342644170372
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-00",
+        1
+      ],
+      "stage": "SmallBlackguard",
+      "distance_difference": -408.6670438751469,
+      "selected": false,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0001-validation-chosen-reference/matches/BrawlhallaAirE1-m000010-1794803450023.json",
+          "header_sha256": "9c87210eff0f76760a5b8676ccb968e1c218efc02168e34447736791801ca584",
+          "raw_sha256": "6e02dc6f99753cfc9a5c23a4e21d4b78245c9f99023a1562a9ae389e505faa26",
+          "seconds": 9.28,
+          "path_world_units": 2193.808410382112
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-02/diagnostics/rolling/BrawlhallaAirBoat2/matches/BrawlhallaAirBoat2-m000001-1796400595010.json",
+          "header_sha256": "dde6c00bda6e3f7ef5ebdd84a25534c969f40c6de80a7807fac769d02c28649c",
+          "raw_sha256": "ddb9c7718abbcd360be615d8b4c43b7a353dd189c95a3b934afc8b48f71dc0e1",
+          "seconds": 7.424,
+          "path_world_units": 1785.1413665069651
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-03",
+        1
+      ],
+      "stage": "SmallFangwild",
+      "distance_difference": -273.22170382005197,
+      "selected": false,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0009-remaining-chosen-reference/matches/BrawlhallaAirE1-m000011-1794809483546.json",
+          "header_sha256": "65b435c431ee7f4cad16ae9882aac10e1ff9a623aa55637f1f431fe532e56058",
+          "raw_sha256": "98abe81eab4b93accdb89b0d1408a7d7ea631392595bc6d259fdf59d4b6696d3",
+          "seconds": 10.256,
+          "path_world_units": 1998.0561735800538
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-07/diagnostics/rolling/BrawlhallaAirBoat4/matches/BrawlhallaAirBoat4-m000001-1796401212525.json",
+          "header_sha256": "f67c2bf3ff170146cb5875b0b96ce653c8243c94694bb0af86345a57eb1aa398",
+          "raw_sha256": "bbbabe4af4f2a82ee72a2021ca7a9c767db172ff553248d4609c9cd905071407",
+          "seconds": 7.584,
+          "path_world_units": 1724.8344697600019
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-00",
+        0
+      ],
+      "stage": "SmallBlackguard",
+      "distance_difference": -261.41116431025375,
+      "selected": false,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0001-validation-chosen-reference/matches/BrawlhallaAirE1-m000009-1794803441261.json",
+          "header_sha256": "1fc982981eb4a2becd0504cef053ca666fb921468d32944febd05cc4a1d12a9c",
+          "raw_sha256": "dde9682e3c178f69ab3ce21fac5bd1503c34b7b4e576c3a9c551e6ce434a9b81",
+          "seconds": 8.336,
+          "path_world_units": 1952.6176924933907
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-02/diagnostics/rolling/BrawlhallaAirBoat1/matches/BrawlhallaAirBoat1-m000001-1796400609102.json",
+          "header_sha256": "a0ec1a5767699a22367654b7f617a02307737f8bfc54aeb71abc8acca811f13a",
+          "raw_sha256": "5019526a91d14479ea23aff02bb89aadc4b4b64218375b5ffc891afc00a838c7",
+          "seconds": 7.344,
+          "path_world_units": 1691.206528183137
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-02",
+        1
+      ],
+      "stage": "SmallEnigma",
+      "distance_difference": -225.88547765421185,
+      "selected": true,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0009-remaining-chosen-reference/matches/BrawlhallaAirE1-m000002-1794809197663.json",
+          "header_sha256": "413017bd3d84963054b42139ff4a020680969cff849907e82c2af3328dca5889",
+          "raw_sha256": "88a130c245feb4e931ff94139cddeec3d2d709e8798b6d6808ee1f64fbebd497",
+          "seconds": 8.016,
+          "path_world_units": 2160.8524475261283
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-05/diagnostics/rolling/BrawlhallaAirBoat6/matches/BrawlhallaAirBoat6-m000001-1796400939885.json",
+          "header_sha256": "80bd8e8a6ce6b8005b4ec0c73adec3a9919d5085b9a0708cf2c2e54b4aad9c6a",
+          "raw_sha256": "3e7a8aabe8964272aed574c431a2a23243ea9c7aec5e34aeb38cacbeaea96316",
+          "seconds": 7.68,
+          "path_world_units": 1934.9669698719165
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-02",
+        0
+      ],
+      "stage": "SmallEnigma",
+      "distance_difference": -179.23266829215345,
+      "selected": false,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0009-remaining-chosen-reference/matches/BrawlhallaAirE1-m000001-1794809183312.json",
+          "header_sha256": "816df334959e8e28d6c44f681183748c9cdf592251531e0edecd1d7302c880bf",
+          "raw_sha256": "b66baad56aaafcce7668185312cbee6bca024960079b481926f4c851233fc1bb",
+          "seconds": 8.624,
+          "path_world_units": 2191.23745172217
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-05/diagnostics/rolling/BrawlhallaAirBoat5/matches/BrawlhallaAirBoat5-m000001-1796400921484.json",
+          "header_sha256": "52b4bd99788b0ce7dafd02aa108acb0d4d2a4a08cc83da72b32f41dcd15bdbeb",
+          "raw_sha256": "5b6b3d22cb95b3f817029c5ae38802777a72d490b7d55870a134200c68ebd0ca",
+          "seconds": 7.76,
+          "path_world_units": 2012.0047834300167
+        }
+      ]
+    },
+    {
+      "setup": [
+        "development-1-01",
+        0
+      ],
+      "stage": "SmallDragon",
+      "distance_difference": -166.81171250332886,
+      "selected": false,
+      "players": [
+        {
+          "header": "runs/size-pilot-20261115/comparison/batches/0007-remaining-chosen-reference/matches/BrawlhallaAirE1-m000009-1794808334803.json",
+          "header_sha256": "daccd8ca41fce9a7c0f1c48d878516ae6cc28cbb58269b2447e3f9af413b0760",
+          "raw_sha256": "4009435e4e0b2a2eb0f70aa660ae44fb1de490fc14dac7855cbba7e2595025f2",
+          "seconds": 10.288,
+          "path_world_units": 2150.4599128381988
+        },
+        {
+          "header": "runs/ppo4096-dev-20261204/ppo4096/final-03/diagnostics/rolling/BrawlhallaAirBoat7/matches/BrawlhallaAirBoat7-m000001-1796400792526.json",
+          "header_sha256": "f90e7c24e6a443d64ff901c85a42fd346e2080c03e6e4095387456b0b0dd60c8",
+          "raw_sha256": "e071256ce6dc4d9a938f6b93c8369aca48badb634e365e2a8497ee2de23030a9",
+          "seconds": 7.776,
+          "path_world_units": 1983.64820033487
+        }
+      ]
+    }
+  ],
+  "chosen": {
+    "qualifying_setups": 6,
+    "selected": "final-8-22",
+    "stage": "SmallFangwild",
+    "games": [
+      {
+        "header": "runs/ppo4096-bank-followup-20261202/block-05/ppo4096/final-06/diagnostics/rolling/BrawlhallaAirBoat1/matches/BrawlhallaAirBoat1-m000001-1796271986869.json",
+        "header_sha256": "8f7a2bfa490df72882401ec0fb434b74fa61eb823955d23af2bba67c0d408ab9",
+        "raw_sha256": "3d24944e308c0b31dc41c20b6b90276112fa4c5c99638108f38aedd09deca46d",
+        "slot": 0,
+        "policy_legend": "LORD VRAXX",
+        "opponent": "RED RAPTOR",
+        "seconds": 113.808,
+        "knockouts": [
+          [
+            31.296,
+            true
+          ],
+          [
+            81.616,
+            true
+          ],
+          [
+            113.344,
+            true
+          ]
+        ]
+      },
+      {
+        "header": "runs/ppo4096-bank-followup-20261202/block-05/ppo4096/final-06/diagnostics/rolling/BrawlhallaAirBoat2/matches/BrawlhallaAirBoat2-m000001-1796271731838.json",
+        "header_sha256": "f0d17f19ea61a706bdef3200150324af0c9367177735336c42c412bddda72b92",
+        "raw_sha256": "0166f825828e4d0d2c974a25dad5706aae81c615e8f272f9c0ce02ee960ab14a",
+        "slot": 1,
+        "policy_legend": "RED RAPTOR",
+        "opponent": "LORD VRAXX",
+        "seconds": 174.608,
+        "knockouts": [
+          [
+            41.6,
+            true
+          ],
+          [
+            73.584,
+            false
+          ],
+          [
+            111.184,
+            true
+          ],
+          [
+            151.52,
+            false
+          ],
+          [
+            174.144,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  "respawn": {
+    "header": "runs/ppo4096-bank-followup-20261202/block-03/ppo4096/final-02/diagnostics/rolling/BrawlhallaAirBoat7/matches/BrawlhallaAirBoat7-m000001-1796267725513.json",
+    "header_sha256": "499e2ced6d37092c6f2668d4704e5d34c5a1dd3a01186bc9a6267f3cee5cf5d3",
+    "raw_sha256": "880581aba16ca322822e01082ca0534b1521e128d7e622e88e4d7f5ffdc2c424",
+    "setup": [
+      "final-1-11",
+      1
+    ],
+    "stage": "SmallTemple",
+    "matching_games": 9,
+    "stage_games": 6,
+    "game_outcome": "win",
+    "times_relative_to_match": [
+      [
+        5.984,
+        65.952
+      ],
+      [
+        76.192,
+        480.0
+      ]
+    ],
+    "life1_first_hit_s": 59.967999999999996,
+    "life2_no_hit_s": 403.808
+  }
+}
