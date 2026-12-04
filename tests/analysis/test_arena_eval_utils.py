@@ -160,6 +160,8 @@ def test_baseline_model_pairs() -> None:
 def test_format_gap_cell() -> None:
     """Points print as a total over all games, other metrics per game."""
     gap = {"gap": 0.5, "low": 0.25, "high": 0.75, "significant": True}
-    assert utils.format_gap_cell("match_points", gap, 10) == "+5.0 [+2.5, +7.5]*"
+    assert utils.format_gap_cell("match_points", gap, 10) == "+5.0 [+2.5, +7.5]* "
     gap["significant"] = False
-    assert utils.format_gap_cell("stock_margin", gap, 10) == "+0.50 [+0.25, +0.75] "
+    assert utils.format_gap_cell("stock_margin", gap, 10) == "+0.50 [+0.25, +0.75]  "
+    gap["significant_holm"] = True
+    assert utils.format_gap_cell("stock_margin", gap, 10).endswith("]**")

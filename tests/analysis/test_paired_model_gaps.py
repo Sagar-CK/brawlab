@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 
 import arena_eval_utils as utils
+import numpy as np
 import paired_model_gaps as paired
 import pytest
 
@@ -64,7 +65,8 @@ def test_gap_table_and_json(tmp_path, fake_matches) -> None:
     gaps = paired.pair_gaps_by_level(models, pairs, names, samples=1000)
     lines = utils.gap_table_lines(gaps)
     assert "better vs base" in lines[1] and "+40.0 [" in lines[1]
-    assert lines[1].count("*") == 3
+    assert lines[1].count("*") == 3  # pooled: never "**"
+    assert utils.gap_table_lines(gaps, "Hard")[1].count("**") == 3
     assert "no games" in utils.gap_table_lines(gaps, "Extreme")[1]
 
     out_path = tmp_path / "nested" / "gaps.json"
@@ -72,3 +74,47 @@ def test_gap_table_and_json(tmp_path, fake_matches) -> None:
     saved = json.loads(out_path.read_text())["comparisons"][0]
     assert saved["levels"]["Hard"]["games"] == 100
     assert saved["levels"]["Extreme"] is None
+
+
+def test_holm_adjust_known_values() -> None:
+    """Adjusted values match a hand calculation, stay ordered and stop at 1."""
+    adjusted = paired.holm_adjust([0.01, 0.04, 0.03, 0.005])
+    assert adjusted == pytest.approx([0.03, 0.06, 0.06, 0.02])
+    assert paired.holm_adjust([0.9, 0.8]) == [1.0, 1.0]
+    assert paired.holm_adjust([]) == []
+
+
+def test_sign_flip_known_values() -> None:
+    """p-values match exact enumeration; no difference gives 1."""
+    diffs = np.array([np.ones(6), np.zeros(6), [1.0, -1, 1, -1, 1, -1]])
+    p_values = paired.sign_flip_p_values(diffs, samples=50_000)
+    assert p_values[0] == pytest.approx(2 / 2**6, abs=0.003)  # all flips agree
+    assert p_values[1] == p_values[2] == 1.0
+    strong = paired.sign_flip_p_values(np.ones((1, 50)), samples=999)
+    assert strong[0] == pytest.approx(1 / 1000)  # never exactly 0
+
+
+def test_sign_flip_false_positive_rate() -> None:
+    """Equal models are flagged about 5% of the time at the 0.05 level."""
+    rng = np.random.default_rng(1)
+    diffs = rng.normal(size=(1000, 50))  # 1,000 independent null experiments
+    p_values = paired.sign_flip_p_values(diffs, samples=4000)
+    assert 0.03 < (p_values < 0.05).mean() < 0.07
+
+
+def test_holm_family_is_single_levels_by_metrics(fake_matches) -> None:
+    """The family is played levels x metrics; pooled and unplayed are excluded."""
+    baseline = {**fake_matches(LOSSES * 20, 6), **fake_matches(LOSSES * 20, 7)}
+    model = {**fake_matches(WINS * 20, 6), **fake_matches(LOSSES * 20, 7)}
+    names = {6: "Hard", 7: "Extreme", 8: "Chosen"}
+    [pair] = paired.pair_gaps_by_level(
+        {"base": baseline, "new": model}, [("base", "new")], names, samples=2000
+    )
+    hard, extreme = pair["levels"]["Hard"], pair["levels"]["Extreme"]
+    for metric in utils.PER_MATCH_METRICS:
+        assert hard[metric]["holm_family_size"] == 6
+        assert hard[metric]["p_holm"] >= hard[metric]["p_value"]
+        assert hard[metric]["significant_holm"]
+        assert not extreme[metric]["significant_holm"]
+        assert "p_holm" not in pair["levels"]["All levels"][metric]
+    assert pair["levels"]["Chosen"] is None

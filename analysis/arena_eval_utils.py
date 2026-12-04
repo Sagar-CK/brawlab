@@ -66,6 +66,9 @@ Z_SCORE_95 = 1.959964
 # Width of one metric's column in the printed gap table.
 GAP_COLUMN_WIDTH = 28
 
+# Adjusted p-values below this are marked significant.
+SIGNIFICANCE_LEVEL = 0.05
+
 # Resamples for the bootstrap ranges, as in the README's intervals.
 BOOTSTRAP_SAMPLES = 50_000
 
@@ -439,17 +442,21 @@ def format_gap_cell(metric: str, metric_gap: MetricGap, games: int) -> str:
 
     Args:
         metric: A key of PER_MATCH_METRICS.
-        metric_gap: That metric's per-game "gap", "low", "high" and "significant".
+        metric_gap: That metric's per-game "gap", "low", "high" and "significant",
+            and "significant_holm" if adjusted for multiple comparisons.
         games: Games per model; points are shown as a total over these games.
 
     Returns:
-        A string such as "+14.5 [+2.5, +26.5]*", ending in "*" when the gap is
-        significant.
+        A string such as "+14.5 [+2.5, +26.5]*", ending in "**" when the gap is
+        significant after adjustment, else "*" when its range excludes 0.
     """
     scale = games if metric == "match_points" else 1
     decimals = METRIC_DECIMALS[metric]
     gap, low, high = (metric_gap[key] * scale for key in ("gap", "low", "high"))
-    significance_mark = "*" if metric_gap["significant"] else " "
+    if metric_gap.get("significant_holm"):
+        significance_mark = "**"
+    else:
+        significance_mark = "* " if metric_gap["significant"] else "  "
     return (
         f"{gap:+.{decimals}f} [{low:+.{decimals}f}, {high:+.{decimals}f}]"
         f"{significance_mark}"
