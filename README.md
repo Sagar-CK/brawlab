@@ -68,9 +68,55 @@ For a view of the earlier checkpoints, this short position replay follows Kor vs
 
 In a separate 256-game self-play pilot, the policy starts at PPO 4,096 and trains against a frozen copy of that checkpoint. The tracker records the learner’s training returns and completed updates. [Self-play pilot](https://forge.coreweave.com/wandb/sagarck/brawl-lab/runs/sp256aud)
 
+## Which decisions changed?
+
+The trained policy attacks when the opponent is close and leaves the ground less often. We chose every measure on the 70 development games, then applied it unchanged to the 700-game bank. [Measures](experiments/interpretability-20261203/behavior.py) · [Estimates and intervals](docs/figures/interpretability-20261203/review.json)
+
+![Opponent positions at the start of each attack for imitation and PPO 4,096, with the share of attacks that land and the time in the air at each checkpoint](docs/figures/interpretability-20261203/fights.png)
+
+**Figure 5. Where attacks start and how often they land.** Each dot is one attack in the 100 bank games against Chosen. It marks where the opponent was when the attack started, relative to the policy’s fighter, which is drawn to scale and facing right. Positions are in game units, and the stage floor in Figure 1 is 1,870 units wide. An attack lands when the opponent registers a hit before the move ends. The grids cover all seven difficulties, with the games per checkpoint in brackets.
+
+Across the bank, 36.0% of imitation’s attacks landed and 64.2% of PPO 4,096’s, a gain of 28.1 points (95% interval +27.1 to +29.2). Attacks per minute rose from 17.8 to 21.6, and the share started within 300 units of the opponent rose from 34.2% to 48.6%.
+
+Time in the air fell from 58.9% to 33.9% (−25.0 points, −26.8 to −23.2). Imitation was hit 28.4 times per minute in the air and 11.3 on the ground, or 21.3 overall, and PPO 4,096 was hit 12.7 times per minute. Imitation’s two rates at PPO 4,096’s time in the air would give 17.1, so the split between air and ground covers about half of the difference. Most of the rest is on the ground, where the rate fell to 5.9.
+
+The last 2,048 games left the landing rate where it was (−0.3 points, −1.2 to +0.5). Time in the air rose by 6.2 points (+5.1 to +7.3), while hits per minute in the air fell from 31.3 to 26.1.
+
+We also asked whether the policy got better at returning to the stage and at taking weapons. A trip off the stage is a stretch in the air with no fixed floor below the fighter. PPO 4,096 made 7.1 trips per minute against imitation’s 9.7 and lost the life on 3.5% of them against 5.6% (−2.0 points, −2.6 to −1.5). We corrected this measure once after reading the bank, because the first version misplaced moving platforms. The rates moved by at most 0.4 trips per minute and 0.2 points.
+
+Unarmed and within 100 units of a weapon, PPO 2,048 picked it up on 45.5% of visits, no clear change from imitation’s 47.5% (−2.0, −6.1 to +2.1). PPO 4,096 picked it up on 58.7% (+11.2, +7.4 to +15.0).
+
+## What does the policy respond to?
+
+The counts above compare different games, because each checkpoint reaches its own positions. To compare decisions on the same inputs, we gave all eight checkpoints every tick of the 140 development games played by imitation and by PPO 2,048, each with its recorded 32 ticks of history. On 20 audited games, the rebuilt inputs equal those captured during play, and the recomputed probabilities agree with the logged ones to within 0.03 percentage points. [Audit](docs/figures/interpretability-20261203/audit.json)
+
+At ticks where the fighter is free to act (not in a move, dodge or stun) and a button is up, we read the probability that the next input presses it. On the ground within 300 units of the opponent, imitation presses attack (Light or Heavy) with probability 5.9% per tick and PPO 4,096 with 12.2%. Beyond 600 units the two give 0.45% and 0.19%.
+
+Jump from the ground falls from 1.7% to 0.6% per tick over all distances, and stays at 2.9% within 300 units. In the air within 300 units, attack rises from 0.7% to 4.2%. It was still rising at the last checkpoint, from 3.1% at PPO 2,048.
+
+Those positions differ in more than distance, so we edited that one input. We took moments where both fighters stand on the same floor, the policy’s fighter is free with Light, Heavy, Jump and Dodge up, and the floor has room for the opponent at every edited distance. That holds on 3.4% of the ticks its fighter is alive in these games.
+
+Through the 32-tick history we slid the recorded opponent sideways so that it ends 100 to 800 units away, and left everything else as recorded. No game was played from an edited history. The curves describe the policy’s output and make no claim about how a fight would have continued.
+
+![A game frame with rings at six distances from the policy’s fighter, beside the probability of pressing attack and Jump at each edited opponent distance for eight checkpoints](docs/figures/interpretability-20261203/decisions.png)
+
+**Figure 6. The same moments with the opponent moved in the input.** The frame is from the game in Figure 1, where PPO 1,024 plays Petra and Lin Fei stands 1,263 units away. Rings mark the six distances the edit gives Lin Fei. The curves give the probability that the next input presses attack or Jump, averaged over 2,310 moments from 126 of the 140 games, at most one every two seconds. Gray is imitation and blue is PPO 4,096, with 95% intervals as bands. The thin lines, darker with more training, are the six checkpoints between them. [Edit](experiments/interpretability-20261203/edits.py) · [Drawn moment](docs/figures/interpretability-20261203/moment.json)
+
+With the opponent placed 100 units away, PPO 4,096 presses attack with probability 13.5% per tick, against 6.5% for imitation (ratio 2.07, 95% interval 1.92 to 2.25). The rise was in place after 256 games (12.5%), and at 800 units both stay below 1%. Imitation presses Jump at 1.5% to 2.2% whatever the distance, while PPO 4,096 goes from 3.0% at 100 units to 0.3% at 800 units, 0.14 times imitation’s (0.10 to 0.19).
+
+The averages hide a response that is close to all-or-nothing. At 100 units PPO 4,096 gives attack more than half of the probability in 13.4% of moments, and imitation in 6.0%. In the filmed moment with the largest response, the one we drew, PPO 4,096 gives attack 0.001% as recorded and 99.8% with Lin Fei at the nearest ring, where imitation gives 1.8%.
+
+Most of the rise comes from moments where the fighter already holds a direction toward the opponent. There imitation presses attack at 100 units with probability 0.5% and PPO 4,096 with 11.9%, against 14.7% and 19.9% with no direction held.
+
+We froze the rule and ran it on 84 bank games, a third of them played by PPO 4,096. Attack at 100 units went from 7.8% to 14.7% (ratio 1.87, 1.68 to 2.11) and Jump at 800 units from 2.2% to 0.4%. On the games PPO 4,096 played itself, the two checkpoints give 4.6% and 13.8%.
+
+One development result did not repeat. PPO 4,096’s attack probability at 800 units was 0.72 times imitation’s on the development games (0.60 to 0.82) and 0.94 times on the bank (0.72 to 1.11).
+
 ## Data and reproduction
 
 The [original per-game scores](docs/figures/final-test-20261130/matches.csv) and the [4,096-game checkpoint’s scores](docs/figures/reopened-bank/ppo4096-matches.csv) join on `setup_id` and `policy_slot`. The [evaluation plan](experiments/ppo4096-followup-20261202/evaluation.json) pins the checkpoint, fixture bank and original scores by SHA-256. The [audit](experiments/ppo4096-followup-20261202/report_bank.py) checks the archived recordings and computes the paired intervals.
+
+The decision study publishes its [per-game counts](docs/figures/interpretability-20261203/fights-bank.csv), the [edited-input sums](docs/figures/interpretability-20261203/edits.csv) and the [sums on the unedited recordings](docs/figures/interpretability-20261203/recorded.csv). Its [scripts](experiments/interpretability-20261203/common.py) read the private recordings and weights.
 
 To rebuild the figures from the included data, run these commands with uv from the repository root.
 
@@ -80,6 +126,8 @@ uv run --no-project --with matplotlib --with numpy python docs/figures/reopened-
 uv run --no-project --with matplotlib --with numpy python docs/figures/ppo-20261128/plot.py
 uv run --no-project --with matplotlib --with numpy python docs/figures/ppo-20261128/damage_by_bot.py
 uv run --no-project --with matplotlib --with numpy python docs/figures/damage-by-stage/build.py --plot
+uv run --no-project --with numpy python docs/figures/interpretability-20261203/review.py
+uv run --no-project --with matplotlib --with numpy python docs/figures/interpretability-20261203/plot.py
 ```
 
 The repository includes the [policy and training code](brawl_lab/), [experiment schedules](experiments/) and [tests](tests/). Playing new matches requires the private game setup and model weights. The game assets and raw recordings are also kept separately.
