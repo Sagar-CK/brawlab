@@ -1,13 +1,14 @@
-r"""Win rates and model gaps combined over several training runs, with 95% ranges.
+r"""Points rates and model gaps combined over several training runs, with 95% ranges.
 
 Training the same model twice gives two different policies, and they can score quite
 differently. Each model here has several training runs (for example 3 seeds), and
-every run is evaluated on the same schedule of matches.
+every run plays the same setups from both fighter slots.
 
 The combined number is the plain average over runs. The 95% range covers two kinds
 of luck, using a two-level bootstrap, repeated many times:
-    1. match luck: draw the schedule's matches with replacement (the same draw for
-       every run and model, so comparisons stay paired by match);
+    1. match luck: draw setups with replacement within each bot level, keeping both
+       slots together (the same draw for every run and model, so comparisons stay
+       paired by setup);
     2. training luck: draw each model's training runs with replacement.
 The middle 95% of the resampled results is the range. A model whose runs disagree
 gets a wider range than one whose runs agree, even when both average the same.
@@ -16,14 +17,13 @@ With a single run per model, only match luck is covered, as in paired_model_gaps
 the script says so.
 
 Usage:
-    uv run python analysis/multi_run_comparison.py \\
-        att05=runs/arena/att05-seed1 att05=runs/arena/att05-seed2 \\
-        sft2-att05=runs/arena/sft2-att05-seed1 sft2-att05=runs/arena/sft2-att05-seed2 \\
-        [--all-pairs] [--out runs.json]
+    uv run --no-project --with numpy python analysis/multi_run_comparison.py \
+        imitation=seed1.csv@imitation imitation=seed2.csv@imitation \
+        ppo=seed1.csv@ppo ppo=seed2.csv@ppo [--all-pairs] [--out runs.json]
 
 Repeat a model's name once per training run. Within one run, a comma-separated list
-of folders pools several evaluation schedules, as in the other scripts. The first
-model is the baseline; --all-pairs compares every pair instead.
+of sources is pooled; sources are described in paired_model_gaps.py. The first model
+is the baseline; --all-pairs compares every pair instead.
 """
 
 from __future__ import annotations
@@ -43,156 +43,122 @@ from arena_eval_utils import (
     PER_MATCH_METRICS,
     ModelMatches,
     PairGapsByLevel,
+    SetupsByLevel,
     add_all_pairs_argument,
     add_models_argument,
     add_out_argument,
     baseline_model_pairs,
     bot_level_groups,
+    common_setups,
+    draw_setup_weights,
     gap_table_lines,
     load_arena_matches,
+    percentile_range,
     save_json,
+    setup_values,
 )
 
-# One model's training runs, each with its complete matches.
+# One model's training runs, each with all its games.
 ModelRuns = list[ModelMatches]
-# A (schedule seed, bot level) key that identifies one match of the schedule.
-MatchKey = tuple[int, int]
-# Per-run and combined win rates of one model at one group of bot levels.
-CombinedWinRate = dict[str, Any]
+# Per-run and combined points rates of one model at one group of bot levels.
+CombinedPoints = dict[str, Any]
 
-# Width of one training run's column in the printed win-rate table.
+# Width of one training run's column in the printed points-rate table.
 RUN_COLUMN_WIDTH = 8
 
 
 def group_runs_by_model(
     model_arguments: list[tuple[str, str]],
 ) -> dict[str, list[str]]:
-    """Group NAME=DIR arguments by model name: each repeat of a name is one run.
+    """Group NAME=SOURCE arguments by model name: each repeat of a name is one run.
 
     Args:
-        model_arguments: (model name, folders) tuples, as
+        model_arguments: (model name, sources) tuples, as
             arena_eval_utils.parse_model_argument returns them.
 
     Returns:
-        Model name -> the folders of each of its training runs, in the order given.
+        Model name -> the sources of each of its training runs, in the order given.
         Models keep the order in which their names first appear.
     """
-    folders_by_model: dict[str, list[str]] = {}
-    for model, folders in model_arguments:
-        folders_by_model.setdefault(model, []).append(folders)
-    return folders_by_model
+    sources_by_model: dict[str, list[str]] = {}
+    for model, sources in model_arguments:
+        sources_by_model.setdefault(model, []).append(sources)
+    return sources_by_model
 
 
 def load_runs_by_model(
-    folders_by_model: dict[str, list[str]],
+    sources_by_model: dict[str, list[str]],
 ) -> dict[str, ModelRuns]:
-    """Load the matches of every training run of every model.
+    """Load the games of every training run of every model.
 
     Args:
-        folders_by_model: The output of group_runs_by_model.
+        sources_by_model: The output of group_runs_by_model.
 
     Returns:
         Model name -> one ModelMatches per training run.
     """
     return {
-        model: [load_arena_matches(folders) for folders in run_folders]
-        for model, run_folders in folders_by_model.items()
+        model: [load_arena_matches(sources) for sources in run_sources]
+        for model, run_sources in sources_by_model.items()
     }
 
 
-def shared_match_keys(runs: ModelRuns, levels: list[int]) -> list[MatchKey]:
-    """Find the matches that every given run played, at some bot levels.
-
-    Args:
-        runs: Training runs, possibly of several models.
-        levels: Bot levels to include.
-
-    Returns:
-        The shared (schedule seed, bot level) keys, sorted so bootstrap draws are
-        reproducible.
-    """
-    keys = set.intersection(*(set(run) for run in runs)) if runs else set()
-    return sorted(key for key in keys if key[1] in levels)
-
-
-def metric_matrix(runs: ModelRuns, keys: list[MatchKey], metric: str) -> np.ndarray:
-    """Tabulate one metric for every run and match.
+def metric_matrix(runs: ModelRuns, setups: SetupsByLevel, metric: str) -> np.ndarray:
+    """Tabulate one metric for every run and setup.
 
     Args:
         runs: One model's training runs.
-        keys: The matches to include, all played by every run.
+        setups: The setups per level, played by every run.
         metric: A key of arena_eval_utils.PER_MATCH_METRICS.
 
     Returns:
-        An array of shape (runs, matches) with the metric's per-match values.
+        An array of shape (runs, setups), averaged over fighter slots.
     """
-    per_match_value = PER_MATCH_METRICS[metric]
-    return np.array([[per_match_value(run[key]) for key in keys] for run in runs])
+    return np.array([setup_values(run, setups, metric) for run in runs])
 
 
-def draw_bootstrap_indices(
-    rng: np.random.Generator, matches: int, runs_per_model: list[int], samples: int
-) -> tuple[np.ndarray, list[np.ndarray]]:
-    """Draw the resampled matches and runs for every bootstrap sample.
+def draw_run_indices(
+    rng: np.random.Generator, runs_per_model: list[int], samples: int
+) -> list[np.ndarray]:
+    """Draw the resampled training runs for every bootstrap sample.
 
     Args:
         rng: Random generator.
-        matches: Number of shared matches.
         runs_per_model: Number of training runs of each model in the comparison.
         samples: Number of bootstrap samples.
 
     Returns:
-        (match indices of shape (samples, matches), one array of run indices of
-        shape (samples, runs) per model). The match draw is shared by all models.
+        One array of run indices of shape (samples, runs) per model.
     """
-    match_indices = rng.integers(0, matches, size=(samples, matches))
-    run_indices = [
-        rng.integers(0, runs, size=(samples, runs)) for runs in runs_per_model
-    ]
-    return match_indices, run_indices
+    return [rng.integers(0, runs, size=(samples, runs)) for runs in runs_per_model]
 
 
 def resampled_means(
-    values: np.ndarray, match_indices: np.ndarray, run_indices: np.ndarray
+    values: np.ndarray, setup_weights: np.ndarray, run_indices: np.ndarray
 ) -> np.ndarray:
-    """Average a (runs, matches) table over resampled matches, then resampled runs.
+    """Average a (runs, setups) table over resampled setups, then resampled runs.
 
     Args:
-        values: One model's metric values, shape (runs, matches).
-        match_indices: Resampled match indices, shape (samples, matches).
+        values: One model's metric values, shape (runs, setups).
+        setup_weights: Output of arena_eval_utils.draw_setup_weights, shape
+            (samples, setups).
         run_indices: Resampled run indices, shape (samples, runs).
 
     Returns:
         One mean per bootstrap sample, shape (samples,).
     """
-    # Each run's mean over the resampled matches: shape (runs, samples).
-    run_means = values[:, match_indices].mean(axis=2)
-    # For sample b, pick the runs drawn for b: shape (samples, runs).
-    samples = np.arange(match_indices.shape[0])[:, None]
-    picked_run_means = run_means[run_indices, samples]
-    return picked_run_means.mean(axis=1)
+    # Each run's mean over the resampled setups: shape (samples, runs).
+    run_means = setup_weights @ values.T
+    return np.take_along_axis(run_means, run_indices, axis=1).mean(axis=1)
 
 
-def percentile_range(resampled: np.ndarray) -> tuple[float, float]:
-    """Take the middle 95% of bootstrap results.
-
-    Args:
-        resampled: One result per bootstrap sample.
-
-    Returns:
-        The (2.5th, 97.5th) percentiles.
-    """
-    low, high = np.percentile(resampled, [2.5, 97.5])
-    return float(low), float(high)
-
-
-def combined_win_rate(
+def combined_points(
     runs: ModelRuns,
     levels: list[int],
     samples: int = BOOTSTRAP_SAMPLES,
     seed: int = BOOTSTRAP_SEED,
-) -> CombinedWinRate | None:
-    """Combine one model's win rate over its training runs, with a 95% range.
+) -> CombinedPoints | None:
+    """Combine one model's points rate over its training runs, with a 95% range.
 
     Args:
         runs: The model's training runs.
@@ -201,25 +167,24 @@ def combined_win_rate(
         seed: Random seed, so the result is reproducible.
 
     Returns:
-        A dict with "runs", "matches" (shared by all runs), "per_run" (each run's win
-        rate), "win_rate" (their average), "low" and "high". None when the runs share
-        fewer than 2 matches.
+        A dict with "runs", "games" (per run), "per_run" (each run's
+        points rate), "points_rate" (their average), "low" and "high". None when no run
+        played these levels.
     """
-    keys = shared_match_keys(runs, levels)
-    if len(keys) < 2:
+    setups = common_setups(runs, levels)
+    if not setups:
         return None
 
-    wins = metric_matrix(runs, keys, "win_rate")
+    points = metric_matrix(runs, setups, "match_points")
     rng = np.random.default_rng(seed)
-    match_indices, (run_indices,) = draw_bootstrap_indices(
-        rng, len(keys), [len(runs)], samples
-    )
-    low, high = percentile_range(resampled_means(wins, match_indices, run_indices))
+    weights = draw_setup_weights(rng, setups, samples)
+    (run_indices,) = draw_run_indices(rng, [len(runs)], samples)
+    low, high = percentile_range(resampled_means(points, weights, run_indices))
     return {
         "runs": len(runs),
-        "matches": len(keys),
-        "per_run": wins.mean(axis=1).tolist(),
-        "win_rate": float(wins.mean()),
+        "games": 2 * points.shape[1],
+        "per_run": points.mean(axis=1).tolist(),
+        "points_rate": float(points.mean()),
         "low": low,
         "high": high,
     }
@@ -242,32 +207,33 @@ def gaps_across_runs(
         seed: Random seed, so the result is reproducible.
 
     Returns:
-        A dict with "matches" (shared by every run of both models), "baseline_runs",
+        A dict with "games" (per run), "baseline_runs",
         "model_runs", and one entry per metric in PER_MATCH_METRICS holding "gap"
         (model average minus baseline average), "low", "high" and "significant".
-        None when fewer than 2 matches are shared.
+        None when no run played these levels.
     """
-    keys = shared_match_keys(baseline_runs + model_runs, levels)
-    if len(keys) < 2:
+    setups = common_setups(baseline_runs + model_runs, levels)
+    if not setups:
         return None
 
     rng = np.random.default_rng(seed)
     # One draw for all metrics, so each metric sees the same resampled experiments.
-    match_indices, (baseline_run_indices, model_run_indices) = draw_bootstrap_indices(
-        rng, len(keys), [len(baseline_runs), len(model_runs)], samples
+    weights = draw_setup_weights(rng, setups, samples)
+    baseline_run_indices, model_run_indices = draw_run_indices(
+        rng, [len(baseline_runs), len(model_runs)], samples
     )
 
     gaps: dict[str, Any] = {
-        "matches": len(keys),
+        "games": 2 * weights.shape[1],
         "baseline_runs": len(baseline_runs),
         "model_runs": len(model_runs),
     }
     for metric in PER_MATCH_METRICS:
-        baseline_values = metric_matrix(baseline_runs, keys, metric)
-        model_values = metric_matrix(model_runs, keys, metric)
+        baseline_values = metric_matrix(baseline_runs, setups, metric)
+        model_values = metric_matrix(model_runs, setups, metric)
         resampled_gaps = resampled_means(
-            model_values, match_indices, model_run_indices
-        ) - resampled_means(baseline_values, match_indices, baseline_run_indices)
+            model_values, weights, model_run_indices
+        ) - resampled_means(baseline_values, weights, baseline_run_indices)
         low, high = percentile_range(resampled_gaps)
         gaps[metric] = {
             "gap": float(model_values.mean() - baseline_values.mean()),
@@ -279,12 +245,12 @@ def gaps_across_runs(
     return gaps
 
 
-def combined_win_rates_by_level(
+def combined_points_by_level(
     runs_by_model: dict[str, ModelRuns],
     level_names: dict[int, str] = BOT_LEVEL_NAMES,
     samples: int = BOOTSTRAP_SAMPLES,
-) -> dict[str, dict[str, CombinedWinRate | None]]:
-    """Combine every model's win rate over its runs, per group of bot levels.
+) -> dict[str, dict[str, CombinedPoints | None]]:
+    """Combine every model's points rate over its runs, per group of bot levels.
 
     Args:
         runs_by_model: Each model's training runs, keyed by model name.
@@ -292,12 +258,12 @@ def combined_win_rates_by_level(
         samples: Number of bootstrap samples.
 
     Returns:
-        Model name -> level group label -> the output of combined_win_rate.
+        Model name -> level group label -> the output of combined_points.
     """
     groups = bot_level_groups(level_names)
     return {
         model: {
-            label: combined_win_rate(runs, levels, samples) for label, levels in groups
+            label: combined_points(runs, levels, samples) for label, levels in groups
         }
         for model, runs in runs_by_model.items()
     }
@@ -338,34 +304,34 @@ def gaps_across_runs_by_level(
     ]
 
 
-def combined_win_rate_table_lines(
-    win_rates: dict[str, dict[str, CombinedWinRate | None]],
+def combined_points_table_lines(
+    points: dict[str, dict[str, CombinedPoints | None]],
     label: str = ALL_LEVELS_LABEL,
 ) -> list[str]:
-    """Build the printed table of per-run and combined win rates for one level group.
+    """Build the printed table of per-run and combined points rates for one level group.
 
     Args:
-        win_rates: The output of combined_win_rates_by_level.
+        points: The output of combined_points_by_level.
         label: The level group to show, for example "All levels" or "Hard".
 
     Returns:
         The table's lines: a header, then one line per model.
     """
-    # Results for this level group, skipping models with too few shared matches.
+    # Results for this level group, skipping models with no games.
     results = [
-        result for levels in win_rates.values() if (result := levels[label]) is not None
+        result for levels in points.values() if (result := levels[label]) is not None
     ]
     most_runs = max((len(result["per_run"]) for result in results), default=0)
-    name_width = max((len(model) for model in win_rates), default=0) + 2
+    name_width = max((len(model) for model in points), default=0) + 2
 
     run_headers = "".join(
         f"{f'Run {i}':>{RUN_COLUMN_WIDTH}}" for i in range(1, most_runs + 1)
     )
-    lines = [f"{'':<{name_width}}{run_headers}   Combined [95% range] (matches)"]
-    for model, levels in win_rates.items():
+    lines = [f"{'':<{name_width}}{run_headers}   Combined [95% range] (games)"]
+    for model, levels in points.items():
         result = levels[label]
         if result is None:
-            lines.append(f"{model:<{name_width}}  too few shared matches")
+            lines.append(f"{model:<{name_width}}  no games")
             continue
         per_run = "".join(
             f"{rate:>{RUN_COLUMN_WIDTH}.0%}" for rate in result["per_run"]
@@ -373,8 +339,8 @@ def combined_win_rate_table_lines(
         # Models with fewer runs get blank cells, so the Combined column lines up.
         padding = " " * RUN_COLUMN_WIDTH * (most_runs - len(result["per_run"]))
         combined = (
-            f"{result['win_rate']:.0%} [{result['low'] * 100:.0f}-{result['high']:.0%}]"
-            f" ({result['matches']})"
+            f"{result['points_rate']:.0%} [{result['low'] * 100:.0f}-{result['high']:.0%}]"
+            f" ({result['games']})"
         )
         lines.append(f"{model:<{name_width}}{per_run}{padding}   {combined}")
     return lines
@@ -383,11 +349,11 @@ def combined_win_rate_table_lines(
 def main() -> None:
     """Parse the command line, print both tables and optionally save them."""
     parser = argparse.ArgumentParser(
-        description="Win rates and gaps combined over several training runs."
+        description="Points rates and gaps combined over several training runs."
     )
     add_models_argument(
         parser,
-        "a model's name and one training run's arena folder(s); repeat the name "
+        "a model's name and one training run's results; repeat the name "
         "once per run; the first model is the baseline",
     )
     add_all_pairs_argument(parser)
@@ -397,9 +363,9 @@ def main() -> None:
     runs_by_model = load_runs_by_model(group_runs_by_model(args.models))
     single_run_models = [m for m, runs in runs_by_model.items() if len(runs) == 1]
 
-    win_rates = combined_win_rates_by_level(runs_by_model)
-    print(f"Win rate per training run, {ALL_LEVELS_LABEL.lower()}")
-    print("\n".join(combined_win_rate_table_lines(win_rates)))
+    points = combined_points_by_level(runs_by_model)
+    print(f"Points rate per training run, {ALL_LEVELS_LABEL.lower()}")
+    print("\n".join(combined_points_table_lines(points)))
 
     all_pair_gaps: list[PairGapsByLevel] = []
     if len(runs_by_model) > 1:
@@ -423,7 +389,7 @@ def main() -> None:
             {
                 "confidence": 0.95,
                 "interval": f"two-level bootstrap, {BOOTSTRAP_SAMPLES} samples",
-                "models": win_rates,
+                "models": points,
                 "comparisons": all_pair_gaps,
             },
             args.out,

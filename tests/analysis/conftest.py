@@ -6,7 +6,7 @@ this file before the test modules, so tests can import the scripts the same way,
 for example `import win_rate_ranges`.
 """
 
-import json
+import csv
 import sys
 from collections.abc import Callable
 from pathlib import Path
@@ -22,39 +22,50 @@ if str(ANALYSIS_DIR) not in sys.path:
 
 
 @pytest.fixture
-def write_fake_report() -> Callable[..., None]:
-    """Provide a function that writes a fake arena report.json.
+def fake_matches() -> Callable[..., dict[tuple[str, int], dict[str, Any]]]:
+    """Provide a function that builds one model's games.
 
     Returns:
-        A function write(folder, wins_per_level, matches_per_level=30). Each level
-        gets matches_per_level complete matches with seeds 0, 1, 2, ...; the first
-        `wins` of them are wins and the rest are losses. One crashed match and one
-        unfinished match are added as well, which the loader must skip.
+        A function build(outcomes, level=6): one setup per entry of outcomes, each
+        entry being its (slot 0, slot 1) outcomes. A win has net damage +100 and
+        stock margin +2, a loss the opposite, a draw 0.
     """
 
-    def write(
-        folder: Path, wins_per_level: dict[int, int], matches_per_level: int = 30
-    ) -> None:
-        """Write the fake report.json into a new folder.
-
-        Args:
-            folder: Folder to create; report.json is written inside it.
-            wins_per_level: Number of wins for each bot level.
-            matches_per_level: Number of complete matches per level.
-        """
-        matches: list[dict[str, Any]] = [
-            {
-                "seed": seed,
+    def build(
+        outcomes: list[tuple[str, str]], level: int = 6
+    ) -> dict[tuple[str, int], dict[str, Any]]:
+        sign = {"win": 1, "draw": 0, "loss": -1}
+        return {
+            (f"s{level}-{index:03d}", slot): {
+                "setup_id": f"s{level}-{index:03d}",
+                "policy_slot": slot,
+                "seed": index,
                 "level": level,
-                "complete": True,
-                "outcome": "win" if seed < wins else "loss",
+                "outcome": outcome,
+                "stocks_taken": 1 + sign[outcome],
+                "stocks_lost": 1 - sign[outcome],
+                "damage_dealt": 200.0 + 50 * sign[outcome],
+                "damage_taken": 200.0 - 50 * sign[outcome],
             }
-            for level, wins in wins_per_level.items()
-            for seed in range(matches_per_level)
-        ]
-        matches.append({"seed": 999, "level": 6, "error": "crashed"})
-        matches.append({"seed": 998, "level": 6, "complete": False, "outcome": "loss"})
-        folder.mkdir()
-        (folder / "report.json").write_text(json.dumps({"matches": matches}))
+            for index, pair in enumerate(outcomes)
+            for slot, outcome in enumerate(pair)
+        }
+
+    return build
+
+
+@pytest.fixture
+def write_csv() -> Callable[..., None]:
+    """Provide a function that writes game rows to a CSV file.
+
+    Returns:
+        A function write(path, rows).
+    """
+
+    def write(path: Path, rows: list[dict[str, Any]]) -> None:
+        with path.open("w", newline="") as stream:
+            writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+            writer.writeheader()
+            writer.writerows(rows)
 
     return write
