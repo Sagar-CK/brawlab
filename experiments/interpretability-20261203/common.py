@@ -130,6 +130,8 @@ class Game:
             assert [str(n) for n in z["platform_fields"]][:4] == ["present", "plat_id", "x", "y"]
             self.platforms = np.nan_to_num(z["platforms"])
         self.alive = self.present & (self.life_state == 0)
+        # A grab attack holds its victim in life state 6 for up to 21 ticks without taking the life.
+        self.in_play = self.alive | (self.present & (self.life_state == 6))
         self.stage = v5.norm(self.report["stage"])
 
     def item(self, name):

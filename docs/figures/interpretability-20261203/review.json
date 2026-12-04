@@ -14,44 +14,44 @@
       "interval": [30.67, 35.418]
      },
      "airborne_percent": {
-      "value": 58.406,
-      "interval": [56.45, 60.261]
+      "value": 58.47,
+      "interval": [56.522, 60.322]
      },
      "attacks_per_minute": {
-      "value": 17.584,
-      "interval": [16.316, 18.961]
+      "value": 17.546,
+      "interval": [16.285, 18.916]
      },
      "jumps_per_minute": {
-      "value": 52.157,
-      "interval": [49.65, 54.515]
+      "value": 52.048,
+      "interval": [49.543, 54.408]
      },
      "hits_taken_per_minute": {
-      "value": 21.226,
-      "interval": [19.229, 23.513]
+      "value": 22.263,
+      "interval": [20.393, 24.47]
      },
      "hits_taken_per_airborne_minute": {
-      "value": 28.705,
-      "interval": [25.588, 32.386]
+      "value": 30.111,
+      "interval": [27.087, 33.708]
      },
      "hits_taken_per_grounded_minute": {
-      "value": 10.724,
-      "interval": [9.709, 11.76]
+      "value": 11.214,
+      "interval": [10.262, 12.179]
      },
      "excursions_per_minute": {
-      "value": 10.249,
-      "interval": [9.215, 11.201]
+      "value": 10.136,
+      "interval": [9.112, 11.086]
      },
      "excursions_lost_percent": {
-      "value": 5.299,
-      "interval": [4.192, 6.64]
+      "value": 4.073,
+      "interval": [3.488, 4.841]
      },
      "weapon_pickups_percent": {
       "value": 44.295,
       "interval": [38.011, 51.409]
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 21.226,
-      "interval": [19.229, 23.513]
+      "value": 22.263,
+      "interval": [20.393, 24.47]
      }
     },
     "32": {
@@ -72,67 +72,67 @@
       }
      },
      "airborne_percent": {
-      "value": 60.269,
-      "interval": [58.61, 61.969],
+      "value": 60.335,
+      "interval": [58.685, 62.029],
       "change_from_imitation": {
-       "value": 1.863,
-       "interval": [0.722, 3.015]
+       "value": 1.865,
+       "interval": [0.726, 3.018]
       }
      },
      "attacks_per_minute": {
-      "value": 21.287,
-      "interval": [19.97, 22.732],
+      "value": 21.24,
+      "interval": [19.93, 22.669],
       "change_from_imitation": {
-       "value": 3.703,
-       "interval": [2.802, 4.563]
+       "value": 3.694,
+       "interval": [2.796, 4.55]
       }
      },
      "jumps_per_minute": {
-      "value": 54.381,
-      "interval": [51.87, 56.695],
+      "value": 54.269,
+      "interval": [51.75, 56.6],
       "change_from_imitation": {
-       "value": 2.223,
-       "interval": [0.714, 3.772]
+       "value": 2.221,
+       "interval": [0.71, 3.768]
       }
      },
      "hits_taken_per_minute": {
-      "value": 22.902,
-      "interval": [20.633, 25.277],
+      "value": 23.87,
+      "interval": [21.743, 26.186],
       "change_from_imitation": {
-       "value": 1.676,
-       "interval": [-0.449, 3.807]
+       "value": 1.607,
+       "interval": [-0.6, 3.821]
       }
      },
      "hits_taken_per_airborne_minute": {
-      "value": 30.05,
-      "interval": [26.98, 33.364],
+      "value": 31.406,
+      "interval": [28.467, 34.668],
       "change_from_imitation": {
-       "value": 1.345,
-       "interval": [-1.819, 4.448]
+       "value": 1.295,
+       "interval": [-1.994, 4.508]
       }
      },
      "hits_taken_per_grounded_minute": {
-      "value": 12.058,
-      "interval": [10.708, 13.499],
+      "value": 12.408,
+      "interval": [11.066, 13.848],
       "change_from_imitation": {
-       "value": 1.334,
-       "interval": [-0.009, 2.769]
+       "value": 1.193,
+       "interval": [-0.199, 2.696]
       }
      },
      "excursions_per_minute": {
-      "value": 10.321,
-      "interval": [9.341, 11.247],
+      "value": 10.245,
+      "interval": [9.254, 11.178],
       "change_from_imitation": {
-       "value": 0.072,
-       "interval": [-0.439, 0.542]
+       "value": 0.109,
+       "interval": [-0.376, 0.561]
       }
      },
      "excursions_lost_percent": {
-      "value": 4.544,
-      "interval": [3.644, 5.647],
+      "value": 3.878,
+      "interval": [3.158, 4.74],
       "change_from_imitation": {
-       "value": -0.755,
-       "interval": [-1.651, 0.129]
+       "value": -0.195,
+       "interval": [-0.921, 0.489]
       }
      },
      "weapon_pickups_percent": {
@@ -144,8 +144,8 @@
       }
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 21.561,
-      "interval": [19.477, 23.973]
+      "value": 22.616,
+      "interval": [20.64, 24.956]
      }
     },
     "128": {
@@ -166,67 +166,67 @@
       }
      },
      "airborne_percent": {
-      "value": 57.121,
-      "interval": [55.241, 59.101],
+      "value": 57.173,
+      "interval": [55.285, 59.155],
       "change_from_imitation": {
-       "value": -1.285,
-       "interval": [-2.751, 0.266]
+       "value": -1.297,
+       "interval": [-2.771, 0.259]
       }
      },
      "attacks_per_minute": {
-      "value": 23.017,
-      "interval": [21.516, 24.619],
+      "value": 22.982,
+      "interval": [21.487, 24.573],
       "change_from_imitation": {
-       "value": 5.433,
-       "interval": [4.656, 6.255]
+       "value": 5.436,
+       "interval": [4.66, 6.253]
       }
      },
      "jumps_per_minute": {
-      "value": 50.665,
-      "interval": [48.026, 53.17],
+      "value": 50.592,
+      "interval": [47.958, 53.089],
       "change_from_imitation": {
-       "value": -1.492,
-       "interval": [-3.038, 0.205]
+       "value": -1.456,
+       "interval": [-3.0, 0.233]
       }
      },
      "hits_taken_per_minute": {
-      "value": 20.874,
-      "interval": [18.699, 23.279],
+      "value": 21.529,
+      "interval": [19.328, 23.893],
       "change_from_imitation": {
-       "value": -0.352,
-       "interval": [-3.087, 2.452]
+       "value": -0.735,
+       "interval": [-3.555, 2.16]
       }
      },
      "hits_taken_per_airborne_minute": {
-      "value": 28.459,
-      "interval": [25.262, 32.071],
+      "value": 29.407,
+      "interval": [26.175, 32.989],
       "change_from_imitation": {
-       "value": -0.245,
-       "interval": [-4.365, 3.934]
+       "value": -0.704,
+       "interval": [-4.917, 3.543]
       }
      },
      "hits_taken_per_grounded_minute": {
-      "value": 10.769,
-      "interval": [9.402, 12.2],
+      "value": 11.012,
+      "interval": [9.664, 12.395],
       "change_from_imitation": {
-       "value": 0.045,
-       "interval": [-1.518, 1.527]
+       "value": -0.202,
+       "interval": [-1.739, 1.279]
       }
      },
      "excursions_per_minute": {
-      "value": 9.994,
-      "interval": [9.063, 10.885],
+      "value": 9.943,
+      "interval": [9.016, 10.828],
       "change_from_imitation": {
-       "value": -0.255,
-       "interval": [-0.734, 0.258]
+       "value": -0.193,
+       "interval": [-0.678, 0.318]
       }
      },
      "excursions_lost_percent": {
-      "value": 4.237,
-      "interval": [3.332, 5.239],
+      "value": 3.543,
+      "interval": [2.897, 4.236],
       "change_from_imitation": {
-       "value": -1.062,
-       "interval": [-2.157, -0.081]
+       "value": -0.53,
+       "interval": [-1.296, 0.103]
       }
      },
      "weapon_pickups_percent": {
@@ -238,8 +238,8 @@
       }
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 20.995,
-      "interval": [19.083, 23.21]
+      "value": 22.018,
+      "interval": [20.198, 24.186]
      }
     },
     "256": {
@@ -260,67 +260,67 @@
       }
      },
      "airborne_percent": {
-      "value": 47.826,
-      "interval": [45.376, 50.262],
+      "value": 47.904,
+      "interval": [45.45, 50.329],
       "change_from_imitation": {
-       "value": -10.58,
-       "interval": [-12.474, -8.693]
+       "value": -10.566,
+       "interval": [-12.465, -8.673]
       }
      },
      "attacks_per_minute": {
-      "value": 20.849,
-      "interval": [19.392, 22.438],
+      "value": 20.81,
+      "interval": [19.359, 22.391],
       "change_from_imitation": {
        "value": 3.265,
-       "interval": [1.892, 4.558]
+       "interval": [1.9, 4.552]
       }
      },
      "jumps_per_minute": {
-      "value": 41.424,
-      "interval": [38.872, 44.07],
+      "value": 41.348,
+      "interval": [38.798, 43.992],
       "change_from_imitation": {
-       "value": -10.734,
-       "interval": [-12.915, -8.445]
+       "value": -10.701,
+       "interval": [-12.874, -8.426]
       }
      },
      "hits_taken_per_minute": {
-      "value": 20.536,
-      "interval": [17.526, 23.899],
+      "value": 21.309,
+      "interval": [18.292, 24.613],
       "change_from_imitation": {
-       "value": -0.69,
-       "interval": [-3.671, 2.453]
+       "value": -0.954,
+       "interval": [-4.04, 2.247]
       }
      },
      "hits_taken_per_airborne_minute": {
-      "value": 33.348,
-      "interval": [28.749, 38.407],
+      "value": 34.636,
+      "interval": [30.033, 39.571],
       "change_from_imitation": {
-       "value": 4.644,
-       "interval": [0.259, 9.102]
+       "value": 4.525,
+       "interval": [-0.002, 9.125]
       }
      },
      "hits_taken_per_grounded_minute": {
-      "value": 8.791,
-      "interval": [7.204, 10.681],
+      "value": 9.054,
+      "interval": [7.464, 10.926],
       "change_from_imitation": {
-       "value": -1.933,
-       "interval": [-3.606, -0.031]
+       "value": -2.16,
+       "interval": [-3.783, -0.27]
       }
      },
      "excursions_per_minute": {
-      "value": 8.079,
-      "interval": [7.209, 8.932],
+      "value": 8.029,
+      "interval": [7.162, 8.878],
       "change_from_imitation": {
-       "value": -2.17,
-       "interval": [-2.727, -1.573]
+       "value": -2.107,
+       "interval": [-2.648, -1.529]
       }
      },
      "excursions_lost_percent": {
-      "value": 4.247,
-      "interval": [3.03, 5.631],
+      "value": 3.51,
+      "interval": [2.623, 4.581],
       "change_from_imitation": {
-       "value": -1.051,
-       "interval": [-2.189, -0.025]
+       "value": -0.563,
+       "interval": [-1.492, 0.314]
       }
      },
      "weapon_pickups_percent": {
@@ -332,8 +332,8 @@
       }
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 19.324,
-      "interval": [17.547, 21.384]
+      "value": 20.267,
+      "interval": [18.598, 22.257]
      }
     },
     "512": {
@@ -354,67 +354,67 @@
       }
      },
      "airborne_percent": {
-      "value": 35.981,
-      "interval": [33.852, 38.029],
+      "value": 36.027,
+      "interval": [33.891, 38.08],
       "change_from_imitation": {
-       "value": -22.425,
-       "interval": [-24.533, -20.115]
+       "value": -22.444,
+       "interval": [-24.557, -20.13]
       }
      },
      "attacks_per_minute": {
-      "value": 18.13,
-      "interval": [16.686, 19.662],
+      "value": 18.113,
+      "interval": [16.67, 19.64],
       "change_from_imitation": {
-       "value": 0.546,
-       "interval": [-0.755, 1.82]
+       "value": 0.567,
+       "interval": [-0.728, 1.837]
       }
      },
      "jumps_per_minute": {
-      "value": 29.976,
-      "interval": [27.684, 32.181],
+      "value": 29.957,
+      "interval": [27.666, 32.164],
       "change_from_imitation": {
-       "value": -22.181,
-       "interval": [-24.413, -19.533]
+       "value": -22.091,
+       "interval": [-24.317, -19.464]
       }
      },
      "hits_taken_per_minute": {
-      "value": 17.042,
-      "interval": [14.822, 19.261],
+      "value": 17.532,
+      "interval": [15.304, 19.727],
       "change_from_imitation": {
-       "value": -4.184,
-       "interval": [-6.985, -1.43]
+       "value": -4.731,
+       "interval": [-7.567, -1.924]
       }
      },
      "hits_taken_per_airborne_minute": {
-      "value": 34.466,
-      "interval": [30.542, 38.418],
+      "value": 35.469,
+      "interval": [31.493, 39.259],
       "change_from_imitation": {
-       "value": 5.761,
-       "interval": [1.14, 10.291]
+       "value": 5.358,
+       "interval": [0.764, 9.817]
       }
      },
      "hits_taken_per_grounded_minute": {
-      "value": 7.249,
-      "interval": [6.181, 8.428],
+      "value": 7.431,
+      "interval": [6.381, 8.582],
       "change_from_imitation": {
-       "value": -3.476,
-       "interval": [-4.868, -2.03]
+       "value": -3.783,
+       "interval": [-5.168, -2.318]
       }
      },
      "excursions_per_minute": {
-      "value": 6.157,
-      "interval": [5.352, 6.923],
+      "value": 6.151,
+      "interval": [5.346, 6.917],
       "change_from_imitation": {
-       "value": -4.092,
-       "interval": [-4.806, -3.33]
+       "value": -3.985,
+       "interval": [-4.687, -3.247]
       }
      },
      "excursions_lost_percent": {
       "value": 4.613,
       "interval": [3.583, 5.772],
       "change_from_imitation": {
-       "value": -0.685,
-       "interval": [-2.101, 0.648]
+       "value": 0.54,
+       "interval": [-0.555, 1.566]
       }
      },
      "weapon_pickups_percent": {
@@ -426,8 +426,8 @@
       }
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 17.194,
-      "interval": [15.705, 18.905]
+      "value": 18.022,
+      "interval": [16.632, 19.632]
      }
     },
     "1024": {
@@ -448,67 +448,67 @@
       }
      },
      "airborne_percent": {
-      "value": 30.651,
-      "interval": [26.715, 34.732],
+      "value": 30.697,
+      "interval": [26.758, 34.777],
       "change_from_imitation": {
-       "value": -27.754,
-       "interval": [-32.606, -22.894]
+       "value": -27.773,
+       "interval": [-32.628, -22.902]
       }
      },
      "attacks_per_minute": {
-      "value": 18.561,
-      "interval": [16.1, 21.003],
+      "value": 18.544,
+      "interval": [16.086, 20.982],
       "change_from_imitation": {
-       "value": 0.977,
-       "interval": [-1.271, 2.889]
+       "value": 0.998,
+       "interval": [-1.242, 2.907]
       }
      },
      "jumps_per_minute": {
-      "value": 22.189,
-      "interval": [19.341, 25.122],
+      "value": 22.174,
+      "interval": [19.327, 25.104],
       "change_from_imitation": {
-       "value": -29.968,
-       "interval": [-33.633, -26.028]
+       "value": -29.874,
+       "interval": [-33.524, -25.937]
       }
      },
      "hits_taken_per_minute": {
-      "value": 16.22,
-      "interval": [13.841, 18.739],
+      "value": 16.605,
+      "interval": [14.24, 19.111],
       "change_from_imitation": {
-       "value": -5.006,
-       "interval": [-7.282, -2.69]
+       "value": -5.658,
+       "interval": [-8.023, -3.251]
       }
      },
      "hits_taken_per_airborne_minute": {
-      "value": 36.367,
-      "interval": [32.259, 41.094],
+      "value": 37.273,
+      "interval": [33.283, 41.969],
       "change_from_imitation": {
-       "value": 7.662,
-       "interval": [4.745, 10.944]
+       "value": 7.162,
+       "interval": [4.08, 10.616]
       }
      },
      "hits_taken_per_grounded_minute": {
-      "value": 7.315,
-      "interval": [5.918, 8.863],
+      "value": 7.451,
+      "interval": [6.026, 9.02],
       "change_from_imitation": {
-       "value": -3.409,
-       "interval": [-5.193, -1.414]
+       "value": -3.764,
+       "interval": [-5.497, -1.793]
       }
      },
      "excursions_per_minute": {
-      "value": 5.197,
-      "interval": [4.218, 6.35],
+      "value": 5.173,
+      "interval": [4.187, 6.333],
       "change_from_imitation": {
-       "value": -5.052,
-       "interval": [-6.349, -3.679]
+       "value": -4.963,
+       "interval": [-6.233, -3.62]
       }
      },
      "excursions_lost_percent": {
-      "value": 4.862,
-      "interval": [3.521, 6.515],
+      "value": 4.236,
+      "interval": [3.195, 5.422],
       "change_from_imitation": {
-       "value": -0.436,
-       "interval": [-1.982, 1.17]
+       "value": 0.163,
+       "interval": [-0.985, 1.313]
       }
      },
      "weapon_pickups_percent": {
@@ -520,8 +520,8 @@
       }
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 16.235,
-      "interval": [14.613, 18.145]
+      "value": 17.015,
+      "interval": [15.499, 18.811]
      }
     },
     "2048": {
@@ -542,67 +542,67 @@
       }
      },
      "airborne_percent": {
-      "value": 29.525,
-      "interval": [25.182, 34.127],
+      "value": 29.57,
+      "interval": [25.239, 34.168],
       "change_from_imitation": {
-       "value": -28.881,
-       "interval": [-33.834, -23.677]
+       "value": -28.9,
+       "interval": [-33.865, -23.694]
       }
      },
      "attacks_per_minute": {
-      "value": 20.295,
-      "interval": [17.602, 22.937],
+      "value": 20.279,
+      "interval": [17.588, 22.921],
       "change_from_imitation": {
-       "value": 2.711,
-       "interval": [0.149, 5.035]
+       "value": 2.733,
+       "interval": [0.174, 5.057]
       }
      },
      "jumps_per_minute": {
-      "value": 21.531,
-      "interval": [18.176, 25.114],
+      "value": 21.525,
+      "interval": [18.172, 25.109],
       "change_from_imitation": {
-       "value": -30.626,
-       "interval": [-34.317, -26.567]
+       "value": -30.523,
+       "interval": [-34.205, -26.479]
       }
      },
      "hits_taken_per_minute": {
-      "value": 13.782,
-      "interval": [11.533, 16.329],
+      "value": 14.147,
+      "interval": [11.927, 16.654],
       "change_from_imitation": {
-       "value": -7.444,
-       "interval": [-10.35, -4.246]
+       "value": -8.116,
+       "interval": [-11.068, -4.927]
       }
      },
      "hits_taken_per_airborne_minute": {
-      "value": 32.331,
-      "interval": [27.816, 36.929],
+      "value": 33.25,
+      "interval": [28.929, 37.636],
       "change_from_imitation": {
-       "value": 3.626,
-       "interval": [-1.487, 9.144]
+       "value": 3.139,
+       "interval": [-2.037, 8.591]
       }
      },
      "hits_taken_per_grounded_minute": {
-      "value": 6.011,
-      "interval": [4.878, 7.302],
+      "value": 6.126,
+      "interval": [4.966, 7.435],
       "change_from_imitation": {
-       "value": -4.713,
-       "interval": [-6.269, -2.995]
+       "value": -5.088,
+       "interval": [-6.598, -3.397]
       }
      },
      "excursions_per_minute": {
-      "value": 5.865,
-      "interval": [4.598, 7.38],
+      "value": 5.817,
+      "interval": [4.537, 7.344],
       "change_from_imitation": {
-       "value": -4.384,
-       "interval": [-5.85, -2.725]
+       "value": -4.32,
+       "interval": [-5.76, -2.677]
       }
      },
      "excursions_lost_percent": {
-      "value": 4.178,
-      "interval": [3.081, 5.647],
+      "value": 3.181,
+      "interval": [2.559, 3.818],
       "change_from_imitation": {
-       "value": -1.12,
-       "interval": [-2.426, 0.188]
+       "value": -0.892,
+       "interval": [-1.81, -0.118]
       }
      },
      "weapon_pickups_percent": {
@@ -614,8 +614,8 @@
       }
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 16.033,
-      "interval": [14.424, 17.945]
+      "value": 16.802,
+      "interval": [15.295, 18.587]
      }
     }
    }
@@ -634,44 +634,44 @@
       "interval": [33.419, 34.933]
      },
      "airborne_percent": {
-      "value": 58.909,
-      "interval": [58.004, 59.806]
+      "value": 58.972,
+      "interval": [58.068, 59.872]
      },
      "attacks_per_minute": {
-      "value": 17.788,
-      "interval": [17.122, 18.468]
+      "value": 17.744,
+      "interval": [17.082, 18.419]
      },
      "jumps_per_minute": {
-      "value": 51.678,
-      "interval": [50.744, 52.62]
+      "value": 51.556,
+      "interval": [50.624, 52.5]
      },
      "hits_taken_per_minute": {
-      "value": 21.344,
-      "interval": [20.204, 22.528]
+      "value": 22.349,
+      "interval": [21.184, 23.549]
      },
      "hits_taken_per_airborne_minute": {
-      "value": 28.35,
-      "interval": [26.825, 29.954]
+      "value": 29.639,
+      "interval": [28.093, 31.26]
      },
      "hits_taken_per_grounded_minute": {
-      "value": 11.299,
-      "interval": [10.584, 12.041]
+      "value": 11.871,
+      "interval": [11.128, 12.64]
      },
      "excursions_per_minute": {
-      "value": 9.687,
-      "interval": [9.262, 10.11]
+      "value": 9.596,
+      "interval": [9.18, 10.017]
      },
      "excursions_lost_percent": {
-      "value": 5.567,
-      "interval": [5.093, 6.09]
+      "value": 4.576,
+      "interval": [4.246, 4.936]
      },
      "weapon_pickups_percent": {
       "value": 47.496,
       "interval": [45.196, 49.824]
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 21.344,
-      "interval": [20.204, 22.528]
+      "value": 22.349,
+      "interval": [21.184, 23.549]
      }
     },
     "2048": {
@@ -692,67 +692,67 @@
       }
      },
      "airborne_percent": {
-      "value": 27.696,
-      "interval": [26.22, 29.237],
+      "value": 27.735,
+      "interval": [26.258, 29.276],
       "change_from_imitation": {
-       "value": -31.213,
-       "interval": [-32.62, -29.705]
+       "value": -31.237,
+       "interval": [-32.647, -29.726]
       }
      },
      "attacks_per_minute": {
-      "value": 19.855,
-      "interval": [18.755, 21.06],
+      "value": 19.841,
+      "interval": [18.742, 21.044],
       "change_from_imitation": {
-       "value": 2.067,
-       "interval": [1.174, 3.023]
+       "value": 2.097,
+       "interval": [1.201, 3.05]
       }
      },
      "jumps_per_minute": {
-      "value": 19.855,
-      "interval": [18.785, 20.988],
+      "value": 19.845,
+      "interval": [18.775, 20.978],
       "change_from_imitation": {
-       "value": -31.823,
-       "interval": [-33.052, -30.502]
+       "value": -31.711,
+       "interval": [-32.946, -30.394]
       }
      },
      "hits_taken_per_minute": {
-      "value": 12.844,
-      "interval": [11.965, 13.768],
+      "value": 13.151,
+      "interval": [12.259, 14.087],
       "change_from_imitation": {
-       "value": -8.5,
-       "interval": [-9.614, -7.39]
+       "value": -9.198,
+       "interval": [-10.305, -8.093]
       }
      },
      "hits_taken_per_airborne_minute": {
-      "value": 31.255,
-      "interval": [29.521, 33.027],
+      "value": 32.018,
+      "interval": [30.294, 33.789],
       "change_from_imitation": {
-       "value": 2.905,
-       "interval": [0.839, 4.974]
+       "value": 2.38,
+       "interval": [0.316, 4.424]
       }
      },
      "hits_taken_per_grounded_minute": {
-      "value": 5.791,
-      "interval": [5.3, 6.324],
+      "value": 5.91,
+      "interval": [5.41, 6.456],
       "change_from_imitation": {
-       "value": -5.508,
-       "interval": [-6.199, -4.825]
+       "value": -5.961,
+       "interval": [-6.667, -5.255]
       }
      },
      "excursions_per_minute": {
-      "value": 5.435,
-      "interval": [5.023, 5.885],
+      "value": 5.399,
+      "interval": [4.987, 5.845],
       "change_from_imitation": {
-       "value": -4.252,
-       "interval": [-4.684, -3.799]
+       "value": -4.198,
+       "interval": [-4.626, -3.746]
       }
      },
      "excursions_lost_percent": {
-      "value": 4.294,
-      "interval": [3.847, 4.785],
+      "value": 3.488,
+      "interval": [3.165, 3.833],
       "change_from_imitation": {
-       "value": -1.274,
-       "interval": [-1.872, -0.681]
+       "value": -1.088,
+       "interval": [-1.49, -0.686]
       }
      },
      "weapon_pickups_percent": {
@@ -764,8 +764,8 @@
       }
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 16.021,
-      "interval": [15.055, 17.029]
+      "value": 16.799,
+      "interval": [15.798, 17.845]
      }
     },
     "4096": {
@@ -794,99 +794,99 @@
       }
      },
      "airborne_percent": {
-      "value": 33.892,
-      "interval": [32.073, 35.803],
+      "value": 33.926,
+      "interval": [32.107, 35.838],
       "change_from_imitation": {
-       "value": -25.017,
-       "interval": [-26.778, -23.195]
+       "value": -25.047,
+       "interval": [-26.808, -23.223]
       },
       "change_from_2048": {
-       "value": 6.196,
-       "interval": [5.098, 7.321]
+       "value": 6.191,
+       "interval": [5.094, 7.317]
       }
      },
      "attacks_per_minute": {
-      "value": 21.593,
-      "interval": [20.242, 23.034],
+      "value": 21.578,
+      "interval": [20.228, 23.018],
       "change_from_imitation": {
-       "value": 3.805,
-       "interval": [2.67, 5.022]
+       "value": 3.834,
+       "interval": [2.702, 5.047]
       },
       "change_from_2048": {
-       "value": 1.738,
-       "interval": [1.142, 2.4]
+       "value": 1.737,
+       "interval": [1.142, 2.399]
       }
      },
      "jumps_per_minute": {
-      "value": 25.832,
-      "interval": [24.454, 27.254],
+      "value": 25.817,
+      "interval": [24.441, 27.236],
       "change_from_imitation": {
-       "value": -25.846,
-       "interval": [-27.286, -24.345]
+       "value": -25.74,
+       "interval": [-27.181, -24.241]
       },
       "change_from_2048": {
-       "value": 5.977,
-       "interval": [5.098, 6.895]
+       "value": 5.972,
+       "interval": [5.093, 6.888]
       }
      },
      "hits_taken_per_minute": {
-      "value": 12.733,
-      "interval": [11.799, 13.723],
+      "value": 12.98,
+      "interval": [12.036, 13.982],
       "change_from_imitation": {
-       "value": -8.611,
-       "interval": [-9.776, -7.443]
+       "value": -9.369,
+       "interval": [-10.559, -8.187]
       },
       "change_from_2048": {
-       "value": -0.11,
-       "interval": [-0.9, 0.673]
+       "value": -0.171,
+       "interval": [-0.971, 0.624]
       }
      },
      "hits_taken_per_airborne_minute": {
-      "value": 26.055,
-      "interval": [24.503, 27.581],
+      "value": 26.583,
+      "interval": [25.033, 28.106],
       "change_from_imitation": {
-       "value": -2.295,
-       "interval": [-4.136, -0.458]
+       "value": -3.056,
+       "interval": [-4.967, -1.19]
       },
       "change_from_2048": {
-       "value": -5.2,
-       "interval": [-7.238, -3.196]
+       "value": -5.436,
+       "interval": [-7.497, -3.41]
       }
      },
      "hits_taken_per_grounded_minute": {
-      "value": 5.903,
-      "interval": [5.335, 6.534],
+      "value": 5.996,
+      "interval": [5.418, 6.639],
       "change_from_imitation": {
-       "value": -5.395,
-       "interval": [-6.118, -4.676]
+       "value": -5.876,
+       "interval": [-6.616, -5.138]
       },
       "change_from_2048": {
-       "value": 0.112,
-       "interval": [-0.331, 0.563]
+       "value": 0.085,
+       "interval": [-0.361, 0.545]
       }
      },
      "excursions_per_minute": {
-      "value": 7.103,
-      "interval": [6.549, 7.681],
+      "value": 7.062,
+      "interval": [6.511, 7.638],
       "change_from_imitation": {
-       "value": -2.584,
-       "interval": [-3.114, -2.053]
+       "value": -2.535,
+       "interval": [-3.065, -2.01]
       },
       "change_from_2048": {
-       "value": 1.668,
-       "interval": [1.304, 2.042]
+       "value": 1.663,
+       "interval": [1.301, 2.035]
       }
      },
      "excursions_lost_percent": {
-      "value": 3.548,
-      "interval": [3.126, 3.995],
+      "value": 2.737,
+      "interval": [2.427, 3.078],
       "change_from_imitation": {
-       "value": -2.02,
-       "interval": [-2.562, -1.479]
+       "value": -1.839,
+       "interval": [-2.217, -1.453]
       },
       "change_from_2048": {
-       "value": -0.746,
-       "interval": [-1.291, -0.207]
+       "value": -0.751,
+       "interval": [-1.124, -0.381]
       }
      },
      "weapon_pickups_percent": {
@@ -902,8 +902,8 @@
       }
      },
      "hits_taken_per_minute_at_imitation_rates": {
-      "value": 17.078,
-      "interval": [16.068, 18.138]
+      "value": 17.899,
+      "interval": [16.848, 18.989]
      }
     }
    }
@@ -2636,8 +2636,8 @@
   "sources": [0, 2048],
   "edit_rule": {
    "ticks": 53253,
-   "alive_ticks": 1558762,
-   "percent": 3.42
+   "alive_ticks": 1561203,
+   "percent": 3.41
   },
   "percent_per_tick": {
    "all games, fighter grounded": {
