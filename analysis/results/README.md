@@ -36,6 +36,7 @@ This page compares three Brawlhalla policies using the per-game results already 
 | --- | ---: | --- |
 | **Bank**: 7 bot levels × 50 setups × 2 slots | 700 | All three |
 | **Fresh Chosen**: 50 new setups × 2 slots, against Chosen only | 100 | PPO 2,048 and PPO 4,096 |
+| **Development**: 7 bot levels × 5 setups × 2 slots | 70 | Imitation and PPO after 32, 128, 256, 512, 1,024 and 2,048 training games |
 
 ## How to read the numbers
 
@@ -190,6 +191,43 @@ Net damage and stock margin improve clearly. The point gain is **not conclusive*
 - **Points:** higher for PPO 4,096 in both (bank: 96 against 86; fresh: 89 against 85), but in neither can we rule out luck.
 
 So against Chosen, PPO 4,096 takes less damage in both test sets, but we cannot be sure it wins more often.
+
+## 5. PPO checkpoints (development games)
+
+A checkpoint is the policy saved at one point during PPO training. Here we follow imitation and six checkpoints, from 32 to 2,048 training games. Each played the same 70 development games: 7 bot levels × 5 setups × 2 slots. These are fewer games than the bank, so the numbers are less precise.
+
+**Points out of 70, and out of 10 for each bot:**
+
+| Checkpoint | Total / 70 | Dummy | Weak | Easy | Medium | Hard | Extreme | Chosen |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Imitation | 38.5 | 9 | 10 | 10 | 9.5 | 0 | 0 | 0 |
+| PPO 32 | 38 | 10 | 10 | 9 | 8 | 0 | 1 | 0 |
+| PPO 128 | 40.5 | 10 | 10 | 10 | 9.5 | 0 | 1 | 0 |
+| PPO 256 | 45 | 10 | 10 | 10 | 10 | 2 | 2 | 1 |
+| PPO 512 | 50 | 10 | 10 | 10 | 10 | 5 | 3 | 2 |
+| PPO 1,024 | 60 | 10 | 10 | 10 | 10 | 8 | 6 | 6 |
+| PPO 2,048 | 67 | 10 | 10 | 10 | 10 | 9 | 9 | 9 |
+
+**Damage and game length, average per game over all 70 games:**
+
+| Checkpoint | Damage dealt | Damage taken | Net damage | Seconds |
+| --- | ---: | ---: | ---: | ---: |
+| Imitation | 315.3 | 326.7 | −11.4 | 213.0 |
+| PPO 32 | 327.7 | 330.5 | −2.8 | 208.0 |
+| PPO 128 | 356.9 | 324.1 | 32.8 | 207.7 |
+| PPO 256 | 405.3 | 297.4 | 107.9 | 209.7 |
+| PPO 512 | 440.0 | 256.3 | 183.7 | 207.6 |
+| PPO 1,024 | 487.3 | 221.3 | 266.0 | 190.7 |
+| PPO 2,048 | 512.0 | 157.2 | 354.8 | 167.0 |
+
+What changes as training goes on (each checkpoint compared with imitation, over all 70 games):
+
+- **Net damage improves first.** It is clearly higher than imitation's from 128 training games.
+- **Points follow.** They are clearly higher from 256 training games. The gain comes from Hard, Extreme and Chosen, which go from 0 points to 9 out of 10 each. The easier bots were already near full points.
+- **Damage dealt rises first, then damage taken falls.** At 128 games the policy deals more damage but takes about the same. From 256 games it also takes clearly less.
+- **Games get shorter only late.** Game length is clearly shorter only at 2,048 games.
+
+**Per-bot results here cannot be tested for luck.** Each bot has only 5 setups. With so few, even a perfect improvement could be luck too often (more than 5% of the time), so no single-bot result can be called clear. Only the results over all 70 games are tested.
 
 ## Files and how to reproduce
 
