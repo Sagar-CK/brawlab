@@ -144,7 +144,8 @@ def parse_match(row: dict[str, Any], source: str) -> ArenaMatch:
         source: Where the row came from, for error messages.
 
     Returns:
-        The game's setup, slot, outcome, stocks, damage and length.
+        The game's setup, slot, seed (None if not recorded), outcome, stocks,
+        damage and length.
 
     Raises:
         ValueError: If a field is missing or malformed, or a recorded match_points
@@ -154,7 +155,8 @@ def parse_match(row: dict[str, Any], source: str) -> ArenaMatch:
         match: ArenaMatch = {
             "setup_id": str(row["setup_id"]),
             "policy_slot": int(row["policy_slot"]),
-            "seed": int(row["seed"]),
+            # Some published CSVs leave out the game seed; then it is None.
+            "seed": int(row["seed"]) if row.get("seed") not in (None, "") else None,
             "level": int(row["level"]),
             "outcome": row["outcome"],
             "stocks_taken": int(row["stocks_taken"]),
@@ -282,7 +284,8 @@ def common_setups(runs: list[ModelMatches], levels: list[int]) -> SetupsByLevel:
         The setups per level, the same for every run.
 
     Raises:
-        ValueError: If the runs' setups, levels or seeds differ.
+        ValueError: If the runs' setups or levels differ, or their seeds differ
+            where both runs recorded them.
     """
     first = setups_by_level(runs[0], levels)
     for run in runs[1:]:
@@ -290,7 +293,9 @@ def common_setups(runs: list[ModelMatches], levels: list[int]) -> SetupsByLevel:
             raise ValueError("models did not play the same setups at the same levels")
         for setups in first.values():
             for setup in setups:
-                if run[setup, 0]["seed"] != runs[0][setup, 0]["seed"]:
+                seeds = (run[setup, 0]["seed"], runs[0][setup, 0]["seed"])
+                # Seeds are compared only when both models recorded them.
+                if None not in seeds and seeds[0] != seeds[1]:
                     raise ValueError(f"models played setup {setup} with other seeds")
     return first
 

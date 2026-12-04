@@ -61,6 +61,21 @@ def test_load_rejects_bad_data(tmp_path, fake_matches, write_csv) -> None:
         utils.load_arena_matches(str(path))
 
 
+def test_seed_is_optional(tmp_path, fake_matches, write_csv) -> None:
+    """Games without a seed load; seeds are compared only when both models have one."""
+    rows = rows_of(fake_matches([("win", "loss"), ("draw", "win")]))
+    path = tmp_path / "no-seed.csv"
+    write_csv(path, [{k: v for k, v in row.items() if k != "seed"} for row in rows])
+    without = utils.load_arena_matches(str(path))
+    assert {match["seed"] for match in without.values()} == {None}
+
+    with_seed = fake_matches([("win", "loss"), ("draw", "win")])
+    assert utils.common_setups([without, with_seed], [6]) == {6: ["s6-000", "s6-001"]}
+    other = {key: {**m, "seed": m["seed"] + 5} for key, m in with_seed.items()}
+    with pytest.raises(ValueError, match="other seeds"):
+        utils.common_setups([with_seed, without, other], [6])
+
+
 def test_load_report_json(tmp_path, fake_matches) -> None:
     """report.json folders load; a crashed game leaves its setup incomplete."""
     rows = [{**r, "complete": True} for r in rows_of(fake_matches([("win", "loss")]))]
