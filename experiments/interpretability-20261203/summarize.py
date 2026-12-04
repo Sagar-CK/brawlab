@@ -2,8 +2,8 @@
 
 edits.csv        per game, edited distance and checkpoint: moments, summed press probabilities and
                  the number of moments where a press has probability above one half
-edit-groups.csv  the same sums per setup for imitation, PPO 2,048 and PPO 4,096, with the moments
-                 grouped by the recorded distance and by the direction the policy's fighter held
+edit-groups.csv  the same sums per setup, with the moments grouped by the recorded distance and by
+                 the direction the policy's fighter held
 edits-bank.csv, edit-groups-bank.csv
                  the same test on bank games, including games PPO 4,096 played itself
 recorded.csv     the unedited recordings of the same development games, per source and setup:
@@ -32,7 +32,6 @@ from common import ATTACK, CACHE, CHECKPOINTS, DODGE, FIGURES, GAMES, JUMP, RUNS
 
 RECORDED = (0, 300, 600)  # recorded distance between the fighters is grouped from each value up, in world units
 LIKELY = .5
-GROUPED = (0, 2048, 4096)  # checkpoints kept in the grouped tables
 LEFT, RIGHT = 2, 3  # button bits
 AROUND = range(-8, 29)  # ticks counted from the first tick of a threat
 WINDOWS = {"before": range(-8, 0), "first_12": range(0, 12)}
@@ -83,7 +82,7 @@ def edited(population, name, groups):
     write(groups, [dict(setup_id=setup, grouping=grouping, group=label, distance=distance, checkpoint=checkpoint,
                         moments=int(cell[d, c, 0]), attack=f"{cell[d, c, 1]:.4f}", jump=f"{cell[d, c, 2]:.4f}")
                    for (setup, grouping, label), cell in sorted(grouped.items())
-                   for d, distance in enumerate(distances) for c, checkpoint in enumerate(GAMES) if checkpoint in GROUPED])
+                   for d, distance in enumerate(distances) for c, checkpoint in enumerate(GAMES)])
     print(f"{name}: {len(probabilities)} edited moments from {len(set(z['game']))} of {len(z['keys'])} games")
 
 

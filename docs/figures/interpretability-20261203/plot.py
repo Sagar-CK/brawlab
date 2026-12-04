@@ -70,12 +70,11 @@ def fights(review):
 
 def decisions(review):
     moment = json.loads((HERE / "moment.json").read_bytes())
-    response = review["edited_inputs"]["percent_per_tick"]["all moments"]
-    assert tuple(response["checkpoints"]) == CHECKPOINTS
+    responses = review["edited_inputs"]["percent_per_tick"]
     distances = [str(p["distance"]) for p in moment["placements"]]
     fig = plt.figure(figsize=(12.2, 3.95))
-    grid = fig.add_gridspec(1, 3, width_ratios=(1.66, 1, 1), left=.012, right=.988, top=.86, bottom=.165, wspace=.17)
-    view = fig.add_subplot(grid[0])
+    view = fig.add_axes((.012, .165, .3976, .695))
+    panels = fig.add_gridspec(1, 2, left=.4593, right=.988, top=.86, bottom=.165, wspace=.09)
     # Crop the frame around the fighters and the placements, to the shape of its cell.
     marks = [who["pixel"][0] for who in moment["fighters"]] + [place["pixel"][0] for place in moment["placements"]]
     floor, (left, right) = moment["camera"]["row"], (min(marks) - 130, max(marks) + 130)
@@ -100,29 +99,32 @@ def decisions(review):
     shades = SEQUENTIAL(np.linspace(.42, .82, len(CHECKPOINTS) - 2))
     halo = [patheffects.withStroke(linewidth=3, foreground="white")]
     # Where each end checkpoint's name sits: the point it labels and the offset from it, in points.
-    labels = {"attack": {0: (0, (8, -15), "left"), 4096: (0, (9, 1), "left")},
-              "jump": {0: (-1, (-2, 9), "right"), 4096: (-1, (-2, 8), "right")}}
-    for column, (button, title) in enumerate((("attack", "Probability of pressing attack (%)"),
-                                              ("jump", "Probability of pressing Jump (%)")), 1):
-        ax = fig.add_subplot(grid[column])
-        x = [int(d) for d in distances]
+    labels = ({0: (0, (8, -15), "left"), 4096: (0, (9, 1), "left")}, {0: (-1, (-2, 10), "right"), 4096: (0, (9, 1), "left")})
+    x = [int(d) for d in distances]
+    for column, (group, title) in enumerate((("moments holding no direction", "No direction held"),
+                                             ("moments holding a direction toward the opponent",
+                                              "Holding toward the opponent"))):
+        response = responses[group]
+        assert tuple(response["checkpoints"]) == CHECKPOINTS
+        ax = fig.add_subplot(panels[column])
         for i, games in enumerate(CHECKPOINTS):
-            values, low, high = ([response[button][d][part][i] for d in distances] for part in ("value", "low", "high"))
+            values, low, high = ([response["attack"][d][part][i] for d in distances] for part in ("value", "low", "high"))
             ends = games in (CHECKPOINTS[0], CHECKPOINTS[-1])
             color = GRAY if not i else BLUE if ends else shades[i - 1]
             ax.plot(x, values, color=color, lw=2.6 if ends else 1.1, zorder=3 if ends else 2,
                     marker="o" if ends else None, ms=4.5, solid_capstyle="round")
             if ends:
                 ax.fill_between(x, low, high, color=color, alpha=.16, linewidth=0, zorder=1)
-                at, offset, align = labels[button][games]
+                at, offset, align = labels[column][games]
                 ax.annotate("Imitation" if not i else f"PPO {games:,}", (x[at], values[at]), xytext=offset,
                             textcoords="offset points", color=MUTED if not i else BLUE, ha=align, va="center",
                             path_effects=halo, zorder=4)
-        ax.set_title(title, pad=9)
-        ax.set(xlim=(60, 840), xticks=x, ylim=(0, None))
-        ax.set_xlabel("Opponent distance in the input (units)", labelpad=7)
+        ax.set(xlim=(60, 840), xticks=x, ylim=(0, 27))
+        ax.set_title("Probability of pressing attack (%)" if not column else "", pad=9)
+        ax.text(.98, .95, title, transform=ax.transAxes, ha="right", va="top", color=MUTED)
         ax.grid(axis="y")
-        ax.tick_params(axis="y", colors=MUTED)
+        ax.tick_params(axis="y", colors=MUTED, labelleft=not column)
+    fig.text(.7237, .052, "Opponent distance in the input (units)", color=MUTED, ha="center")
     fig.savefig(HERE / "decisions.png")
     plt.close(fig)
 
