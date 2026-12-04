@@ -138,23 +138,27 @@ We also asked whether the policy got better at taking weapons. Unarmed and withi
 
 The same recorded inputs give each checkpoint’s probability for any button. At ticks where the fighter is free to act and a button is up, we read the probability that the next input presses it. On the ground within 300 units of the opponent, imitation presses attack (Light or Heavy) with probability 5.9% per tick and PPO 4,096 with 12.2%. Beyond 600 units the two give 0.45% and 0.19%.
 
-Jump from the ground falls from 1.7% to 0.6% per tick over all distances, and stays at 2.9% within 300 units. In the air within 300 units, attack rises from 0.7% to 4.2%. It was still rising at the last checkpoint, from 3.1% at PPO 2,048.
+In the air within 300 units, attack rises from 0.7% to 4.2%. It was still rising at the last checkpoint, from 3.1% at PPO 2,048.
 
 Those positions differ in more than distance, so we edited that one input. We took moments where both fighters stand on the same floor, the policy’s fighter is free with Light, Heavy, Jump and Dodge up, and the floor has room for the opponent at every edited distance. That holds on 3.4% of the ticks its fighter is alive in these games.
 
 Through the 32-tick history we slid the recorded opponent sideways so that it ends 100 to 800 units away, and left everything else as recorded. No game was played from an edited history. The curves describe the policy’s output and make no claim about how a fight would have continued.
 
-![A game frame with rings at six distances from the policy’s fighter, beside the probability of pressing attack and Jump at each edited opponent distance for eight checkpoints](docs/figures/interpretability-20261203/decisions.png)
+![A game frame with rings at six distances from the policy’s fighter, beside the probability of pressing attack at each edited opponent distance for eight checkpoints, with no direction held and while holding toward the opponent](docs/figures/interpretability-20261203/decisions.png)
 
-**Figure 8. The same moments with the opponent moved in the input.** The frame is from the game in Figure 1, where PPO 1,024 plays Petra and Lin Fei stands 1,263 units away. Rings mark the six distances the edit gives Lin Fei. The curves give the probability that the next input presses attack or Jump, averaged over 2,310 moments from 126 of the 140 games, at most one every two seconds. Gray is imitation and blue is PPO 4,096, with 95% intervals as bands. The thin lines, darker with more training, are the six checkpoints between them. [Edit](experiments/interpretability-20261203/edits.py) · [Drawn moment](docs/figures/interpretability-20261203/moment.json)
+**Figure 8. The same moments with the opponent moved in the input.** The frame is from the game in Figure 1, where PPO 1,024 plays Petra and Lin Fei stands 1,263 units away. Rings mark the six distances the edit gives Lin Fei. The curves give the probability that the next input presses attack. The 2,310 moments come from 126 of the 140 games, at most one every two seconds. In 984 the fighter holds no sideways direction, and in 866 it holds the one toward the opponent. Gray is imitation and blue is PPO 4,096, with 95% intervals as bands. The thin lines, darker with more training, are the six checkpoints between them. [Edit](experiments/interpretability-20261203/edits.py) · [Drawn moment](docs/figures/interpretability-20261203/moment.json)
 
-With the opponent placed 100 units away, PPO 4,096 presses attack with probability 13.5% per tick, against 6.5% for imitation (ratio 2.07, 95% interval 1.92 to 2.25). The rise was in place after 256 games (12.5%), and at 800 units both stay below 1%. Imitation presses Jump at 1.5% to 2.2% whatever the distance, while PPO 4,096 goes from 3.0% at 100 units to 0.3% at 800 units, 0.14 times imitation’s (0.10 to 0.19).
+Over all moments, PPO 4,096 presses attack with probability 13.5% per tick when the opponent is placed 100 units away, against 6.5% for imitation (ratio 2.07, 95% interval 1.92 to 2.25). At 800 units both stay below 1%.
+
+With no sideways direction held, imitation already attacks a near opponent, at 14.7% per tick at 100 units. That rose to 24.1% by 256 games, and PPO 4,096 gives 19.9% (18.3 to 21.8).
+
+Holding toward the opponent, imitation gives 0.3% to 0.5% at every distance. The trained response came later. At 100 units it was 5.3% after 256 games and 11.9% after 1,024 and after 4,096 (10.3 to 13.5), and at 800 units PPO 4,096 gives 0.04%. In the remaining 460 moments the fighter holds away from the opponent, where PPO 4,096 gives 2.6% at 100 units.
+
+On the ground, Light with a sideways direction held throws a side light, the opener of the most common string in Figure 5. On the bank, PPO 4,096 threw 4.5 side lights per minute against imitation’s 2.6 (+1.9, +1.6 to +2.2), and 73% of them landed against 45%. Its signatures fell from 1.6 to 0.2 per minute.
 
 The averages hide a response that is close to all-or-nothing. At 100 units PPO 4,096 gives attack more than half of the probability in 13.4% of moments, and imitation in 6.0%. In the filmed moment with the largest response, the one we drew, PPO 4,096 gives attack 0.001% as recorded and 99.8% with Lin Fei at the nearest ring, where imitation gives 1.8%.
 
-Most of the rise comes from moments where the fighter already holds a direction toward the opponent. There imitation presses attack at 100 units with probability 0.5% and PPO 4,096 with 11.9%, against 14.7% and 19.9% with no direction held.
-
-We froze the rule and ran it on 84 bank games, a third of them played by PPO 4,096. Attack at 100 units went from 7.8% to 14.7% (ratio 1.87, 1.68 to 2.11) and Jump at 800 units from 2.2% to 0.4%. On the games PPO 4,096 played itself, the two checkpoints give 4.6% and 13.8%.
+We froze the rule and ran it on 84 bank games, a third of them played by PPO 4,096. Attack at 100 units went from 7.8% to 14.7% (ratio 1.87, 1.68 to 2.11). It went from 0.7% to 11.4% (8.9 to 14.0) while holding toward the opponent, and from 17.2% to 21.8% with no direction held. On the games PPO 4,096 played itself, the two checkpoints give 4.6% and 13.8% over all moments.
 
 One development result did not repeat. PPO 4,096’s attack probability at 800 units was 0.72 times imitation’s on the development games (0.60 to 0.82) and 0.94 times on the bank (0.72 to 1.11).
 
