@@ -1,7 +1,7 @@
 """Shared helpers for the arena evaluation scripts in analysis/.
 
-Used by win_rate_ranges.py, paired_model_gaps.py, power_analysis.py and
-multi_run_comparison.py:
+Used by win_rate_ranges.py, paired_model_gaps.py, damage_vs_points.py,
+power_analysis.py and multi_run_comparison.py:
     - loading games from published per-game CSVs or arena report.json files,
     - the bot levels evaluated and how they are grouped in tables,
     - the per-game metrics compared between models, and the printed gap table,
@@ -144,7 +144,7 @@ def parse_match(row: dict[str, Any], source: str) -> ArenaMatch:
         source: Where the row came from, for error messages.
 
     Returns:
-        The game's setup, slot, outcome, stocks and damage.
+        The game's setup, slot, outcome, stocks, damage and length.
 
     Raises:
         ValueError: If a field is missing or malformed, or a recorded match_points
@@ -161,6 +161,7 @@ def parse_match(row: dict[str, Any], source: str) -> ArenaMatch:
             "stocks_lost": int(row["stocks_lost"]),
             "damage_dealt": float(row["damage_dealt"]),
             "damage_taken": float(row["damage_taken"]),
+            "seconds": float(row["seconds"]),
         }
         points = OUTCOME_POINTS[match["outcome"]]
     except KeyError as error:
