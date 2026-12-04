@@ -1,9 +1,11 @@
 """Count what the policy's fighter did in each archived game, from the recorded game state.
 
-All measures describe the policy's fighter in games it actually played.
+All measures describe the policy's fighter in games it actually played. A fighter is alive
+from the tick it leaves the respawn platform until it loses the life, which includes the
+ticks a grab attack holds it.
 
-attack         the fighter enters a move while both fighters are alive, with Light or Heavy
-               held on that tick or one of the six before it
+attack         the fighter enters a move while both fighters are alive and neither is held,
+               with Light or Heavy held on that tick or one of the six before it
 landed         the opponent registers a hit between that tick and one tick after the move ends
 near           the fighters are within 300 units when the move starts
 airborne       the game's own airborne flag, over ticks with the fighter alive
@@ -40,32 +42,43 @@ def changed(value):
     return out
 
 
-def attacks(game):
-    """Start tick, opponent offset in the facing direction, opponent height offset, landed."""
-    moving = game.in_move[:, 0] != 0
-    landed = changed(game.hit_taken_at[:, 1])
-    pressed = game.mask[:, 0] & ATTACK != 0
-    rows = []
+def moves(game, who=0):
+    """First and last tick of each attack that fighter `who` starts."""
+    moving = game.in_move[:, who] != 0
+    pressed = game.mask[:, who] & ATTACK != 0
     for start in np.flatnonzero(rising(moving) & game.alive.all(1)):
         if not pressed[max(0, start - 6):start + 1].any():  # a weapon throw also enters a move
             continue
         end = start
         while end + 1 < game.ticks and moving[end + 1]:
             end += 1
+        yield start, end
+
+
+def attacks(game):
+    """Start tick, opponent offset in the facing direction, opponent height offset, landed."""
+    landed = changed(game.hit_taken_at[:, 1])
+    rows = []
+    for start, end in moves(game):
         forward = -1 if game.facing_left[start, 0] else 1
         rows.append((start, forward * (game.x[start, 1] - game.x[start, 0]), game.y[start, 1] - game.y[start, 0],
                      bool(landed[start:end + 2].any())))
     return rows
 
 
-def over_floor(game, geometry):
-    """True where a fixed floor lies somewhere below the policy's fighter."""
-    x, y = game.x[:, 0], game.y[:, 0]
+def fixed_floors(game, geometry):
+    """Height, left end and right end of each floor that stays put. Heights grow downward."""
+    return [(c["y1"], min(c["x1"], c["x2"]), max(c["x1"], c["x2"])) for c in geometry["collisions"]
+            if c["y1"] == c["y2"] and c["x1"] != c["x2"] and c["type"] in ("HardCollision", "SoftCollision")
+            and game.fixed(c.get("plat_id", -1))]
+
+
+def over_floor(game, geometry, who=0):
+    """True where a fixed floor lies somewhere below fighter `who`, by default the policy's."""
+    x, y = game.x[:, who], game.y[:, who]
     out = np.zeros(game.ticks, bool)
-    for c in geometry["collisions"]:
-        if (c["y1"] == c["y2"] and c["x1"] != c["x2"] and c["type"] in ("HardCollision", "SoftCollision")
-                and game.fixed(c.get("plat_id", -1))):
-            out |= (x >= min(c["x1"], c["x2"])) & (x <= max(c["x1"], c["x2"])) & (y <= c["y1"] + 5)
+    for height, left, right in fixed_floors(game, geometry):
+        out |= (x >= left) & (x <= right) & (y <= height + 5)
     return out
 
 
@@ -90,13 +103,15 @@ def weapon_visits(game):
 
 
 def measure(game, geometry):
-    alive, air = game.alive[:, 0], game.airborne[:, 0] != 0
+    alive, air = game.in_play[:, 0], game.airborne[:, 0] != 0
     hit = changed(game.hit_taken_at[:, 0]) & alive
     before = np.roll(air, 1)
     started = attacks(game)
     off = alive & air & ~over_floor(game, geometry)  # standing on a moving platform is not off the stage
     exits = np.flatnonzero(off[:-1] & ~off[1:])  # an excursion still open at the last tick is not counted
     visits, pickups = weapon_visits(game)
+    lives = np.flatnonzero(alive[:-1] & ~alive[1:])
+    assert len(lives) == game.entry["stocks_lost"], game.entry["header"]  # every life lost, and nothing else
     return dict(alive_ticks=alive.sum(), air_ticks=(alive & air).sum(),
                 jumps=(rising(game.mask[:, 0] >> JUMP & 1 == 1) & alive).sum(),
                 dodges=(rising(game.mask[:, 0] >> DODGE & 1 == 1) & alive).sum(),
