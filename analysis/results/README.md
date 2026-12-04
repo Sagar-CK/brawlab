@@ -22,6 +22,7 @@ This page compares three Brawlhalla policies using the per-game results already 
 - **How PPO 4,096 plays compared with PPO 2,048:** its games are shorter on average, and it takes less damage.
   - **Against Weak, Easy and Medium:** its games end sooner and it also deals less damage. Its net damage (dealt minus taken) is lower, but it still scores as many points or more.
   - **Against Hard, Extreme and Chosen:** it takes much less damage, so its net damage is higher. This is clear only for Extreme.
+- **During training** (70 development games, section 5): net damage improved first, clear by 128 PPO games. Points followed, clear by 256.
 - All of this comes from **one training run**.
 
 ## What was compared
