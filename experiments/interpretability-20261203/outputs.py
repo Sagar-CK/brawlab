@@ -26,12 +26,15 @@ def main():
     parser.add_argument("--index", default="development")
     parser.add_argument("--played-by", default="", help="comma-separated checkpoints whose games to read")
     parser.add_argument("--checkpoints", default=",".join(map(str, GAMES)))
+    parser.add_argument("--fixtures-every", type=int, default=1, help="keep every n-th fixture, as edits.py does")
     parser.add_argument("--shard", default="0/1")
     parser.add_argument("--threads", type=int, default=4)
     args = parser.parse_args()
     shard, shards = map(int, args.shard.split("/"))
     played_by = {int(n) for n in args.played_by.split(",") if n}
-    index = [e for e in load_index(args.index) if not played_by or e["games"] in played_by]
+    fixtures = sorted({(e["setup_id"], e["policy_slot"]) for e in load_index(args.index)})[::args.fixtures_every]
+    index = [e for e in load_index(args.index) if (not played_by or e["games"] in played_by)
+             and (e["setup_id"], e["policy_slot"]) in fixtures]
     index = [e for i, e in enumerate(index) if i % shards == shard]
     out = CACHE / "outputs" / args.index
     out.mkdir(parents=True, exist_ok=True)

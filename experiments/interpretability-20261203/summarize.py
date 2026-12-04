@@ -10,6 +10,13 @@ recorded.csv     the unedited recordings of the same development games, per sour
                  ticks where a press would be new and the summed press probabilities, by recorded
                  distance and by whether the policy's fighter is grounded, plus the number of
                  ticks that meet the edit test's rule, before moments are spaced apart
+dodge-response.csv
+                 the same recordings around each threat (skills.py), per setup, starting distance
+                 and tick counted from the threat's first tick: moments where the fighter is free
+                 with Dodge up, and each checkpoint's summed probability of pressing Dodge
+dodge-windows.csv, dodge-windows-bank.csv
+                 those sums over the 8 ticks before a threat and its first 12 ticks, per source
+                 and setup, on the development games and on the bank games of the edit test
 """
 from __future__ import annotations
 
@@ -20,12 +27,15 @@ import numpy as np
 import torch
 
 import edits
-from common import ATTACK, CACHE, CHECKPOINTS, FIGURES, GAMES, JUMP, RUNS, Game, key, load_index
+import skills
+from common import ATTACK, CACHE, CHECKPOINTS, DODGE, FIGURES, GAMES, JUMP, RUNS, Game, key, load_index
 
 RECORDED = (0, 300, 600)  # recorded distance between the fighters is grouped from each value up, in world units
 LIKELY = .5
 GROUPED = (0, 2048, 4096)  # checkpoints kept in the grouped tables
 LEFT, RIGHT = 2, 3  # button bits
+AROUND = range(-8, 29)  # ticks counted from the first tick of a threat
+WINDOWS = {"before": range(-8, 0), "first_12": range(0, 12)}
 
 
 def write(name, rows):
@@ -106,9 +116,46 @@ def recorded(index, stages):
     print(f"recorded: {len(index)} games, the edit's rule holds on {int(rule_ticks)} ticks")
 
 
+def responses(population, index, name, curve=None):
+    """Each checkpoint's Dodge probability around the threats in the same recorded games."""
+    curves, windows = {}, {}
+    for entry in index:
+        game = Game(entry)
+        up = skills.free(game) & (game.mask[:, 0] >> DODGE & 1 == 0)  # a Dodge press would be new
+        idle = game.in_move[:, 1] == 0
+        p = []
+        for checkpoint in GAMES:
+            with np.load(CACHE / "outputs" / population / f"{key(entry)}__c{checkpoint:04d}.npz") as z:
+                p.append(z["buttons"][:, DODGE].astype(np.float64))
+        p = np.stack(p)
+        for threat in skills.threats(game, skills.attacks(game, 1), skills.attacks(game, 0)):
+            band = 0 if threat["distance"] < 300 else 300  # threats start within 600 units
+            for offset in AROUND:
+                tick = threat["attack"]["start"] + offset
+                # Before the threat, the opponent must not be in an earlier attack.
+                if 0 <= tick < game.ticks and up[tick] and (offset >= 0 or idle[tick]):
+                    row = np.concatenate([[1], p[:, tick]])
+                    curves[entry["setup_id"], band, offset] = curves.get((entry["setup_id"], band, offset), 0) + row
+                    for window, members in WINDOWS.items():
+                        if offset in members:
+                            cell = (entry["games"], entry["setup_id"], band, window)
+                            windows[cell] = windows.get(cell, 0) + row
+
+    def columns(cell):
+        return dict(moments=int(cell[0]), **{str(c): f"{v:.4f}" for c, v in zip(GAMES, cell[1:])})
+
+    if curve:
+        write(curve, [dict(setup_id=setup, starts_from=band, tick=offset, **columns(cell))
+                      for (setup, band, offset), cell in sorted(curves.items())])
+    write(name, [dict(played_by=source, setup_id=setup, starts_from=band, window=window, **columns(cell))
+                 for (source, setup, band, window), cell in sorted(windows.items())])
+    print(f"{name}: {len(index)} games, {sum(int(c[0]) for (*_, w), c in windows.items() if w == 'first_12')} moments "
+          "in the first 12 ticks of a threat")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("tables", nargs="*", default=["edits", "edits-bank", "recorded"])
+    parser.add_argument("tables", nargs="*", default=["edits", "edits-bank", "recorded", "dodges", "dodges-bank"])
     args = parser.parse_args()
     if "edits" in args.tables:
         edited("development", "edits", "edit-groups.csv")
@@ -118,6 +165,12 @@ def main():
         index = [e for e in load_index("development") if e["games"] in (0, 2048)]
         stages = torch.load(RUNS / CHECKPOINTS[0][0], map_location="cpu", weights_only=True)["assets"]["stages"]
         recorded(index, stages)
+    if "dodges" in args.tables:
+        index = [e for e in load_index("development") if e["games"] in (0, 2048)]
+        responses("development", index, "dodge-windows.csv", "dodge-response.csv")
+    if "dodges-bank" in args.tables:
+        kept = set(np.load(CACHE / "edits-bank.npz")["keys"].tolist())  # the bank games of the edit test
+        responses("bank", [e for e in load_index("bank") if key(e) in kept], "dodge-windows-bank.csv")
 
 
 if __name__ == "__main__":
