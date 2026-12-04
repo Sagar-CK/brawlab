@@ -1,12 +1,12 @@
 # What a win can hide
 
-PPO-4,096 won all 100 games against Easy on the reopened bank. Its weakest result came against Dummy, an opponent that never pressed a button. PPO won 88, drew 11 and lost one. The built-in Chosen bot won 99 and drew one on its 100 development games against Dummy. The two 100-game samples used different setups.
+PPO-4,096 won all 100 games against Easy on the reopened bank. Its weakest result came against Dummy, an opponent that never pressed a button. PPO won 88, drew 11 and lost one. The built-in Chosen bot won 99 and drew one on its 100 development games against Dummy. The two 100-game samples used different setups. All 11 PPO draws lasted the full eight minutes, nine with neither fighter losing a life. In the lone loss, PPO took zero damage, fell once and timed out one life behind. [All 100 PPO games](ppo-dummy-games.csv)
 
 ## Getting to Dummy
 
 ![Two matched approaches by Chosen and PPO](dummy-approaches.png)
 
-On the ten development games both players played, PPO reached the first hit sooner and traveled a shorter distance in all ten. The median time from match start was 7.8 seconds for PPO and 10.3 for Chosen. The open circle marks the start, the solid circle the fighter at first contact and the orange diamond the Dummy just before contact. Each row uses the same stage, fighters, seed and player slot. We ranked the ten paired differences in distance traveled before the first hit and drew the observed games nearest the 25th and 75th percentiles. Distances use the recorded movement of the fighter while in play.
+On the ten development games both players played, PPO reached the first hit sooner and traveled a shorter distance in all ten. The median time from match start was 7.8 seconds for PPO and 10.3 for Chosen. Both won all ten, but PPO took 142 seconds per game on average and Chosen took 52. The open circle marks the start, the solid circle the fighter at first contact and the orange diamond the Dummy just before contact. Each row uses the same stage, fighters, seed and player slot. We ranked the ten paired differences in distance traveled before the first hit and drew the observed games nearest the 25th and 75th percentiles. Distances use the recorded movement of the fighter while in play.
 
 ![One game before and after Dummy respawned above the floor](dummy-respawn.png)
 
