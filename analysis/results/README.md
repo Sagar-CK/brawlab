@@ -193,27 +193,43 @@ So against Chosen, PPO 4,096 takes less damage in both test sets, but we cannot 
 
 ## Files and how to reproduce
 
-| JSON files in [`data/`](data/) | Made by |
+The exact numbers are in [`data/`](data/), one folder per test set:
+
+| Folder | Test set |
 | --- | --- |
-| `bank-win_rate_ranges.json`, `chosen-win_rate_ranges.json` | [win_rate_ranges.py](../win_rate_ranges.py) |
-| `bank-paired_model_gaps.json`, `chosen-paired_model_gaps.json` | [paired_model_gaps.py](../paired_model_gaps.py) |
-| `bank-damage_vs_points.json`, `chosen-damage_vs_points.json` | [damage_vs_points.py](../damage_vs_points.py) |
+| [`data/bank/`](data/bank/) | 700-game bank: imitation, PPO 2,048 and PPO 4,096 |
+| [`data/chosen/`](data/chosen/) | Fresh Chosen games: PPO 2,048 and PPO 4,096 |
+| [`data/ppo-checkpoints/`](data/ppo-checkpoints/) | 70 development games: imitation and PPO after 32 to 2,048 training games |
+
+Each folder has one file per script:
+
+| File | Made by |
+| --- | --- |
+| `win_rate_ranges.json` | [win_rate_ranges.py](../win_rate_ranges.py) |
+| `paired_model_gaps.json` | [paired_model_gaps.py](../paired_model_gaps.py) |
+| `damage_vs_points.json` | [damage_vs_points.py](../damage_vs_points.py) |
 
 Run from the repo root in bash or zsh:
 
 ```sh
 F=docs/figures
-R=analysis/results/data
-run() { uv run --no-project --with numpy python analysis/$1.py "${@:3}" --out $R/$2.json; }
+D=analysis/results/data
+run() { uv run --no-project --with numpy python analysis/$1.py "${@:3}" --out $D/$2/$1.json; }
 
 BANK=(imitation=$F/final-test-20261130/matches.csv@imitation
       ppo2048=$F/final-test-20261130/matches.csv@ppo2048
       ppo4096=$F/reopened-bank/ppo4096-matches.csv)
 CHOSEN=(ppo2048=$F/chosen-followup-20261201/matches.csv@2048
         ppo4096=$F/chosen-followup-20261201/matches.csv@4096)
+C=$F/ppo-20261128/matches.csv
+CHECKPOINTS=(imitation=$C@0 ppo32=$C@32 ppo128=$C@128 ppo256=$C@256
+             ppo512=$C@512 ppo1024=$C@1024 ppo2048=$C@2048)
 
-run win_rate_ranges bank-win_rate_ranges "${BANK[@]}"
-run paired_model_gaps bank-paired_model_gaps "${BANK[@]}" --all-pairs
-run damage_vs_points bank-damage_vs_points "${BANK[@]}" --all-pairs
-for s in win_rate_ranges paired_model_gaps damage_vs_points; do run $s chosen-$s "${CHOSEN[@]}"; done
+for s in win_rate_ranges paired_model_gaps damage_vs_points; do
+  pairs=--all-pairs
+  [ $s = win_rate_ranges ] && pairs=
+  run $s bank "${BANK[@]}" $pairs
+  run $s chosen "${CHOSEN[@]}"
+  run $s ppo-checkpoints "${CHECKPOINTS[@]}"
+done
 ```
