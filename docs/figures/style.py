@@ -39,6 +39,10 @@ def number(value, signed=False):
     return (f"{value:+g}" if signed and value else f"{value:g}").replace("-", "−")
 
 
+def checkpoint_labels(games):
+    return ["Imitation\n0" if n == 0 else f"PPO\n{n:,}" for n in games]
+
+
 def bars(ax, title, values, total, color=BLUE, labels=LEVELS.values(), width=7.5):
     """Draw one rounded progress bar per row, with its value at the right."""
     ax.set_title(title)

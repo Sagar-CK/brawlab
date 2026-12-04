@@ -8,7 +8,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from style import LEVELS, heat, plt
+from style import LEVELS, checkpoint_labels, heat, plt
 
 
 def main():
@@ -29,12 +29,15 @@ def main():
         bank.append([group["means"]["damage_dealt"] for group in groups])
 
     high = 100 * np.ceil(max(np.max(development), np.max(bank)) / 100)
-    fig, axes = plt.subplots(1, 2, figsize=(10.7, 3.65), gridspec_kw={"width_ratios": [7, 3]})
-    fig.subplots_adjust(left=.08, right=.985, top=.80, bottom=.02, wspace=.075)
+    fig, axes = plt.subplots(1, 2, figsize=(10.7, 4.7), gridspec_kw={"width_ratios": [7, 3]})
+    fig.subplots_adjust(left=.08, right=.985, top=.73, bottom=.11, wspace=.075)
+    fig.suptitle("Damage dealt per game", x=.08, y=.99, ha="left", fontweight="semibold")
     heat(axes[0], "Development · 10 games per bot", development,
-         ["Imitation", *(f"{n:,}" for n in steps)], high=high, decimals=0)
-    heat(axes[1], "Bank · 100 games per bot", bank, ["Imitation", "2,048", "4,096"],
+         checkpoint_labels([0, *steps]), high=high, decimals=0)
+    heat(axes[1], "Reopened bank · 100 games per bot", bank, checkpoint_labels([0, 2048, 4096]),
          rows=[""] * len(LEVELS), high=high, decimals=0)
+    for ax in axes:
+        ax.set_xlabel("Cumulative PPO training games", labelpad=8)
     fig.savefig(HERE / "damage-by-bot.png")
     plt.close(fig)
 

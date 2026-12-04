@@ -10,7 +10,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from style import BLUE, FAINT, LEVELS, MUTED, heat, plt
+from style import BLUE, FAINT, LEVELS, MUTED, checkpoint_labels, heat, plt
 
 
 def matched_scores():
@@ -47,9 +47,9 @@ def main():
     chosen = {int(n): followup["comparison"][n] for n in followup["checkpoints"]}
     checkpoints = sorted(set(development) | set(chosen))
     published = json.loads((HERE / "review.json").read_bytes())["checkpoints"]
-    fig = plt.figure(figsize=(11.8, 4.8))
+    fig = plt.figure(figsize=(12.2, 5.15))
     panels = fig.add_gridspec(2, 2, width_ratios=(1, 1.55), left=.065, right=.99,
-                              top=.83, bottom=.14, hspace=.70, wspace=.44)
+                              top=.80, bottom=.14, hspace=.82, wspace=.44)
     curve = fig.add_subplot(panels[0, 0])
     reward = fig.add_subplot(panels[1, 0], sharex=curve)
     levels = fig.add_subplot(panels[:, 1])
@@ -61,7 +61,7 @@ def main():
         curve.plot(games, gain, "o", color=BLUE, markersize=8, markeredgecolor="white", markeredgewidth=1.5)
     curve.axhline(0, color=FAINT, linewidth=1)
     curve.set_title("Points gained over imitation · 70 games")
-    curve.tick_params(axis="x", labelbottom=False)
+    curve.tick_params(axis="x", labelsize=8.5)
     curve.set_yticks([0, 15, 30])
     curve.set_ylim(-6, 34)
     curve.tick_params(axis="y", colors=MUTED)
@@ -79,7 +79,8 @@ def main():
     reward.set_xticks(checkpoints[1:], [f"{n:,}" for n in checkpoints[1:]])
     reward.minorticks_off()
     reward.set_xlim(checkpoints[1] / 1.25, checkpoints[-1] * 1.25)
-    reward.set_xlabel("PPO training games")
+    reward.tick_params(axis="x", labelsize=8.5)
+    reward.set_xlabel("Cumulative PPO training games")
     reward.set_yticks([-4, 0, 4])
     reward.grid(axis="y")
 
@@ -96,8 +97,9 @@ def main():
     grid.append([100 * bank[bank_arms[n]]["points"] / bank[bank_arms[n]]["games"]
                  if n in bank_arms else np.nan for n in checkpoints])
     heat(levels, "Share of match points (%)", np.round(grid, 1),
-         ["Imitation", *(f"{n:,}" for n in checkpoints[1:])],
-         rows=[*LEVELS.values(), "Fresh Chosen", "700-game bank"], high=100)
+         checkpoint_labels(checkpoints),
+         rows=[*LEVELS.values(), "Fresh Chosen (100)", "All levels (700)"], high=100)
+    levels.set_xlabel("Cumulative PPO training games", labelpad=8)
     levels.axhline(len(LEVELS) - .5, color="white", linewidth=5)
     fig.savefig(HERE / "learning-curve.png")
     plt.close(fig)
