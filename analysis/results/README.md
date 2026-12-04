@@ -193,7 +193,7 @@ So against Chosen, PPO 4,096 takes less damage in both test sets, but we cannot 
 
 ## Files and how to reproduce
 
-| JSON files here | Made by |
+| JSON files in [`data/`](data/) | Made by |
 | --- | --- |
 | `bank-win_rate_ranges.json`, `chosen-win_rate_ranges.json` | [win_rate_ranges.py](../win_rate_ranges.py) |
 | `bank-paired_model_gaps.json`, `chosen-paired_model_gaps.json` | [paired_model_gaps.py](../paired_model_gaps.py) |
@@ -203,7 +203,7 @@ Run from the repo root in bash or zsh:
 
 ```sh
 F=docs/figures
-R=analysis/results
+R=analysis/results/data
 run() { uv run --no-project --with numpy python analysis/$1.py "${@:3}" --out $R/$2.json; }
 
 BANK=(imitation=$F/final-test-20261130/matches.csv@imitation
