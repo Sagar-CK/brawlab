@@ -1,0 +1,212 @@
+{
+ "fixture": "development-8-03",
+ "policy_slot": 1,
+ "checkpoint_games": 1024,
+ "stage": "Small Thundergard Stadium",
+ "video_sha256": "14c71fc15e9ef311415f0f11fd5b64bfa37a15e93f0313a145b25fd8219dfdcc",
+ "fighters": [
+  {
+   "name": "Petra",
+   "role": "PPO 1,024"
+  },
+  {
+   "name": "Lin Fei",
+   "role": "Chosen"
+  }
+ ],
+ "string": {
+  "image": "string.jpg",
+  "frame_width": 320,
+  "frame_height": 180,
+  "frames": [
+   {
+    "tick": 1256,
+    "video_frame": 628,
+    "seconds": 0.0,
+    "label": "Neutral light, 14 damage",
+    "fighters": [
+     {
+      "name": "Petra",
+      "pixel": [
+       181.9,
+       121.0
+      ]
+     },
+     {
+      "name": "Lin Fei",
+      "pixel": [
+       137.7,
+       118.9
+      ]
+     }
+    ]
+   },
+   {
+    "tick": 1322,
+    "video_frame": 661,
+    "seconds": 1.06,
+    "label": "Side light, 16 damage",
+    "fighters": [
+     {
+      "name": "Petra",
+      "pixel": [
+       188.6,
+       124.0
+      ]
+     },
+     {
+      "name": "Lin Fei",
+      "pixel": [
+       132.0,
+       116.3
+      ]
+     }
+    ]
+   },
+   {
+    "tick": 1354,
+    "video_frame": 677,
+    "seconds": 1.57,
+    "label": "Neutral air, 12 damage",
+    "fighters": [
+     {
+      "name": "Petra",
+      "pixel": [
+       186.4,
+       135.4
+      ]
+     },
+     {
+      "name": "Lin Fei",
+      "pixel": [
+       133.6,
+       105.3
+      ]
+     }
+    ]
+   }
+  ],
+  "attacks": [
+   {
+    "type": "neutral_light",
+    "start": 1250,
+    "first_hit": 1255,
+    "last_hit": 1294,
+    "damage": 14.4
+   },
+   {
+    "type": "side_light",
+    "start": 1314,
+    "first_hit": 1322,
+    "last_hit": 1332,
+    "damage": 15.5
+   },
+   {
+    "type": "neutral_air",
+    "start": 1342,
+    "first_hit": 1353,
+    "last_hit": 1376,
+    "damage": 12.2
+   }
+  ],
+  "strings_in_game": {
+   "1": 7,
+   "3": 4
+  }
+ },
+ "dodge": {
+  "image": "dodge.jpg",
+  "frame_width": 320,
+  "frame_height": 180,
+  "frames": [
+   {
+    "tick": 1494,
+    "video_frame": 747,
+    "seconds": 0.0,
+    "label": "Lin Fei starts a side light",
+    "fighters": [
+     {
+      "name": "Petra",
+      "pixel": [
+       235.8,
+       102.3
+      ]
+     },
+     {
+      "name": "Lin Fei",
+      "pixel": [
+       84.6,
+       137.0
+      ]
+     }
+    ]
+   },
+   {
+    "tick": 1508,
+    "video_frame": 754,
+    "seconds": 0.22,
+    "label": "Petra dodges",
+    "fighters": [
+     {
+      "name": "Petra",
+      "pixel": [
+       206.7,
+       102.3
+      ]
+     },
+     {
+      "name": "Lin Fei",
+      "pixel": [
+       113.2,
+       137.0
+      ]
+     }
+    ]
+   },
+   {
+    "tick": 1536,
+    "video_frame": 768,
+    "seconds": 0.67,
+    "label": "Petra’s neutral light lands",
+    "fighters": [
+     {
+      "name": "Petra",
+      "pixel": [
+       200.0,
+       128.0
+      ]
+     },
+     {
+      "name": "Lin Fei",
+      "pixel": [
+       119.8,
+       112.6
+      ]
+     }
+    ]
+   }
+  ],
+  "threat": {
+   "type": "side_light",
+   "start": 1493,
+   "end": 1531,
+   "distance": 454
+  },
+  "invulnerable": [
+   1497,
+   1508
+  ],
+  "answer": {
+   "type": "neutral_light",
+   "start": 1531,
+   "first_hit": 1536,
+   "damage": 14.4
+  },
+  "threats_in_game": {
+   "threats": 8,
+   "dodged": 6,
+   "hit": 1,
+   "answered": 3
+  }
+ }
+}

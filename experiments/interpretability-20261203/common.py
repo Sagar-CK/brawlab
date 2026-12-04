@@ -8,10 +8,12 @@ Run the steps in this order. Only the last two read nothing private.
   index.py      list and check the archived games
   audit.py      inputs, logged probabilities, history length and action alignment
   behavior.py   per-game counts in the games each checkpoint played
+  skills.py     per-game counts of strings, launches, dodges and returns to the stage
   outputs.py    every checkpoint's button probabilities on the same recorded games
   edits.py      the same, with the recorded opponent moved in the input
   summarize.py  reduce the caches to the published tables
   anchor.py     pick and locate the filmed moment drawn in the figure
+  strips.py     cut the film frames of one string and one answered dodge
   docs/figures/interpretability-20261203/review.py   estimates and intervals
   docs/figures/interpretability-20261203/plot.py     figures
 """

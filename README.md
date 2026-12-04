@@ -68,13 +68,63 @@ For a view of the earlier checkpoints, this short position replay follows Kor vs
 
 In a separate 256-game self-play pilot, the policy starts at PPO 4,096 and trains against a frozen copy of that checkpoint. The tracker records the learner’s training returns and completed updates. [Self-play pilot](https://forge.coreweave.com/wandb/sagarck/brawl-lab/runs/sp256aud)
 
-## Which decisions changed?
+## Which sequences changed?
 
-The trained policy attacks when the opponent is close and leaves the ground less often. We chose every measure on the 70 development games, then applied it unchanged to the 700-game bank. [Measures](experiments/interpretability-20261203/behavior.py) · [Estimates and intervals](docs/figures/interpretability-20261203/review.json)
+A Brawlhalla fight turns on short sequences: a hit that leads into the next, an attack on an opponent who has left the stage, a dodge followed by a counterattack, and the return after being knocked off. We defined each on the 70 development games, then counted it unchanged on the 700-game bank. [Definitions](experiments/interpretability-20261203/skills.py) · [Estimates and intervals](docs/figures/interpretability-20261203/review.json)
+
+![Three film frames of a three-attack string, the eight most common two-attack strings per game for imitation and PPO 4,096, and three measures of strings and launches at each checkpoint](docs/figures/interpretability-20261203/strings.png)
+
+**Figure 5. Strings of attacks.** The frames come from the game in Figure 1, where PPO 1,024 plays Petra and the Chosen bot plays Lin Fei. They show the first of that game’s four three-attack strings, each at an attack’s first hit. The dot plot counts ordered pairs of attacks within a string on the bank, for the eight pairs most common under PPO 4,096. The grids cover all seven difficulties, with the games per checkpoint in brackets. [Frame selection](docs/figures/interpretability-20261203/strips.json)
+
+Brawlhalla names a Light attack by the direction held and by whether the fighter is in the air. A side light is thrown on the ground with Left or Right held, and a side air is the same input in the air. A **string** is a landed attack and the **follow-ups** that chain onto it. A follow-up’s first hit comes within 40 ticks (0.64 s) of the last hit of the landed attack before it, with no hit taken and no life lost in between.
+
+The recording has no timer for how long a hit fighter stays unable to act. Strings are therefore defined by time alone, and the opponent could have escaped some follow-ups.
+
+On the bank, 13.3% of imitation’s landed attacks were follow-ups and 25.7% of PPO 4,096’s (+12.4 points, 95% interval +11.5 to +13.3). Windows of 30 and 60 ticks give +12.1 and +12.6 points. Strings of three or more attacks went from 0.25 to 1.44 per game.
+
+The learned strings start on the ground and finish in the air. PPO 4,096 follows 73% of its landed down lights and 50% of its landed side lights with another landed attack, against 22% and 25% for imitation, while under 1% of its landed side airs are followed. Side light into side air went from 0.10 to 2.01 per game. Neutral light into recovery, a Heavy attack in the air, went from 0.01 per game at PPO 2,048 to 0.45 at PPO 4,096.
+
+The policy also keeps attacking once the opponent has left the stage. A fighter is **off the stage** while it is in the air with no fixed floor below it. An opponent off the stage took 3.4% of imitation’s landed attacks, 12.4% of PPO 2,048’s and 20.1% of PPO 4,096’s, which is 0.7, 4.1 and 6.1 attacks per game.
+
+A **launch** is a life the opponent loses within 80 ticks (1.3 s) of an attack’s last hit. Launches make up 0.59 of the 1.76 lives imitation takes per game and 1.30 of PPO 4,096’s 2.88. The other lives ended later, four in five of them below the stage on the development games.
+
+A follow-up delivered 13% of imitation’s launches and 35% of PPO 4,096’s (+22 points, +17 to +27). The opponent was already off the stage for 6% and 46% of them. Imitation’s most common launching attack was a signature, a Heavy on the ground (0.19 per game), and PPO 4,096’s was a side air (0.57 per game).
+
+![Three film frames of a dodge followed by a landed attack, the probability of pressing Dodge around the start of an opponent attack for eight checkpoints, and four measures of dodging and returning to the stage at each checkpoint](docs/figures/interpretability-20261203/dodges.png)
+
+**Figure 6. A dodge and its answer.** In the same game, Lin Fei starts a side light 454 units away, Petra is invulnerable as it arrives, and Petra’s neutral light lands 0.7 s after the attack began. Distances are in game units, and this stage’s floor is 1,870 units wide. The curves give the probability that the next input presses Dodge, tick by tick around the start of the 2,943 threats in 140 development games, with every checkpoint reading the same recorded inputs. Gray is imitation and blue is PPO 4,096, with 95% intervals as bands. The thin lines, darker with more training, are the six checkpoints between them.
+
+A **threat** is an attack the opponent starts within 600 units while the policy’s fighter is free to act: alive and not in a move, a dodge or a hit reaction. A threat is **dodged** when the fighter is invulnerable from a dodge on at least one of its ticks. Imitation dodged 23% of threats, PPO 2,048 59% and PPO 4,096 46%, and the share of threats that hit went from 37.5% to 20.7% and 18.0%.
+
+PPO 4,096 dodges less than PPO 2,048 and is still hit less (−2.7 points, −3.8 to −1.5). Of the threats it does not dodge, 24% hit, against 32% for PPO 2,048 and 45% for imitation. A dodged attack might have missed without the dodge, so these shares are not an estimate of what dodging prevents.
+
+A dodge is **clean** when the threat misses, and **answered** when the fighter then lands an attack within 60 ticks (1 s) of the threat’s end. Imitation answered 18% of its clean dodges and PPO 4,096 73%. Part of the rise is a higher rate of landing attacks at any time. Windows of the same length started on every tick of the same games with both fighters alive hold a landed attack 16% and 40% of the time.
+
+A threat that misses without a dodge is followed by a landed attack in 27% of cases for imitation and 65% for PPO 4,096. The trained policy punishes most missed attacks, dodged or not.
+
+Those counts compare different games, because each checkpoint reaches its own positions. To compare decisions on the same inputs, we gave all eight checkpoints every tick of the 140 development games played by imitation and by PPO 2,048, each with its recorded 32 ticks of history. On 20 audited games, the rebuilt inputs equal those captured during play, and the recomputed probabilities agree with the logged ones to within 0.03 percentage points. [Audit](docs/figures/interpretability-20261203/audit.json)
+
+On ticks where the recorded fighter is free with Dodge up, imitation gives Dodge 1.7% per tick in the eight ticks before a threat starts and 4.7% in its first twelve ticks, 2.8 times as much (2.5 to 3.1). PPO 4,096 gives 0.7% and 9.5%, 14.0 times as much (12.2 to 16.3). The contrast was largest at PPO 2,048, at 17.1 times.
+
+The timing follows the distance. An attack that starts within 300 units draws every checkpoint’s peak two ticks later. For an attack that starts 300 to 600 units away, PPO 4,096 peaks six ticks after the start, at 11.7% (10.1 to 13.5) where imitation gives 2.7%.
+
+Each tick averages the moments where the recorded fighter was still free, so later ticks cover fewer of them, 802 of 1,955 by tick 12 in the farther group. On 84 bank games, a third of them played by PPO 4,096, the first twelve ticks give 4.6% for imitation and 9.0% for PPO 4,096 (ratio 1.94, 1.78 to 2.13).
+
+Returning to the stage changed least. A trip off the stage is one unbroken stretch off the stage, and the fighter is knocked off when a hit lands during the trip or in the 30 ticks before it. PPO 4,096 was knocked off 3.0 times per game against imitation’s 7.5, and went below the stage, lower than its lowest fixed floor, 1.6 times against 4.1.
+
+Of the trips below the stage, 83% ended back on it for imitation, PPO 2,048 and PPO 4,096 alike (change from imitation −0.1 points, −3.5 to +2.7). The checkpoints in between returned less often on the development games: 60% of 43 trips at PPO 1,024 (−18 points from imitation, −32 to −7).
+
+Lives lost below the stage fell with the number of trips, from 0.68 to 0.27 per game. Lives lost higher up, through the sides or the top, fell from 1.05 to 0.22.
+
+Over all trips off the stage, PPO 4,096 made 7.1 per minute against 9.6 and lost the life on 2.7% of them against 4.6% (−1.8 points, −2.2 to −1.5). We corrected this measure twice after reading the bank. The first version misplaced moving platforms, and the second counted a grab as a lost life, because a grabbed fighter leaves the alive state for up to 21 ticks. The second correction lowered the share of trips lost by 0.8 to 1.0 points at each checkpoint and raised hits taken by 0.3 to 1.0 per minute.
+
+## Where do attacks land?
+
+The trained policy attacks when the opponent is close and leaves the ground less often. [Measures](experiments/interpretability-20261203/behavior.py)
 
 ![Opponent positions at the start of each attack for imitation and PPO 4,096, with the share of attacks that land and the time in the air at each checkpoint](docs/figures/interpretability-20261203/fights.png)
 
-**Figure 5. Where attacks start and how often they land.** Each dot is one attack in the 100 bank games against Chosen. It marks where the opponent was when the attack started, relative to the policy’s fighter, which is drawn to scale and facing right. Positions are in game units, and the stage floor in Figure 1 is 1,870 units wide. An attack lands when the opponent registers a hit before the move ends. The grids cover all seven difficulties, with the games per checkpoint in brackets.
+**Figure 7. Where attacks start and how often they land.** Each dot is one attack in the 100 bank games against Chosen. It marks where the opponent was when the attack started, relative to the policy’s fighter, which is drawn to scale and facing right. Positions are in game units. An attack lands when the opponent registers a hit before the move ends. The grids cover all seven difficulties, with the games per checkpoint in brackets.
 
 Across the bank, 36.0% of imitation’s attacks landed and 64.2% of PPO 4,096’s, a gain of 28.1 points (95% interval +27.1 to +29.2). Attacks per minute rose from 17.7 to 21.6, and the share started within 300 units of the opponent rose from 34.2% to 48.6%.
 
@@ -82,15 +132,11 @@ Time in the air fell from 59.0% to 33.9% (−25.0 points, −26.8 to −23.2). I
 
 The last 2,048 games left the landing rate where it was (−0.3 points, −1.2 to +0.5). Time in the air rose by 6.2 points (+5.1 to +7.3), while hits per minute in the air fell from 32.0 to 26.6.
 
-We also asked whether the policy got better at returning to the stage and at taking weapons. A trip off the stage is a stretch in the air with no fixed floor below the fighter. PPO 4,096 made 7.1 trips per minute against imitation’s 9.6 and lost the life on 2.7% of them against 4.6% (−1.8 points, −2.2 to −1.5). We corrected this measure twice after reading the bank. The first version misplaced moving platforms, and the second counted a grab as a lost life, because a grabbed fighter leaves the alive state for up to 21 ticks. The second correction lowered the share of trips lost by 0.8 to 1.0 points at each checkpoint and raised hits taken by 0.3 to 1.0 per minute.
-
-Unarmed and within 100 units of a weapon, PPO 2,048 picked it up on 45.5% of visits, no clear change from imitation’s 47.5% (−2.0, −6.1 to +2.1). PPO 4,096 picked it up on 58.7% (+11.2, +7.4 to +15.0).
+We also asked whether the policy got better at taking weapons. Unarmed and within 100 units of a weapon, PPO 2,048 picked it up on 45.5% of visits, no clear change from imitation’s 47.5% (−2.0, −6.1 to +2.1). PPO 4,096 picked it up on 58.7% (+11.2, +7.4 to +15.0).
 
 ## What does the policy respond to?
 
-The counts above compare different games, because each checkpoint reaches its own positions. To compare decisions on the same inputs, we gave all eight checkpoints every tick of the 140 development games played by imitation and by PPO 2,048, each with its recorded 32 ticks of history. On 20 audited games, the rebuilt inputs equal those captured during play, and the recomputed probabilities agree with the logged ones to within 0.03 percentage points. [Audit](docs/figures/interpretability-20261203/audit.json)
-
-At ticks where the fighter is free to act (not in a move, dodge or stun) and a button is up, we read the probability that the next input presses it. On the ground within 300 units of the opponent, imitation presses attack (Light or Heavy) with probability 5.9% per tick and PPO 4,096 with 12.2%. Beyond 600 units the two give 0.45% and 0.19%.
+The same recorded inputs give each checkpoint’s probability for any button. At ticks where the fighter is free to act and a button is up, we read the probability that the next input presses it. On the ground within 300 units of the opponent, imitation presses attack (Light or Heavy) with probability 5.9% per tick and PPO 4,096 with 12.2%. Beyond 600 units the two give 0.45% and 0.19%.
 
 Jump from the ground falls from 1.7% to 0.6% per tick over all distances, and stays at 2.9% within 300 units. In the air within 300 units, attack rises from 0.7% to 4.2%. It was still rising at the last checkpoint, from 3.1% at PPO 2,048.
 
@@ -100,7 +146,7 @@ Through the 32-tick history we slid the recorded opponent sideways so that it en
 
 ![A game frame with rings at six distances from the policy’s fighter, beside the probability of pressing attack and Jump at each edited opponent distance for eight checkpoints](docs/figures/interpretability-20261203/decisions.png)
 
-**Figure 6. The same moments with the opponent moved in the input.** The frame is from the game in Figure 1, where PPO 1,024 plays Petra and Lin Fei stands 1,263 units away. Rings mark the six distances the edit gives Lin Fei. The curves give the probability that the next input presses attack or Jump, averaged over 2,310 moments from 126 of the 140 games, at most one every two seconds. Gray is imitation and blue is PPO 4,096, with 95% intervals as bands. The thin lines, darker with more training, are the six checkpoints between them. [Edit](experiments/interpretability-20261203/edits.py) · [Drawn moment](docs/figures/interpretability-20261203/moment.json)
+**Figure 8. The same moments with the opponent moved in the input.** The frame is from the game in Figure 1, where PPO 1,024 plays Petra and Lin Fei stands 1,263 units away. Rings mark the six distances the edit gives Lin Fei. The curves give the probability that the next input presses attack or Jump, averaged over 2,310 moments from 126 of the 140 games, at most one every two seconds. Gray is imitation and blue is PPO 4,096, with 95% intervals as bands. The thin lines, darker with more training, are the six checkpoints between them. [Edit](experiments/interpretability-20261203/edits.py) · [Drawn moment](docs/figures/interpretability-20261203/moment.json)
 
 With the opponent placed 100 units away, PPO 4,096 presses attack with probability 13.5% per tick, against 6.5% for imitation (ratio 2.07, 95% interval 1.92 to 2.25). The rise was in place after 256 games (12.5%), and at 800 units both stay below 1%. Imitation presses Jump at 1.5% to 2.2% whatever the distance, while PPO 4,096 goes from 3.0% at 100 units to 0.3% at 800 units, 0.14 times imitation’s (0.10 to 0.19).
 
@@ -116,7 +162,7 @@ One development result did not repeat. PPO 4,096’s attack probability at 800 u
 
 The [original per-game scores](docs/figures/final-test-20261130/matches.csv) and the [4,096-game checkpoint’s scores](docs/figures/reopened-bank/ppo4096-matches.csv) join on `setup_id` and `policy_slot`. The [evaluation plan](experiments/ppo4096-followup-20261202/evaluation.json) pins the checkpoint, fixture bank and original scores by SHA-256. The [audit](experiments/ppo4096-followup-20261202/report_bank.py) checks the archived recordings and computes the paired intervals.
 
-The decision study publishes its [per-game counts](docs/figures/interpretability-20261203/fights-bank.csv), the [edited-input sums](docs/figures/interpretability-20261203/edits.csv) and the [sums on the unedited recordings](docs/figures/interpretability-20261203/recorded.csv). Its [scripts](experiments/interpretability-20261203/common.py) read the private recordings and weights.
+The sequence and decision study publishes its per-game counts of [sequences](docs/figures/interpretability-20261203/skills-bank.csv) and of [attacks, hits and trips](docs/figures/interpretability-20261203/fights-bank.csv), the [two-attack strings](docs/figures/interpretability-20261203/follow-ups-bank.csv), the [Dodge sums around each threat](docs/figures/interpretability-20261203/dodge-response.csv), the [edited-input sums](docs/figures/interpretability-20261203/edits.csv) and the [sums on the unedited recordings](docs/figures/interpretability-20261203/recorded.csv). Its [scripts](experiments/interpretability-20261203/common.py) read the private recordings and weights.
 
 To rebuild the figures from the included data, run these commands with uv from the repository root.
 
