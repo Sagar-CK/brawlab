@@ -1,7 +1,7 @@
 """Shared helpers for the arena evaluation scripts in analysis/.
 
-Used by win_rate_ranges.py, paired_model_gaps.py, damage_vs_points.py,
-power_analysis.py and multi_run_comparison.py:
+Used by win_rate_ranges.py, paired_model_gaps.py, damage_vs_points.py and
+multi_run_comparison.py:
     - loading games from published per-game CSVs or arena report.json files,
     - the bot levels evaluated and how they are grouped in tables,
     - the per-game metrics compared between models, and the printed gap table,
@@ -59,9 +59,6 @@ ARM_COLUMNS = ("arm", "training_games")
 
 # Label of the group that pools all bot levels.
 ALL_LEVELS_LABEL = "All levels"
-
-# z-score for a two-sided 95% range.
-Z_SCORE_95 = 1.959964
 
 # Width of one metric's column in the printed gap table.
 GAP_COLUMN_WIDTH = 28
