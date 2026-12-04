@@ -1,0 +1,276 @@
+{
+  "confidence": 0.95,
+  "interval": "setup bootstrap within levels, 50000 samples",
+  "models": {
+    "imitation": {
+      "Dummy": {
+        "games": 100,
+        "outcomes": {
+          "win": 91,
+          "draw": 8,
+          "loss": 1
+        },
+        "points": 95.0,
+        "low": 90.5,
+        "high": 98.5
+      },
+      "Weak": {
+        "games": 100,
+        "outcomes": {
+          "win": 100,
+          "draw": 0,
+          "loss": 0
+        },
+        "points": 100.0,
+        "low": 100.0,
+        "high": 100.0
+      },
+      "Easy": {
+        "games": 100,
+        "outcomes": {
+          "win": 96,
+          "draw": 1,
+          "loss": 3
+        },
+        "points": 96.5,
+        "low": 93.0,
+        "high": 99.5
+      },
+      "Medium": {
+        "games": 100,
+        "outcomes": {
+          "win": 72,
+          "draw": 4,
+          "loss": 24
+        },
+        "points": 74.0,
+        "low": 66.0,
+        "high": 82.0
+      },
+      "Hard": {
+        "games": 100,
+        "outcomes": {
+          "win": 1,
+          "draw": 0,
+          "loss": 99
+        },
+        "points": 1.0,
+        "low": 0.0,
+        "high": 3.0
+      },
+      "Extreme": {
+        "games": 100,
+        "outcomes": {
+          "win": 1,
+          "draw": 1,
+          "loss": 98
+        },
+        "points": 1.5,
+        "low": 0.0,
+        "high": 4.0
+      },
+      "Chosen": {
+        "games": 100,
+        "outcomes": {
+          "win": 0,
+          "draw": 0,
+          "loss": 100
+        },
+        "points": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "All levels": {
+        "games": 700,
+        "outcomes": {
+          "win": 361,
+          "draw": 14,
+          "loss": 325
+        },
+        "points": 368.0,
+        "low": 358.0,
+        "high": 377.5
+      }
+    },
+    "ppo2048": {
+      "Dummy": {
+        "games": 100,
+        "outcomes": {
+          "win": 91,
+          "draw": 9,
+          "loss": 0
+        },
+        "points": 95.5,
+        "low": 91.5,
+        "high": 99.0
+      },
+      "Weak": {
+        "games": 100,
+        "outcomes": {
+          "win": 100,
+          "draw": 0,
+          "loss": 0
+        },
+        "points": 100.0,
+        "low": 100.0,
+        "high": 100.0
+      },
+      "Easy": {
+        "games": 100,
+        "outcomes": {
+          "win": 100,
+          "draw": 0,
+          "loss": 0
+        },
+        "points": 100.0,
+        "low": 100.0,
+        "high": 100.0
+      },
+      "Medium": {
+        "games": 100,
+        "outcomes": {
+          "win": 97,
+          "draw": 0,
+          "loss": 3
+        },
+        "points": 97.0,
+        "low": 93.0,
+        "high": 100.0
+      },
+      "Hard": {
+        "games": 100,
+        "outcomes": {
+          "win": 93,
+          "draw": 0,
+          "loss": 7
+        },
+        "points": 93.0,
+        "low": 87.0,
+        "high": 98.0
+      },
+      "Extreme": {
+        "games": 100,
+        "outcomes": {
+          "win": 96,
+          "draw": 1,
+          "loss": 3
+        },
+        "points": 96.5,
+        "low": 92.5,
+        "high": 99.5
+      },
+      "Chosen": {
+        "games": 100,
+        "outcomes": {
+          "win": 86,
+          "draw": 0,
+          "loss": 14
+        },
+        "points": 86.0,
+        "low": 80.0,
+        "high": 92.0
+      },
+      "All levels": {
+        "games": 700,
+        "outcomes": {
+          "win": 663,
+          "draw": 10,
+          "loss": 27
+        },
+        "points": 668.0,
+        "low": 657.5,
+        "high": 678.0
+      }
+    },
+    "ppo4096": {
+      "Dummy": {
+        "games": 100,
+        "outcomes": {
+          "win": 88,
+          "draw": 11,
+          "loss": 1
+        },
+        "points": 93.5,
+        "low": 89.0,
+        "high": 97.5
+      },
+      "Weak": {
+        "games": 100,
+        "outcomes": {
+          "win": 100,
+          "draw": 0,
+          "loss": 0
+        },
+        "points": 100.0,
+        "low": 100.0,
+        "high": 100.0
+      },
+      "Easy": {
+        "games": 100,
+        "outcomes": {
+          "win": 100,
+          "draw": 0,
+          "loss": 0
+        },
+        "points": 100.0,
+        "low": 100.0,
+        "high": 100.0
+      },
+      "Medium": {
+        "games": 100,
+        "outcomes": {
+          "win": 99,
+          "draw": 0,
+          "loss": 1
+        },
+        "points": 99.0,
+        "low": 97.0,
+        "high": 100.0
+      },
+      "Hard": {
+        "games": 100,
+        "outcomes": {
+          "win": 99,
+          "draw": 0,
+          "loss": 1
+        },
+        "points": 99.0,
+        "low": 97.0,
+        "high": 100.0
+      },
+      "Extreme": {
+        "games": 100,
+        "outcomes": {
+          "win": 95,
+          "draw": 0,
+          "loss": 5
+        },
+        "points": 95.0,
+        "low": 91.0,
+        "high": 99.0
+      },
+      "Chosen": {
+        "games": 100,
+        "outcomes": {
+          "win": 96,
+          "draw": 0,
+          "loss": 4
+        },
+        "points": 96.0,
+        "low": 92.0,
+        "high": 99.0
+      },
+      "All levels": {
+        "games": 700,
+        "outcomes": {
+          "win": 677,
+          "draw": 11,
+          "loss": 12
+        },
+        "points": 682.5,
+        "low": 675.0,
+        "high": 689.5
+      }
+    }
+  }
+}
