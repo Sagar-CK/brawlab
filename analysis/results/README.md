@@ -240,7 +240,7 @@ Points alone cannot tell apart how a policy wins. These measures look at that:
 | --- | --- |
 | Time-limit rate | Share of games that reach the 480-second limit |
 | Clean-win rate | Share of games won without losing a single life |
-| Close-game rate | Share of games won or lost by just one life |
+| Close-game rate | Share of games that end with the two fighters at most one life apart, draws included. This is the same definition as in the [replay analysis](replay-metrics/README.md) |
 | Damage per kill | Damage dealt for each life taken. Lower means it finishes kills sooner |
 | Slot gap | Points per game from slot 0 minus slot 1. Near 0 means it plays both sides equally well |
 | Decision time | Median time to choose a move, in milliseconds |
@@ -251,10 +251,10 @@ Over all 700 games, with 95% ranges in brackets:
 | --- | ---: | ---: | ---: |
 | Time-limit rate | 4% (2 to 5) | 5% (3 to 7) | 5% (3 to 7) |
 | Clean-win rate | 28% (25 to 30) | 60% (58 to 63) | 61% (58 to 64) |
-| Close-game rate | 14% (12 to 16) | 16% (14 to 19) | 11% (9 to 14) |
+| Close-game rate | 16% (13 to 19) | 18% (15 to 21) | 13% (10 to 15) |
 | Damage per kill | 169 (162 to 176) | 172 (168 to 176) | 158 (154 to 161) |
 | Slot gap | −0.00 (−0.03 to +0.03) | −0.02 (−0.05 to +0.01) | +0.01 (−0.01 to +0.03) |
-| Decision time (ms) | 8.4 | 8.8 | not recorded |
+| Decision time (ms) | 8.4 | 8.8 | 8.0\* |
 
 Against the three hardest bots:
 
@@ -264,7 +264,7 @@ Against the three hardest bots:
 | | Extreme | 0% | 27% | 38% |
 | | Chosen | 0% | 12% | 18% |
 | Close-game rate | Hard | 6% | 28% | 7% |
-| | Extreme | 10% | 24% | 16% |
+| | Extreme | 11% | 25% | 16% |
 | | Chosen | 3% | 38% | 34% |
 
 What this shows:
@@ -273,6 +273,8 @@ What this shows:
 - **PPO 4,096 finishes kills sooner.** It needs 158 damage per kill, against 172 for PPO 2,048. The ranges do not overlap.
 - **Time-limit games are almost all at Dummy.** 11 of 100 for imitation, 32 for PPO 2,048 and 34 for PPO 4,096. Elsewhere they are rare.
 - **No policy depends on one slot.** Every slot gap over all 700 games is close to 0.
+
+\* The bank file for PPO 4,096 has no decision times, so this value comes from the same games in the replay analysis ([`games.csv.gz`](replay-metrics/games.csv.gz)): the median over its 700 bank games, as for the other two.
 
 These numbers are for each policy on its own. They are not tested as changes between policies, so a difference whose ranges overlap may be luck. The same measures for the fresh Chosen games and the checkpoints are in the `game_rates.json` files.
 

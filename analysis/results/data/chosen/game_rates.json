@@ -23,9 +23,9 @@
           "high": 0.12
         },
         "close_game_rate": {
-          "value": 0.42,
-          "low": 0.34,
-          "high": 0.5
+          "value": 0.44,
+          "low": 0.36,
+          "high": 0.52
         },
         "damage_per_kill": {
           "value": 205.69818128816354,
@@ -56,9 +56,9 @@
           "high": 0.12
         },
         "close_game_rate": {
-          "value": 0.42,
-          "low": 0.34,
-          "high": 0.5
+          "value": 0.44,
+          "low": 0.36,
+          "high": 0.52
         },
         "damage_per_kill": {
           "value": 205.69818128816354,

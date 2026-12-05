@@ -3,7 +3,8 @@ r"""How games are won and lost, beyond points, per model and bot level.
 For each model and group of bot levels this script shows:
     - Time-limit rate: share of games that reached the 480-second limit.
     - Clean-win rate: share of games won without losing a single life.
-    - Close-game rate: share of games won or lost by exactly one life.
+    - Close-game rate: share of games that end with the two fighters at most one
+      life apart, draws included (the definition in replay-metrics/README.md).
     - Damage per kill: total damage dealt divided by total lives taken. Lower means
       the policy finishes kills sooner.
     - Slot gap: points per game from slot 0 minus points per game from slot 1. Every
@@ -69,7 +70,7 @@ GAME_SHARES: dict[str, Callable[[ArenaMatch], bool]] = {
         match["outcome"] == "win" and match["stocks_lost"] == 0
     ),
     "close_game_rate": lambda match: (
-        abs(match["stocks_taken"] - match["stocks_lost"]) == 1
+        abs(match["stocks_taken"] - match["stocks_lost"]) <= 1
     ),
 }
 
@@ -77,7 +78,7 @@ GAME_SHARES: dict[str, Callable[[ArenaMatch], bool]] = {
 SECTIONS: list[tuple[str, str]] = [
     ("time_limit_rate", "Time-limit rate: games that reached 480 s [95% range]"),
     ("clean_win_rate", "Clean-win rate: games won without losing a life [95% range]"),
-    ("close_game_rate", "Close-game rate: games won or lost by one life [95% range]"),
+    ("close_game_rate", "Close-game rate: games at most one life apart [95% range]"),
     ("damage_per_kill", "Damage per kill: damage dealt / lives taken [95% range]"),
     ("slot_gap", "Slot gap: points per game, slot 0 minus slot 1 [95% range]"),
     ("decision_ms", "Decision time: median ms per decision"),

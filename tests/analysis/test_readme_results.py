@@ -7,6 +7,9 @@ may differ from the README's by one half-point step (or 0.5 damage).
 
 from __future__ import annotations
 
+import csv
+import gzip
+import statistics
 from pathlib import Path
 
 import arena_eval_utils as utils
@@ -69,9 +72,9 @@ def test_gaps(models, baseline, model, metric, expected) -> None:
 @pytest.mark.parametrize(
     ("model", "clean", "close", "per_kill"),
     [
-        ("imitation", 0.28, 0.14, 169),
-        ("ppo2048", 0.60, 0.16, 172),
-        ("ppo4096", 0.61, 0.11, 158),
+        ("imitation", 0.28, 0.16, 169),
+        ("ppo2048", 0.60, 0.18, 172),
+        ("ppo4096", 0.61, 0.13, 158),
     ],
 )
 def test_game_rates(models, model, clean, close, per_kill) -> None:
@@ -97,3 +100,16 @@ def test_play_style(arm, self_destructs, lives_lost, variety, pickups) -> None:
     assert (style["self_destructs"], style["lives_lost"]) == (self_destructs, lives_lost)
     assert style["move_variety"]["value"] == pytest.approx(variety, abs=0.05)
     assert style["weapon_pickup_rate"]["value"] == pytest.approx(pickups, abs=0.005)
+
+
+def test_ppo4096_decision_time() -> None:
+    """Section 6 takes PPO 4,096's decision time from the replay analysis: 8.0 ms."""
+    games = Path(__file__).resolve().parents[2] / "analysis/results/replay-metrics"
+    with gzip.open(games / "games.csv.gz", "rt", newline="") as stream:
+        times = [
+            float(row["decision_median_ms"])
+            for row in csv.DictReader(stream)
+            if row["suite"] == "700-game bank" and row["policy"] == "ppo4096"
+        ]
+    assert len(times) == 700
+    assert statistics.median(times) == pytest.approx(8.0, abs=0.05)

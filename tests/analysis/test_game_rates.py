@@ -18,8 +18,8 @@ def test_rates_count_the_right_games(fake_matches) -> None:
     assert result["games"] == 4
     assert result["time_limit_rate"]["value"] == 0.25
     assert result["clean_win_rate"]["value"] == 0.5
-    # Only the edited win (1 taken, 0 lost) was decided by one life.
-    assert result["close_game_rate"]["value"] == 0.25
+    # The edited win (1 taken, 0 lost) and the draw (1 each) end at most one life apart.
+    assert result["close_game_rate"]["value"] == 0.5
     for name in game_rates.GAME_SHARES:
         assert result[name]["low"] <= result[name]["value"] <= result[name]["high"]
     assert game_rates.game_rates(matches, [7]) is None
