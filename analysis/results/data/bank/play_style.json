@@ -1,0 +1,960 @@
+{
+  "confidence": 0.95,
+  "interval": "setup bootstrap within levels, 50000 samples",
+  "attack_types": [
+    "neutral_light",
+    "side_light",
+    "down_light",
+    "neutral_air",
+    "side_air",
+    "down_air",
+    "recovery",
+    "ground_pound",
+    "signature",
+    "other"
+  ],
+  "models": {
+    "imitation": {
+      "Dummy": {
+        "games": 100,
+        "self_destructs": 22,
+        "lives_lost": 22,
+        "weapon_pickups": 68,
+        "weapon_visits": 113,
+        "attack_shares": {
+          "neutral_light": 0.2613578356304237,
+          "side_light": 0.1546707503828484,
+          "down_light": 0.0709545686574783,
+          "neutral_air": 0.11791730474732007,
+          "side_air": 0.050025523226135786,
+          "down_air": 0.06687085247575293,
+          "recovery": 0.16283818274629913,
+          "ground_pound": 0.03879530372639101,
+          "signature": 0.07044410413476264,
+          "other": 0.006125574272588055
+        },
+        "self_destruct_share": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "self_destructs_per_game": {
+          "value": 0.22,
+          "low": 0.12,
+          "high": 0.33
+        },
+        "move_variety": {
+          "value": 7.765039554824727,
+          "low": 7.293929295,
+          "high": 8.066371853
+        },
+        "weapon_pickup_rate": {
+          "value": 0.6017699115044248,
+          "low": 0.527472527,
+          "high": 0.680412371
+        }
+      },
+      "Weak": {
+        "games": 100,
+        "self_destructs": 20,
+        "lives_lost": 31,
+        "weapon_pickups": 91,
+        "weapon_visits": 169,
+        "attack_shares": {
+          "neutral_light": 0.3450238424857714,
+          "side_light": 0.17305029995385326,
+          "down_light": 0.07998769420089218,
+          "neutral_air": 0.06552838024919243,
+          "side_air": 0.044147054299338566,
+          "down_air": 0.08737117366558991,
+          "recovery": 0.06660513767112752,
+          "ground_pound": 0.05491462851868943,
+          "signature": 0.08167974157821874,
+          "other": 0.001692047377326565
+        },
+        "self_destruct_share": {
+          "value": 0.6451612903225806,
+          "low": 0.451612903,
+          "high": 0.826086957
+        },
+        "self_destructs_per_game": {
+          "value": 0.2,
+          "low": 0.11,
+          "high": 0.3
+        },
+        "move_variety": {
+          "value": 7.079866326201297,
+          "low": 6.859707962,
+          "high": 7.278919859
+        },
+        "weapon_pickup_rate": {
+          "value": 0.5384615384615384,
+          "low": 0.469945355,
+          "high": 0.611111111
+        }
+      },
+      "Easy": {
+        "games": 100,
+        "self_destructs": 11,
+        "lives_lost": 83,
+        "weapon_pickups": 130,
+        "weapon_visits": 234,
+        "attack_shares": {
+          "neutral_light": 0.3157306163021869,
+          "side_light": 0.15656063618290258,
+          "down_light": 0.08697813121272366,
+          "neutral_air": 0.07517395626242544,
+          "side_air": 0.04734095427435388,
+          "down_air": 0.09990059642147117,
+          "recovery": 0.08474155069582505,
+          "ground_pound": 0.051814115308151096,
+          "signature": 0.08064115308151093,
+          "other": 0.0011182902584493041
+        },
+        "self_destruct_share": {
+          "value": 0.13253012048192772,
+          "low": 0.064102564,
+          "high": 0.207792208
+        },
+        "self_destructs_per_game": {
+          "value": 0.11,
+          "low": 0.05,
+          "high": 0.18
+        },
+        "move_variety": {
+          "value": 7.455581833481804,
+          "low": 7.270521138,
+          "high": 7.627560714
+        },
+        "weapon_pickup_rate": {
+          "value": 0.5555555555555556,
+          "low": 0.492307692,
+          "high": 0.620192308
+        }
+      },
+      "Medium": {
+        "games": 100,
+        "self_destructs": 17,
+        "lives_lost": 174,
+        "weapon_pickups": 172,
+        "weapon_visits": 336,
+        "attack_shares": {
+          "neutral_light": 0.2989713048186248,
+          "side_light": 0.1556036816459123,
+          "down_light": 0.07558202490525176,
+          "neutral_air": 0.07969680563075257,
+          "side_air": 0.046128857606930154,
+          "down_air": 0.09778018408229562,
+          "recovery": 0.09518137520303194,
+          "ground_pound": 0.05565782349756362,
+          "signature": 0.09312398484028153,
+          "other": 0.002273957769355712
+        },
+        "self_destruct_share": {
+          "value": 0.09770114942528736,
+          "low": 0.043209877,
+          "high": 0.160427807
+        },
+        "self_destructs_per_game": {
+          "value": 0.17,
+          "low": 0.07,
+          "high": 0.29
+        },
+        "move_variety": {
+          "value": 7.660235178687874,
+          "low": 7.462182143,
+          "high": 7.836544498
+        },
+        "weapon_pickup_rate": {
+          "value": 0.5119047619047619,
+          "low": 0.462686567,
+          "high": 0.562711864
+        }
+      },
+      "Hard": {
+        "games": 100,
+        "self_destructs": 18,
+        "lives_lost": 298,
+        "weapon_pickups": 132,
+        "weapon_visits": 306,
+        "attack_shares": {
+          "neutral_light": 0.2163231313762232,
+          "side_light": 0.12991880074953155,
+          "down_light": 0.08036643764313971,
+          "neutral_air": 0.1128461378305226,
+          "side_air": 0.05954611701020196,
+          "down_air": 0.09952113262544243,
+          "recovery": 0.13429106808244848,
+          "ground_pound": 0.06162814907349573,
+          "signature": 0.10451800957734748,
+          "other": 0.0010410160316468874
+        },
+        "self_destruct_share": {
+          "value": 0.06040268456375839,
+          "low": 0.03030303,
+          "high": 0.093333333
+        },
+        "self_destructs_per_game": {
+          "value": 0.18,
+          "low": 0.09,
+          "high": 0.28
+        },
+        "move_variety": {
+          "value": 8.392266849290364,
+          "low": 8.272797076,
+          "high": 8.484503515
+        },
+        "weapon_pickup_rate": {
+          "value": 0.43137254901960786,
+          "low": 0.371273307,
+          "high": 0.492113565
+        }
+      },
+      "Extreme": {
+        "games": 100,
+        "self_destructs": 14,
+        "lives_lost": 298,
+        "weapon_pickups": 130,
+        "weapon_visits": 300,
+        "attack_shares": {
+          "neutral_light": 0.21824880797572604,
+          "side_light": 0.12093628088426528,
+          "down_light": 0.06653662765496315,
+          "neutral_air": 0.11183355006501951,
+          "side_air": 0.0611183355006502,
+          "down_air": 0.09839618552232336,
+          "recovery": 0.15041179020372777,
+          "ground_pound": 0.0658864325964456,
+          "signature": 0.10446467273515388,
+          "other": 0.002167316861725184
+        },
+        "self_destruct_share": {
+          "value": 0.04697986577181208,
+          "low": 0.02006689,
+          "high": 0.080267559
+        },
+        "self_destructs_per_game": {
+          "value": 0.14,
+          "low": 0.06,
+          "high": 0.24
+        },
+        "move_variety": {
+          "value": 8.376051015264329,
+          "low": 8.21692222,
+          "high": 8.506251892
+        },
+        "weapon_pickup_rate": {
+          "value": 0.43333333333333335,
+          "low": 0.381132075,
+          "high": 0.486396856
+        }
+      },
+      "Chosen": {
+        "games": 100,
+        "self_destructs": 7,
+        "lives_lost": 300,
+        "weapon_pickups": 121,
+        "weapon_visits": 319,
+        "attack_shares": {
+          "neutral_light": 0.2019840176357123,
+          "side_light": 0.12317442821713971,
+          "down_light": 0.0705428492697713,
+          "neutral_air": 0.10801873794433728,
+          "side_air": 0.059520529071369524,
+          "down_air": 0.11352989804353816,
+          "recovery": 0.1537613667677046,
+          "ground_pound": 0.06861394323505098,
+          "signature": 0.09864976577569579,
+          "other": 0.002204464039680353
+        },
+        "self_destruct_share": {
+          "value": 0.023333333333333334,
+          "low": 0.006666667,
+          "high": 0.043333333
+        },
+        "self_destructs_per_game": {
+          "value": 0.07,
+          "low": 0.02,
+          "high": 0.13
+        },
+        "move_variety": {
+          "value": 8.474955037843722,
+          "low": 8.337564052,
+          "high": 8.577891508
+        },
+        "weapon_pickup_rate": {
+          "value": 0.3793103448275862,
+          "low": 0.324675325,
+          "high": 0.439252336
+        }
+      },
+      "All levels": {
+        "games": 700,
+        "self_destructs": 109,
+        "lives_lost": 1206,
+        "weapon_pickups": 844,
+        "weapon_visits": 1777,
+        "attack_shares": {
+          "neutral_light": 0.2793575498208255,
+          "side_light": 0.14834102451726006,
+          "down_light": 0.07749619737554461,
+          "neutral_air": 0.08889118048931398,
+          "side_air": 0.05094227744979247,
+          "down_air": 0.09667689293356364,
+          "recovery": 0.10853592513341412,
+          "ground_pound": 0.05705225708319369,
+          "signature": 0.0907473768336384,
+          "other": 0.0019593183634535566
+        },
+        "self_destruct_share": {
+          "value": 0.09038142620232173,
+          "low": 0.071906355,
+          "high": 0.109325363
+        },
+        "self_destructs_per_game": {
+          "value": 0.15571428571428572,
+          "low": 0.122857143,
+          "high": 0.19
+        },
+        "move_variety": {
+          "value": 7.882082919456018,
+          "low": 7.806104127,
+          "high": 7.953925639
+        },
+        "weapon_pickup_rate": {
+          "value": 0.47495779403489025,
+          "low": 0.452039675,
+          "high": 0.498005755
+        }
+      }
+    },
+    "ppo2048": {
+      "Dummy": {
+        "games": 100,
+        "self_destructs": 4,
+        "lives_lost": 4,
+        "weapon_pickups": 36,
+        "weapon_visits": 53,
+        "attack_shares": {
+          "neutral_light": 0.24604141291108406,
+          "side_light": 0.24116930572472595,
+          "down_light": 0.023142509135200974,
+          "neutral_air": 0.15468940316686966,
+          "side_air": 0.19853836784409257,
+          "down_air": 0.0036540803897685747,
+          "recovery": 0.058465286236297195,
+          "ground_pound": 0.05968331303288672,
+          "signature": 0.010962241169305725,
+          "other": 0.0036540803897685747
+        },
+        "self_destruct_share": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "self_destructs_per_game": {
+          "value": 0.04,
+          "low": 0.01,
+          "high": 0.08
+        },
+        "move_variety": {
+          "value": 6.10792937908249,
+          "low": 5.579143675,
+          "high": 6.443552096
+        },
+        "weapon_pickup_rate": {
+          "value": 0.6792452830188679,
+          "low": 0.535714286,
+          "high": 0.830508475
+        }
+      },
+      "Weak": {
+        "games": 100,
+        "self_destructs": 9,
+        "lives_lost": 10,
+        "weapon_pickups": 59,
+        "weapon_visits": 123,
+        "attack_shares": {
+          "neutral_light": 0.42704978944760963,
+          "side_light": 0.23631409462472133,
+          "down_light": 0.0364131781025514,
+          "neutral_air": 0.0594500866980431,
+          "side_air": 0.14713896457765668,
+          "down_air": 0.0049541738915035915,
+          "recovery": 0.015357939063661135,
+          "ground_pound": 0.06366113450582116,
+          "signature": 0.008174386920980926,
+          "other": 0.0014862521674510775
+        },
+        "self_destruct_share": {
+          "value": 0.9,
+          "low": 0.714285714,
+          "high": 1.0
+        },
+        "self_destructs_per_game": {
+          "value": 0.09,
+          "low": 0.04,
+          "high": 0.15
+        },
+        "move_variety": {
+          "value": 4.900841726839676,
+          "low": 4.667301783,
+          "high": 5.107214611
+        },
+        "weapon_pickup_rate": {
+          "value": 0.4796747967479675,
+          "low": 0.389830508,
+          "high": 0.570247934
+        }
+      },
+      "Easy": {
+        "games": 100,
+        "self_destructs": 9,
+        "lives_lost": 10,
+        "weapon_pickups": 72,
+        "weapon_visits": 146,
+        "attack_shares": {
+          "neutral_light": 0.458694125906857,
+          "side_light": 0.2160074888836883,
+          "down_light": 0.026211092908963257,
+          "neutral_air": 0.07114439503861456,
+          "side_air": 0.12005616662766207,
+          "down_air": 0.004212497074654809,
+          "recovery": 0.017318043529136438,
+          "ground_pound": 0.07535689211326936,
+          "signature": 0.010765270301895623,
+          "other": 0.0002340276152586005
+        },
+        "self_destruct_share": {
+          "value": 0.9,
+          "low": 0.625,
+          "high": 1.0
+        },
+        "self_destructs_per_game": {
+          "value": 0.09,
+          "low": 0.03,
+          "high": 0.16
+        },
+        "move_variety": {
+          "value": 4.784361462302546,
+          "low": 4.565335149,
+          "high": 4.957968984
+        },
+        "weapon_pickup_rate": {
+          "value": 0.4931506849315068,
+          "low": 0.420731707,
+          "high": 0.568496508
+        }
+      },
+      "Medium": {
+        "games": 100,
+        "self_destructs": 10,
+        "lives_lost": 23,
+        "weapon_pickups": 78,
+        "weapon_visits": 168,
+        "attack_shares": {
+          "neutral_light": 0.4167984536988227,
+          "side_light": 0.22333509049376207,
+          "down_light": 0.03233175188894746,
+          "neutral_air": 0.05570198559128448,
+          "side_air": 0.15867158671586715,
+          "down_air": 0.007555789843612722,
+          "recovery": 0.01774732033034616,
+          "ground_pound": 0.07819363907924794,
+          "signature": 0.009488666315234581,
+          "other": 0.00017571604287471446
+        },
+        "self_destruct_share": {
+          "value": 0.43478260869565216,
+          "low": 0.210526316,
+          "high": 0.631578947
+        },
+        "self_destructs_per_game": {
+          "value": 0.1,
+          "low": 0.03,
+          "high": 0.18
+        },
+        "move_variety": {
+          "value": 5.037577324767801,
+          "low": 4.801275321,
+          "high": 5.247344081
+        },
+        "weapon_pickup_rate": {
+          "value": 0.4642857142857143,
+          "low": 0.390804598,
+          "high": 0.546585921
+        }
+      },
+      "Hard": {
+        "games": 100,
+        "self_destructs": 13,
+        "lives_lost": 107,
+        "weapon_pickups": 90,
+        "weapon_visits": 223,
+        "attack_shares": {
+          "neutral_light": 0.38718820861678005,
+          "side_light": 0.21626984126984128,
+          "down_light": 0.02366780045351474,
+          "neutral_air": 0.051587301587301584,
+          "side_air": 0.11337868480725624,
+          "down_air": 0.006660997732426304,
+          "recovery": 0.030470521541950114,
+          "ground_pound": 0.15348639455782312,
+          "signature": 0.01488095238095238,
+          "other": 0.002409297052154195
+        },
+        "self_destruct_share": {
+          "value": 0.12149532710280374,
+          "low": 0.06741573,
+          "high": 0.176470588
+        },
+        "self_destructs_per_game": {
+          "value": 0.13,
+          "low": 0.07,
+          "high": 0.2
+        },
+        "move_variety": {
+          "value": 5.42733856791688,
+          "low": 5.213351934,
+          "high": 5.618783867
+        },
+        "weapon_pickup_rate": {
+          "value": 0.40358744394618834,
+          "low": 0.334763948,
+          "high": 0.483870968
+        }
+      },
+      "Extreme": {
+        "games": 100,
+        "self_destructs": 7,
+        "lives_lost": 101,
+        "weapon_pickups": 96,
+        "weapon_visits": 204,
+        "attack_shares": {
+          "neutral_light": 0.3704379562043796,
+          "side_light": 0.2247332959011791,
+          "down_light": 0.03425042111173498,
+          "neutral_air": 0.05488489612577204,
+          "side_air": 0.11229646266142616,
+          "down_air": 0.008983717012914094,
+          "recovery": 0.02498596294216732,
+          "ground_pound": 0.154407636159461,
+          "signature": 0.013054463784390792,
+          "other": 0.0019651880965749578
+        },
+        "self_destruct_share": {
+          "value": 0.06930693069306931,
+          "low": 0.018867925,
+          "high": 0.133333333
+        },
+        "self_destructs_per_game": {
+          "value": 0.07,
+          "low": 0.02,
+          "high": 0.14
+        },
+        "move_variety": {
+          "value": 5.5602337929889725,
+          "low": 5.354135579,
+          "high": 5.741784004
+        },
+        "weapon_pickup_rate": {
+          "value": 0.47058823529411764,
+          "low": 0.401785714,
+          "high": 0.545918367
+        }
+      },
+      "Chosen": {
+        "games": 100,
+        "self_destructs": 11,
+        "lives_lost": 144,
+        "weapon_pickups": 90,
+        "weapon_visits": 228,
+        "attack_shares": {
+          "neutral_light": 0.33362663147089017,
+          "side_light": 0.21308109693503446,
+          "down_light": 0.03226279513125092,
+          "neutral_air": 0.04898078897199003,
+          "side_air": 0.12098548174219094,
+          "down_air": 0.008212347851591143,
+          "recovery": 0.02844991934301217,
+          "ground_pound": 0.1991494354010852,
+          "signature": 0.01349171432761402,
+          "other": 0.0017597888253409592
+        },
+        "self_destruct_share": {
+          "value": 0.0763888888888889,
+          "low": 0.035211268,
+          "high": 0.123287671
+        },
+        "self_destructs_per_game": {
+          "value": 0.11,
+          "low": 0.05,
+          "high": 0.18
+        },
+        "move_variety": {
+          "value": 5.703386023369736,
+          "low": 5.513194514,
+          "high": 5.872350313
+        },
+        "weapon_pickup_rate": {
+          "value": 0.39473684210526316,
+          "low": 0.313793103,
+          "high": 0.47826087
+        }
+      },
+      "All levels": {
+        "games": 700,
+        "self_destructs": 63,
+        "lives_lost": 399,
+        "weapon_pickups": 521,
+        "weapon_visits": 1145,
+        "attack_shares": {
+          "neutral_light": 0.3881522012227464,
+          "side_light": 0.22126685463834064,
+          "down_light": 0.03051282767091929,
+          "neutral_air": 0.057982747550319645,
+          "side_air": 0.1283604589486614,
+          "down_air": 0.007007062896066553,
+          "recovery": 0.024343262332151533,
+          "ground_pound": 0.1288071243125541,
+          "signature": 0.012059964825102593,
+          "other": 0.0015074956031378242
+        },
+        "self_destruct_share": {
+          "value": 0.15789473684210525,
+          "low": 0.122015915,
+          "high": 0.194373551
+        },
+        "self_destructs_per_game": {
+          "value": 0.09,
+          "low": 0.067142857,
+          "high": 0.114285714
+        },
+        "move_variety": {
+          "value": 5.411109282002549,
+          "low": 5.323146946,
+          "high": 5.494378758
+        },
+        "weapon_pickup_rate": {
+          "value": 0.4550218340611354,
+          "low": 0.422852253,
+          "high": 0.487870683
+        }
+      }
+    },
+    "ppo4096": {
+      "Dummy": {
+        "games": 100,
+        "self_destructs": 8,
+        "lives_lost": 8,
+        "weapon_pickups": 47,
+        "weapon_visits": 63,
+        "attack_shares": {
+          "neutral_light": 0.23076923076923078,
+          "side_light": 0.18028846153846154,
+          "down_light": 0.03245192307692308,
+          "neutral_air": 0.07451923076923077,
+          "side_air": 0.1622596153846154,
+          "down_air": 0.009615384615384616,
+          "recovery": 0.13701923076923078,
+          "ground_pound": 0.14543269230769232,
+          "signature": 0.015625,
+          "other": 0.01201923076923077
+        },
+        "self_destruct_share": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "self_destructs_per_game": {
+          "value": 0.08,
+          "low": 0.02,
+          "high": 0.15
+        },
+        "move_variety": {
+          "value": 7.11786031039484,
+          "low": 6.563163547,
+          "high": 7.457942467
+        },
+        "weapon_pickup_rate": {
+          "value": 0.746031746031746,
+          "low": 0.636363636,
+          "high": 0.859375
+        }
+      },
+      "Weak": {
+        "games": 100,
+        "self_destructs": 17,
+        "lives_lost": 17,
+        "weapon_pickups": 57,
+        "weapon_visits": 100,
+        "attack_shares": {
+          "neutral_light": 0.3366893692626592,
+          "side_light": 0.21350310926858157,
+          "down_light": 0.041753035238377256,
+          "neutral_air": 0.026058631921824105,
+          "side_air": 0.2146875925377554,
+          "down_air": 0.007699141249629849,
+          "recovery": 0.062185371631625706,
+          "ground_pound": 0.08854012437074327,
+          "signature": 0.00829138288421676,
+          "other": 0.0005922416345869114
+        },
+        "self_destruct_share": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "self_destructs_per_game": {
+          "value": 0.17,
+          "low": 0.09,
+          "high": 0.26
+        },
+        "move_variety": {
+          "value": 5.602079449211449,
+          "low": 5.363605517,
+          "high": 5.812642053
+        },
+        "weapon_pickup_rate": {
+          "value": 0.57,
+          "low": 0.460674157,
+          "high": 0.686046512
+        }
+      },
+      "Easy": {
+        "games": 100,
+        "self_destructs": 23,
+        "lives_lost": 23,
+        "weapon_pickups": 76,
+        "weapon_visits": 125,
+        "attack_shares": {
+          "neutral_light": 0.3547659334461365,
+          "side_light": 0.21037789058093626,
+          "down_light": 0.0437112239142696,
+          "neutral_air": 0.03186689227298364,
+          "side_air": 0.17794698251551044,
+          "down_air": 0.00676818950930626,
+          "recovery": 0.06824591088550479,
+          "ground_pound": 0.09842075578116187,
+          "signature": 0.004794134235758601,
+          "other": 0.003102086858432036
+        },
+        "self_destruct_share": {
+          "value": 1.0,
+          "low": 1.0,
+          "high": 1.0
+        },
+        "self_destructs_per_game": {
+          "value": 0.23,
+          "low": 0.15,
+          "high": 0.32
+        },
+        "move_variety": {
+          "value": 5.686818999499395,
+          "low": 5.410259297,
+          "high": 5.928808659
+        },
+        "weapon_pickup_rate": {
+          "value": 0.608,
+          "low": 0.527559055,
+          "high": 0.690265487
+        }
+      },
+      "Medium": {
+        "games": 100,
+        "self_destructs": 18,
+        "lives_lost": 24,
+        "weapon_pickups": 81,
+        "weapon_visits": 139,
+        "attack_shares": {
+          "neutral_light": 0.34507751157640426,
+          "side_light": 0.19790618079323535,
+          "down_light": 0.039259110126837124,
+          "neutral_air": 0.022347493456814978,
+          "side_air": 0.20918059190658345,
+          "down_air": 0.007449164485604993,
+          "recovery": 0.050130863700422794,
+          "ground_pound": 0.11516005637205556,
+          "signature": 0.009462452184417153,
+          "other": 0.004026575397624321
+        },
+        "self_destruct_share": {
+          "value": 0.75,
+          "low": 0.545454545,
+          "high": 0.928571429
+        },
+        "self_destructs_per_game": {
+          "value": 0.18,
+          "low": 0.1,
+          "high": 0.28
+        },
+        "move_variety": {
+          "value": 5.634130076998172,
+          "low": 5.399300479,
+          "high": 5.848886174
+        },
+        "weapon_pickup_rate": {
+          "value": 0.5827338129496403,
+          "low": 0.496815287,
+          "high": 0.672131148
+        }
+      },
+      "Hard": {
+        "games": 100,
+        "self_destructs": 12,
+        "lives_lost": 64,
+        "weapon_pickups": 99,
+        "weapon_visits": 156,
+        "attack_shares": {
+          "neutral_light": 0.3153125943823618,
+          "side_light": 0.20960434913923287,
+          "down_light": 0.038810027182120205,
+          "neutral_air": 0.023104802174569616,
+          "side_air": 0.17185140440954394,
+          "down_air": 0.007550588945937783,
+          "recovery": 0.05813953488372093,
+          "ground_pound": 0.1621866505587436,
+          "signature": 0.012382965871337965,
+          "other": 0.0010570824524312897
+        },
+        "self_destruct_share": {
+          "value": 0.1875,
+          "low": 0.090909091,
+          "high": 0.293103448
+        },
+        "self_destructs_per_game": {
+          "value": 0.12,
+          "low": 0.05,
+          "high": 0.2
+        },
+        "move_variety": {
+          "value": 5.84847851872798,
+          "low": 5.670533949,
+          "high": 6.007013975
+        },
+        "weapon_pickup_rate": {
+          "value": 0.6346153846153846,
+          "low": 0.560240964,
+          "high": 0.713286713
+        }
+      },
+      "Extreme": {
+        "games": 100,
+        "self_destructs": 13,
+        "lives_lost": 85,
+        "weapon_pickups": 88,
+        "weapon_visits": 157,
+        "attack_shares": {
+          "neutral_light": 0.32734474465978214,
+          "side_light": 0.20809166784552272,
+          "down_light": 0.04187296647333428,
+          "neutral_air": 0.01938039326637431,
+          "side_air": 0.15999434149101713,
+          "down_air": 0.006790210779459613,
+          "recovery": 0.059980195218559906,
+          "ground_pound": 0.16254067053331447,
+          "signature": 0.012307257037770547,
+          "other": 0.0016975526948649032
+        },
+        "self_destruct_share": {
+          "value": 0.15294117647058825,
+          "low": 0.08988764,
+          "high": 0.219512195
+        },
+        "self_destructs_per_game": {
+          "value": 0.13,
+          "low": 0.07,
+          "high": 0.19
+        },
+        "move_variety": {
+          "value": 5.798764583808242,
+          "low": 5.651989516,
+          "high": 5.931897634
+        },
+        "weapon_pickup_rate": {
+          "value": 0.5605095541401274,
+          "low": 0.481198249,
+          "high": 0.64137931
+        }
+      },
+      "Chosen": {
+        "games": 100,
+        "self_destructs": 12,
+        "lives_lost": 121,
+        "weapon_pickups": 112,
+        "weapon_visits": 214,
+        "attack_shares": {
+          "neutral_light": 0.28901734104046245,
+          "side_light": 0.2137246183488958,
+          "down_light": 0.03749814732473692,
+          "neutral_air": 0.023566029346376166,
+          "side_air": 0.1593300726248703,
+          "down_air": 0.005187490736623684,
+          "recovery": 0.055135615829257446,
+          "ground_pound": 0.20112642655995258,
+          "signature": 0.010819623536386542,
+          "other": 0.00459463465243812
+        },
+        "self_destruct_share": {
+          "value": 0.09917355371900827,
+          "low": 0.043859649,
+          "high": 0.165137615
+        },
+        "self_destructs_per_game": {
+          "value": 0.12,
+          "low": 0.05,
+          "high": 0.2
+        },
+        "move_variety": {
+          "value": 5.906145088564094,
+          "low": 5.731208673,
+          "high": 6.066110841
+        },
+        "weapon_pickup_rate": {
+          "value": 0.5233644859813084,
+          "low": 0.463302752,
+          "high": 0.586734694
+        }
+      },
+      "All levels": {
+        "games": 700,
+        "self_destructs": 103,
+        "lives_lost": 342,
+        "weapon_pickups": 560,
+        "weapon_visits": 954,
+        "attack_shares": {
+          "neutral_light": 0.3212605548854041,
+          "side_light": 0.20811218335343787,
+          "down_light": 0.039927623642943305,
+          "neutral_air": 0.024819059107358262,
+          "side_air": 0.17714113389626054,
+          "down_air": 0.006875753920386007,
+          "recovery": 0.06019300361881785,
+          "ground_pound": 0.14840168878166465,
+          "signature": 0.010464414957780459,
+          "other": 0.002804583835946924
+        },
+        "self_destruct_share": {
+          "value": 0.30116959064327486,
+          "low": 0.253643265,
+          "high": 0.348775426
+        },
+        "self_destructs_per_game": {
+          "value": 0.14714285714285713,
+          "low": 0.118571429,
+          "high": 0.177142857
+        },
+        "move_variety": {
+          "value": 5.865594878347299,
+          "low": 5.785924136,
+          "high": 5.94310085
+        },
+        "weapon_pickup_rate": {
+          "value": 0.5870020964360587,
+          "low": 0.555323591,
+          "high": 0.618885282
+        }
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 """Shared helpers for the arena evaluation scripts in analysis/.
 
 Used by win_rate_ranges.py, paired_model_gaps.py, damage_vs_points.py,
-multi_run_comparison.py and game_rates.py:
+multi_run_comparison.py, game_rates.py and play_style.py:
     - loading games from published per-game CSVs or arena report.json files,
     - the bot levels evaluated and how they are grouped in tables,
     - the per-game metrics compared between models, and the printed gap table,
@@ -61,7 +61,7 @@ DECISION_MS_COLUMNS = ("policy_ms_median", "median_decision_ms")
 OUTCOME_POINTS: dict[str, float] = {"win": 1.0, "draw": 0.5, "loss": 0.0}
 
 # Columns that can tell several policies apart within one CSV.
-ARM_COLUMNS = ("arm", "training_games")
+ARM_COLUMNS = ("arm", "training_games", "games")
 
 # Label of the group that pools all bot levels.
 ALL_LEVELS_LABEL = "All levels"

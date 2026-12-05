@@ -12,6 +12,7 @@ from pathlib import Path
 import arena_eval_utils as utils
 import game_rates
 import paired_model_gaps as paired
+import play_style
 import pytest
 import win_rate_ranges
 
@@ -79,3 +80,20 @@ def test_game_rates(models, model, clean, close, per_kill) -> None:
     assert rates["clean_win_rate"]["value"] == pytest.approx(clean, abs=0.005)
     assert rates["close_game_rate"]["value"] == pytest.approx(close, abs=0.005)
     assert rates["damage_per_kill"]["value"] == pytest.approx(per_kill, abs=0.5)
+
+
+@pytest.mark.parametrize(
+    ("arm", "self_destructs", "lives_lost", "variety", "pickups"),
+    [("0", 109, 1206, 7.9, 0.47), ("2048", 63, 399, 5.4, 0.46), ("4096", 103, 342, 5.9, 0.59)],
+)
+def test_play_style(arm, self_destructs, lives_lost, variety, pickups) -> None:
+    """Self-destructs, move variety and pickup rate match section 7."""
+    study = FIGURES / "interpretability-20261203"
+    games = play_style.load_style_games(
+        study / "skills-bank.csv", study / "fights-bank.csv", arm
+    )
+    assert len(games) == 700
+    style = play_style.play_style(games, LEVELS, samples=100)
+    assert (style["self_destructs"], style["lives_lost"]) == (self_destructs, lives_lost)
+    assert style["move_variety"]["value"] == pytest.approx(variety, abs=0.05)
+    assert style["weapon_pickup_rate"]["value"] == pytest.approx(pickups, abs=0.005)
