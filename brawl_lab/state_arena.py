@@ -33,6 +33,7 @@ from pathlib import Path
 import numpy as np
 
 from .collector_dataset import record_dtype
+from .replay_metrics import fight_metrics, stock_outcome
 from .state_stats import LEVELS
 
 REPO = Path(__file__).resolve().parents[1]
@@ -110,8 +111,7 @@ def score(header_path):
     for e in (me, opp):
         dmg = col(e, "damage")
         ko_damage[e] = [float(dmg[max(0, np.searchsorted(rec["t"], k["t"] - 32) - 1)]) for k in kos if k["id"] == e]
-    outcome = "win" if opp_out and not me_out else ("loss" if me_out and not opp_out else
-                                                   ("win" if taken > lost else ("loss" if lost > taken else "draw")))
+    outcome = stock_outcome(me_out, opp_out, taken, lost)
     seconds = len(rec) * 16 / 1000
     level = h["config"]["difficulty"][1 - slot]
     out = {"file": header_path.name, "policy_slot": slot, "level": level, "seed": h["config"].get("forced_seed"), "stage": h["config"].get("stage_requested"),
@@ -125,6 +125,7 @@ def score(header_path):
            "input_changes_per_s": float((np.diff(mask) != 0).sum() / max(seconds, 1e-9)),
            "no_input_share": float((mask == 0).mean()), "cadence_ms": sorted(set(np.diff(rec["t"]).tolist())), "real_ms": h["ticks"].get("real_ms"),
            "policy_stats": h.get("policy_stats")}
+    out.update(fight_metrics(outcome, taken, lost, out["damage_dealt"], out["damage_taken"]))
     sidecar = header_path.with_name(header_path.name[:-5] + ".policy.npz")
     if sidecar.exists():  # did the game apply the masks the server chose? (chosen at t, held from t + 16)
         z = np.load(sidecar)

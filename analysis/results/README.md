@@ -2,6 +2,8 @@
 
 This page compares three Brawlhalla policies using the per-game results already published in this repo.
 
+The [full replay analysis](replay-metrics/README.md) extends these comparisons to the imitation variants, later PPO and self-play checkpoints, training rollouts, and results by stage.
+
 ## Setup
 
 - **Game:** one match between a policy (our trained model) and a built-in bot.

@@ -26,6 +26,8 @@ The last doubling added **14.5 points** (95% interval +2.5 to +26.5). Against Ch
 
 **Figure 2. Where did the extra wins come from?** Each row covers the same 100 games per policy against one bot difficulty. The left panel counts match points. The right shows net damage, the damage dealt minus the damage taken per game.
 
+On that same bank, PPO won without losing a life in 422 games at 2,048 and 426 at 4,096. Games ending within one life fell from 125 to 90, and average game length fell from 164 to 141 seconds. [How the fights ended](analysis/results/replay-metrics/README.md) · [Results by stage](analysis/results/replay-metrics/bank-stages.png)
+
 ## Learning from demonstrations
 
 The imitation policy learned to predict the demonstrator’s next buttons from 32,417 recorded games. Within each tick, attention lets the model relate individual fighters to nearby objects. We used the four-hour, width-256 model with all inputs as the starting point for PPO. [Policy implementation](brawl_lab/state_v6.py) · [Imitation learning curves](docs/figures/size-pilot-20261115/loss-vs-exposure.png)
@@ -175,6 +177,8 @@ PPO-4,096 won all 100 games against Easy and 88 against Dummy on the reopened ba
 **Figure 10. The same two fighters played from opposite slots.** Each panel follows PPO (blue) and Chosen (gray) for the six seconds before PPO took a life. Below each fight, blue dots mark PPO's knockouts and gray dots mark Chosen's. [Game selection and recorded paths](docs/figures/fight-paths/README.md#a-sweep-and-a-last-stock-win)
 
 ## Data and reproduction
+
+The [replay tables and paper figures](analysis/results/replay-metrics/README.md) cover the imitation variants, every evaluated PPO checkpoint through 4,096 and both self-play checkpoints. They include damage dealt and taken, stock margins, clean wins, close finishes, game length and recorded decision times. Each study has its own fixture counts.
 
 The [original per-game scores](docs/figures/final-test-20261130/matches.csv) and the [4,096-game checkpoint’s scores](docs/figures/reopened-bank/ppo4096-matches.csv) join on `setup_id` and `policy_slot`. The [evaluation plan](experiments/ppo4096-followup-20261202/evaluation.json) pins the checkpoint, fixture bank and original scores by SHA-256. The [audit](experiments/ppo4096-followup-20261202/report_bank.py) checks the archived recordings and computes the paired intervals.
 
