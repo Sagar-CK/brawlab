@@ -1,0 +1,64 @@
+"""Check the README's headline results against the published per-game CSVs.
+
+Points and mean gaps must match exactly (to the README's rounding). The ends of the
+ranges come from a separately written bootstrap with its own random draws, so they
+may differ from the README's by one half-point step (or 0.5 damage).
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import arena_eval_utils as utils
+import paired_model_gaps as paired
+import pytest
+import win_rate_ranges
+
+FIGURES = Path(__file__).resolve().parents[2] / "docs" / "figures"
+LEVELS = list(utils.BOT_LEVEL_NAMES)
+
+
+@pytest.fixture(scope="module")
+def models() -> dict[str, utils.ModelMatches]:
+    """Load the three headline policies."""
+    final_test = FIGURES / "final-test-20261130" / "matches.csv"
+    return utils.load_matches_by_model(
+        [
+            ("imitation", f"{final_test}@imitation"),
+            ("ppo2048", f"{final_test}@ppo2048"),
+            ("ppo4096", str(FIGURES / "reopened-bank" / "ppo4096-matches.csv")),
+        ]
+    )
+
+
+@pytest.mark.parametrize(
+    ("model", "record", "points"),
+    [
+        ("imitation", (361, 14, 325), 368.0),
+        ("ppo2048", (663, 10, 27), 668.0),
+        ("ppo4096", (677, 11, 12), 682.5),
+    ],
+)
+def test_totals(models, model, record, points) -> None:
+    """All 700 games load, with the published records and points."""
+    result = win_rate_ranges.points_range(models[model], LEVELS, samples=100)
+    assert result["games"] == 700 and result["points"] == points
+    assert tuple(result["outcomes"].values()) == record
+
+
+@pytest.mark.parametrize(
+    ("baseline", "model", "metric", "expected"),
+    [
+        ("imitation", "ppo2048", "match_points", (300, 287.5, 312)),
+        ("ppo2048", "ppo4096", "match_points", (14.5, 2.5, 26.5)),
+        ("ppo2048", "ppo4096", "net_damage", (-4.9, -16.7, 6.7)),
+    ],
+)
+def test_gaps(models, baseline, model, metric, expected) -> None:
+    """The paired gaps and their ranges match the README."""
+    gaps = paired.gaps_on_same_setups(models[baseline], models[model], LEVELS)
+    scale = 700 if metric == "match_points" else 1
+    gap, low, high = (gaps[metric][key] * scale for key in ("gap", "low", "high"))
+    assert gap == pytest.approx(expected[0], abs=0.05)
+    assert low == pytest.approx(expected[1], abs=0.501)
+    assert high == pytest.approx(expected[2], abs=0.501)
