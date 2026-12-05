@@ -274,6 +274,67 @@ What this shows:
 
 These numbers are for each policy on its own. They are not tested as changes between policies, so a difference whose ranges overlap may be luck. The same measures for the fresh Chosen games and the checkpoints are in the `game_rates.json` files.
 
+## 7. Self-destructs, move variety and weapon pickups
+
+These use the per-game counts from the sequence and decision study ([`skills-*.csv` and `fights-*.csv`](../../docs/figures/interpretability-20261203/)). That study already gives self-destructs per game and the weapon pickup rate, but does not write them up. There are no such counts for the fresh Chosen games.
+
+| Measure | Meaning |
+| --- | --- |
+| Self-destruct | A life lost by falling off on its own (with under 50 damage) |
+| Self-destruct share | Self-destructs out of all lives lost |
+| Self-destructs per game | Average number of self-destructs in one game |
+| Move variety | How many of the 10 attack types it really uses (1 to 10) |
+| Weapon pickup rate | Share of times near a weapon that it picks it up |
+
+**Bank, all 700 games** (95% ranges in brackets):
+
+| Measure | Imitation | PPO 2,048 | PPO 4,096 |
+| --- | ---: | ---: | ---: |
+| Lives lost | 1,206 | 399 | 342 |
+| Self-destructs | 109 | 63 | 103 |
+| Self-destruct share | 9% (7 to 11) | 16% (12 to 19) | 30% (25 to 35) |
+| Self-destructs per game | 0.16 (0.12 to 0.19) | 0.09 (0.07 to 0.11) | 0.15 (0.12 to 0.18) |
+| Move variety (of 10) | 7.9 (7.8 to 8.0) | 5.4 (5.3 to 5.5) | 5.9 (5.8 to 5.9) |
+| Weapon pickup rate | 47% (45 to 50) | 46% (42 to 49) | 59% (56 to 62) |
+
+**How many of the lives lost against each bot were self-destructs:**
+
+Each cell is self-destructs out of all lives the policy lost against that bot, over 100 games. For example, "23 of 23" for PPO 4,096 against Easy means it lost 23 lives and all 23 were self-destructs: the bot never knocked it off. "12 of 64" against Hard means 12 of its 64 lost lives were self-destructs, and the bot knocked it off the other 52 times.
+
+| Bot | Imitation | PPO 2,048 | PPO 4,096 |
+| --- | ---: | ---: | ---: |
+| Dummy | 22 of 22 | 4 of 4 | 8 of 8 |
+| Weak | 20 of 31 | 9 of 10 | 17 of 17 |
+| Easy | 11 of 83 | 9 of 10 | 23 of 23 |
+| Medium | 17 of 174 | 10 of 23 | 18 of 24 |
+| Hard | 18 of 298 | 13 of 107 | 12 of 64 |
+| Extreme | 14 of 298 | 7 of 101 | 13 of 85 |
+| Chosen | 7 of 300 | 11 of 144 | 12 of 121 |
+
+What this shows:
+
+- **Most lives PPO 4,096 loses are its own mistakes against the easier bots.** Against Weak and Easy, every life it lost was a self-destruct, and against Medium 18 of 24. Dummy never attacks, so every life lost against it is a self-destruct for all three policies.
+- **PPO 4,096 self-destructs more than PPO 2,048:** 103 times against 63, about as often per game as imitation. It loses fewer lives overall, so the share rises to 30%. This fits section 3: it plays faster and finishes games sooner, and sometimes falls off doing so.
+- **PPO uses fewer kinds of attack.** Imitation spreads its attacks over about 8 types, PPO over about 5 to 6. PPO does not spam a single move: its most used attack, neutral light, is 39% of attacks for PPO 2,048 and 32% for PPO 4,096 (imitation: 28%).
+- **PPO 4,096 picks up weapons more often:** 59% of visits, against 46 to 47% for the other two. It has the highest rate at every bot level, and the gap is largest against Hard (63% against 40 to 43%).
+
+**PPO checkpoints (70 development games):**
+
+| Checkpoint | Self-destruct share | Self-destructs per game | Move variety | Weapon pickup rate |
+| --- | ---: | ---: | ---: | ---: |
+| Imitation | 7% (8 of 116) | 0.11 | 7.9 | 44% |
+| PPO 32 | 10% (12 of 119) | 0.17 | 8.2 | 51% |
+| PPO 128 | 7% (7 of 107) | 0.10 | 8.0 | 49% |
+| PPO 256 | 10% (10 of 96) | 0.14 | 7.6 | 44% |
+| PPO 512 | 8% (6 of 78) | 0.09 | 6.4 | 53% |
+| PPO 1,024 | 7% (4 of 61) | 0.06 | 5.9 | 56% |
+| PPO 2,048 | 7% (3 of 43) | 0.04 | 5.5 | 55% |
+
+- **Move variety drops after 256 training games**, from about 8 to 5.5, at the same time as points rise (section 5). The policy settles on the attacks that work.
+- Self-destructs are too few here (3 to 12 per checkpoint) to show a trend.
+
+As in section 6, these are numbers for each policy on its own, not tested changes between policies.
+
 ## Files and how to reproduce
 
 The exact numbers are in [`data/`](data/), one folder per test set:
@@ -292,6 +353,7 @@ Each folder has one file per script:
 | `paired_model_gaps.json` | [paired_model_gaps.py](../paired_model_gaps.py) |
 | `damage_vs_points.json` | [damage_vs_points.py](../damage_vs_points.py) |
 | `game_rates.json` | [game_rates.py](../game_rates.py) |
+| `play_style.json` | [play_style.py](../play_style.py), for the bank and checkpoints only |
 
 Run from the repo root in bash or zsh:
 
@@ -316,4 +378,11 @@ for s in win_rate_ranges paired_model_gaps damage_vs_points game_rates; do
   run $s chosen "${CHOSEN[@]}"
   run $s ppo-checkpoints "${CHECKPOINTS[@]}"
 done
+
+I=$F/interpretability-20261203
+run play_style bank --skills $I/skills-bank.csv --fights $I/fights-bank.csv \
+  imitation=0 ppo2048=2048 ppo4096=4096
+run play_style ppo-checkpoints --skills $I/skills-development.csv \
+  --fights $I/fights-development.csv imitation=0 ppo32=32 ppo128=128 \
+  ppo256=256 ppo512=512 ppo1024=1024 ppo2048=2048
 ```
