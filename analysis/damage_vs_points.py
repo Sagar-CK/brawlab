@@ -45,6 +45,7 @@ from arena_eval_utils import (
     BOT_LEVEL_NAMES,
     PER_MATCH_METRICS,
     POLICY_SLOTS,
+    TIME_CAP_SECONDS,
     ArenaMatch,
     ModelMatches,
     SetupsByLevel,
@@ -64,9 +65,6 @@ from arena_eval_utils import (
 Change = dict[str, Any]
 # Everything reported for one pair of models at one group of bot levels.
 PairReport = dict[str, Any]
-
-# Games are stopped at this length.
-TIME_CAP_SECONDS = 480
 
 # Differences smaller than this count as no change.
 TOLERANCE = 1e-9

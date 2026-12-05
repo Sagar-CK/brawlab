@@ -1,7 +1,7 @@
 """Shared helpers for the arena evaluation scripts in analysis/.
 
-Used by win_rate_ranges.py, paired_model_gaps.py, damage_vs_points.py and
-multi_run_comparison.py:
+Used by win_rate_ranges.py, paired_model_gaps.py, damage_vs_points.py,
+multi_run_comparison.py and game_rates.py:
     - loading games from published per-game CSVs or arena report.json files,
     - the bot levels evaluated and how they are grouped in tables,
     - the per-game metrics compared between models, and the printed gap table,
@@ -50,6 +50,12 @@ BOT_LEVEL_NAMES: dict[int, str] = {
 
 # Both fighter slots; every setup must be played from each.
 POLICY_SLOTS = (0, 1)
+
+# Games are stopped at this length (recorded as 480.016 seconds).
+TIME_CAP_SECONDS = 480
+
+# Columns that may hold a game's median time per policy decision, in milliseconds.
+DECISION_MS_COLUMNS = ("policy_ms_median", "median_decision_ms")
 
 # Match points per outcome.
 OUTCOME_POINTS: dict[str, float] = {"win": 1.0, "draw": 0.5, "loss": 0.0}
@@ -142,7 +148,7 @@ def parse_match(row: dict[str, Any], source: str) -> ArenaMatch:
 
     Returns:
         The game's setup, slot, seed (None if not recorded), outcome, stocks,
-        damage and length.
+        damage, length and median decision time in ms (None if not recorded).
 
     Raises:
         ValueError: If a field is missing or malformed, or a recorded match_points
@@ -161,6 +167,14 @@ def parse_match(row: dict[str, Any], source: str) -> ArenaMatch:
             "damage_dealt": float(row["damage_dealt"]),
             "damage_taken": float(row["damage_taken"]),
             "seconds": float(row["seconds"]),
+            "decision_ms": next(
+                (
+                    float(row[column])
+                    for column in DECISION_MS_COLUMNS
+                    if row.get(column) not in (None, "")
+                ),
+                None,
+            ),
         }
         points = OUTCOME_POINTS[match["outcome"]]
     except KeyError as error:

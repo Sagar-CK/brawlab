@@ -1,0 +1,805 @@
+{
+  "confidence": 0.95,
+  "interval": "setup bootstrap within levels, 50000 samples",
+  "time_cap_seconds": 480,
+  "models": {
+    "imitation": {
+      "Dummy": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.11,
+          "low": 0.04,
+          "high": 0.2
+        },
+        "clean_win_rate": {
+          "value": 0.77,
+          "low": 0.68,
+          "high": 0.85
+        },
+        "close_game_rate": {
+          "value": 0.06,
+          "low": 0.02,
+          "high": 0.11
+        },
+        "damage_per_kill": {
+          "value": 46.508897962817116,
+          "low": 41.217597716,
+          "high": 53.168323876
+        },
+        "slot_points": {
+          "slot_0": 0.95,
+          "slot_1": 0.95
+        },
+        "slot_gap": {
+          "value": 0.0,
+          "low": -0.05,
+          "high": 0.04
+        },
+        "decision_ms": 8.468260755762458
+      },
+      "Weak": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.01,
+          "low": 0.0,
+          "high": 0.03
+        },
+        "clean_win_rate": {
+          "value": 0.75,
+          "low": 0.65,
+          "high": 0.84
+        },
+        "close_game_rate": {
+          "value": 0.07,
+          "low": 0.02,
+          "high": 0.13
+        },
+        "damage_per_kill": {
+          "value": 161.558249445352,
+          "low": 149.3751882,
+          "high": 173.101316134
+        },
+        "slot_points": {
+          "slot_0": 1.0,
+          "slot_1": 1.0
+        },
+        "slot_gap": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "decision_ms": 8.455784496618435
+      },
+      "Easy": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.02,
+          "low": 0.0,
+          "high": 0.05
+        },
+        "clean_win_rate": {
+          "value": 0.36,
+          "low": 0.27,
+          "high": 0.46
+        },
+        "close_game_rate": {
+          "value": 0.15,
+          "low": 0.08,
+          "high": 0.23
+        },
+        "damage_per_kill": {
+          "value": 173.13074261795592,
+          "low": 157.882504678,
+          "high": 188.808746643
+        },
+        "slot_points": {
+          "slot_0": 0.97,
+          "slot_1": 0.96
+        },
+        "slot_gap": {
+          "value": 0.01,
+          "low": -0.06,
+          "high": 0.08
+        },
+        "decision_ms": 8.535739754734095
+      },
+      "Medium": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.09,
+          "low": 0.03,
+          "high": 0.16
+        },
+        "clean_win_rate": {
+          "value": 0.06,
+          "low": 0.02,
+          "high": 0.11
+        },
+        "close_game_rate": {
+          "value": 0.51,
+          "low": 0.42,
+          "high": 0.6
+        },
+        "damage_per_kill": {
+          "value": 210.739352681976,
+          "low": 197.072710673,
+          "high": 223.090017479
+        },
+        "slot_points": {
+          "slot_0": 0.73,
+          "slot_1": 0.75
+        },
+        "slot_gap": {
+          "value": -0.02,
+          "low": -0.19,
+          "high": 0.16
+        },
+        "decision_ms": 8.423924999078736
+      },
+      "Hard": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.01,
+          "low": 0.0,
+          "high": 0.03
+        },
+        "clean_win_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "close_game_rate": {
+          "value": 0.06,
+          "low": 0.01,
+          "high": 0.12
+        },
+        "damage_per_kill": {
+          "value": 366.8589260466128,
+          "low": 290.017235895,
+          "high": 477.116047881
+        },
+        "slot_points": {
+          "slot_0": 0.0,
+          "slot_1": 0.02
+        },
+        "slot_gap": {
+          "value": -0.02,
+          "low": -0.06,
+          "high": 0.0
+        },
+        "decision_ms": 8.214698245865293
+      },
+      "Extreme": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.01,
+          "low": 0.0,
+          "high": 0.03
+        },
+        "clean_win_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "close_game_rate": {
+          "value": 0.1,
+          "low": 0.04,
+          "high": 0.17
+        },
+        "damage_per_kill": {
+          "value": 311.4664998329091,
+          "low": 226.594058013,
+          "high": 460.057262342
+        },
+        "slot_points": {
+          "slot_0": 0.02,
+          "slot_1": 0.01
+        },
+        "slot_gap": {
+          "value": 0.01,
+          "low": -0.03,
+          "high": 0.06
+        },
+        "decision_ms": 8.324440495925955
+      },
+      "Chosen": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "close_game_rate": {
+          "value": 0.03,
+          "low": 0.0,
+          "high": 0.07
+        },
+        "damage_per_kill": {
+          "value": 629.1708227369742,
+          "low": 434.160983234,
+          "high": 1102.764632775
+        },
+        "slot_points": {
+          "slot_0": 0.0,
+          "slot_1": 0.0
+        },
+        "slot_gap": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "decision_ms": 8.16093799949158
+      },
+      "All levels": {
+        "games": 700,
+        "time_limit_rate": {
+          "value": 0.03571428571428571,
+          "low": 0.02,
+          "high": 0.052857143
+        },
+        "clean_win_rate": {
+          "value": 0.27714285714285714,
+          "low": 0.252857143,
+          "high": 0.301428571
+        },
+        "close_game_rate": {
+          "value": 0.14,
+          "low": 0.117142857,
+          "high": 0.164285714
+        },
+        "damage_per_kill": {
+          "value": 168.7838990862984,
+          "low": 162.002587975,
+          "high": 175.704402843
+        },
+        "slot_points": {
+          "slot_0": 0.5242857142857142,
+          "slot_1": 0.5271428571428571
+        },
+        "slot_gap": {
+          "value": -0.002857142857142857,
+          "low": -0.031428571,
+          "high": 0.025714286
+        },
+        "decision_ms": 8.378077756788116
+      }
+    },
+    "ppo2048": {
+      "Dummy": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.32,
+          "low": 0.21,
+          "high": 0.44
+        },
+        "clean_win_rate": {
+          "value": 0.87,
+          "low": 0.78,
+          "high": 0.95
+        },
+        "close_game_rate": {
+          "value": 0.18,
+          "low": 0.09,
+          "high": 0.28
+        },
+        "damage_per_kill": {
+          "value": 43.16948020980277,
+          "low": 38.351689216,
+          "high": 48.967091597
+        },
+        "slot_points": {
+          "slot_0": 0.95,
+          "slot_1": 0.96
+        },
+        "slot_gap": {
+          "value": -0.01,
+          "low": -0.03,
+          "high": 0.0
+        },
+        "decision_ms": 8.809463994111866
+      },
+      "Weak": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.92,
+          "low": 0.87,
+          "high": 0.97
+        },
+        "close_game_rate": {
+          "value": 0.02,
+          "low": 0.0,
+          "high": 0.05
+        },
+        "damage_per_kill": {
+          "value": 156.95313665229835,
+          "low": 148.780124333,
+          "high": 165.473821563
+        },
+        "slot_points": {
+          "slot_0": 1.0,
+          "slot_1": 1.0
+        },
+        "slot_gap": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "decision_ms": 9.027844498632476
+      },
+      "Easy": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.9,
+          "low": 0.83,
+          "high": 0.96
+        },
+        "close_game_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "damage_per_kill": {
+          "value": 161.7608358023495,
+          "low": 150.758377108,
+          "high": 172.848704647
+        },
+        "slot_points": {
+          "slot_0": 1.0,
+          "slot_1": 1.0
+        },
+        "slot_gap": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "decision_ms": 9.06072449288331
+      },
+      "Medium": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.85,
+          "low": 0.79,
+          "high": 0.91
+        },
+        "close_game_rate": {
+          "value": 0.05,
+          "low": 0.01,
+          "high": 0.09
+        },
+        "damage_per_kill": {
+          "value": 201.24748821591982,
+          "low": 192.694117524,
+          "high": 210.414703608
+        },
+        "slot_points": {
+          "slot_0": 0.94,
+          "slot_1": 1.0
+        },
+        "slot_gap": {
+          "value": -0.06,
+          "low": -0.14,
+          "high": 0.0
+        },
+        "decision_ms": 9.033720496518072
+      },
+      "Hard": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.01,
+          "low": 0.0,
+          "high": 0.03
+        },
+        "clean_win_rate": {
+          "value": 0.29,
+          "low": 0.2,
+          "high": 0.38
+        },
+        "close_game_rate": {
+          "value": 0.28,
+          "low": 0.19,
+          "high": 0.38
+        },
+        "damage_per_kill": {
+          "value": 211.4527433295197,
+          "low": 202.176648191,
+          "high": 220.439972502
+        },
+        "slot_points": {
+          "slot_0": 0.9,
+          "slot_1": 0.96
+        },
+        "slot_gap": {
+          "value": -0.06,
+          "low": -0.16,
+          "high": 0.02
+        },
+        "decision_ms": 8.578830493206624
+      },
+      "Extreme": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.02,
+          "low": 0.0,
+          "high": 0.06
+        },
+        "clean_win_rate": {
+          "value": 0.27,
+          "low": 0.2,
+          "high": 0.34
+        },
+        "close_game_rate": {
+          "value": 0.24,
+          "low": 0.17,
+          "high": 0.31
+        },
+        "damage_per_kill": {
+          "value": 205.2623846799403,
+          "low": 193.988446981,
+          "high": 216.06811417
+        },
+        "slot_points": {
+          "slot_0": 0.99,
+          "slot_1": 0.94
+        },
+        "slot_gap": {
+          "value": 0.05,
+          "low": -0.01,
+          "high": 0.12
+        },
+        "decision_ms": 8.701239748916123
+      },
+      "Chosen": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.12,
+          "low": 0.06,
+          "high": 0.18
+        },
+        "close_game_rate": {
+          "value": 0.38,
+          "low": 0.3,
+          "high": 0.46
+        },
+        "damage_per_kill": {
+          "value": 201.06751728397543,
+          "low": 190.711192418,
+          "high": 211.419500727
+        },
+        "slot_points": {
+          "slot_0": 0.84,
+          "slot_1": 0.88
+        },
+        "slot_gap": {
+          "value": -0.04,
+          "low": -0.18,
+          "high": 0.1
+        },
+        "decision_ms": 8.620700493338518
+      },
+      "All levels": {
+        "games": 700,
+        "time_limit_rate": {
+          "value": 0.05,
+          "low": 0.032857143,
+          "high": 0.068571429
+        },
+        "clean_win_rate": {
+          "value": 0.6028571428571429,
+          "low": 0.575714286,
+          "high": 0.628571429
+        },
+        "close_game_rate": {
+          "value": 0.16428571428571428,
+          "low": 0.138571429,
+          "high": 0.19
+        },
+        "damage_per_kill": {
+          "value": 172.2824721080688,
+          "low": 168.338585086,
+          "high": 176.347713718
+        },
+        "slot_points": {
+          "slot_0": 0.9457142857142857,
+          "slot_1": 0.9628571428571429
+        },
+        "slot_gap": {
+          "value": -0.017142857142857144,
+          "low": -0.045714286,
+          "high": 0.01
+        },
+        "decision_ms": 8.815466993837617
+      }
+    },
+    "ppo4096": {
+      "Dummy": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.34,
+          "low": 0.22,
+          "high": 0.46
+        },
+        "clean_win_rate": {
+          "value": 0.83,
+          "low": 0.73,
+          "high": 0.91
+        },
+        "close_game_rate": {
+          "value": 0.16,
+          "low": 0.07,
+          "high": 0.26
+        },
+        "damage_per_kill": {
+          "value": 42.85671685870425,
+          "low": 38.732875782,
+          "high": 47.531799512
+        },
+        "slot_points": {
+          "slot_0": 0.95,
+          "slot_1": 0.92
+        },
+        "slot_gap": {
+          "value": 0.03,
+          "low": -0.02,
+          "high": 0.09
+        },
+        "decision_ms": null
+      },
+      "Weak": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.84,
+          "low": 0.76,
+          "high": 0.91
+        },
+        "close_game_rate": {
+          "value": 0.01,
+          "low": 0.0,
+          "high": 0.03
+        },
+        "damage_per_kill": {
+          "value": 132.50314369982684,
+          "low": 122.977616259,
+          "high": 142.643828572
+        },
+        "slot_points": {
+          "slot_0": 1.0,
+          "slot_1": 1.0
+        },
+        "slot_gap": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "decision_ms": null
+      },
+      "Easy": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.79,
+          "low": 0.72,
+          "high": 0.86
+        },
+        "close_game_rate": {
+          "value": 0.02,
+          "low": 0.0,
+          "high": 0.05
+        },
+        "damage_per_kill": {
+          "value": 135.61570469869577,
+          "low": 125.800086645,
+          "high": 145.989117567
+        },
+        "slot_points": {
+          "slot_0": 1.0,
+          "slot_1": 1.0
+        },
+        "slot_gap": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "decision_ms": null
+      },
+      "Medium": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.8,
+          "low": 0.72,
+          "high": 0.88
+        },
+        "close_game_rate": {
+          "value": 0.03,
+          "low": 0.0,
+          "high": 0.07
+        },
+        "damage_per_kill": {
+          "value": 175.7793443032144,
+          "low": 167.758613507,
+          "high": 184.167272702
+        },
+        "slot_points": {
+          "slot_0": 0.98,
+          "slot_1": 1.0
+        },
+        "slot_gap": {
+          "value": -0.02,
+          "low": -0.06,
+          "high": 0.0
+        },
+        "decision_ms": null
+      },
+      "Hard": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.44,
+          "low": 0.33,
+          "high": 0.55
+        },
+        "close_game_rate": {
+          "value": 0.07,
+          "low": 0.02,
+          "high": 0.13
+        },
+        "damage_per_kill": {
+          "value": 194.96133692606438,
+          "low": 187.533978888,
+          "high": 202.959017634
+        },
+        "slot_points": {
+          "slot_0": 1.0,
+          "slot_1": 0.98
+        },
+        "slot_gap": {
+          "value": 0.02,
+          "low": 0.0,
+          "high": 0.06
+        },
+        "decision_ms": null
+      },
+      "Extreme": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.38,
+          "low": 0.3,
+          "high": 0.47
+        },
+        "close_game_rate": {
+          "value": 0.16,
+          "low": 0.1,
+          "high": 0.23
+        },
+        "damage_per_kill": {
+          "value": 203.96014643471608,
+          "low": 193.786022829,
+          "high": 214.656970343
+        },
+        "slot_points": {
+          "slot_0": 0.96,
+          "slot_1": 0.94
+        },
+        "slot_gap": {
+          "value": 0.02,
+          "low": -0.06,
+          "high": 0.1
+        },
+        "decision_ms": null
+      },
+      "Chosen": {
+        "games": 100,
+        "time_limit_rate": {
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "clean_win_rate": {
+          "value": 0.18,
+          "low": 0.11,
+          "high": 0.25
+        },
+        "close_game_rate": {
+          "value": 0.34,
+          "low": 0.25,
+          "high": 0.43
+        },
+        "damage_per_kill": {
+          "value": 192.38376642942805,
+          "low": 183.061041421,
+          "high": 201.527622095
+        },
+        "slot_points": {
+          "slot_0": 0.98,
+          "slot_1": 0.94
+        },
+        "slot_gap": {
+          "value": 0.04,
+          "low": -0.04,
+          "high": 0.12
+        },
+        "decision_ms": null
+      },
+      "All levels": {
+        "games": 700,
+        "time_limit_rate": {
+          "value": 0.04857142857142857,
+          "low": 0.031428571,
+          "high": 0.065714286
+        },
+        "clean_win_rate": {
+          "value": 0.6085714285714285,
+          "low": 0.575714286,
+          "high": 0.64
+        },
+        "close_game_rate": {
+          "value": 0.11285714285714285,
+          "low": 0.09,
+          "high": 0.137142857
+        },
+        "damage_per_kill": {
+          "value": 157.62523095275807,
+          "low": 153.872204421,
+          "high": 161.491836344
+        },
+        "slot_points": {
+          "slot_0": 0.9814285714285714,
+          "slot_1": 0.9685714285714285
+        },
+        "slot_gap": {
+          "value": 0.012857142857142857,
+          "low": -0.007142857,
+          "high": 0.032857143
+        },
+        "decision_ms": null
+      }
+    }
+  }
+}

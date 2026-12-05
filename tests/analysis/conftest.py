@@ -47,6 +47,7 @@ def fake_matches() -> Callable[..., dict[tuple[str, int], dict[str, Any]]]:
                 "damage_dealt": 200.0 + 50 * sign[outcome],
                 "damage_taken": 200.0 - 50 * sign[outcome],
                 "seconds": 120.0,
+                "decision_ms": None,
             }
             for index, pair in enumerate(outcomes)
             for slot, outcome in enumerate(pair)

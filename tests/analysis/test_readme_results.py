@@ -10,6 +10,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import arena_eval_utils as utils
+import game_rates
 import paired_model_gaps as paired
 import pytest
 import win_rate_ranges
@@ -62,3 +63,19 @@ def test_gaps(models, baseline, model, metric, expected) -> None:
     assert gap == pytest.approx(expected[0], abs=0.05)
     assert low == pytest.approx(expected[1], abs=0.501)
     assert high == pytest.approx(expected[2], abs=0.501)
+
+
+@pytest.mark.parametrize(
+    ("model", "clean", "close", "per_kill"),
+    [
+        ("imitation", 0.28, 0.14, 169),
+        ("ppo2048", 0.60, 0.16, 172),
+        ("ppo4096", 0.61, 0.11, 158),
+    ],
+)
+def test_game_rates(models, model, clean, close, per_kill) -> None:
+    """The clean-win and close-game rates and damage per kill match section 6."""
+    rates = game_rates.game_rates(models[model], LEVELS, samples=100)
+    assert rates["clean_win_rate"]["value"] == pytest.approx(clean, abs=0.005)
+    assert rates["close_game_rate"]["value"] == pytest.approx(close, abs=0.005)
+    assert rates["damage_per_kill"]["value"] == pytest.approx(per_kill, abs=0.5)

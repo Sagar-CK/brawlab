@@ -230,6 +230,50 @@ What changes as training goes on (each checkpoint compared with imitation, over 
 
 **Per-bot results here cannot be tested for luck.** Each bot has only 5 setups. With so few, even a perfect improvement could be luck too often (more than 5% of the time), so no single-bot result can be called clear. Only the results over all 70 games are tested.
 
+## 6. Other measures (bank)
+
+Points alone cannot tell apart how a policy wins. These measures look at that:
+
+| Measure | Meaning |
+| --- | --- |
+| Time-limit rate | Share of games that reach the 480-second limit |
+| Clean-win rate | Share of games won without losing a single life |
+| Close-game rate | Share of games won or lost by just one life |
+| Damage per kill | Damage dealt for each life taken. Lower means it finishes kills sooner |
+| Slot gap | Points per game from slot 0 minus slot 1. Near 0 means it plays both sides equally well |
+| Decision time | Median time to choose a move, in milliseconds |
+
+Over all 700 games, with 95% ranges in brackets:
+
+| Measure | Imitation | PPO 2,048 | PPO 4,096 |
+| --- | ---: | ---: | ---: |
+| Time-limit rate | 4% (2 to 5) | 5% (3 to 7) | 5% (3 to 7) |
+| Clean-win rate | 28% (25 to 30) | 60% (58 to 63) | 61% (58 to 64) |
+| Close-game rate | 14% (12 to 16) | 16% (14 to 19) | 11% (9 to 14) |
+| Damage per kill | 169 (162 to 176) | 172 (168 to 176) | 158 (154 to 161) |
+| Slot gap | −0.00 (−0.03 to +0.03) | −0.02 (−0.05 to +0.01) | +0.01 (−0.01 to +0.03) |
+| Decision time (ms) | 8.4 | 8.8 | not recorded |
+
+Against the three hardest bots:
+
+| Measure | Bot | Imitation | PPO 2,048 | PPO 4,096 |
+| --- | --- | ---: | ---: | ---: |
+| Clean-win rate | Hard | 0% | 29% | 44% |
+| | Extreme | 0% | 27% | 38% |
+| | Chosen | 0% | 12% | 18% |
+| Close-game rate | Hard | 6% | 28% | 7% |
+| | Extreme | 10% | 24% | 16% |
+| | Chosen | 3% | 38% | 34% |
+
+What this shows:
+
+- **PPO wins more cleanly.** Against Hard, Extreme and Chosen, PPO 4,096 wins more games without losing a life than PPO 2,048, and fewer of its games are close. This fits its lower damage taken (section 3).
+- **PPO 4,096 finishes kills sooner.** It needs 158 damage per kill, against 172 for PPO 2,048. The ranges do not overlap.
+- **Time-limit games are almost all at Dummy.** 11 of 100 for imitation, 32 for PPO 2,048 and 34 for PPO 4,096. Elsewhere they are rare.
+- **No policy depends on one slot.** Every slot gap over all 700 games is close to 0.
+
+These numbers are for each policy on its own. They are not tested as changes between policies, so a difference whose ranges overlap may be luck. The same measures for the fresh Chosen games and the checkpoints are in the `game_rates.json` files.
+
 ## Files and how to reproduce
 
 The exact numbers are in [`data/`](data/), one folder per test set:
@@ -247,6 +291,7 @@ Each folder has one file per script:
 | `win_rate_ranges.json` | [win_rate_ranges.py](../win_rate_ranges.py) |
 | `paired_model_gaps.json` | [paired_model_gaps.py](../paired_model_gaps.py) |
 | `damage_vs_points.json` | [damage_vs_points.py](../damage_vs_points.py) |
+| `game_rates.json` | [game_rates.py](../game_rates.py) |
 
 Run from the repo root in bash or zsh:
 
@@ -264,9 +309,9 @@ C=$F/ppo-20261128/matches.csv
 CHECKPOINTS=(imitation=$C@0 ppo32=$C@32 ppo128=$C@128 ppo256=$C@256
              ppo512=$C@512 ppo1024=$C@1024 ppo2048=$C@2048)
 
-for s in win_rate_ranges paired_model_gaps damage_vs_points; do
+for s in win_rate_ranges paired_model_gaps damage_vs_points game_rates; do
   pairs=--all-pairs
-  [ $s = win_rate_ranges ] && pairs=
+  case $s in win_rate_ranges|game_rates) pairs= ;; esac
   run $s bank "${BANK[@]}" $pairs
   run $s chosen "${CHOSEN[@]}"
   run $s ppo-checkpoints "${CHECKPOINTS[@]}"
