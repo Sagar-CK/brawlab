@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-12-06T16:20:12.372998+00:00",
+  "verified_utc": "2026-12-06T16:20:37.679455+00:00",
+  "counts": {
+    "selfplay256": 700,
+    "selfplay512": 700,
+    "ppo3072": 700
+  },
+  "archives": 270,
+  "paired_fixtures": 700,
+  "unique_policy_fixture_pairs": 4200,
+  "assertions": true,
+  "source_sha256": "f5267f99c5a640d5e3f66a35142f28b75896b6a90d2b95320866c9e45f49e12f",
+  "review_sha256": "2004ea0efffa511589c35edd2845ef994233bf6821b2d14a5c7b20be3af2d497",
+  "matches_sha256": "8185bb7a273bd8e40d8fff4ec8e7b66dea91f5e6e31cf22e1fbcf7b4215415a6"
+}

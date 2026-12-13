@@ -1,0 +1,325 @@
+group,arm,games,metric,value,ci95_low,ci95_high
+All,imitation,700,match_points,368.0,358.0,378.0
+All,imitation,700,net_damage,-43.01360139753765,-53.26310649638725,-32.72648249270713
+All,imitation,700,stock_margin,0.03428571428571429,-0.03428571428571429,0.10142857142857142
+All,imitation,700,win,361.0,349.0,373.0
+All,imitation,700,draw,14.0,6.0,23.0
+All,imitation,700,loss,325.0,316.0,335.0
+All,ppo2048,700,match_points,668.0,657.5,678.0
+All,ppo2048,700,net_damage,340.12456685234986,329.70831288834984,350.5515177543782
+All,ppo2048,700,stock_margin,2.277142857142857,2.2057142857142855,2.3457142857142856
+All,ppo2048,700,win,663.0,650.0,675.0
+All,ppo2048,700,draw,10.0,3.0,19.0
+All,ppo2048,700,loss,27.0,18.0,37.0
+All,ppo3072,700,match_points,681.0,673.0,688.5
+All,ppo3072,700,net_damage,338.14027679403404,327.92536076576596,348.327549356322
+All,ppo3072,700,stock_margin,2.4014285714285712,2.335714285714286,2.4657142857142857
+All,ppo3072,700,win,675.0,664.0,685.0
+All,ppo3072,700,draw,12.0,5.0,20.0
+All,ppo3072,700,loss,13.0,7.0,20.0
+All,ppo4096,700,match_points,682.5,674.5,689.5
+All,ppo4096,700,net_damage,335.18110578258415,325.6561939185234,344.8603073763716
+All,ppo4096,700,stock_margin,2.39,2.3257142857142856,2.452857142857143
+All,ppo4096,700,win,677.0,667.0,686.0
+All,ppo4096,700,draw,11.0,4.0,19.0
+All,ppo4096,700,loss,12.0,6.0,19.0
+All,selfplay256,700,match_points,680.5,672.5,687.5
+All,selfplay256,700,net_damage,360.49495409144396,350.9726813076194,370.235474598023
+All,selfplay256,700,stock_margin,2.462857142857143,2.3985714285714286,2.525714285714286
+All,selfplay256,700,win,673.0,662.0,683.0
+All,selfplay256,700,draw,15.0,7.0,24.0
+All,selfplay256,700,loss,12.0,6.0,19.0
+All,selfplay512,700,match_points,684.0,676.5,690.5
+All,selfplay512,700,net_damage,356.3209053625775,346.64039947925124,365.9272509434736
+All,selfplay512,700,stock_margin,2.4828571428571427,2.4242857142857144,2.5385714285714287
+All,selfplay512,700,win,679.0,670.0,687.0
+All,selfplay512,700,draw,10.0,4.0,17.0
+All,selfplay512,700,loss,11.0,5.0,18.0
+Hard through Chosen,imitation,300,match_points,2.5,0.0,6.0
+Hard through Chosen,imitation,300,net_damage,-416.08587758468525,-427.934040531509,-403.91899895662795
+Hard through Chosen,imitation,300,stock_margin,-2.6266666666666665,-2.7,-2.55
+Hard through Chosen,imitation,300,win,2.0,0.0,5.0
+Hard through Chosen,imitation,300,draw,1.0,0.0,3.0
+Hard through Chosen,imitation,300,loss,297.0,293.0,300.0
+Hard through Chosen,ppo2048,300,match_points,275.5,266.0,284.0
+Hard through Chosen,ppo2048,300,net_damage,290.5205134027744,272.4868257501795,308.16539237700914
+Hard through Chosen,ppo2048,300,stock_margin,1.7066666666666668,1.58,1.8266666666666667
+Hard through Chosen,ppo2048,300,win,275.0,266.0,284.0
+Hard through Chosen,ppo2048,300,draw,1.0,0.0,3.0
+Hard through Chosen,ppo2048,300,loss,24.0,15.0,33.0
+Hard through Chosen,ppo3072,300,match_points,286.5,279.5,293.0
+Hard through Chosen,ppo3072,300,net_damage,330.805264101168,313.3741655356883,348.27316854819327
+Hard through Chosen,ppo3072,300,stock_margin,2.0033333333333334,1.89,2.110083333333338
+Hard through Chosen,ppo3072,300,win,286.0,279.0,292.0
+Hard through Chosen,ppo3072,300,draw,1.0,0.0,3.0
+Hard through Chosen,ppo3072,300,loss,13.0,7.0,20.0
+Hard through Chosen,ppo4096,300,match_points,290.0,284.0,296.0
+Hard through Chosen,ppo4096,300,net_damage,342.7430364763057,327.1141436132912,358.5051458429392
+Hard through Chosen,ppo4096,300,stock_margin,2.0566666666666666,1.9533333333333334,2.1566666666666667
+Hard through Chosen,ppo4096,300,win,290.0,284.0,296.0
+Hard through Chosen,ppo4096,300,draw,0.0,0.0,0.0
+Hard through Chosen,ppo4096,300,loss,10.0,4.0,16.0
+Hard through Chosen,selfplay256,300,match_points,288.0,281.5,294.0
+Hard through Chosen,selfplay256,300,net_damage,356.8089255619578,341.5520839803036,372.0482616797075
+Hard through Chosen,selfplay256,300,stock_margin,2.14,2.033333333333333,2.24
+Hard through Chosen,selfplay256,300,win,287.0,280.0,293.0
+Hard through Chosen,selfplay256,300,draw,2.0,0.0,5.0
+Hard through Chosen,selfplay256,300,loss,11.0,5.0,17.0
+Hard through Chosen,selfplay512,300,match_points,288.0,281.5,294.0
+Hard through Chosen,selfplay512,300,net_damage,349.81472987379675,334.70067205178174,364.6198239834162
+Hard through Chosen,selfplay512,300,stock_margin,2.0833333333333335,1.98,2.18
+Hard through Chosen,selfplay512,300,win,287.0,280.0,293.0
+Hard through Chosen,selfplay512,300,draw,2.0,0.0,5.0
+Hard through Chosen,selfplay512,300,loss,11.0,5.0,18.0
+Dummy,imitation,100,match_points,95.0,91.0,98.5
+Dummy,imitation,100,net_damage,125.1922394588625,108.96088097055235,144.62647891430944
+Dummy,imitation,100,stock_margin,2.5,2.25,2.72
+Dummy,imitation,100,win,91.0,83.0,97.0
+Dummy,imitation,100,draw,8.0,2.0,16.0
+Dummy,imitation,100,loss,1.0,0.0,3.0
+Dummy,ppo2048,100,match_points,95.5,91.5,99.0
+Dummy,ppo2048,100,net_damage,99.89544408674243,85.50601418506626,114.94087208944805
+Dummy,ppo2048,100,stock_margin,2.28,1.99,2.55
+Dummy,ppo2048,100,win,91.0,83.0,98.0
+Dummy,ppo2048,100,draw,9.0,2.0,17.0
+Dummy,ppo2048,100,loss,0.0,0.0,0.0
+Dummy,ppo3072,100,match_points,94.5,90.5,98.0
+Dummy,ppo3072,100,net_damage,94.09102058871224,77.9630058012381,110.80526438278841
+Dummy,ppo3072,100,stock_margin,2.24,1.95,2.51
+Dummy,ppo3072,100,win,89.0,81.0,96.0
+Dummy,ppo3072,100,draw,11.0,4.0,19.0
+Dummy,ppo3072,100,loss,0.0,0.0,0.0
+Dummy,ppo4096,100,match_points,93.5,89.0,97.5
+Dummy,ppo4096,100,net_damage,98.14188160643272,84.87925361967106,111.25754971298244
+Dummy,ppo4096,100,stock_margin,2.21,1.93,2.48
+Dummy,ppo4096,100,win,88.0,80.0,95.0
+Dummy,ppo4096,100,draw,11.0,4.0,19.0
+Dummy,ppo4096,100,loss,1.0,0.0,3.0
+Dummy,selfplay256,100,match_points,93.5,89.5,97.0
+Dummy,selfplay256,100,net_damage,102.84252133413052,87.89721730998723,117.92173985940283
+Dummy,selfplay256,100,stock_margin,2.2,1.92,2.47
+Dummy,selfplay256,100,win,87.0,79.0,94.0
+Dummy,selfplay256,100,draw,13.0,6.0,21.0
+Dummy,selfplay256,100,loss,0.0,0.0,0.0
+Dummy,selfplay512,100,match_points,96.0,93.0,98.5
+Dummy,selfplay512,100,net_damage,103.97667525794101,89.37414880775208,118.89354337206542
+Dummy,selfplay512,100,stock_margin,2.4,2.14,2.64
+Dummy,selfplay512,100,win,92.0,86.0,97.0
+Dummy,selfplay512,100,draw,8.0,3.0,14.0
+Dummy,selfplay512,100,loss,0.0,0.0,0.0
+Weak,imitation,100,match_points,100.0,100.0,100.0
+Weak,imitation,100,net_damage,386.5292397761679,356.3741039678286,415.00369444240147
+Weak,imitation,100,stock_margin,2.68,2.55,2.8
+Weak,imitation,100,win,100.0,100.0,100.0
+Weak,imitation,100,draw,0.0,0.0,0.0
+Weak,imitation,100,loss,0.0,0.0,0.0
+Weak,ppo2048,100,match_points,100.0,100.0,100.0
+Weak,ppo2048,100,net_damage,446.7701475173819,423.0489930024531,471.1152923544841
+Weak,ppo2048,100,stock_margin,2.9,2.83,2.96
+Weak,ppo2048,100,win,100.0,100.0,100.0
+Weak,ppo2048,100,draw,0.0,0.0,0.0
+Weak,ppo2048,100,loss,0.0,0.0,0.0
+Weak,ppo3072,100,match_points,100.0,100.0,100.0
+Weak,ppo3072,100,net_damage,391.5774218582525,366.82091538615794,416.605569285492
+Weak,ppo3072,100,stock_margin,2.88,2.79,2.95
+Weak,ppo3072,100,win,100.0,100.0,100.0
+Weak,ppo3072,100,draw,0.0,0.0,0.0
+Weak,ppo3072,100,loss,0.0,0.0,0.0
+Weak,ppo4096,100,match_points,100.0,100.0,100.0
+Weak,ppo4096,100,net_damage,379.233276605433,351.7372014944543,408.30674255463055
+Weak,ppo4096,100,stock_margin,2.83,2.74,2.91
+Weak,ppo4096,100,win,100.0,100.0,100.0
+Weak,ppo4096,100,draw,0.0,0.0,0.0
+Weak,ppo4096,100,loss,0.0,0.0,0.0
+Weak,selfplay256,100,match_points,100.0,100.0,100.0
+Weak,selfplay256,100,net_damage,430.12170707740785,404.2043012182099,460.8309732763819
+Weak,selfplay256,100,stock_margin,2.93,2.88,2.97
+Weak,selfplay256,100,win,100.0,100.0,100.0
+Weak,selfplay256,100,draw,0.0,0.0,0.0
+Weak,selfplay256,100,loss,0.0,0.0,0.0
+Weak,selfplay512,100,match_points,100.0,100.0,100.0
+Weak,selfplay512,100,net_damage,435.5155938095309,408.07181479304506,464.7739290447728
+Weak,selfplay512,100,stock_margin,2.9,2.83,2.96
+Weak,selfplay512,100,win,100.0,100.0,100.0
+Weak,selfplay512,100,draw,0.0,0.0,0.0
+Weak,selfplay512,100,loss,0.0,0.0,0.0
+Easy,imitation,100,match_points,96.5,93.0,99.5
+Easy,imitation,100,net_damage,286.5378249043554,253.87696757129157,318.7236084804888
+Easy,imitation,100,stock_margin,2.11,1.92,2.29
+Easy,imitation,100,win,96.0,92.0,99.0
+Easy,imitation,100,draw,1.0,0.0,3.0
+Easy,imitation,100,loss,3.0,0.0,7.0
+Easy,ppo2048,100,match_points,100.0,100.0,100.0
+Easy,ppo2048,100,net_damage,445.6698756813452,414.54477862236826,477.57162881175464
+Easy,ppo2048,100,stock_margin,2.9,2.83,2.96
+Easy,ppo2048,100,win,100.0,100.0,100.0
+Easy,ppo2048,100,draw,0.0,0.0,0.0
+Easy,ppo2048,100,loss,0.0,0.0,0.0
+Easy,ppo3072,100,match_points,100.0,100.0,100.0
+Easy,ppo3072,100,net_damage,392.99595681460187,365.9461377168227,421.4709078599526
+Easy,ppo3072,100,stock_margin,2.84,2.76,2.91
+Easy,ppo3072,100,win,100.0,100.0,100.0
+Easy,ppo3072,100,draw,0.0,0.0,0.0
+Easy,ppo3072,100,loss,0.0,0.0,0.0
+Easy,ppo4096,100,match_points,100.0,100.0,100.0
+Easy,ppo4096,100,net_damage,378.56035408356337,349.50929659161045,409.1070424186054
+Easy,ppo4096,100,stock_margin,2.77,2.68,2.85
+Easy,ppo4096,100,win,100.0,100.0,100.0
+Easy,ppo4096,100,draw,0.0,0.0,0.0
+Easy,ppo4096,100,loss,0.0,0.0,0.0
+Easy,selfplay256,100,match_points,99.0,97.0,100.0
+Easy,selfplay256,100,net_damage,423.3093423711483,396.25348842692324,456.0839330452635
+Easy,selfplay256,100,stock_margin,2.84,2.73,2.92
+Easy,selfplay256,100,win,99.0,97.0,100.0
+Easy,selfplay256,100,draw,0.0,0.0,0.0
+Easy,selfplay256,100,loss,1.0,0.0,3.0
+Easy,selfplay512,100,match_points,100.0,100.0,100.0
+Easy,selfplay512,100,net_damage,435.73483408122235,408.59337401415206,465.5640753775898
+Easy,selfplay512,100,stock_margin,2.92,2.86,2.97
+Easy,selfplay512,100,win,100.0,100.0,100.0
+Easy,selfplay512,100,draw,0.0,0.0,0.0
+Easy,selfplay512,100,loss,0.0,0.0,0.0
+Medium,imitation,100,match_points,74.0,66.0,81.5
+Medium,imitation,100,net_damage,148.9031188319062,108.5127338283138,188.75134993690878
+Medium,imitation,100,stock_margin,0.83,0.55,1.1
+Medium,imitation,100,win,72.0,63.975000000000136,80.0
+Medium,imitation,100,draw,4.0,1.0,8.0
+Medium,imitation,100,loss,24.0,16.0,32.0
+Medium,ppo2048,100,match_points,97.0,93.0,100.0
+Medium,ppo2048,100,net_damage,516.9749604726564,492.3447807536431,542.923276819699
+Medium,ppo2048,100,stock_margin,2.74,2.59,2.87
+Medium,ppo2048,100,win,97.0,93.0,100.0
+Medium,ppo2048,100,draw,0.0,0.0,0.0
+Medium,ppo2048,100,loss,3.0,0.0,7.0
+Medium,ppo3072,100,match_points,100.0,100.0,100.0
+Medium,ppo3072,100,net_damage,495.90174599316765,471.3761483780576,521.8177385706064
+Medium,ppo3072,100,stock_margin,2.84,2.74,2.92
+Medium,ppo3072,100,win,100.0,100.0,100.0
+Medium,ppo3072,100,draw,0.0,0.0,0.0
+Medium,ppo3072,100,loss,0.0,0.0,0.0
+Medium,ppo4096,100,match_points,99.0,97.0,100.0
+Medium,ppo4096,100,net_damage,462.103118753743,439.0214187438963,486.11331053156925
+Medium,ppo4096,100,stock_margin,2.75,2.62,2.86
+Medium,ppo4096,100,win,99.0,97.0,100.0
+Medium,ppo4096,100,draw,0.0,0.0,0.0
+Medium,ppo4096,100,loss,1.0,0.0,3.0
+Medium,selfplay256,100,match_points,100.0,100.0,100.0
+Medium,selfplay256,100,net_damage,496.76433117154784,474.216619516485,521.346989413146
+Medium,selfplay256,100,stock_margin,2.85,2.7697500000000015,2.92
+Medium,selfplay256,100,win,100.0,100.0,100.0
+Medium,selfplay256,100,draw,0.0,0.0,0.0
+Medium,selfplay256,100,loss,0.0,0.0,0.0
+Medium,selfplay512,100,match_points,100.0,100.0,100.0
+Medium,selfplay512,100,net_damage,469.5750447679578,442.8606363177744,496.2906104874448
+Medium,selfplay512,100,stock_margin,2.91,2.85,2.96
+Medium,selfplay512,100,win,100.0,100.0,100.0
+Medium,selfplay512,100,draw,0.0,0.0,0.0
+Medium,selfplay512,100,loss,0.0,0.0,0.0
+Hard,imitation,100,match_points,1.0,0.0,3.0
+Hard,imitation,100,net_damage,-379.95492735577795,-398.32096595512905,-360.55642312774836
+Hard,imitation,100,stock_margin,-2.52,-2.64,-2.39
+Hard,imitation,100,win,1.0,0.0,3.0
+Hard,imitation,100,draw,0.0,0.0,0.0
+Hard,imitation,100,loss,99.0,97.0,100.0
+Hard,ppo2048,100,match_points,93.0,87.0,98.0
+Hard,ppo2048,100,net_damage,333.930642005986,297.6944827540428,368.4569884075876
+Hard,ppo2048,100,stock_margin,1.83,1.57,2.07
+Hard,ppo2048,100,win,93.0,87.0,98.0
+Hard,ppo2048,100,draw,0.0,0.0,0.0
+Hard,ppo2048,100,loss,7.0,2.0,13.0
+Hard,ppo3072,100,match_points,98.0,95.0,100.0
+Hard,ppo3072,100,net_damage,385.0487179292159,351.31185364875506,417.6901022057879
+Hard,ppo3072,100,stock_margin,2.18,2.0,2.34
+Hard,ppo3072,100,win,98.0,95.0,100.0
+Hard,ppo3072,100,draw,0.0,0.0,0.0
+Hard,ppo3072,100,loss,2.0,0.0,5.0
+Hard,ppo4096,100,match_points,99.0,97.0,100.0
+Hard,ppo4096,100,net_damage,384.50442643518755,358.98523419608955,410.4510235501398
+Hard,ppo4096,100,stock_margin,2.35,2.19,2.5
+Hard,ppo4096,100,win,99.0,97.0,100.0
+Hard,ppo4096,100,draw,0.0,0.0,0.0
+Hard,ppo4096,100,loss,1.0,0.0,3.0
+Hard,selfplay256,100,match_points,99.0,97.0,100.0
+Hard,selfplay256,100,net_damage,408.16820908748724,383.6526372932913,433.4277973001826
+Hard,selfplay256,100,stock_margin,2.46,2.31,2.6
+Hard,selfplay256,100,win,99.0,97.0,100.0
+Hard,selfplay256,100,draw,0.0,0.0,0.0
+Hard,selfplay256,100,loss,1.0,0.0,3.0
+Hard,selfplay512,100,match_points,97.5,94.5,100.0
+Hard,selfplay512,100,net_damage,375.5373551886881,348.1910388015753,401.6696835047702
+Hard,selfplay512,100,stock_margin,2.29,2.1,2.46
+Hard,selfplay512,100,win,97.0,93.0,100.0
+Hard,selfplay512,100,draw,1.0,0.0,3.0
+Hard,selfplay512,100,loss,2.0,0.0,5.0
+Extreme,imitation,100,match_points,1.5,0.0,4.0
+Extreme,imitation,100,net_damage,-413.3593399101435,-433.99481858980727,-392.12536618871644
+Extreme,imitation,100,stock_margin,-2.53,-2.69,-2.36
+Extreme,imitation,100,win,1.0,0.0,3.0
+Extreme,imitation,100,draw,1.0,0.0,3.0
+Extreme,imitation,100,loss,98.0,95.0,100.0
+Extreme,ppo2048,100,match_points,96.5,93.0,99.5
+Extreme,ppo2048,100,net_damage,319.90626431494326,292.0378044330079,346.51514292726677
+Extreme,ppo2048,100,stock_margin,1.91,1.74,2.07
+Extreme,ppo2048,100,win,96.0,92.0,99.0
+Extreme,ppo2048,100,draw,1.0,0.0,3.0
+Extreme,ppo2048,100,loss,3.0,0.0,7.0
+Extreme,ppo3072,100,match_points,96.5,93.0,99.5
+Extreme,ppo3072,100,net_damage,353.32570437839183,323.0494794361954,382.5308895979287
+Extreme,ppo3072,100,stock_margin,2.11,1.93,2.28
+Extreme,ppo3072,100,win,96.0,92.0,99.0
+Extreme,ppo3072,100,draw,1.0,0.0,3.0
+Extreme,ppo3072,100,loss,3.0,0.0,7.0
+Extreme,ppo4096,100,match_points,95.0,90.0,99.0
+Extreme,ppo4096,100,net_damage,375.19395559745783,349.75574333350573,402.08299274744536
+Extreme,ppo4096,100,stock_margin,2.08,1.89,2.26
+Extreme,ppo4096,100,win,95.0,90.0,99.0
+Extreme,ppo4096,100,draw,0.0,0.0,0.0
+Extreme,ppo4096,100,loss,5.0,1.0,10.0
+Extreme,selfplay256,100,match_points,93.5,88.5,98.0
+Extreme,selfplay256,100,net_damage,372.3728343995011,344.30718713320033,398.4492911988932
+Extreme,selfplay256,100,stock_margin,2.11,1.89,2.31
+Extreme,selfplay256,100,win,93.0,88.0,97.0
+Extreme,selfplay256,100,draw,1.0,0.0,3.0
+Extreme,selfplay256,100,loss,6.0,2.0,11.0
+Extreme,selfplay512,100,match_points,97.0,93.0,100.0
+Extreme,selfplay512,100,net_damage,380.54904622725473,355.67104188358013,405.04605742115564
+Extreme,selfplay512,100,stock_margin,2.18,2.03,2.32
+Extreme,selfplay512,100,win,97.0,93.0,100.0
+Extreme,selfplay512,100,draw,0.0,0.0,0.0
+Extreme,selfplay512,100,loss,3.0,0.0,7.0
+Chosen,imitation,100,match_points,0.0,0.0,0.0
+Chosen,imitation,100,net_damage,-454.9433654881341,-476.9300065148408,-432.34501465347955
+Chosen,imitation,100,stock_margin,-2.83,-2.91,-2.74
+Chosen,imitation,100,win,0.0,0.0,0.0
+Chosen,imitation,100,draw,0.0,0.0,0.0
+Chosen,imitation,100,loss,100.0,100.0,100.0
+Chosen,ppo2048,100,match_points,86.0,80.0,92.0
+Chosen,ppo2048,100,net_damage,217.72463388739382,187.84340505252314,246.36717475014888
+Chosen,ppo2048,100,stock_margin,1.38,1.16,1.59
+Chosen,ppo2048,100,win,86.0,80.0,92.0
+Chosen,ppo2048,100,draw,0.0,0.0,0.0
+Chosen,ppo2048,100,loss,14.0,8.0,20.0
+Chosen,ppo3072,100,match_points,92.0,87.0,97.0
+Chosen,ppo3072,100,net_damage,254.0413699958962,225.9253060283782,282.1744536261229
+Chosen,ppo3072,100,stock_margin,1.72,1.49,1.94
+Chosen,ppo3072,100,win,92.0,87.0,97.0
+Chosen,ppo3072,100,draw,0.0,0.0,0.0
+Chosen,ppo3072,100,loss,8.0,3.0,13.0
+Chosen,ppo4096,100,match_points,96.0,92.0,99.0
+Chosen,ppo4096,100,net_damage,268.5307273962715,239.02802722693914,297.3862346279799
+Chosen,ppo4096,100,stock_margin,1.74,1.56,1.91
+Chosen,ppo4096,100,win,96.0,92.0,99.0
+Chosen,ppo4096,100,draw,0.0,0.0,0.0
+Chosen,ppo4096,100,loss,4.0,1.0,8.0
+Chosen,selfplay256,100,match_points,95.5,91.5,99.0
+Chosen,selfplay256,100,net_damage,289.88573319888496,262.7725893427001,316.56034648682777
+Chosen,selfplay256,100,stock_margin,1.85,1.67,2.02
+Chosen,selfplay256,100,win,95.0,91.0,99.0
+Chosen,selfplay256,100,draw,1.0,0.0,3.0
+Chosen,selfplay256,100,loss,4.0,1.0,8.0
+Chosen,selfplay512,100,match_points,93.5,88.5,98.0
+Chosen,selfplay512,100,net_damage,293.3577882054474,266.7772867563719,319.53516353747045
+Chosen,selfplay512,100,stock_margin,1.78,1.58,1.96
+Chosen,selfplay512,100,win,93.0,88.0,97.0
+Chosen,selfplay512,100,draw,1.0,0.0,3.0
+Chosen,selfplay512,100,loss,6.0,2.0,11.0

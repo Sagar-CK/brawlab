@@ -1,0 +1,7 @@
+policy,opponent,games,setups,metric,per_game,low,high
+selfplay256,ppo4096,100,50,match_points,0.66,0.56,0.75
+selfplay256,ppo4096,100,50,net_damage,126.97193179431511,97.31835775959226,156.6913853903419
+selfplay256,ppo4096,100,50,stock_margin,0.63,0.35,0.9
+selfplay512,selfplay256,100,50,match_points,0.61,0.52,0.7
+selfplay512,selfplay256,100,50,net_damage,75.5046584195108,44.81605610358133,106.26123367789694
+selfplay512,selfplay256,100,50,stock_margin,0.39,0.1,0.67

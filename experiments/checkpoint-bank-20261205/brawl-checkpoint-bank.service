@@ -1,0 +1,14 @@
+[Unit]
+Description=Frozen self-play and PPO checkpoints on the original 700 test fixtures
+After=brawl-ppo-offline-steam.service brawl-selfplay-512.service brawl-selfplay-256.service brawl-ppo-bots-4096.service brawl-ppo4096-bank.service
+Requires=brawl-ppo-offline-steam.service
+StartLimitIntervalSec=1800
+StartLimitBurst=3
+
+[Service]
+Type=simple
+WorkingDirectory=%h/brawl-boat/checkpoint-bank-20261205
+ExecStart=/usr/bin/sudo -n ip netns exec brawl-local-matches sudo -nu user -H env XDG_RUNTIME_DIR=/run/user/1000 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONUNBUFFERED=1 /home/user/brawl-policy-env/bin/python /home/user/brawl-boat/checkpoint-bank-20261205/study.py
+Restart=on-failure
+RestartSec=45
+RuntimeMaxSec=22h

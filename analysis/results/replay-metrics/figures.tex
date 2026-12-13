@@ -1,0 +1,35 @@
+% Include with \input{replay-metrics/figures} in a document using graphicx.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{replay-metrics/bank-finishes.pdf}
+  \caption{How the 700 matched games ended. A clean win costs the policy no lives. A close game ends with the fighters at most one life apart. Both percentages use all 700 games per policy. From 2,048 to 4,096 PPO training games, the number of clean wins moved from 422 to 426, while the number of close games fell from 125 to 90.}
+  \label{fig:replay-finishes}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{replay-metrics/imitation-variants.pdf}
+  \caption{Nine imitation variants on the same 70 development games. The blue row is the four-hour parent used for PPO. Decision time averages the median recorded per game. Hardware, concurrency and software varied between runs.}
+  \label{fig:replay-imitation}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{replay-metrics/development-profile.pdf}
+  \caption{The same 70 development games at every checkpoint. The first point is four-hour imitation. The blue series counts PPO training games against bots. SP 256 and SP 512 count additional self-play games. Net damage is damage dealt minus damage taken. Stock margin is lives taken minus lives lost. Game length uses the game clock. Timing averages the recorded median per game.}
+  \label{fig:replay-checkpoints}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{replay-metrics/bank-stages.pdf}
+  \caption{Wins by stage on the 700-game bank. Parentheses give the number of games per policy on that stage. The three policies faced the same fixtures. Opponents and fighters vary across stages, so a difference between rows cannot be attributed to the stage alone.}
+  \label{fig:replay-stages}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{replay-metrics/development-style.pdf}
+  \caption{The same 70 development games at each checkpoint. The panels show the fraction of lost lives below 50 damage, the effective number of attack types and the fraction of weapon visits ending in a pickup.}
+  \label{fig:replay-style}
+\end{figure}
