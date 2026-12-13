@@ -1,0 +1,140 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=0.95in,
+  height=2.227in,
+  rows,
+  ymin=0.4,
+  ymax=13.5,
+  ytick={1,2.45,3.45,4.9,5.9,6.9,7.9,8.9,9.9,10.9,11.9,12.9},
+  yticklabels={{Chosen reference},{Self-play 512},{Self-play 256},{PPO 4,096},{PPO 3,072},{PPO 2,048},{PPO 1,024},{PPO 512},{PPO 256},{PPO 128},{PPO 32},{Imitation}},
+  title={(a) Move variety},
+  xlabel={Effective attack types},
+  xmin=4.6,
+  xmax=9.4,
+  xtick={5,7,9},
+  xticklabels={$5$,$7$,$9$},
+]
+\addplot[imi, forget plot] coordinates {(7.861,12.9)};
+\addplot[ppo, forget plot] coordinates {(8.184,11.9)};
+\addplot[ppo, forget plot] coordinates {(8.01,10.9)};
+\addplot[ppo, forget plot] coordinates {(7.6,9.9)};
+\addplot[ppo, forget plot] coordinates {(6.428,8.9)};
+\addplot[ppo, forget plot] coordinates {(5.923,7.9)};
+\addplot[ppo, forget plot] coordinates {(5.499,6.9)};
+\addplot[ppo, forget plot] coordinates {(5.648,5.9)};
+\addplot[ppo, forget plot] coordinates {(6.016,4.9)};
+\addplot[self, forget plot] coordinates {(5.464,3.45)};
+\addplot[self, forget plot] coordinates {(5.641,2.45)};
+\addplot[ref, forget plot] coordinates {(8.82,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(1.14in,0in)},
+  anchor=south west,
+  width=0.95in,
+  height=2.227in,
+  rows,
+  ymin=0.4,
+  ymax=13.5,
+  ytick={1,2.45,3.45,4.9,5.9,6.9,7.9,8.9,9.9,10.9,11.9,12.9},
+  yticklabels={},
+  title={(b) Weapon pickups},
+  xlabel={\% of weapon visits},
+  xmin=36,
+  xmax=74,
+  xtick={40,55,70},
+  xticklabels={$40$,$55$,$70$},
+]
+\addplot[imi, forget plot] coordinates {(44.295,12.9)};
+\addplot[ppo, forget plot] coordinates {(51.37,11.9)};
+\addplot[ppo, forget plot] coordinates {(49.324,10.9)};
+\addplot[ppo, forget plot] coordinates {(44.118,9.9)};
+\addplot[ppo, forget plot] coordinates {(52.817,8.9)};
+\addplot[ppo, forget plot] coordinates {(55.862,7.9)};
+\addplot[ppo, forget plot] coordinates {(55.102,6.9)};
+\addplot[ppo, forget plot] coordinates {(57.143,5.9)};
+\addplot[ppo, forget plot] coordinates {(57.692,4.9)};
+\addplot[self, forget plot] coordinates {(62.651,3.45)};
+\addplot[self, forget plot] coordinates {(68.354,2.45)};
+\addplot[ref, forget plot] coordinates {(46.97,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(2.28in,0in)},
+  anchor=south west,
+  width=0.95in,
+  height=2.227in,
+  rows,
+  ymin=0.4,
+  ymax=13.5,
+  ytick={1,2.45,3.45,4.9,5.9,6.9,7.9,8.9,9.9,10.9,11.9,12.9},
+  yticklabels={},
+  title={(c) Lives lost},
+  xlabel={Per game},
+  xmin=0,
+  xmax=1.9,
+  xtick={0,1},
+  xticklabels={$0$,$1$},
+  xmajorgrids=false,
+]
+\addplot[draw=none, forget plot] coordinates {(0,1)};
+\path[seg, fill=lost3] (axis cs:0,12.68) rectangle (axis cs:0.114,13.12);
+\path[seg, fill=lost1] (axis cs:0.114,12.68) rectangle (axis cs:1.657,13.12);
+\path[seg, fill=lost3] (axis cs:0,11.68) rectangle (axis cs:0.171,12.12);
+\path[seg, fill=lost1] (axis cs:0.171,11.68) rectangle (axis cs:1.7,12.12);
+\path[seg, fill=lost3] (axis cs:0,10.68) rectangle (axis cs:0.1,11.12);
+\path[seg, fill=lost1] (axis cs:0.1,10.68) rectangle (axis cs:1.529,11.12);
+\path[seg, fill=lost3] (axis cs:0,9.68) rectangle (axis cs:0.143,10.12);
+\path[seg, fill=lost1] (axis cs:0.143,9.68) rectangle (axis cs:1.371,10.12);
+\path[seg, fill=lost3] (axis cs:0,8.68) rectangle (axis cs:0.086,9.12);
+\path[seg, fill=lost1] (axis cs:0.086,8.68) rectangle (axis cs:1.114,9.12);
+\path[seg, fill=lost3] (axis cs:0,7.68) rectangle (axis cs:0.057,8.12);
+\path[seg, fill=lost1] (axis cs:0.057,7.68) rectangle (axis cs:0.871,8.12);
+\path[seg, fill=lost3] (axis cs:0,6.68) rectangle (axis cs:0.043,7.12);
+\path[seg, fill=lost1] (axis cs:0.043,6.68) rectangle (axis cs:0.614,7.12);
+\path[seg, fill=lost3] (axis cs:0,5.68) rectangle (axis cs:0.043,6.12);
+\path[seg, fill=lost1] (axis cs:0.043,5.68) rectangle (axis cs:0.471,6.12);
+\path[seg, fill=lost3] (axis cs:0,4.68) rectangle (axis cs:0.1,5.12);
+\path[seg, fill=lost1] (axis cs:0.1,4.68) rectangle (axis cs:0.486,5.12);
+\path[seg, fill=lost3] (axis cs:0,3.23) rectangle (axis cs:0.129,3.67);
+\path[seg, fill=lost1] (axis cs:0.129,3.23) rectangle (axis cs:0.471,3.67);
+\path[seg, fill=lost3] (axis cs:0,2.23) rectangle (axis cs:0.1,2.67);
+\path[seg, fill=lost1] (axis cs:0.1,2.23) rectangle (axis cs:0.529,2.67);
+\path[seg, fill=lost3] (axis cs:0,0.78) rectangle (axis cs:0.086,1.22);
+\path[seg, fill=lost1] (axis cs:0.086,0.78) rectangle (axis cs:0.886,1.22);
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(3.42in,0in)},
+  anchor=south west,
+  width=0.95in,
+  height=2.227in,
+  rows,
+  ymin=0.4,
+  ymax=13.5,
+  ytick={1,2.45,3.45,4.9,5.9,6.9,7.9,8.9,9.9,10.9,11.9,12.9},
+  yticklabels={},
+  title={(d) Knockouts},
+  xlabel={Damage per life taken},
+  xmin=142,
+  xmax=188,
+  xtick={150,165,180},
+  xticklabels={$150$,$165$,$180$},
+]
+\addplot[imi, forget plot] coordinates {(168.481,12.9)};
+\addplot[ppo, forget plot] coordinates {(168.683,11.9)};
+\addplot[ppo, forget plot] coordinates {(179.714,10.9)};
+\addplot[ppo, forget plot] coordinates {(178.437,9.9)};
+\addplot[ppo, forget plot] coordinates {(173.044,8.9)};
+\addplot[ppo, forget plot] coordinates {(176.739,7.9)};
+\addplot[ppo, forget plot] coordinates {(174.842,6.9)};
+\addplot[ppo, forget plot] coordinates {(167.686,5.9)};
+\addplot[ppo, forget plot] coordinates {(150.853,4.9)};
+\addplot[self, forget plot] coordinates {(167.591,3.45)};
+\addplot[self, forget plot] coordinates {(164.885,2.45)};
+\addplot[ref, forget plot] coordinates {(168.556,1)};
+\end{axis}
+\end{tikzpicture}

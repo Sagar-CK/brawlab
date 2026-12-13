@@ -1,0 +1,152 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=1.75in,
+  height=2.227in,
+  rows,
+  ymin=0.4,
+  ymax=13.5,
+  ytick={1,2.45,3.45,4.9,5.9,6.9,7.9,8.9,9.9,10.9,11.9,12.9},
+  yticklabels={{Chosen reference},{Self-play 512},{Self-play 256},{PPO 4,096},{PPO 3,072},{PPO 2,048},{PPO 1,024},{PPO 512},{PPO 256},{PPO 128},{PPO 32},{Imitation}},
+  xmajorgrids=false,
+  title={(a) Final score},
+  xlabel={Games (of 70)},
+  xmin=0,
+  xmax=70,
+  xtick={0,35,70},
+  xticklabels={$0$,$35$,$70$},
+]
+\path[seg, fill=won3] (axis cs:0,12.63) rectangle (axis cs:20,13.17);
+\path[seg, fill=won2] (axis cs:20,12.63) rectangle (axis cs:34,13.17);
+\path[seg, fill=won1] (axis cs:34,12.63) rectangle (axis cs:38,13.17);
+\path[tie] (axis cs:38,12.75) rectangle (axis cs:39,13.05);
+\path[seg, fill=lost1] (axis cs:39,12.75) rectangle (axis cs:42,13.05);
+\path[seg, fill=lost2] (axis cs:42,12.75) rectangle (axis cs:52,13.05);
+\path[seg, fill=lost3] (axis cs:52,12.75) rectangle (axis cs:70,13.05);
+\path[seg, fill=won3] (axis cs:0,11.63) rectangle (axis cs:20,12.17);
+\path[seg, fill=won2] (axis cs:20,11.63) rectangle (axis cs:32,12.17);
+\path[seg, fill=won1] (axis cs:32,11.63) rectangle (axis cs:37,12.17);
+\path[tie] (axis cs:37,11.75) rectangle (axis cs:39,12.05);
+\path[seg, fill=lost1] (axis cs:39,11.75) rectangle (axis cs:43,12.05);
+\path[seg, fill=lost2] (axis cs:43,11.75) rectangle (axis cs:56,12.05);
+\path[seg, fill=lost3] (axis cs:56,11.75) rectangle (axis cs:70,12.05);
+\path[seg, fill=won3] (axis cs:0,10.63) rectangle (axis cs:26,11.17);
+\path[seg, fill=won2] (axis cs:26,10.63) rectangle (axis cs:35,11.17);
+\path[seg, fill=won1] (axis cs:35,10.63) rectangle (axis cs:40,11.17);
+\path[tie] (axis cs:40,10.75) rectangle (axis cs:41,11.05);
+\path[seg, fill=lost1] (axis cs:41,10.75) rectangle (axis cs:45,11.05);
+\path[seg, fill=lost2] (axis cs:45,10.75) rectangle (axis cs:55,11.05);
+\path[seg, fill=lost3] (axis cs:55,10.75) rectangle (axis cs:70,11.05);
+\path[seg, fill=won3] (axis cs:0,9.63) rectangle (axis cs:28,10.17);
+\path[seg, fill=won2] (axis cs:28,9.63) rectangle (axis cs:41,10.17);
+\path[seg, fill=won1] (axis cs:41,9.63) rectangle (axis cs:45,10.17);
+\path[seg, fill=lost1] (axis cs:45,9.75) rectangle (axis cs:51,10.05);
+\path[seg, fill=lost2] (axis cs:51,9.75) rectangle (axis cs:63,10.05);
+\path[seg, fill=lost3] (axis cs:63,9.75) rectangle (axis cs:70,10.05);
+\path[seg, fill=won3] (axis cs:0,8.63) rectangle (axis cs:38,9.17);
+\path[seg, fill=won2] (axis cs:38,8.63) rectangle (axis cs:43,9.17);
+\path[seg, fill=won1] (axis cs:43,8.63) rectangle (axis cs:50,9.17);
+\path[seg, fill=lost1] (axis cs:50,8.75) rectangle (axis cs:60,9.05);
+\path[seg, fill=lost2] (axis cs:60,8.75) rectangle (axis cs:69,9.05);
+\path[seg, fill=lost3] (axis cs:69,8.75) rectangle (axis cs:70,9.05);
+\path[seg, fill=won3] (axis cs:0,7.63) rectangle (axis cs:37,8.17);
+\path[seg, fill=won2] (axis cs:37,7.63) rectangle (axis cs:50,8.17);
+\path[seg, fill=won1] (axis cs:50,7.63) rectangle (axis cs:60,8.17);
+\path[seg, fill=lost1] (axis cs:60,7.75) rectangle (axis cs:65,8.05);
+\path[seg, fill=lost2] (axis cs:65,7.75) rectangle (axis cs:70,8.05);
+\path[seg, fill=won3] (axis cs:0,6.63) rectangle (axis cs:41,7.17);
+\path[seg, fill=won2] (axis cs:41,6.63) rectangle (axis cs:58,7.17);
+\path[seg, fill=won1] (axis cs:58,6.63) rectangle (axis cs:67,7.17);
+\path[seg, fill=lost1] (axis cs:67,6.75) rectangle (axis cs:69,7.05);
+\path[seg, fill=lost2] (axis cs:69,6.75) rectangle (axis cs:70,7.05);
+\path[seg, fill=won3] (axis cs:0,5.63) rectangle (axis cs:45,6.17);
+\path[seg, fill=won2] (axis cs:45,5.63) rectangle (axis cs:62,6.17);
+\path[seg, fill=won1] (axis cs:62,5.63) rectangle (axis cs:68,6.17);
+\path[seg, fill=lost1] (axis cs:68,5.75) rectangle (axis cs:70,6.05);
+\path[seg, fill=won3] (axis cs:0,4.63) rectangle (axis cs:46,5.17);
+\path[seg, fill=won2] (axis cs:46,4.63) rectangle (axis cs:61,5.17);
+\path[seg, fill=won1] (axis cs:61,4.63) rectangle (axis cs:67,5.17);
+\path[seg, fill=lost1] (axis cs:67,4.75) rectangle (axis cs:70,5.05);
+\path[seg, fill=won3] (axis cs:0,3.18) rectangle (axis cs:44,3.72);
+\path[seg, fill=won2] (axis cs:44,3.18) rectangle (axis cs:61,3.72);
+\path[seg, fill=won1] (axis cs:61,3.18) rectangle (axis cs:69,3.72);
+\path[seg, fill=lost1] (axis cs:69,3.3) rectangle (axis cs:70,3.6);
+\path[seg, fill=won3] (axis cs:0,2.18) rectangle (axis cs:42,2.72);
+\path[seg, fill=won2] (axis cs:42,2.18) rectangle (axis cs:63,2.72);
+\path[seg, fill=won1] (axis cs:63,2.18) rectangle (axis cs:67,2.72);
+\path[seg, fill=lost1] (axis cs:67,2.3) rectangle (axis cs:69,2.6);
+\path[seg, fill=lost2] (axis cs:69,2.3) rectangle (axis cs:70,2.6);
+\path[seg, fill=won3] (axis cs:0,0.73) rectangle (axis cs:37,1.27);
+\path[seg, fill=won2] (axis cs:37,0.73) rectangle (axis cs:50,1.27);
+\path[seg, fill=won1] (axis cs:50,0.73) rectangle (axis cs:61,1.27);
+\path[seg, fill=lost1] (axis cs:61,0.85) rectangle (axis cs:68,1.15);
+\path[seg, fill=lost2] (axis cs:68,0.85) rectangle (axis cs:70,1.15);
+\addplot[draw=none, forget plot] coordinates {(0,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(1.95in,0in)},
+  anchor=south west,
+  width=1.1in,
+  height=2.227in,
+  rows,
+  ymin=0.4,
+  ymax=13.5,
+  ytick={1,2.45,3.45,4.9,5.9,6.9,7.9,8.9,9.9,10.9,11.9,12.9},
+  yticklabels={},
+  title={(b) Damage},
+  xlabel={Dealt $-$ taken per game},
+  xmin=-60,
+  xmax=420,
+  xtick={0,200,400},
+  xticklabels={$0$,$200$,$400$},
+]
+\draw[gray, line width=0.5pt] (axis cs:0,0.4) -- (axis cs:0,13.5);
+\addplot[imi, forget plot] coordinates {(-11.358,12.9)};
+\addplot[ppo, forget plot] coordinates {(-2.773,11.9)};
+\addplot[ppo, forget plot] coordinates {(32.758,10.9)};
+\addplot[ppo, forget plot] coordinates {(107.882,9.9)};
+\addplot[ppo, forget plot] coordinates {(183.738,8.9)};
+\addplot[ppo, forget plot] coordinates {(265.988,7.9)};
+\addplot[ppo, forget plot] coordinates {(354.842,6.9)};
+\addplot[ppo, forget plot] coordinates {(361.271,5.9)};
+\addplot[ppo, forget plot] coordinates {(330.026,4.9)};
+\addplot[self, forget plot] coordinates {(366.491,3.45)};
+\addplot[self, forget plot] coordinates {(346.975,2.45)};
+\addplot[ref, forget plot] coordinates {(265.08,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(3.25in,0in)},
+  anchor=south west,
+  width=1.1in,
+  height=2.227in,
+  rows,
+  ymin=0.4,
+  ymax=13.5,
+  ytick={1,2.45,3.45,4.9,5.9,6.9,7.9,8.9,9.9,10.9,11.9,12.9},
+  yticklabels={},
+  title={(c) Game length},
+  xlabel={Seconds},
+  xmin=70,
+  xmax=240,
+  xtick={100,150,200},
+  xticklabels={$100$,$150$,$200$},
+]
+\addplot[imi, forget plot] coordinates {(212.99,12.9)};
+\addplot[ppo, forget plot] coordinates {(208.04,11.9)};
+\addplot[ppo, forget plot] coordinates {(207.672,10.9)};
+\addplot[ppo, forget plot] coordinates {(209.661,9.9)};
+\addplot[ppo, forget plot] coordinates {(207.587,8.9)};
+\addplot[ppo, forget plot] coordinates {(190.689,7.9)};
+\addplot[ppo, forget plot] coordinates {(166.989,6.9)};
+\addplot[ppo, forget plot] coordinates {(152.09,5.9)};
+\addplot[ppo, forget plot] coordinates {(128.673,4.9)};
+\addplot[self, forget plot] coordinates {(152.274,3.45)};
+\addplot[self, forget plot] coordinates {(143.664,2.45)};
+\addplot[ref, forget plot] coordinates {(146.667,1)};
+\end{axis}
+\node[anchor=south, font=\footnotesize, inner sep=3pt] at (2.175in,2.477in) {\scorekey};
+\end{tikzpicture}

@@ -1,0 +1,52 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=1.85in,
+  height=1.24in,
+  rows,
+  ymin=0.4,
+  ymax=6.6,
+  ytick={1,2,3,4,5,6},
+  yticklabels={{Chosen},{Extreme},{Hard},{Medium},{Easy},{Weak}},
+  title={(a) Time in rare states},
+  xlabel={\% of active time},
+  xmin=-0.6,
+  xmax=16.6,
+  xtick={0,4,8,12,16},
+  xticklabels={$0$,$4$,$8$,$12$,$16$},
+  legend style={at={(0.5,1.202)}},
+]
+\addplot[link] coordinates {(5.088,6)(5.452,6) (nan,nan) (5.13,5)(7.302,5) (nan,nan) (5.594,4)(8.339,4) (nan,nan) (5.19,3)(11.987,3) (nan,nan) (5.291,2)(12.838,2) (nan,nan) (5.269,1)(14.266,1)};
+\addplot[ref, forget plot] coordinates {(5.088,6) (5.13,5) (5.594,4) (5.19,3) (5.291,2) (5.269,1)};
+\addplot[imi, forget plot] coordinates {(5.452,6) (7.302,5) (8.339,4) (11.987,3) (12.838,2) (14.266,1)};
+\addlegendimage{imi}\addlegendentry{Imitation}
+\addlegendimage{ref}\addlegendentry{Held-out Chosen games}
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(2.25in,0in)},
+  anchor=south west,
+  width=1.85in,
+  height=1.24in,
+  rows,
+  ymin=0.4,
+  ymax=6.6,
+  ytick={1,2,3,4,5,6},
+  yticklabels={},
+  title={(b) Life lost within 2 s},
+  xlabel={\% of imitation's samples},
+  xmin=-0.6,
+  xmax=16.6,
+  xtick={0,4,8,12,16},
+  xticklabels={$0$,$4$,$8$,$12$,$16$},
+  legend style={at={(0.5,1.202)}},
+]
+\addplot[link] coordinates {(0.294,6)(2.286,6) (nan,nan) (0.45,5)(4.17,5) (nan,nan) (1.041,4)(6.715,4) (nan,nan) (2.796,3)(13.075,3) (nan,nan) (2.578,2)(14.207,2) (nan,nan) (3.365,1)(14.675,1)};
+\addplot[only marks, mark=diamond, mark size=2.5pt, mark options={draw=black!70, line width=0.8pt}, forget plot] coordinates {(0.294,6) (0.45,5) (1.041,4) (2.796,3) (2.578,2) (3.365,1)};
+\addplot[only marks, mark=diamond*, mark size=2.5pt, mark options={draw=black!75, fill=black!75}, forget plot] coordinates {(2.286,6) (4.17,5) (6.715,4) (13.075,3) (14.207,2) (14.675,1)};
+\addlegendimage{only marks, mark=diamond, mark size=2.5pt, mark options={draw=black!70, line width=0.8pt}}\addlegendentry{Other states}
+\addlegendimage{only marks, mark=diamond*, mark size=2.5pt, mark options={draw=black!75, fill=black!75}}\addlegendentry{Rare states}
+\end{axis}
+\end{tikzpicture}

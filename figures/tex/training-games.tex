@@ -1,0 +1,268 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=1.6in,
+  height=1.2in,
+  title={(a) Final score},
+  ylabel={Games (of 128)},
+  xlabel={Training games},
+  xmin=0,
+  xmax=4608,
+  xtick={0,2048,4096},
+  xticklabels={$0$,$2{,}048$,$4{,}096$},
+  ymin=0,
+  ymax=128,
+  ytick={0,64,128},
+  yticklabels={$0$,$64$,$128$},
+  clip=false,
+]
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:0,0) rectangle (axis cs:128,6);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:0,6) rectangle (axis cs:128,15);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:0,15) rectangle (axis cs:128,31);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:0,31) rectangle (axis cs:128,43);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:0,43) rectangle (axis cs:128,78);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:0,78) rectangle (axis cs:128,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:128,0) rectangle (axis cs:256,8);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:128,8) rectangle (axis cs:256,22);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:128,22) rectangle (axis cs:256,29);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:128,32) rectangle (axis cs:256,53);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:128,53) rectangle (axis cs:256,97);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:128,97) rectangle (axis cs:256,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:256,0) rectangle (axis cs:384,18);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:256,18) rectangle (axis cs:384,34);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:256,34) rectangle (axis cs:384,43);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:256,43) rectangle (axis cs:384,62);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:256,62) rectangle (axis cs:384,111);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:256,111) rectangle (axis cs:384,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:384,0) rectangle (axis cs:512,26);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:384,26) rectangle (axis cs:512,36);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:384,36) rectangle (axis cs:512,46);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:384,48) rectangle (axis cs:512,74);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:384,74) rectangle (axis cs:512,119);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:384,119) rectangle (axis cs:512,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:512,0) rectangle (axis cs:640,19);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:512,19) rectangle (axis cs:640,37);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:512,37) rectangle (axis cs:640,67);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:512,69) rectangle (axis cs:640,101);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:512,101) rectangle (axis cs:640,125);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:512,125) rectangle (axis cs:640,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:640,0) rectangle (axis cs:768,32);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:640,32) rectangle (axis cs:768,50);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:640,50) rectangle (axis cs:768,75);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:640,78) rectangle (axis cs:768,104);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:640,104) rectangle (axis cs:768,124);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:640,124) rectangle (axis cs:768,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:768,0) rectangle (axis cs:896,28);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:768,28) rectangle (axis cs:896,54);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:768,54) rectangle (axis cs:896,77);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:768,81) rectangle (axis cs:896,111);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:768,111) rectangle (axis cs:896,126);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:768,126) rectangle (axis cs:896,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:896,0) rectangle (axis cs:1024,31);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:896,31) rectangle (axis cs:1024,65);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:896,65) rectangle (axis cs:1024,98);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:896,100) rectangle (axis cs:1024,121);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:896,121) rectangle (axis cs:1024,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:896,127) rectangle (axis cs:1024,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:1024,0) rectangle (axis cs:1152,30);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:1024,30) rectangle (axis cs:1152,64);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:1024,64) rectangle (axis cs:1152,96);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:1024,99) rectangle (axis cs:1152,120);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:1024,120) rectangle (axis cs:1152,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:1024,127) rectangle (axis cs:1152,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:1152,0) rectangle (axis cs:1280,32);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:1152,32) rectangle (axis cs:1280,76);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:1152,76) rectangle (axis cs:1280,104);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:1152,106) rectangle (axis cs:1280,124);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:1152,124) rectangle (axis cs:1280,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:1280,0) rectangle (axis cs:1408,35);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:1280,35) rectangle (axis cs:1408,87);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:1280,87) rectangle (axis cs:1408,110);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:1280,110) rectangle (axis cs:1408,125);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:1280,125) rectangle (axis cs:1408,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:1280,127) rectangle (axis cs:1408,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:1408,0) rectangle (axis cs:1536,44);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:1408,44) rectangle (axis cs:1536,82);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:1408,82) rectangle (axis cs:1536,115);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:1408,117) rectangle (axis cs:1536,125);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:1408,125) rectangle (axis cs:1536,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:1408,127) rectangle (axis cs:1536,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:1536,0) rectangle (axis cs:1664,40);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:1536,40) rectangle (axis cs:1664,93);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:1536,93) rectangle (axis cs:1664,119);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:1536,122) rectangle (axis cs:1664,127);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:1536,127) rectangle (axis cs:1664,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:1664,0) rectangle (axis cs:1792,47);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:1664,47) rectangle (axis cs:1792,89);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:1664,89) rectangle (axis cs:1792,110);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:1664,111) rectangle (axis cs:1792,125);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:1664,125) rectangle (axis cs:1792,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:1664,127) rectangle (axis cs:1792,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:1792,0) rectangle (axis cs:1920,47);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:1792,47) rectangle (axis cs:1920,99);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:1792,99) rectangle (axis cs:1920,122);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:1792,123) rectangle (axis cs:1920,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:1792,127) rectangle (axis cs:1920,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:1920,0) rectangle (axis cs:2048,45);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:1920,45) rectangle (axis cs:2048,97);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:1920,97) rectangle (axis cs:2048,115);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:1920,116) rectangle (axis cs:2048,122);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:1920,122) rectangle (axis cs:2048,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:2048,0) rectangle (axis cs:2176,54);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:2048,54) rectangle (axis cs:2176,92);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:2048,92) rectangle (axis cs:2176,116);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:2048,117) rectangle (axis cs:2176,125);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:2048,125) rectangle (axis cs:2176,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:2176,0) rectangle (axis cs:2304,39);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:2176,39) rectangle (axis cs:2304,98);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:2176,98) rectangle (axis cs:2304,114);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:2176,115) rectangle (axis cs:2304,125);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:2176,125) rectangle (axis cs:2304,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:2304,0) rectangle (axis cs:2432,45);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:2304,45) rectangle (axis cs:2432,91);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:2304,91) rectangle (axis cs:2432,110);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:2304,111) rectangle (axis cs:2432,120);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:2304,120) rectangle (axis cs:2432,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:2432,0) rectangle (axis cs:2560,44);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:2432,44) rectangle (axis cs:2560,98);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:2432,98) rectangle (axis cs:2560,124);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:2432,125) rectangle (axis cs:2560,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:2560,0) rectangle (axis cs:2688,50);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:2560,50) rectangle (axis cs:2688,101);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:2560,101) rectangle (axis cs:2688,118);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:2560,119) rectangle (axis cs:2688,126);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:2560,126) rectangle (axis cs:2688,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:2560,127) rectangle (axis cs:2688,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:2688,0) rectangle (axis cs:2816,61);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:2688,61) rectangle (axis cs:2816,103);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:2688,103) rectangle (axis cs:2816,121);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:2688,121) rectangle (axis cs:2816,126);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:2688,126) rectangle (axis cs:2816,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:2816,0) rectangle (axis cs:2944,54);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:2816,54) rectangle (axis cs:2944,108);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:2816,108) rectangle (axis cs:2944,121);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:2816,121) rectangle (axis cs:2944,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:2944,0) rectangle (axis cs:3072,58);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:2944,58) rectangle (axis cs:3072,106);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:2944,106) rectangle (axis cs:3072,122);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:2944,122) rectangle (axis cs:3072,127);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:2944,127) rectangle (axis cs:3072,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:3072,0) rectangle (axis cs:3200,61);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:3072,61) rectangle (axis cs:3200,104);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:3072,104) rectangle (axis cs:3200,123);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:3072,124) rectangle (axis cs:3200,127);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:3072,127) rectangle (axis cs:3200,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:3200,0) rectangle (axis cs:3328,59);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:3200,59) rectangle (axis cs:3328,109);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:3200,109) rectangle (axis cs:3328,123);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:3200,124) rectangle (axis cs:3328,126);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:3200,126) rectangle (axis cs:3328,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:3328,0) rectangle (axis cs:3456,57);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:3328,57) rectangle (axis cs:3456,102);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:3328,102) rectangle (axis cs:3456,121);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:3328,121) rectangle (axis cs:3456,127);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:3328,127) rectangle (axis cs:3456,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:3456,0) rectangle (axis cs:3584,62);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:3456,62) rectangle (axis cs:3584,101);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:3456,101) rectangle (axis cs:3584,125);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:3456,126) rectangle (axis cs:3584,127);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:3456,127) rectangle (axis cs:3584,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:3584,0) rectangle (axis cs:3712,68);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:3584,68) rectangle (axis cs:3712,114);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:3584,114) rectangle (axis cs:3712,125);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:3584,125) rectangle (axis cs:3712,127);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:3584,127) rectangle (axis cs:3712,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:3712,0) rectangle (axis cs:3840,65);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:3712,65) rectangle (axis cs:3840,103);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:3712,103) rectangle (axis cs:3840,125);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:3712,125) rectangle (axis cs:3840,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:3840,0) rectangle (axis cs:3968,51);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:3840,51) rectangle (axis cs:3968,103);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:3840,103) rectangle (axis cs:3968,122);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:3840,122) rectangle (axis cs:3968,127);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:3840,127) rectangle (axis cs:3968,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:3968,0) rectangle (axis cs:4096,51);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:3968,51) rectangle (axis cs:4096,105);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:3968,105) rectangle (axis cs:4096,123);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:3968,123) rectangle (axis cs:4096,126);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:3968,126) rectangle (axis cs:4096,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:4096,0) rectangle (axis cs:4224,3);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:4096,3) rectangle (axis cs:4224,35);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:4096,35) rectangle (axis cs:4224,84);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:4096,84) rectangle (axis cs:4224,114);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:4096,114) rectangle (axis cs:4224,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:4096,127) rectangle (axis cs:4224,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:4224,0) rectangle (axis cs:4352,6);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:4224,6) rectangle (axis cs:4352,54);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:4224,54) rectangle (axis cs:4352,99);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:4224,99) rectangle (axis cs:4352,118);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:4224,118) rectangle (axis cs:4352,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:4224,127) rectangle (axis cs:4352,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:4352,0) rectangle (axis cs:4480,2);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:4352,2) rectangle (axis cs:4480,29);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:4352,29) rectangle (axis cs:4480,71);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:4352,71) rectangle (axis cs:4480,108);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:4352,108) rectangle (axis cs:4480,126);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:4352,126) rectangle (axis cs:4480,128);
+\path[fill=won3, draw=won3, line width=0.15pt] (axis cs:4480,0) rectangle (axis cs:4608,2);
+\path[fill=won2, draw=won2, line width=0.15pt] (axis cs:4480,2) rectangle (axis cs:4608,31);
+\path[fill=won1, draw=won1, line width=0.15pt] (axis cs:4480,31) rectangle (axis cs:4608,79);
+\path[fill=lost1, draw=lost1, line width=0.15pt] (axis cs:4480,79) rectangle (axis cs:4608,113);
+\path[fill=lost2, draw=lost2, line width=0.15pt] (axis cs:4480,113) rectangle (axis cs:4608,127);
+\path[fill=lost3, draw=lost3, line width=0.15pt] (axis cs:4480,127) rectangle (axis cs:4608,128);
+\addplot[black, line width=0.5pt, forget plot] coordinates {(0,31) (128,31) (128,29) (256,29) (256,43) (384,43) (384,46) (512,46) (512,67) (640,67) (640,75) (768,75) (768,77) (896,77) (896,98) (1024,98) (1024,96) (1152,96) (1152,104) (1280,104) (1280,110) (1408,110) (1408,115) (1536,115) (1536,119) (1664,119) (1664,110) (1792,110) (1792,122) (1920,122) (1920,115) (2048,115) (2048,116) (2176,116) (2176,114) (2304,114) (2304,110) (2432,110) (2432,124) (2560,124) (2560,118) (2688,118) (2688,121) (2816,121) (2816,121) (2944,121) (2944,122) (3072,122) (3072,123) (3200,123) (3200,123) (3328,123) (3328,121) (3456,121) (3456,125) (3584,125) (3584,125) (3712,125) (3712,125) (3840,125) (3840,122) (3968,122) (3968,123) (4096,123) (4096,84) (4224,84) (4224,99) (4352,99) (4352,71) (4480,71) (4480,79) (4608,79)};
+\draw[black!70, line width=0.5pt] (axis cs:4096,0) -- (axis cs:4096,128);
+\node[anchor=south, font=\footnotesize, inner sep=2pt] at (axis cs:4352,128) {self-play};
+\addplot[draw=none, forget plot] coordinates {(0,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(2.22in,0in)},
+  anchor=south west,
+  width=1in,
+  height=1.2in,
+  curve,
+  title={(b) Damage},
+  ylabel={Per game},
+  xlabel={Training games},
+  xmin=0,
+  xmax=4608,
+  xtick={0,2048,4096},
+  xticklabels={$0$,$2{,}048$,$4{,}096$},
+  ymin=0,
+  ymax=700,
+  ytick={0,300,600},
+  yticklabels={$0$,$300$,$600$},
+]
+\draw[black!70, line width=0.5pt] (axis cs:4096,0) -- (axis cs:4096,700);
+\addplot[black!65, line width=0.8pt, densely dashed] coordinates {(64,488.69) (192,488.49) (320,470.12) (448,452.19) (576,439.04) (704,420.43) (832,347.54) (960,355.28) (1088,343.22) (1216,318.72) (1344,316.47) (1472,286.13) (1600,286.43) (1728,265.02) (1856,256.45) (1984,262.5) (2112,253.27) (2240,251.85) (2368,241.68) (2496,251.66) (2624,242.67) (2752,227.55) (2880,214.49) (3008,211.52) (3136,226.64) (3264,209.01) (3392,216.03) (3520,211.75) (3648,179.93) (3776,198.05) (3904,212.3) (4032,206.81) (nan,nan) (4160,463.08) (4288,444.17) (nan,nan) (4416,526.61) (4544,508.25)};
+\addplot[ppoblue, line width=0.9pt] coordinates {(64,270.74) (192,355.53) (320,393.85) (448,454.07) (576,516.43) (704,553.35) (832,538.58) (960,587.22) (1088,585.79) (1216,582.32) (1344,620.09) (1472,628.81) (1600,642.77) (1728,606.49) (1856,605.46) (1984,612.78) (2112,604.9) (2240,594.21) (2368,576.27) (2496,602.76) (2624,605.12) (2752,586.22) (2880,589.72) (3008,587.33) (3136,599) (3264,574.75) (3392,571.24) (3520,577.4) (3648,569.84) (3776,567.09) (3904,559.77) (4032,563.31) (nan,nan) (4160,514.06) (4288,573.76) (nan,nan) (4416,535.51) (4544,569.76)};
+\node[font=\footnotesize, text=ppoblue] at (axis cs:2300,668) {dealt};
+\node[font=\footnotesize, text=black!75] at (axis cs:2300,150) {taken};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(3.84in,0in)},
+  anchor=south west,
+  width=1in,
+  height=1.2in,
+  curve,
+  title={(c) Game length},
+  ylabel={Seconds},
+  xlabel={Training games},
+  xmin=0,
+  xmax=4608,
+  xtick={0,2048,4096},
+  xticklabels={$0$,$2{,}048$,$4{,}096$},
+  ymin=0,
+  ymax=260,
+  ytick={0,100,200},
+  yticklabels={$0$,$100$,$200$},
+]
+\draw[black!70, line width=0.5pt] (axis cs:4096,0) -- (axis cs:4096,260);
+\addplot[ppoblue, line width=0.9pt] coordinates {(64,202.64) (192,234.9) (320,221.88) (448,228.77) (576,247.38) (704,235.31) (832,238.18) (960,207.55) (1088,218.62) (1216,214) (1344,202.09) (1472,214.64) (1600,207.2) (1728,197.33) (1856,173.13) (1984,186.78) (2112,184.39) (2240,175.89) (2368,180.95) (2496,177.68) (2624,180.38) (2752,164.51) (2880,159.71) (3008,166.66) (3136,173.95) (3264,174.19) (3392,161.38) (3520,171.09) (3648,142.34) (3776,161.14) (3904,162.5) (4032,158.2) (nan,nan) (4160,181.01) (4288,194.62) (nan,nan) (4416,211.73) (4544,208.27)};
+\end{axis}
+\node[anchor=south, font=\footnotesize, inner sep=3pt] at (2.42in,1.45in) {\scorekey};
+\end{tikzpicture}

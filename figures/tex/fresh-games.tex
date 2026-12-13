@@ -1,0 +1,77 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=1.9in,
+  height=0.44in,
+  rows,
+  ymin=0.4,
+  ymax=2.6,
+  ytick={1,2},
+  yticklabels={{PPO 4,096},{PPO 2,048}},
+  xmajorgrids=false,
+  title={(a) Final score},
+  xlabel={Games (of 100)},
+  xmin=0,
+  xmax=100,
+  xtick={0,50,100},
+  xticklabels={$0$,$50$,$100$},
+]
+\path[seg, fill=won3] (axis cs:0,1.73) rectangle (axis cs:7,2.27);
+\path[seg, fill=won2] (axis cs:7,1.73) rectangle (axis cs:53,2.27);
+\path[seg, fill=won1] (axis cs:53,1.73) rectangle (axis cs:84,2.27);
+\path[tie] (axis cs:84,1.85) rectangle (axis cs:86,2.15);
+\path[seg, fill=lost1] (axis cs:86,1.85) rectangle (axis cs:97,2.15);
+\path[seg, fill=lost2] (axis cs:97,1.85) rectangle (axis cs:100,2.15);
+\path[seg, fill=won3] (axis cs:0,0.73) rectangle (axis cs:29,1.27);
+\path[seg, fill=won2] (axis cs:29,0.73) rectangle (axis cs:68,1.27);
+\path[seg, fill=won1] (axis cs:68,0.73) rectangle (axis cs:89,1.27);
+\path[seg, fill=lost1] (axis cs:89,0.85) rectangle (axis cs:98,1.15);
+\path[seg, fill=lost2] (axis cs:98,0.85) rectangle (axis cs:100,1.15);
+\addplot[draw=none, forget plot] coordinates {(0,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(2.12in,0in)},
+  anchor=south west,
+  width=1.05in,
+  height=0.44in,
+  rows,
+  ymin=0.4,
+  ymax=2.6,
+  ytick={1,2},
+  yticklabels={},
+  title={(b) Damage taken},
+  xlabel={Per game},
+  xmin=220,
+  xmax=420,
+  xtick={250,325,400},
+  xticklabels={$250$,$325$,$400$},
+]
+\addplot[ppo, forget plot] coordinates {(359.711,2)};
+\addplot[ppo, forget plot] coordinates {(276.467,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(3.39in,0in)},
+  anchor=south west,
+  width=1.05in,
+  height=0.44in,
+  rows,
+  ymin=0.4,
+  ymax=2.6,
+  ytick={1,2},
+  yticklabels={},
+  title={(c) Game length},
+  xlabel={Seconds},
+  xmin=130,
+  xmax=230,
+  xtick={150,180,210},
+  xticklabels={$150$,$180$,$210$},
+]
+\addplot[ppo, forget plot] coordinates {(195.293,2)};
+\addplot[ppo, forget plot] coordinates {(154.981,1)};
+\end{axis}
+\node[anchor=south, font=\footnotesize, inner sep=3pt] at (2.22in,0.69in) {\scorekey};
+\end{tikzpicture}

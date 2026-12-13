@@ -1,0 +1,77 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=1.3in,
+  height=1.45in,
+  rows,
+  ymin=0.4,
+  ymax=7.6,
+  ytick={1,2,3,4,5,6,7},
+  yticklabels={{Chosen},{Extreme},{Hard},{Medium},{Easy},{Weak},{Dummy}},
+  title={(a) Games won},
+  xlabel={Games won (of 100)},
+  xmin=-4,
+  xmax=104,
+  xtick={0,25,50,75,100},
+  xticklabels={$0$,$25$,$50$,$75$,$100$},
+]
+\addplot[link] coordinates {(91,7)(88,7) (nan,nan) (100,6)(100,6) (nan,nan) (96,5)(100,5) (nan,nan) (72,4)(99,4) (nan,nan) (1,3)(99,3) (nan,nan) (1,2)(95,2) (nan,nan) (0,1)(96,1)};
+\addplot[ref, forget plot] coordinates {(99,7) (100,6) (99,5) (100,4) (70,3) (68,2) (50,1)};
+\addplot[imi, forget plot] coordinates {(91,7) (100,6) (96,5) (72,4) (1,3) (1,2) (0,1)};
+\addplot[ppo, forget plot] coordinates {(88,7) (100,6) (100,5) (99,4) (99,3) (95,2) (96,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(1.6in,0in)},
+  anchor=south west,
+  width=1.3in,
+  height=1.45in,
+  rows,
+  ymin=0.4,
+  ymax=7.6,
+  ytick={1,2,3,4,5,6,7},
+  yticklabels={},
+  title={(b) Lives},
+  xlabel={Lives taken $-$ lost per game},
+  xmin=-3.3,
+  xmax=3.3,
+  xtick={-3,-2,-1,0,1,2,3},
+  xticklabels={$-3$,,,$0$,,,$3$},
+  legend style={at={(0.5,1.172)}},
+]
+\draw[gray, line width=0.5pt] (axis cs:0,0.4) -- (axis cs:0,7.6);
+\addplot[link] coordinates {(2.5,7)(2.21,7) (nan,nan) (2.68,6)(2.83,6) (nan,nan) (2.11,5)(2.77,5) (nan,nan) (0.83,4)(2.75,4) (nan,nan) (-2.52,3)(2.35,3) (nan,nan) (-2.53,2)(2.08,2) (nan,nan) (-2.83,1)(1.74,1)};
+\addplot[ref, forget plot] coordinates {(2.86,7) (2.83,6) (2.71,5) (2.74,4) (0.7,3) (0.63,2) (0,1)};
+\addplot[imi, forget plot] coordinates {(2.5,7) (2.68,6) (2.11,5) (0.83,4) (-2.52,3) (-2.53,2) (-2.83,1)};
+\addplot[ppo, forget plot] coordinates {(2.21,7) (2.83,6) (2.77,5) (2.75,4) (2.35,3) (2.08,2) (1.74,1)};
+\addlegendimage{imi}\addlegendentry{Imitation}
+\addlegendimage{ppo}\addlegendentry{PPO 4{,}096}
+\addlegendimage{ref}\addlegendentry{Chosen reference}
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(3.2in,0in)},
+  anchor=south west,
+  width=1.3in,
+  height=1.45in,
+  rows,
+  ymin=0.4,
+  ymax=7.6,
+  ytick={1,2,3,4,5,6,7},
+  yticklabels={},
+  title={(c) Damage},
+  xlabel={Damage dealt $-$ taken per game},
+  xmin=-560,
+  xmax=560,
+  xtick={-500,-250,0,250,500},
+  xticklabels={$-500$,,$0$,,$500$},
+]
+\draw[gray, line width=0.5pt] (axis cs:0,0.4) -- (axis cs:0,7.6);
+\addplot[link] coordinates {(125.192,7)(98.142,7) (nan,nan) (386.529,6)(379.233,6) (nan,nan) (286.538,5)(378.56,5) (nan,nan) (148.903,4)(462.103,4) (nan,nan) (-379.955,3)(384.504,3) (nan,nan) (-413.359,2)(375.194,2) (nan,nan) (-454.943,1)(268.531,1)};
+\addplot[ref, forget plot] coordinates {(180.25,7) (471.72,6) (441.823,5) (469.723,4) (103.557,3) (97.501,2) (0,1)};
+\addplot[imi, forget plot] coordinates {(125.192,7) (386.529,6) (286.538,5) (148.903,4) (-379.955,3) (-413.359,2) (-454.943,1)};
+\addplot[ppo, forget plot] coordinates {(98.142,7) (379.233,6) (378.56,5) (462.103,4) (384.504,3) (375.194,2) (268.531,1)};
+\end{axis}
+\end{tikzpicture}

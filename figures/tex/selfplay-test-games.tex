@@ -1,0 +1,150 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=0.9in,
+  height=0.64in,
+  rows,
+  ymin=0.4,
+  ymax=3.6,
+  ytick={1,2,3},
+  yticklabels={{Self-play 512},{Self-play 256},{PPO 4,096}},
+  xmajorgrids=false,
+  title={(a) Predecessor},
+  xlabel={Games (of 100)},
+  xmin=0,
+  xmax=100,
+  xtick={0,50,100},
+  xticklabels={$0$,$50$,$100$},
+]
+\path[seg, fill=won3] (axis cs:0,1.73) rectangle (axis cs:4,2.27);
+\path[seg, fill=won2] (axis cs:4,1.73) rectangle (axis cs:35,2.27);
+\path[seg, fill=won1] (axis cs:35,1.73) rectangle (axis cs:66,2.27);
+\path[seg, fill=lost1] (axis cs:66,1.85) rectangle (axis cs:92,2.15);
+\path[seg, fill=lost2] (axis cs:92,1.85) rectangle (axis cs:100,2.15);
+\path[seg, fill=won3] (axis cs:0,0.73) rectangle (axis cs:2,1.27);
+\path[seg, fill=won2] (axis cs:2,0.73) rectangle (axis cs:31,1.27);
+\path[seg, fill=won1] (axis cs:31,0.73) rectangle (axis cs:61,1.27);
+\path[seg, fill=lost1] (axis cs:61,0.85) rectangle (axis cs:87,1.15);
+\path[seg, fill=lost2] (axis cs:87,0.85) rectangle (axis cs:97,1.15);
+\path[seg, fill=lost3] (axis cs:97,0.85) rectangle (axis cs:100,1.15);
+\draw[black!70, line width=0.5pt] (axis cs:50,0.55) -- (axis cs:50,2.45);
+\draw[black, line width=0.7pt] (axis cs:56,2) -- (axis cs:75,2) (axis cs:56,1.9) -- (axis cs:56,2.1) (axis cs:75,1.9) -- (axis cs:75,2.1);
+\draw[black, line width=0.7pt] (axis cs:52,1) -- (axis cs:70,1) (axis cs:52,0.9) -- (axis cs:52,1.1) (axis cs:70,0.9) -- (axis cs:70,1.1);
+\addplot[draw=none, forget plot] coordinates {(0,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(1.1in,0in)},
+  anchor=south west,
+  width=1.26in,
+  height=0.64in,
+  rows,
+  ymin=0.4,
+  ymax=3.6,
+  ytick={1,2,3},
+  yticklabels={},
+  xmajorgrids=false,
+  title={(b) All test games},
+  xlabel={Games (of 700)},
+  xmin=0,
+  xmax=700,
+  xtick={0,350,700},
+  xticklabels={$0$,$350$,$700$},
+]
+\path[seg, fill=won3] (axis cs:0,2.73) rectangle (axis cs:404,3.27);
+\path[seg, fill=won2] (axis cs:404,2.73) rectangle (axis cs:607,3.27);
+\path[seg, fill=won1] (axis cs:607,2.73) rectangle (axis cs:677,3.27);
+\path[tie] (axis cs:677,2.85) rectangle (axis cs:688,3.15);
+\path[seg, fill=lost1] (axis cs:688,2.85) rectangle (axis cs:697,3.15);
+\path[seg, fill=lost2] (axis cs:697,2.85) rectangle (axis cs:700,3.15);
+\path[seg, fill=won3] (axis cs:0,1.73) rectangle (axis cs:450,2.27);
+\path[seg, fill=won2] (axis cs:450,1.73) rectangle (axis cs:618,2.27);
+\path[seg, fill=won1] (axis cs:618,1.73) rectangle (axis cs:673,2.27);
+\path[tie] (axis cs:673,1.85) rectangle (axis cs:688,2.15);
+\path[seg, fill=lost1] (axis cs:688,1.85) rectangle (axis cs:696,2.15);
+\path[seg, fill=lost2] (axis cs:696,1.85) rectangle (axis cs:699,2.15);
+\path[seg, fill=lost3] (axis cs:699,1.85) rectangle (axis cs:700,2.15);
+\path[seg, fill=won3] (axis cs:0,0.73) rectangle (axis cs:448,1.27);
+\path[seg, fill=won2] (axis cs:448,0.73) rectangle (axis cs:623,1.27);
+\path[seg, fill=won1] (axis cs:623,0.73) rectangle (axis cs:679,1.27);
+\path[tie] (axis cs:679,0.85) rectangle (axis cs:689,1.15);
+\path[seg, fill=lost1] (axis cs:689,0.85) rectangle (axis cs:699,1.15);
+\path[seg, fill=lost2] (axis cs:699,0.85) rectangle (axis cs:700,1.15);
+\addplot[draw=none, forget plot] coordinates {(0,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(2.56in,0in)},
+  anchor=south west,
+  width=0.9in,
+  height=0.64in,
+  rows,
+  ymin=0.4,
+  ymax=3.6,
+  ytick={1,2,3},
+  yticklabels={},
+  xmajorgrids=false,
+  title={(c) Chosen},
+  xlabel={Games (of 100)},
+  xmin=0,
+  xmax=100,
+  xtick={0,50,100},
+  xticklabels={$0$,$50$,$100$},
+]
+\path[seg, fill=won3] (axis cs:0,2.73) rectangle (axis cs:18,3.27);
+\path[seg, fill=won2] (axis cs:18,2.73) rectangle (axis cs:65,3.27);
+\path[seg, fill=won1] (axis cs:65,2.73) rectangle (axis cs:96,3.27);
+\path[seg, fill=lost1] (axis cs:96,2.85) rectangle (axis cs:99,3.15);
+\path[seg, fill=lost2] (axis cs:99,2.85) rectangle (axis cs:100,3.15);
+\path[seg, fill=won3] (axis cs:0,1.73) rectangle (axis cs:24,2.27);
+\path[seg, fill=won2] (axis cs:24,1.73) rectangle (axis cs:71,2.27);
+\path[seg, fill=won1] (axis cs:71,1.73) rectangle (axis cs:95,2.27);
+\path[tie] (axis cs:95,1.85) rectangle (axis cs:96,2.15);
+\path[seg, fill=lost1] (axis cs:96,1.85) rectangle (axis cs:99,2.15);
+\path[seg, fill=lost2] (axis cs:99,1.85) rectangle (axis cs:100,2.15);
+\path[seg, fill=won3] (axis cs:0,0.73) rectangle (axis cs:20,1.27);
+\path[seg, fill=won2] (axis cs:20,0.73) rectangle (axis cs:72,1.27);
+\path[seg, fill=won1] (axis cs:72,0.73) rectangle (axis cs:93,1.27);
+\path[tie] (axis cs:93,0.85) rectangle (axis cs:94,1.15);
+\path[seg, fill=lost1] (axis cs:94,0.85) rectangle (axis cs:99,1.15);
+\path[seg, fill=lost2] (axis cs:99,0.85) rectangle (axis cs:100,1.15);
+\addplot[draw=none, forget plot] coordinates {(0,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(3.66in,0in)},
+  anchor=south west,
+  width=0.9in,
+  height=0.64in,
+  rows,
+  ymin=0.4,
+  ymax=3.6,
+  ytick={1,2,3},
+  yticklabels={},
+  xmajorgrids=false,
+  title={(d) Dummy},
+  xlabel={Games (of 100)},
+  xmin=0,
+  xmax=100,
+  xtick={0,50,100},
+  xticklabels={$0$,$50$,$100$},
+]
+\path[seg, fill=won3] (axis cs:0,2.73) rectangle (axis cs:61,3.27);
+\path[seg, fill=won2] (axis cs:61,2.73) rectangle (axis cs:73,3.27);
+\path[seg, fill=won1] (axis cs:73,2.73) rectangle (axis cs:88,3.27);
+\path[tie] (axis cs:88,2.85) rectangle (axis cs:99,3.15);
+\path[seg, fill=lost1] (axis cs:99,2.85) rectangle (axis cs:100,3.15);
+\path[seg, fill=won3] (axis cs:0,1.73) rectangle (axis cs:60,2.27);
+\path[seg, fill=won2] (axis cs:60,1.73) rectangle (axis cs:73,2.27);
+\path[seg, fill=won1] (axis cs:73,1.73) rectangle (axis cs:87,2.27);
+\path[tie] (axis cs:87,1.85) rectangle (axis cs:100,2.15);
+\path[seg, fill=won3] (axis cs:0,0.73) rectangle (axis cs:70,1.27);
+\path[seg, fill=won2] (axis cs:70,0.73) rectangle (axis cs:78,1.27);
+\path[seg, fill=won1] (axis cs:78,0.73) rectangle (axis cs:92,1.27);
+\path[tie] (axis cs:92,0.85) rectangle (axis cs:100,1.15);
+\addplot[draw=none, forget plot] coordinates {(0,1)};
+\end{axis}
+\node[anchor=south, font=\footnotesize, inner sep=3pt] at (2.28in,0.89in) {\scorekey};
+\end{tikzpicture}

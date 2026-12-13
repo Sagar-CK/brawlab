@@ -1,0 +1,46 @@
+% Shared look of the paper's figures. The marks, colours and type sizes are those of Figure 1 in the paper
+% source (main.tex), which is drawn there with pgfplots: Times text, 9 pt labels, a hollow circle for the
+% imitation policy, a filled blue circle for PPO, a black tick for the Chosen reference.
+\definecolor{ppoblue}{HTML}{1F4E9C}
+\definecolor{linkgray}{HTML}{B9C3D3}
+% Final difference in lives of a game, from a win by three to a loss by three.
+\colorlet{won3}{ppoblue}
+\colorlet{won2}{ppoblue!58}
+\colorlet{won1}{ppoblue!26}
+\colorlet{lost1}{black!16}
+\colorlet{lost2}{black!40}
+\colorlet{lost3}{black!70}
+\pgfplotsset{
+  paper/.style={
+    scale only axis,
+    axis x line*=bottom, axis y line*=left,
+    major tick length=2pt,
+    tick label style={font=\footnotesize}, label style={font=\footnotesize},
+    xlabel style={yshift=2pt},
+    title style={at={(0,1)}, anchor=south west, font=\small, yshift=-2pt},
+    grid style={gray!30, line width=0.4pt},
+    unbounded coords=jump,
+    legend style={anchor=south, draw=none, fill=none, font=\footnotesize, legend columns=-1,
+      /tikz/every even column/.append style={column sep=0.18in},
+      /tikz/every odd column/.append style={column sep=2pt}},
+    link/.style={linkgray, line width=2.2pt, forget plot},
+    imi/.style={only marks, mark=o, mark size=1.9pt, mark options={draw=black!65, fill=white, line width=0.8pt}},
+    ppo/.style={only marks, mark=*, mark size=1.9pt, mark options={draw=ppoblue, fill=ppoblue}},
+    self/.style={only marks, mark=square*, mark size=1.7pt, mark options={draw=ppoblue, fill=ppoblue}},
+    ref/.style={only marks, mark=|, mark size=3.6pt, mark options={draw=black, line width=1.1pt}},
+  },
+  % One row per name: no left axis line, a light vertical grid.
+  rows/.style={y axis line style={draw=none}, ytick style={draw=none}, xmajorgrids},
+  % A curve over training: both axis lines, a light horizontal grid.
+  curve/.style={ymajorgrids},
+}
+\tikzset{
+  % A part of a score bar. Games that were won are drawn taller than the rest, so the split also reads in grey.
+  seg/.style={draw=white, line width=0.3pt},
+  tie/.style={draw=black!50, fill=white, line width=0.4pt},
+}
+% Legend swatches of a score bar.
+\newcommand{\wonbox}[1]{\textcolor{#1}{\rule[-0.8pt]{6pt}{6.4pt}}}
+\newcommand{\lostbox}[1]{\textcolor{#1}{\rule[0.6pt]{6pt}{3.6pt}}}
+\newcommand{\tiebox}{{\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0.4pt}\raisebox{0.6pt}{\fcolorbox{black!50}{white}{\rule{5.2pt}{0pt}\rule{0pt}{2.8pt}}}}}
+\newcommand{\scorekey}{Won by\ \,\wonbox{won3}\,3\ \ \wonbox{won2}\,2\ \ \wonbox{won1}\,1 lives\qquad Drew\ \,\tiebox\qquad Lost by\ \,\lostbox{lost1}\,1\ \ \lostbox{lost2}\,2\ \ \lostbox{lost3}\,3}

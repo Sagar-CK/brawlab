@@ -1,0 +1,98 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=1.02in,
+  height=1.44in,
+  rows,
+  ymin=0.4,
+  ymax=7.6,
+  ytick={1,2,3,4,5,6,7},
+  yticklabels={{Chosen},{Extreme},{Hard},{Medium},{Easy},{Weak},{Dummy}},
+  title={(a) Clean wins},
+  xlabel={Games (of 100)},
+  xmin=-6,
+  xmax=106,
+  xtick={0,50,100},
+  xticklabels={$0$,$50$,$100$},
+  legend style={at={(2.294,1.174)}},
+]
+\addplot[link] coordinates {(77,7)(83,7) (nan,nan) (75,6)(84,6) (nan,nan) (36,5)(79,5) (nan,nan) (6,4)(80,4) (nan,nan) (0,3)(44,3) (nan,nan) (0,2)(38,2) (nan,nan) (0,1)(18,1)};
+\addplot[ref, forget plot] coordinates {(93,7) (85,6) (77,5) (78,4) (4,3) (1,2) (1,1)};
+\addplot[imi, forget plot] coordinates {(77,7) (75,6) (36,5) (6,4) (0,3) (0,2) (0,1)};
+\addplot[ppo, forget plot] coordinates {(83,7) (84,6) (79,5) (80,4) (44,3) (38,2) (18,1)};
+\addlegendimage{imi}\addlegendentry{Imitation}
+\addlegendimage{ppo}\addlegendentry{PPO 4,096}
+\addlegendimage{ref}\addlegendentry{Chosen reference}
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(1.22in,0in)},
+  anchor=south west,
+  width=1.02in,
+  height=1.44in,
+  rows,
+  ymin=0.4,
+  ymax=7.6,
+  ytick={1,2,3,4,5,6,7},
+  yticklabels={},
+  title={(b) Game length},
+  xlabel={Seconds},
+  xmin=-20,
+  xmax=340,
+  xtick={0,150,300},
+  xticklabels={$0$,$150$,$300$},
+]
+\addplot[link] coordinates {(134.785,7)(203.224,7) (nan,nan) (198.254,6)(84.761,6) (nan,nan) (245.768,5)(88.428,5) (nan,nan) (303.678,4)(118.681,4) (nan,nan) (188.837,3)(156.094,3) (nan,nan) (186.07,2)(175.082,2) (nan,nan) (151.764,1)(157.608,1)};
+\addplot[ref, forget plot] coordinates {(85.078,7) (115.285,6) (114.671,5) (141.726,4) (198.707,3) (210.754,2) (172.877,1)};
+\addplot[imi, forget plot] coordinates {(134.785,7) (198.254,6) (245.768,5) (303.678,4) (188.837,3) (186.07,2) (151.764,1)};
+\addplot[ppo, forget plot] coordinates {(203.224,7) (84.761,6) (88.428,5) (118.681,4) (156.094,3) (175.082,2) (157.608,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(2.44in,0in)},
+  anchor=south west,
+  width=1.02in,
+  height=1.44in,
+  rows,
+  ymin=0.4,
+  ymax=7.6,
+  ytick={1,2,3,4,5,6,7},
+  yticklabels={},
+  title={(c) Damage dealt},
+  xlabel={Per game},
+  xmin=-40,
+  xmax=680,
+  xtick={0,300,600},
+  xticklabels={$0$,$300$,$600$},
+]
+\addplot[link] coordinates {(126.504,7)(98.142,7) (nan,nan) (483.059,6)(397.509,6) (nan,nan) (509.004,5)(406.847,5) (nan,nan) (541.6,4)(525.58,4) (nan,nan) (168.755,3)(582.934,3) (nan,nan) (140.16,2)(597.603,2) (nan,nan) (106.959,1)(567.532,1)};
+\addplot[ref, forget plot] coordinates {(180.25,7) (504.209,6) (489.512,5) (570.849,4) (529.15,3) (554.403,2) (467.056,1)};
+\addplot[imi, forget plot] coordinates {(126.504,7) (483.059,6) (509.004,5) (541.6,4) (168.755,3) (140.16,2) (106.959,1)};
+\addplot[ppo, forget plot] coordinates {(98.142,7) (397.509,6) (406.847,5) (525.58,4) (582.934,3) (597.603,2) (567.532,1)};
+\end{axis}
+\begin{axis}[
+  paper,
+  at={(3.66in,0in)},
+  anchor=south west,
+  width=1.02in,
+  height=1.44in,
+  rows,
+  ymin=0.4,
+  ymax=7.6,
+  ytick={1,2,3,4,5,6,7},
+  yticklabels={},
+  title={(d) Damage taken},
+  xlabel={Per game},
+  xmin=-40,
+  xmax=680,
+  xtick={0,300,600},
+  xticklabels={$0$,$300$,$600$},
+]
+\addplot[link] coordinates {(1.312,7)(0,7) (nan,nan) (96.53,6)(18.276,6) (nan,nan) (222.467,5)(28.287,5) (nan,nan) (392.697,4)(63.477,4) (nan,nan) (548.71,3)(198.43,3) (nan,nan) (553.519,2)(222.409,2) (nan,nan) (561.902,1)(299.001,1)};
+\addplot[ref, forget plot] coordinates {(0,7) (32.488,6) (47.689,5) (101.125,4) (425.593,3) (456.901,2) (467.056,1)};
+\addplot[imi, forget plot] coordinates {(1.312,7) (96.53,6) (222.467,5) (392.697,4) (548.71,3) (553.519,2) (561.902,1)};
+\addplot[ppo, forget plot] coordinates {(0,7) (18.276,6) (28.287,5) (63.477,4) (198.43,3) (222.409,2) (299.001,1)};
+\end{axis}
+\end{tikzpicture}

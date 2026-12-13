@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+\begin{axis}[
+  paper,
+  at={(0in,0in)},
+  anchor=south west,
+  width=2.6in,
+  height=1.564in,
+  rows,
+  ymin=0.4,
+  ymax=9.6,
+  ytick={1,2,3,4,5,6,7,8,9},
+  yticklabels={{Down air},{Signature},{Neutral air},{Down light},{Recovery},{Ground pound},{Side air},{Side light},{Neutral light}},
+  xlabel={\% of the fighter's attacks},
+  xmin=-2,
+  xmax=42,
+  xtick={0,10,20,30,40},
+  xticklabels={$0$,$10$,$20$,$30$,$40$},
+  legend style={at={(0.5,1.026)}},
+]
+\addplot[link] coordinates {(27.936,9)(32.126,9) (nan,nan) (14.834,8)(20.811,8) (nan,nan) (5.094,7)(17.714,7) (nan,nan) (5.705,6)(14.84,6) (nan,nan) (10.854,5)(6.019,5) (nan,nan) (7.75,4)(3.993,4) (nan,nan) (8.889,3)(2.482,3) (nan,nan) (9.075,2)(1.046,2) (nan,nan) (9.668,1)(0.688,1)};
+\addplot[ref, forget plot] coordinates {(11.096,9) (11.689,8) (12.723,7) (6.805,6) (13.745,5) (7.999,4) (15.167,3) (9.049,2) (11.598,1)};
+\addplot[imi, forget plot] coordinates {(27.936,9) (14.834,8) (5.094,7) (5.705,6) (10.854,5) (7.75,4) (8.889,3) (9.075,2) (9.668,1)};
+\addplot[ppo, forget plot] coordinates {(32.126,9) (20.811,8) (17.714,7) (14.84,6) (6.019,5) (3.993,4) (2.482,3) (1.046,2) (0.688,1)};
+\addlegendimage{imi}\addlegendentry{Imitation}
+\addlegendimage{ppo}\addlegendentry{PPO 4,096}
+\addlegendimage{ref}\addlegendentry{Chosen reference}
+\end{axis}
+\end{tikzpicture}
