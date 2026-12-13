@@ -1,0 +1,1602 @@
+[
+  {
+    "round": 65,
+    "learner": "7e5f4ce8e2a8ce2606bb1cdb574fa15f49bc7b2c202f56ff25d9bdbbf3fc8917",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 65,
+      "games": 8,
+      "actions": 108490,
+      "combined_observation_samples": 3734,
+      "applied_controls_per_player": 108490,
+      "returns": [
+        1.1379226666666673,
+        2.1841833333333347,
+        -1.9038379999999988,
+        -1.387212833333333,
+        -5.468967136150233,
+        4.091625,
+        -4.326655799999999,
+        4.308655699999999
+      ],
+      "mean_return": -0.17053588368544545
+    },
+    "step": 81266,
+    "seconds": 1195.9608129920002
+  },
+  {
+    "round": 66,
+    "learner": "76c7cbe4bc0aa1938684144bcb8199869981870e202a5d6431f96d41225134e6",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 66,
+      "games": 8,
+      "actions": 94800,
+      "combined_observation_samples": 3524,
+      "applied_controls_per_player": 94800,
+      "returns": [
+        -4.027580678571426,
+        3.882564000000002,
+        1.821940583333334,
+        -4.497505285714286,
+        2.5005401250000014,
+        -3.7380266666666673,
+        -5.315055458333337,
+        -2.8540892857142897
+      ],
+      "mean_return": -1.5284015833333335
+    },
+    "step": 81314,
+    "seconds": 857.7996155609999
+  },
+  {
+    "round": 67,
+    "learner": "c72e8ab4b188528c53d95a72316997ba9cc1ea7db5d1c6646d9c7e964ddceb2f",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 67,
+      "games": 8,
+      "actions": 122727,
+      "combined_observation_samples": 3958,
+      "applied_controls_per_player": 122727,
+      "returns": [
+        2.199391666666667,
+        -1.9008300000000002,
+        1.3005269999999984,
+        -1.712307999999996,
+        -0.7382445384615384,
+        5.421376033333331,
+        2.4288540000000003,
+        -4.630485999999999
+      ],
+      "mean_return": 0.2960350201923079
+    },
+    "step": 81347,
+    "seconds": 881.774080526
+  },
+  {
+    "round": 68,
+    "learner": "e5f9b550182bfee08436345fbfb64c65d671b6068a191c26dd56275ec7f6e22e",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 68,
+      "games": 8,
+      "actions": 144186,
+      "combined_observation_samples": 4296,
+      "applied_controls_per_player": 144186,
+      "returns": [
+        -4.233931246268652,
+        -1.2592750000000095,
+        -3.6244400000000008,
+        3.307301361160713,
+        -4.275205000000002,
+        -6.084823599999999,
+        2.0059041736694674,
+        2.465725972222219
+      ],
+      "mean_return": -1.462342917402033
+    },
+    "step": 81411,
+    "seconds": 1186.8087615069999
+  },
+  {
+    "round": 69,
+    "learner": "4ba620e52c8e7ad5b8455dc1115242edd472eafb29a83dfde3ef8f14f81c7569",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 69,
+      "games": 8,
+      "actions": 124997,
+      "combined_observation_samples": 3990,
+      "applied_controls_per_player": 124997,
+      "returns": [
+        1.8467541369047633,
+        -2.816806071428571,
+        1.0469887999999992,
+        0.4286602666666672,
+        4.971992380952381,
+        -4.99086123809524,
+        -2.660464499999999,
+        -2.1440919542857158
+      ],
+      "mean_return": -0.5397285224107145
+    },
+    "step": 81473,
+    "seconds": 1091.4650120840015
+  },
+  {
+    "round": 70,
+    "learner": "cf5729391183b049acb3618c496968c1f19b17f99c2d3180ac3daeb15a0f2190",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 70,
+      "games": 8,
+      "actions": 172150,
+      "combined_observation_samples": 4730,
+      "applied_controls_per_player": 172150,
+      "returns": [
+        2.2737584999999996,
+        -3.5458539999999994,
+        1.1827848704761887,
+        -1.7437354666666693,
+        1.6424675333333298,
+        0.2401242000000067,
+        2.7624424166666666,
+        -4.965061321428571
+      ],
+      "mean_return": -0.2691341584523811
+    },
+    "step": 81537,
+    "seconds": 1186.9130963879998
+  },
+  {
+    "round": 71,
+    "learner": "0da8fb5a7e2c0037d52813dcaa7c0f6dbb47e6a2c67bff4a0c3fe01f0f7b8234",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 71,
+      "games": 8,
+      "actions": 122315,
+      "combined_observation_samples": 3954,
+      "applied_controls_per_player": 122315,
+      "returns": [
+        -2.5912443733333346,
+        3.726376666666665,
+        -4.994210133333327,
+        1.0287290757575682,
+        -4.070720000000002,
+        0.03144500000000172,
+        -4.099868000000003,
+        3.130349600000004
+      ],
+      "mean_return": -0.9798927705303035
+    },
+    "step": 81599,
+    "seconds": 1120.9265694759997
+  },
+  {
+    "round": 72,
+    "learner": "44507bce7fa2bf640fa9b2418b62c48d7b762f05932774f00b13c10da34a0555",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 72,
+      "games": 8,
+      "actions": 124525,
+      "combined_observation_samples": 3986,
+      "applied_controls_per_player": 124525,
+      "returns": [
+        4.4895900000000015,
+        -2.4767299999999994,
+        -2.3530114367647075,
+        2.6528890035714277,
+        -2.7658600000000026,
+        5.775531000000003,
+        -2.6692189333333327,
+        0.529705999999999
+      ],
+      "mean_return": 0.3978619541841736
+    },
+    "step": 81661,
+    "seconds": 1043.7414348199982
+  },
+  {
+    "round": 73,
+    "learner": "05bb6086a30a93ca95b064824bc7533f909d5f5fb3ccf0ab6e6c7fb7182d28a4",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 73,
+      "games": 8,
+      "actions": 171871,
+      "combined_observation_samples": 4728,
+      "applied_controls_per_player": 171871,
+      "returns": [
+        0.708426416666665,
+        3.264175200000002,
+        4.754620000000001,
+        -0.6412114285714277,
+        1.2322699999999993,
+        2.4498975499999993,
+        -1.3810310576923082,
+        2.681747891025642
+      ],
+      "mean_return": 1.6336118214285715
+    },
+    "step": 81725,
+    "seconds": 1219.6621883320004
+  },
+  {
+    "round": 74,
+    "learner": "383e689ca9eba08b0f5d5965569273045562e1e6a2977b66072ef124a6178f4b",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 74,
+      "games": 8,
+      "actions": 97376,
+      "combined_observation_samples": 3562,
+      "applied_controls_per_player": 97376,
+      "returns": [
+        3.8717494666666625,
+        -2.2154681222222172,
+        1.6355877619047618,
+        1.726338263509315,
+        5.029883999999999,
+        -3.8603800000000033,
+        5.302350799999994,
+        -5.330850915714286
+      ],
+      "mean_return": 0.7699014067680283
+    },
+    "step": 81773,
+    "seconds": 779.6962091249989
+  },
+  {
+    "round": 75,
+    "learner": "d801e16bf7be27a72b3802855de8b3e9322e3a4dce2e3d2a85330dd4c70ff7e8",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 75,
+      "games": 8,
+      "actions": 95659,
+      "combined_observation_samples": 3534,
+      "applied_controls_per_player": 95659,
+      "returns": [
+        0.06381400000000415,
+        -1.6627363333333327,
+        1.999568333333332,
+        -7.349765999999998,
+        4.555326849999995,
+        -2.127105333333322,
+        3.3016499999999995,
+        1.622931333333333
+      ],
+      "mean_return": 0.05046035625000135
+    },
+    "step": 81821,
+    "seconds": 778.4039601000004
+  },
+  {
+    "round": 76,
+    "learner": "40cd6bc6426a7788bc99a8270275a95f5d9b3e312acdaa7c3d3fee5a5cc4da72",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 76,
+      "games": 8,
+      "actions": 99743,
+      "combined_observation_samples": 3598,
+      "applied_controls_per_player": 99743,
+      "returns": [
+        -0.36560999999999755,
+        2.1437490000000006,
+        3.891157333333335,
+        -0.7682400000000035,
+        4.584857999999998,
+        -3.72055067878788,
+        -2.3730316952380957,
+        2.7356480000000003
+      ],
+      "mean_return": 0.7659974949134196
+    },
+    "step": 81871,
+    "seconds": 822.1523762180004
+  },
+  {
+    "round": 77,
+    "learner": "8dd7d61b2f35ae6005e811be7b73d6d76548dc24249865c6f5f2f80592471053",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 77,
+      "games": 8,
+      "actions": 108544,
+      "combined_observation_samples": 3734,
+      "applied_controls_per_player": 108544,
+      "returns": [
+        -1.9944439999999994,
+        2.782865999999993,
+        -3.0573001249999994,
+        4.691436971938777,
+        -3.3227590666666673,
+        4.7844915000000015,
+        1.5358600000000053,
+        -4.143126666666668
+      ],
+      "mean_return": 0.15962807670068033
+    },
+    "step": 81925,
+    "seconds": 869.5171472719994
+  },
+  {
+    "round": 78,
+    "learner": "aa888753d5d47c62515b69ef11e76dcd1fa1e4d6a5abccf28f5fcdb361c357c4",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 78,
+      "games": 8,
+      "actions": 99711,
+      "combined_observation_samples": 3600,
+      "applied_controls_per_player": 99711,
+      "returns": [
+        -3.5836530999999994,
+        2.2432549642857165,
+        -5.154690999999999,
+        2.8178569999999934,
+        -5.481811125000001,
+        -0.7168300000000012,
+        1.7998469999999998,
+        7.687844999999998
+      ],
+      "mean_return": -0.048522657589286644
+    },
+    "step": 81975,
+    "seconds": 946.053603843
+  },
+  {
+    "round": 79,
+    "learner": "9fcfcd9319db2e41eae0562ca8ca8f857e2ba3a4e47bc75a7023670f9362620f",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 79,
+      "games": 8,
+      "actions": 95111,
+      "combined_observation_samples": 3528,
+      "applied_controls_per_player": 95111,
+      "returns": [
+        -3.317212000000002,
+        6.095988000000007,
+        -6.16892,
+        0.578842000000001,
+        -6.762472666666668,
+        5.081660533333334,
+        2.2536327166666656,
+        -7.12639368571428
+      ],
+      "mean_return": -1.1706093877976178
+    },
+    "step": 82023,
+    "seconds": 853.9384285699998
+  },
+  {
+    "round": 80,
+    "learner": "dd1d2edfbadb32a66514e314be924d9e9d7e37654fc6ec1b74e476bcb56ecfdd",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 80,
+      "games": 8,
+      "actions": 124183,
+      "combined_observation_samples": 3978,
+      "applied_controls_per_player": 124183,
+      "returns": [
+        -3.057431924242427,
+        -4.254592499999998,
+        -4.4679568,
+        2.030857666666665,
+        -2.1478980000000005,
+        -2.6547999999999976,
+        1.6349879999999972,
+        -4.2583269999999995
+      ],
+      "mean_return": -2.1468950696969697
+    },
+    "step": 82085,
+    "seconds": 985.1370406599999
+  },
+  {
+    "round": 81,
+    "learner": "8ea43fe35d42df6a3b13228393c33cfe1f8a1d049c41d938dff3ca3bd7fe93bc",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 81,
+      "games": 8,
+      "actions": 119062,
+      "combined_observation_samples": 3902,
+      "applied_controls_per_player": 119062,
+      "returns": [
+        1.9479686666666662,
+        5.611999999999999,
+        1.471477334507046,
+        -0.8844824999999986,
+        -1.6098223571428527,
+        -1.6606261904761928,
+        3.5218259999999986,
+        -3.17615299765258
+      ],
+      "mean_return": 0.6527734944877607
+    },
+    "step": 82145,
+    "seconds": 1028.198124276998
+  },
+  {
+    "round": 82,
+    "learner": "ee26e3a0b69151c3b335a0ae315841d77ec33fb092e005a5db9e6e17705b9705",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 82,
+      "games": 8,
+      "actions": 117201,
+      "combined_observation_samples": 3870,
+      "applied_controls_per_player": 117201,
+      "returns": [
+        -1.0175735384615399,
+        1.8168357142857166,
+        -1.352486428571426,
+        2.402758999999997,
+        -5.388075,
+        -0.21575306818181716,
+        -1.7440572916666666,
+        5.710778431999998
+      ],
+      "mean_return": 0.026553477425532768
+    },
+    "step": 82202,
+    "seconds": 943.5801926790009
+  },
+  {
+    "round": 83,
+    "learner": "72e79ed5579067d6f962444c2b04d5229138fee63c3213523e7fc28b61ad1313",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 83,
+      "games": 8,
+      "actions": 120789,
+      "combined_observation_samples": 3928,
+      "applied_controls_per_player": 120789,
+      "returns": [
+        -1.7523746666666655,
+        6.065999666666667,
+        2.7743939305555547,
+        5.741253999999998,
+        2.8993960000000074,
+        -1.145649999999999,
+        1.506720933333332,
+        1.697761999999999
+      ],
+      "mean_return": 2.223437732986112
+    },
+    "step": 82262,
+    "seconds": 883.1520371369988
+  },
+  {
+    "round": 84,
+    "learner": "ba3fa81aaa2a571273bb5086c72289452fde9b312e318dde635a6758ec6288a7",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 84,
+      "games": 8,
+      "actions": 133722,
+      "combined_observation_samples": 4128,
+      "applied_controls_per_player": 133722,
+      "returns": [
+        -2.8312319523809526,
+        4.442086599999999,
+        5.254500000000001,
+        0.6999999999999988,
+        -2.5399133749999976,
+        3.230954500000001,
+        3.1306594166666653,
+        -1.5180650000000013
+      ],
+      "mean_return": 1.2336237736607143
+    },
+    "step": 82326,
+    "seconds": 1069.6511780579967
+  },
+  {
+    "round": 85,
+    "learner": "8a5ba37b8709f84e196350bd348325da4108cf3dd21a093749abef6571c43e37",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 85,
+      "games": 8,
+      "actions": 124487,
+      "combined_observation_samples": 3984,
+      "applied_controls_per_player": 124487,
+      "returns": [
+        3.0514396999999995,
+        2.9233735666666667,
+        -3.788115499999994,
+        3.7050634090909016,
+        -0.5648032916666637,
+        3.8060412999999977,
+        0.44152796666667093,
+        2.819366041666664
+      ],
+      "mean_return": 1.5492366490530303
+    },
+    "step": 82388,
+    "seconds": 1076.0658447499954
+  },
+  {
+    "round": 86,
+    "learner": "0c2a1a08f0822dca96d2b8ff7c1743fc7e50785e884467876ff255c3023064f9",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 86,
+      "games": 8,
+      "actions": 121477,
+      "combined_observation_samples": 3940,
+      "applied_controls_per_player": 121477,
+      "returns": [
+        -1.55430175,
+        5.650606166666669,
+        1.6797991025641053,
+        2.4326849642857082,
+        0.2993630000000024,
+        -1.5099409642857184,
+        3.8402066666666634,
+        1.096597053571431
+      ],
+      "mean_return": 1.4918767799336075
+    },
+    "step": 82419,
+    "seconds": 673.6375696340037
+  },
+  {
+    "round": 87,
+    "learner": "db3a23ac58bf55d928d930482ecb7df972dd1493e33dac83c684a17656bd9dbf",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 87,
+      "games": 8,
+      "actions": 102097,
+      "combined_observation_samples": 3636,
+      "applied_controls_per_player": 102097,
+      "returns": [
+        0.8121180000000051,
+        -1.8517285714285734,
+        -0.332464000000001,
+        3.086802800000001,
+        -4.510186047619048,
+        4.559049999999999,
+        -4.783699999999998,
+        3.2797128333333334
+      ],
+      "mean_return": 0.03245062678571477
+    },
+    "step": 82471,
+    "seconds": 787.1029735170014
+  },
+  {
+    "round": 88,
+    "learner": "c344621ffe98775e64fcb1de4599459c5838de8ae19ea77bbe6bd2c95a4a4378",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 88,
+      "games": 8,
+      "actions": 126699,
+      "combined_observation_samples": 4020,
+      "applied_controls_per_player": 126699,
+      "returns": [
+        1.8995879999999996,
+        -3.673459714285713,
+        6.872666666666667,
+        -2.279189999999998,
+        0.8400709999999985,
+        1.583392250000001,
+        -3.2172747500000023,
+        1.8091296000000021
+      ],
+      "mean_return": 0.47936538154761943
+    },
+    "step": 82535,
+    "seconds": 1461.4175087100011
+  },
+  {
+    "round": 89,
+    "learner": "5375406354b1c671df5d0e2dc237a0833ab3d80a000b04aa309fcabcba13de08",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 89,
+      "games": 8,
+      "actions": 131416,
+      "combined_observation_samples": 4092,
+      "applied_controls_per_player": 131416,
+      "returns": [
+        2.139340761904757,
+        5.222989333333336,
+        3.5175995000000024,
+        -1.7674735833333308,
+        -3.152455333333334,
+        5.252176400000005,
+        1.004539473684211,
+        -1.2629166666666678
+      ],
+      "mean_return": 1.3692249856986223
+    },
+    "step": 82599,
+    "seconds": 1302.1604652179958
+  },
+  {
+    "round": 90,
+    "learner": "4f6fca62119e2ff3f5f167bd5abb609a7c76ab553aad768f71616a7e6f4ba36f",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 90,
+      "games": 8,
+      "actions": 97771,
+      "combined_observation_samples": 3568,
+      "applied_controls_per_player": 97771,
+      "returns": [
+        1.8977999999999984,
+        6.252666666666666,
+        4.94492430098039,
+        -5.328421016438357,
+        1.848556057575758,
+        1.9935824090909073,
+        4.676149000000001,
+        4.1754494190140825
+      ],
+      "mean_return": 2.557588354611181
+    },
+    "step": 82647,
+    "seconds": 1044.5494159459995
+  },
+  {
+    "round": 91,
+    "learner": "58ea2ccb21423135327ddb898aef6c50b1fce13807ba0bb275a3b7bb89026cb5",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 91,
+      "games": 8,
+      "actions": 162775,
+      "combined_observation_samples": 4584,
+      "applied_controls_per_player": 162775,
+      "returns": [
+        1.338616,
+        1.4022089333333336,
+        -2.909308800000002,
+        5.47468538095238,
+        -5.203826958333332,
+        1.6406018500000026,
+        1.9948708333333331,
+        4.84561125
+      ],
+      "mean_return": 1.0729323111607143
+    },
+    "step": 82711,
+    "seconds": 1865.1020724580012
+  },
+  {
+    "round": 92,
+    "learner": "b521e438d6651bcc2b1889414ddebcae14f15a6af7cd601a41e493d6f3f27dc6",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 92,
+      "games": 8,
+      "actions": 111166,
+      "combined_observation_samples": 3776,
+      "applied_controls_per_player": 111166,
+      "returns": [
+        -1.1935379999999958,
+        -2.0488067000000023,
+        -2.702437999999999,
+        2.2786322388888878,
+        1.12630725012532,
+        4.050803999999998,
+        2.1847268355263156,
+        4.126721
+      ],
+      "mean_return": 0.9778010780675654
+    },
+    "step": 82763,
+    "seconds": 1248.4567414119956
+  },
+  {
+    "round": 93,
+    "learner": "c48b278795d6cc0802008e0db0a1c7fb2a359777de98c4a271665e38ce0d94f5",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 93,
+      "games": 8,
+      "actions": 134247,
+      "combined_observation_samples": 4136,
+      "applied_controls_per_player": 134247,
+      "returns": [
+        3.9701273333333322,
+        -2.1211234444444425,
+        -0.9450389999999956,
+        -1.5983397000000006,
+        1.242773115068494,
+        5.135483999999998,
+        2.214030400000002,
+        -5.274389416666668
+      ],
+      "mean_return": 0.32794041091134
+    },
+    "step": 82827,
+    "seconds": 1167.529981353
+  },
+  {
+    "round": 94,
+    "learner": "63ac0b32898a75e06e07adb11c965e9c974ef1808faaafd918a5576d8706103c",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 94,
+      "games": 8,
+      "actions": 145880,
+      "combined_observation_samples": 4318,
+      "applied_controls_per_player": 145880,
+      "returns": [
+        0.3385033307692231,
+        2.8466675568181885,
+        -3.2854473809523794,
+        3.5636534545454537,
+        -1.5768171333333343,
+        1.971450133333333,
+        -4.033340833333336,
+        1.7978708333333344
+      ],
+      "mean_return": 0.20281749514756042
+    },
+    "step": 82891,
+    "seconds": 1083.8581492159938
+  },
+  {
+    "round": 95,
+    "learner": "6f18ac74da75e51ddf30777d7dd2652cbd8bb9388524cdabae6fe1fcbd3109e2",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 95,
+      "games": 8,
+      "actions": 104681,
+      "combined_observation_samples": 3678,
+      "applied_controls_per_player": 104681,
+      "returns": [
+        2.7392918333333345,
+        1.8746171472222268,
+        2.898639418181824,
+        -0.7611480000000022,
+        4.079417333333333,
+        -1.9479339999999996,
+        -3.8842428035714294,
+        -2.8093300000000014
+      ],
+      "mean_return": 0.27366386606241067
+    },
+    "step": 82932,
+    "seconds": 677.8219793429962
+  },
+  {
+    "round": 96,
+    "learner": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "opponent": "07d14370c1b19c5e72335aedd274b5db911fc77d973f68351298300f754c5894",
+    "training": {
+      "round": 96,
+      "games": 8,
+      "actions": 121145,
+      "combined_observation_samples": 3934,
+      "applied_controls_per_player": 121145,
+      "returns": [
+        -0.3642166666666683,
+        1.288680000000002,
+        5.277639500000001,
+        -2.4423803999999993,
+        4.282231115384615,
+        -0.29418259999999785,
+        -3.0977190303030313,
+        1.0210691948051958
+      ],
+      "mean_return": 0.7088901391525146
+    },
+    "step": 82980,
+    "seconds": 881.9389578539995
+  },
+  {
+    "round": 97,
+    "learner": "a528cb2ae210888791458ff3a621517798bddc1c7113a67c28c786a0655fd31a",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 97,
+      "games": 8,
+      "actions": 116148,
+      "combined_observation_samples": 3856,
+      "applied_controls_per_player": 116148,
+      "returns": [
+        -0.29903033333333284,
+        2.0919076164383563,
+        3.619969999999997,
+        -1.1353688888888884,
+        -5.767848499999996,
+        -1.5991421666666708,
+        1.561800416666667,
+        2.8134275642962976
+      ],
+      "mean_return": 0.16071446356405372
+    },
+    "step": 83038,
+    "seconds": 1055.3530246550072
+  },
+  {
+    "round": 98,
+    "learner": "c8cfb32a96b5ff402143c4fbe74aae7a88dc19dad7610e06becf1a1209fed15d",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 98,
+      "games": 8,
+      "actions": 102217,
+      "combined_observation_samples": 3638,
+      "applied_controls_per_player": 102217,
+      "returns": [
+        -1.0609620000000013,
+        -3.9095499999999994,
+        -0.6399539999999955,
+        0.7743770119047595,
+        1.8804828464285717,
+        -2.9321511523809525,
+        4.074815675099206,
+        3.662717503472223
+      ],
+      "mean_return": 0.2312219855654764
+    },
+    "step": 83090,
+    "seconds": 984.5369136340014
+  },
+  {
+    "round": 99,
+    "learner": "da0707bff9c74c403796a8db38d42a1693e6edd131922723b7b697a6f7d23c60",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 99,
+      "games": 8,
+      "actions": 144200,
+      "combined_observation_samples": 4292,
+      "applied_controls_per_player": 144200,
+      "returns": [
+        -2.767650676328501,
+        -1.1049910952380966,
+        2.178757533333326,
+        4.735435800000001,
+        0.5221829857142843,
+        1.8241638854166669,
+        -0.22255794696969788,
+        -1.5573209000000015
+      ],
+      "mean_return": 0.45100244824099767
+    },
+    "step": 83154,
+    "seconds": 1260.0695938849967
+  },
+  {
+    "round": 100,
+    "learner": "d9abc688af41c1961475fd4167055b64418b39f99c8e65c3c377d8e25a042f98",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 100,
+      "games": 8,
+      "actions": 127069,
+      "combined_observation_samples": 4026,
+      "applied_controls_per_player": 127069,
+      "returns": [
+        -0.9238314583333326,
+        -5.817943333333334,
+        -4.850592619047619,
+        3.3252724702380974,
+        -0.26450566666666653,
+        0.8598492476190489,
+        1.1689510000000074,
+        -2.7960860000000016
+      ],
+      "mean_return": -1.162360794940475
+    },
+    "step": 83218,
+    "seconds": 1262.9718442529993
+  },
+  {
+    "round": 101,
+    "learner": "0ef9cd9df7be574cf6ff779a5a6cc656c3b014a600afb2eafbd614c2bb6420ee",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 101,
+      "games": 8,
+      "actions": 113474,
+      "combined_observation_samples": 3814,
+      "applied_controls_per_player": 113474,
+      "returns": [
+        2.572159,
+        -1.677706892663044,
+        4.0245820000000005,
+        -4.172484330985917,
+        -2.279717708333334,
+        2.3380641666666655,
+        -2.1743058666666633,
+        -2.2207734680555613
+      ],
+      "mean_return": -0.44877288750473165
+    },
+    "step": 83274,
+    "seconds": 1124.388643643004
+  },
+  {
+    "round": 102,
+    "learner": "fb179797c67ef97093a74c28222834ad0a3e234aa1556c1de91fc04f50683736",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 102,
+      "games": 8,
+      "actions": 108247,
+      "combined_observation_samples": 3730,
+      "applied_controls_per_player": 108247,
+      "returns": [
+        -1.225617000000002,
+        -2.0353391960784304,
+        1.380260055555557,
+        1.4124307916666619,
+        -4.395933722666666,
+        2.306408893818175,
+        -2.466713125,
+        3.473736083582094
+      ],
+      "mean_return": -0.1938459023903264
+    },
+    "step": 83328,
+    "seconds": 1218.0314143720025
+  },
+  {
+    "round": 103,
+    "learner": "55f9509ef0d37515d1ba956189ecd2b87ea2c297e7255903fa9b3ff7ccffffb1",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 103,
+      "games": 8,
+      "actions": 120990,
+      "combined_observation_samples": 3932,
+      "applied_controls_per_player": 120990,
+      "returns": [
+        -1.0445525704545526,
+        3.0597352766233823,
+        -1.428945933333332,
+        3.2316527500000003,
+        -1.0088528499999974,
+        -3.387605583333333,
+        -1.8103013333333344,
+        0.9105404357142877
+      ],
+      "mean_return": -0.1847912260146099
+    },
+    "step": 83388,
+    "seconds": 1406.5786969469918
+  },
+  {
+    "round": 104,
+    "learner": "e73fc38ac1ce6d6698bbaf924ef2f4cb76dca6031ec211a9b168802dd14acc69",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 104,
+      "games": 8,
+      "actions": 101225,
+      "combined_observation_samples": 3622,
+      "applied_controls_per_player": 101225,
+      "returns": [
+        3.6348280000000006,
+        -2.900736,
+        -3.918327583333336,
+        5.965667333333334,
+        2.43389425,
+        1.508681999999998,
+        4.417953999999999,
+        3.3552318095238096
+      ],
+      "mean_return": 1.8121492261904757
+    },
+    "step": 83438,
+    "seconds": 1219.4712363290018
+  },
+  {
+    "round": 105,
+    "learner": "0176420ee3e81cd65c978e934918fbb9528936ee501cec010362eed2de2e4d32",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 105,
+      "games": 8,
+      "actions": 96160,
+      "combined_observation_samples": 3542,
+      "applied_controls_per_player": 96160,
+      "returns": [
+        1.097549840277778,
+        -2.4376420000000003,
+        2.2842171636363617,
+        4.415432,
+        -1.9353183515151526,
+        4.377981249999999,
+        -2.5994568333333383,
+        -3.029671666666662
+      ],
+      "mean_return": 0.27163642529987314
+    },
+    "step": 83486,
+    "seconds": 876.0749440420041
+  },
+  {
+    "round": 106,
+    "learner": "618241170e42707907411ea9b7f4f40a06dd93f3581ad2662ee434b9ebc19c15",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 106,
+      "games": 8,
+      "actions": 132138,
+      "combined_observation_samples": 4104,
+      "applied_controls_per_player": 132138,
+      "returns": [
+        2.262172333333336,
+        4.757320666666667,
+        -1.2039899999999997,
+        0.9347347916666695,
+        0.9200153000000004,
+        1.3478363333333334,
+        -4.936666666666667,
+        4.2849656642116765
+      ],
+      "mean_return": 1.0457985528181268
+    },
+    "step": 83550,
+    "seconds": 1238.6378727189876
+  },
+  {
+    "round": 107,
+    "learner": "c309cf4d238ffae57ca25b965a1cb653ccf1a5be0f8176c50051efdf0f9eb94b",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 107,
+      "games": 8,
+      "actions": 112302,
+      "combined_observation_samples": 3794,
+      "applied_controls_per_player": 112302,
+      "returns": [
+        1.070374749999998,
+        2.059589470238095,
+        -0.8041339999999997,
+        -2.664576666666666,
+        3.6323190476190437,
+        -5.307692963888884,
+        -0.7580155000000071,
+        -2.080420049999998
+      ],
+      "mean_return": -0.6065694890873022
+    },
+    "step": 83606,
+    "seconds": 1373.9868445039901
+  },
+  {
+    "round": 108,
+    "learner": "891704dfb8ee94f08ce055907a60d55ae948a385c4dce65cfe0eee09814073fc",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 108,
+      "games": 8,
+      "actions": 93918,
+      "combined_observation_samples": 3508,
+      "applied_controls_per_player": 93918,
+      "returns": [
+        -1.7186686428571436,
+        0.8615075000000032,
+        -0.7940919999999982,
+        -1.3189943333333345,
+        4.439891333333334,
+        -3.9982149333333328,
+        4.436619999999998,
+        -2.9210453333333337
+      ],
+      "mean_return": -0.12662455119047603
+    },
+    "step": 83654,
+    "seconds": 918.3382516990096
+  },
+  {
+    "round": 109,
+    "learner": "6e99ba6c9938a839d720642e6b9b8866cb4b1180748b7eef7534a6f70aae0ae5",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 109,
+      "games": 8,
+      "actions": 120323,
+      "combined_observation_samples": 3918,
+      "applied_controls_per_player": 120323,
+      "returns": [
+        -2.2201284285714253,
+        -0.718438625000002,
+        4.547811999999999,
+        -4.82861614285714,
+        -1.6171850000000063,
+        2.3863525833333377,
+        1.6400163309523808,
+        4.405758669047619
+      ],
+      "mean_return": 0.4494464233630953
+    },
+    "step": 83693,
+    "seconds": 895.9997851529915
+  },
+  {
+    "round": 110,
+    "learner": "5f4b00a7d65d75025c06f4633ffee4da6e8bf76b70f595da87e672ac360d608b",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 110,
+      "games": 8,
+      "actions": 128018,
+      "combined_observation_samples": 4040,
+      "applied_controls_per_player": 128018,
+      "returns": [
+        -5.778164358771008,
+        5.568719799999997,
+        3.7975352857142863,
+        -3.8824576622574947,
+        4.876632169047616,
+        -2.3394886666666617,
+        0.718732280555554,
+        5.910068866666672
+      ],
+      "mean_return": 1.10894721428612
+    },
+    "step": 83757,
+    "seconds": 1199.9280584579974
+  },
+  {
+    "round": 111,
+    "learner": "08e347c20fb44acf6c11d0e8a15e8f8e8e2c5bd42b0e27656dbf155064ad420e",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 111,
+      "games": 8,
+      "actions": 96517,
+      "combined_observation_samples": 3546,
+      "applied_controls_per_player": 96517,
+      "returns": [
+        4.05,
+        -0.4583695652173916,
+        -4.899627066666666,
+        2.8271443999999994,
+        4.472831726190473,
+        5.787358364646466,
+        -1.8346013333333362,
+        4.3517388395833345
+      ],
+      "mean_return": 1.78705942065036
+    },
+    "step": 83805,
+    "seconds": 860.6563238590024
+  },
+  {
+    "round": 112,
+    "learner": "205df5d7d71fa4b9d789d2ac568a2fbf7ef2fcedafd4de661c0b2b1ba58726a6",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 112,
+      "games": 8,
+      "actions": 177896,
+      "combined_observation_samples": 4824,
+      "applied_controls_per_player": 177896,
+      "returns": [
+        2.9733599999999987,
+        0.19316600000000356,
+        2.253406222380954,
+        1.1380708888888913,
+        -1.3091844583333347,
+        2.1904002833333363,
+        6.505408,
+        -2.3942586666666665
+      ],
+      "mean_return": 1.4437960337003979
+    },
+    "step": 83869,
+    "seconds": 1379.6763841909997
+  },
+  {
+    "round": 113,
+    "learner": "0d5ae7d47c554c3057d34282b90796fdb0c92625006641a7c9b889041ebce19c",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 113,
+      "games": 8,
+      "actions": 120627,
+      "combined_observation_samples": 3928,
+      "applied_controls_per_player": 120627,
+      "returns": [
+        -3.3575720857142852,
+        -3.6896416666666694,
+        4.595820174358974,
+        -4.569184335714285,
+        -3.6742041388888884,
+        -4.115752333333333,
+        4.188133000000001,
+        -2.6157141999999993
+      ],
+      "mean_return": -1.6547644482448105
+    },
+    "step": 83913,
+    "seconds": 925.8687691950036
+  },
+  {
+    "round": 114,
+    "learner": "5c5a6b3afa45fbb8cbff73a104830d6c6c80538dac4a13d459c96c3f4148470b",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 114,
+      "games": 8,
+      "actions": 121614,
+      "combined_observation_samples": 3940,
+      "applied_controls_per_player": 121614,
+      "returns": [
+        -2.1307190000000027,
+        4.983835048611112,
+        5.670999999999999,
+        3.92330303030303,
+        -2.264743600000001,
+        -1.2978346496969697,
+        -5.230497750000005,
+        -2.3953988333333345
+      ],
+      "mean_return": 0.15736803073547853
+    },
+    "step": 83952,
+    "seconds": 1056.1294564010022
+  },
+  {
+    "round": 115,
+    "learner": "00b8fe0b138d5a48b7ddf3d6b026f059406cf48f33a1b963b92629d8c9b79286",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 115,
+      "games": 8,
+      "actions": 108827,
+      "combined_observation_samples": 3744,
+      "applied_controls_per_player": 108827,
+      "returns": [
+        -1.905473158450705,
+        3.434089181818185,
+        1.1310700000000025,
+        2.0465399999999976,
+        3.2931133333333333,
+        -5.477356363636364,
+        -1.3192282835820908,
+        -5.305494999999999
+      ],
+      "mean_return": -0.512842536314705
+    },
+    "step": 84006,
+    "seconds": 1041.525542087009
+  },
+  {
+    "round": 116,
+    "learner": "192c58415079c63c710699745d4b6ee7b7ffd05c9a72d02264cadafe71cd0863",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 116,
+      "games": 8,
+      "actions": 107260,
+      "combined_observation_samples": 3714,
+      "applied_controls_per_player": 107260,
+      "returns": [
+        -4.725093999999999,
+        4.829699999999999,
+        -1.5726289999999987,
+        -4.117442950000001,
+        6.0198,
+        -5.188610000000002,
+        -1.5846002857142825,
+        1.5047750486111122
+      ],
+      "mean_return": -0.6042626483878965
+    },
+    "step": 84060,
+    "seconds": 1109.731365975007
+  },
+  {
+    "round": 117,
+    "learner": "ac68c5ad1f862ea518871c16e0bf1bd2f6c40131e1f0e1908be395d6ac41b4c1",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 117,
+      "games": 8,
+      "actions": 105100,
+      "combined_observation_samples": 3682,
+      "applied_controls_per_player": 105100,
+      "returns": [
+        0.9105601666666678,
+        -2.114989869565217,
+        -2.795607843137251,
+        2.2,
+        -4.083854649999998,
+        5.7189497499999975,
+        4.516233136363634,
+        2.96559117857143
+      ],
+      "mean_return": 0.9146102336124078
+    },
+    "step": 84112,
+    "seconds": 1043.6790326909977
+  },
+  {
+    "round": 118,
+    "learner": "65b0930e3353e28a2ed6d5fea026e7c76c8e9699999515334ce43c636882c7eb",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 118,
+      "games": 8,
+      "actions": 128717,
+      "combined_observation_samples": 4052,
+      "applied_controls_per_player": 128717,
+      "returns": [
+        0.7542651111111129,
+        3.8832650000000006,
+        -0.43580799999999953,
+        4.918929267857145,
+        1.6368759666666652,
+        5.092741733333333,
+        -4.266558,
+        3.6392442777777783
+      ],
+      "mean_return": 1.9028694195932545
+    },
+    "step": 84156,
+    "seconds": 1177.6262593519932
+  },
+  {
+    "round": 119,
+    "learner": "d4c959cd4bee4d8e6f60b39a729cbc836a41d870f19deefa0aa970577222b267",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 119,
+      "games": 8,
+      "actions": 97197,
+      "combined_observation_samples": 3558,
+      "applied_controls_per_player": 97197,
+      "returns": [
+        -4.175082999999999,
+        8.446396999999997,
+        -1.0637034523809528,
+        1.1284303333333336,
+        -4.392261869101728,
+        -3.6098295,
+        -4.481276375000002,
+        6.178734975762525
+      ],
+      "mean_return": -0.24607398592335314
+    },
+    "step": 84204,
+    "seconds": 1069.2864429820038
+  },
+  {
+    "round": 120,
+    "learner": "5559e1b4ece370b29418aa48e23995202d0f24e7d3f9f9b424c8c0be7ad6a571",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 120,
+      "games": 8,
+      "actions": 83786,
+      "combined_observation_samples": 3348,
+      "applied_controls_per_player": 83786,
+      "returns": [
+        -2.1107642857142848,
+        -4.913438535353538,
+        -5.679709999999998,
+        5.1029436666666665,
+        1.331299090909095,
+        4.291076666666667,
+        -4.171062000000001,
+        1.3127669999999982
+      ],
+      "mean_return": -0.6046110496031744
+    },
+    "step": 84246,
+    "seconds": 852.9958713939996
+  },
+  {
+    "round": 121,
+    "learner": "639851b349ddfc4ebcfe60022c7ae4c6226914dd9fc03476712434f8194ad6bc",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 121,
+      "games": 8,
+      "actions": 114374,
+      "combined_observation_samples": 3828,
+      "applied_controls_per_player": 114374,
+      "returns": [
+        0.16895241693977203,
+        0.06552894505928808,
+        4.7860853125,
+        -5.717067595588233,
+        -4.033414143170649,
+        2.75448166666667,
+        -0.20804400000000317,
+        2.3847200000000006
+      ],
+      "mean_return": 0.025155325300855673
+    },
+    "step": 84304,
+    "seconds": 1269.5364146329957
+  },
+  {
+    "round": 122,
+    "learner": "63ef9b8800f5083a80bdc08f4f11881b83a4cef215a6ad8eef4dcb2731838ae6",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 122,
+      "games": 8,
+      "actions": 118228,
+      "combined_observation_samples": 3888,
+      "applied_controls_per_player": 118228,
+      "returns": [
+        3.936987296428574,
+        -3.457371700000002,
+        0.5990556666666684,
+        -3.3579580000000027,
+        -5.647207000000003,
+        7.749464666666666,
+        -0.7895073095238083,
+        -3.1942233333333343
+      ],
+      "mean_return": -0.5200949641369054
+    },
+    "step": 84362,
+    "seconds": 1220.1947541580012
+  },
+  {
+    "round": 123,
+    "learner": "3434a94d9d3d1a35d5859279f91e0d24e89ea81354eadbd8db7d1973ea97f649",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 123,
+      "games": 8,
+      "actions": 106483,
+      "combined_observation_samples": 3704,
+      "applied_controls_per_player": 106483,
+      "returns": [
+        -6.83,
+        2.8300000000000005,
+        3.696196499999993,
+        -1.1352723333333206,
+        -0.7565662499999973,
+        3.0027174999999993,
+        1.8997380000000013,
+        1.7795719999999995
+      ],
+      "mean_return": 0.5607981770833345
+    },
+    "step": 84416,
+    "seconds": 1195.300940022993
+  },
+  {
+    "round": 124,
+    "learner": "55cfe20f605408de362376f7ecc5734fdd3650b0ed7800d656447a2eef3d36f1",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 124,
+      "games": 8,
+      "actions": 136666,
+      "combined_observation_samples": 4174,
+      "applied_controls_per_player": 136666,
+      "returns": [
+        1.6259869880952438,
+        2.072016111111113,
+        -3.487530303030303,
+        -2.09769696969697,
+        -2.5276096666666685,
+        0.6614861999999926,
+        4.2427766,
+        2.046064
+      ],
+      "mean_return": 0.316936619976551
+    },
+    "step": 84480,
+    "seconds": 1384.3907980499935
+  },
+  {
+    "round": 125,
+    "learner": "b37e699705266b3c18146d28b4ca69c69bd1a733ea3600a4278032df3906c834",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 125,
+      "games": 8,
+      "actions": 123784,
+      "combined_observation_samples": 3978,
+      "applied_controls_per_player": 123784,
+      "returns": [
+        -2.6277999999999997,
+        4.419995999999999,
+        -2.4983890000000004,
+        1.5969046666666649,
+        -2.8137129999999986,
+        -3.1735789999999993,
+        -2.420760999999996,
+        3.697986999999999
+      ],
+      "mean_return": -0.47741929166666636
+    },
+    "step": 84542,
+    "seconds": 1866.0638432220148
+  },
+  {
+    "round": 126,
+    "learner": "c424a56ffb9214b3d5efec33ce5d4ff2facff8ad6ca31711d7e513116549ec21",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 126,
+      "games": 8,
+      "actions": 135403,
+      "combined_observation_samples": 4156,
+      "applied_controls_per_player": 135403,
+      "returns": [
+        2.4503247380952384,
+        -7.545233333333333,
+        -1.9590719785714268,
+        2.271906659523813,
+        5.310678892857143,
+        1.7474371428571434,
+        2.9690566666666633,
+        2.455417571428573
+      ],
+      "mean_return": 0.9625645449404768
+    },
+    "step": 84606,
+    "seconds": 1356.4718384790176
+  },
+  {
+    "round": 127,
+    "learner": "a194cce0f5d383cc02d86aadf9306a6891767f3704c69b78e60fe5032f518fb7",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 127,
+      "games": 8,
+      "actions": 98990,
+      "combined_observation_samples": 3586,
+      "applied_controls_per_player": 98990,
+      "returns": [
+        2.3293952816901378,
+        2.5382690000000054,
+        -6.689437999999998,
+        2.179313333333333,
+        -2.7797059057971003,
+        5.704014017857146,
+        -4.593627999999999,
+        5.7258533333333315
+      ],
+      "mean_return": 0.551759132552107
+    },
+    "step": 84656,
+    "seconds": 989.3316650119959
+  },
+  {
+    "round": 128,
+    "learner": "2a06d6426c9c00978df68354f62b660304a32c6051c8f007524ec4decb43ce64",
+    "opponent": "01ecdb32799d2b8fbc676ce323f01f750d33f3a483fac8e1f04ec042744f7131",
+    "training": {
+      "round": 128,
+      "games": 8,
+      "actions": 171764,
+      "combined_observation_samples": 4724,
+      "applied_controls_per_player": 171764,
+      "returns": [
+        1.933748666666668,
+        -2.5745633333333364,
+        0.91950793259804,
+        5.415331666666665,
+        7.343539999999998,
+        1.41831586111111,
+        0.18415966666667516,
+        0.17788083333333365
+      ],
+      "mean_return": 1.8522401617136441
+    },
+    "step": 84720,
+    "seconds": 1809.8841016469814
+  }
+]

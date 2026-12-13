@@ -1,0 +1,129 @@
+{
+  "bootstrap_samples": 50000,
+  "against_selfplay512": {
+    "later": {
+      "match_points": 73.5,
+      "stock_margin_per_game": 0.74,
+      "net_damage_per_game": 107.89673562424568,
+      "wins_by_three_lives": 1.0,
+      "wins": 72,
+      "draws": 3,
+      "losses": 25
+    },
+    "score": {
+      "match_points": {
+        "estimate": 73.5,
+        "low": 66.0,
+        "high": 80.5
+      },
+      "stock_margin_per_game": {
+        "estimate": 0.74,
+        "low": 0.5,
+        "high": 0.97
+      },
+      "net_damage_per_game": {
+        "estimate": 107.89673562424568,
+        "low": 78.30963600141287,
+        "high": 136.9980052955112
+      },
+      "wins_by_three_lives": {
+        "estimate": 1.0,
+        "low": 0.0,
+        "high": 3.0
+      }
+    }
+  },
+  "against_ppo4096": {
+    "later": {
+      "match_points": 83.5,
+      "stock_margin_per_game": 1.32,
+      "net_damage_per_game": 230.83030283570756,
+      "wins_by_three_lives": 13.0,
+      "wins": 83,
+      "draws": 1,
+      "losses": 16
+    },
+    "earlier": {
+      "match_points": 82.0,
+      "stock_margin_per_game": 1.15,
+      "net_damage_per_game": 162.68363383883334,
+      "wins_by_three_lives": 6.0,
+      "wins": 82,
+      "draws": 0,
+      "losses": 18
+    },
+    "change": {
+      "match_points": {
+        "estimate": 1.5,
+        "low": -8.0,
+        "high": 11.0
+      },
+      "stock_margin_per_game": {
+        "estimate": 0.17000000000000015,
+        "low": -0.13,
+        "high": 0.47
+      },
+      "net_damage_per_game": {
+        "estimate": 68.14666899687421,
+        "low": 32.535777762897425,
+        "high": 103.1363882724178
+      },
+      "wins_by_three_lives": {
+        "estimate": 7.0,
+        "low": -1.0,
+        "high": 15.0
+      }
+    }
+  },
+  "against_bots": {
+    "later": {
+      "match_points": 681.0,
+      "stock_margin_per_game": 2.4257142857142857,
+      "net_damage_per_game": 343.41969573549596,
+      "wins_by_three_lives": 440.0,
+      "wins": 677,
+      "draws": 8,
+      "losses": 15
+    },
+    "points_by_opponent": {
+      "Dummy": 97.0,
+      "Weak": 100.0,
+      "Easy": 100.0,
+      "Medium": 100.0,
+      "Hard": 98.0,
+      "Extreme": 95.0,
+      "Chosen": 91.0
+    },
+    "earlier": {
+      "match_points": 684.0,
+      "stock_margin_per_game": 2.4828571428571427,
+      "net_damage_per_game": 356.3209053625776,
+      "wins_by_three_lives": 448.0,
+      "wins": 679,
+      "draws": 10,
+      "losses": 11
+    },
+    "change": {
+      "match_points": {
+        "estimate": -3.0,
+        "low": -12.5,
+        "high": 6.5
+      },
+      "stock_margin_per_game": {
+        "estimate": -0.05714285714285694,
+        "low": -0.12142857142857143,
+        "high": 0.008571428571428572
+      },
+      "net_damage_per_game": {
+        "estimate": -12.901209627081641,
+        "low": -23.702926950570717,
+        "high": -2.1712882319189
+      },
+      "wins_by_three_lives": {
+        "estimate": -8.0,
+        "low": -31.0,
+        "high": 15.0
+      }
+    }
+  }
+}
