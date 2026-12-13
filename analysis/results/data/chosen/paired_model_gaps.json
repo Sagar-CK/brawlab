@@ -1,0 +1,79 @@
+{
+  "confidence": 0.95,
+  "interval": "paired setup bootstrap within levels, 50000 samples",
+  "p_value": "paired setup sign-flip test, 50000 flips",
+  "adjustment": "Holm, per pair over single levels x metrics; pooled excluded",
+  "comparisons": [
+    {
+      "baseline": "ppo2048",
+      "model": "ppo4096",
+      "levels": {
+        "Dummy": null,
+        "Weak": null,
+        "Easy": null,
+        "Medium": null,
+        "Hard": null,
+        "Extreme": null,
+        "Chosen": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.04,
+            "low": -0.06,
+            "high": 0.14,
+            "significant": false,
+            "p_value": 0.504489910201796,
+            "p_holm": 0.504489910201796,
+            "significant_holm": false,
+            "holm_family_size": 3
+          },
+          "net_damage": {
+            "gap": 59.324126390923595,
+            "low": 23.493586764,
+            "high": 94.322456696,
+            "significant": true,
+            "p_value": 0.0016999660006799865,
+            "p_holm": 0.00509989800203996,
+            "significant_holm": true,
+            "holm_family_size": 3
+          },
+          "stock_margin": {
+            "gap": 0.46,
+            "low": 0.15,
+            "high": 0.78,
+            "significant": true,
+            "p_value": 0.006699866002679946,
+            "p_holm": 0.013399732005359892,
+            "significant_holm": true,
+            "holm_family_size": 3
+          }
+        },
+        "All levels": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.04,
+            "low": -0.06,
+            "high": 0.14,
+            "significant": false,
+            "p_value": 0.504489910201796
+          },
+          "net_damage": {
+            "gap": 59.324126390923595,
+            "low": 23.493586764,
+            "high": 94.322456696,
+            "significant": true,
+            "p_value": 0.0016999660006799865
+          },
+          "stock_margin": {
+            "gap": 0.46,
+            "low": 0.15,
+            "high": 0.78,
+            "significant": true,
+            "p_value": 0.006699866002679946
+          }
+        }
+      }
+    }
+  ]
+}

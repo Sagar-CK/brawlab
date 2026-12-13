@@ -1,0 +1,4110 @@
+{
+  "confidence": 0.95,
+  "interval": "paired setup bootstrap within levels, 50000 samples",
+  "comparisons": [
+    {
+      "baseline": "imitation",
+      "model": "ppo32",
+      "levels": {
+        "Dummy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 107.88973723102022,
+              "model": 110.95039541933193,
+              "change": 3.060658188311706,
+              "low": -6.068689223,
+              "high": 12.178158375,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 0.0,
+              "model": 0.0,
+              "change": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 107.88973723102022,
+              "model": 110.95039541933193,
+              "change": 3.060658188311706,
+              "low": -6.068689223,
+              "high": 12.178158375,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 84.46880000000002,
+              "model": 61.812799999999996,
+              "change": -22.65600000000002,
+              "low": -41.064,
+              "high": -2.992,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 76.63639395683627,
+              "model": 107.69652442794884,
+              "change": 31.060130471112572,
+              "low": 18.132057459,
+              "high": 45.668997064,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 0.0,
+              "model": 0.0,
+              "change": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 6,
+              "same": 0,
+              "down": 3
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 7,
+            "mean_changes": {
+              "damage_dealt": 1.8557729870129984,
+              "damage_taken": 0.0,
+              "net_damage": 1.8557729870129984,
+              "seconds": -20.062222222222225
+            }
+          }
+        },
+        "Weak": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 574.9811031959234,
+              "model": 520.0102808642772,
+              "change": -54.97082233164622,
+              "low": -181.138793886,
+              "high": 46.521713646,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 92.68952457589985,
+              "model": 101.68031885416666,
+              "change": 8.990794278266804,
+              "low": -21.322056146,
+              "high": 39.303644702,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 482.2915786200236,
+              "model": 418.32996201011065,
+              "change": -63.96161660991294,
+              "low": -179.806777403,
+              "high": 25.882374219,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 193.872,
+              "model": 179.688,
+              "change": -14.184000000000026,
+              "low": -64.9808,
+              "high": 21.2928,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 177.94661525003818,
+              "model": 173.6377323575121,
+              "change": -4.308882892526071,
+              "low": -23.709130948,
+              "high": 6.483565717,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 28.68578997768626,
+              "model": 33.95229025449668,
+              "change": 5.266500276810422,
+              "low": -3.157079703,
+              "high": 11.363400487,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 3,
+              "same": 0,
+              "down": 7
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 6,
+            "mean_changes": {
+              "damage_dealt": -54.970822331646104,
+              "damage_taken": 8.990794278266808,
+              "net_damage": -63.96161660991292,
+              "seconds": -14.184000000000003
+            }
+          }
+        },
+        "Easy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 549.5894936964285,
+              "model": 511.613410045579,
+              "change": -37.97608365084949,
+              "low": -182.604499433,
+              "high": 81.373111536,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 195.56408398959644,
+              "model": 187.81938695833333,
+              "change": -7.744697031263115,
+              "low": -39.769826228,
+              "high": 31.679905446,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 354.0254097068322,
+              "model": 323.7940230872456,
+              "change": -30.2313866195866,
+              "low": -210.705737516,
+              "high": 97.407964705,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 256.6848,
+              "model": 243.23360000000002,
+              "change": -13.451199999999972,
+              "low": -44.6208,
+              "high": 29.1808,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 128.46638999187215,
+              "model": 126.2029777248486,
+              "change": -2.263412267023554,
+              "low": -27.702341933,
+              "high": 15.016188051,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 45.713049776908434,
+              "model": 46.33061886803467,
+              "change": 0.617569091126235,
+              "low": -7.813323887,
+              "high": 14.773733915,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 6,
+              "same": 0,
+              "down": 3
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 1
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 6,
+            "mean_changes": {
+              "damage_dealt": 8.417743165722527,
+              "damage_taken": -13.889332581033118,
+              "net_damage": 22.30707574675566,
+              "seconds": -6.766222222222221
+            }
+          }
+        },
+        "Medium": {
+          "games": 10,
+          "capped": {
+            "baseline": 1,
+            "model": 2
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 540.4667986628054,
+              "model": 613.8857985494699,
+              "change": 73.41899988666444,
+              "low": 9.42888606,
+              "high": 153.392023678,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 351.3902093798701,
+              "model": 361.18902109246386,
+              "change": 9.79881171259376,
+              "low": -44.855364905,
+              "high": 70.508770953,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 189.07658928293534,
+              "model": 252.69677745700605,
+              "change": 63.620188174070705,
+              "low": 21.821883363,
+              "high": 105.418492985,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 340.64,
+              "model": 355.9072,
+              "change": 15.267200000000003,
+              "low": -25.7024,
+              "high": 54.736,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 95.1972989659709,
+              "model": 103.49087602883053,
+              "change": 8.293577062859626,
+              "low": -3.532748743,
+              "high": 17.41349625,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 61.89353147837074,
+              "model": 60.89042667736936,
+              "change": -1.0031048010013777,
+              "low": -8.867410771,
+              "high": 4.138330731,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 1
+            },
+            "down": {
+              "up": 2,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [
+            {
+              "setup_id": "development-5-03",
+              "policy_slot": 0,
+              "level": 5,
+              "baseline_outcome": "win",
+              "model_outcome": "draw",
+              "match_points_change": -0.5,
+              "net_damage_change": 71.15404282467534
+            },
+            {
+              "setup_id": "development-5-04",
+              "policy_slot": 1,
+              "level": 5,
+              "baseline_outcome": "win",
+              "model_outcome": "loss",
+              "match_points_change": -1.0,
+              "net_damage_change": 136.95237285714302
+            }
+          ],
+          "both_won": {
+            "games": 7,
+            "model_faster": 4,
+            "mean_changes": {
+              "damage_dealt": 36.642638317683875,
+              "damage_taken": 5.228167867094312,
+              "net_damage": 31.414470450589565,
+              "seconds": 1.8011428571428536
+            }
+          }
+        },
+        "Hard": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 147.56727529760718,
+              "model": 223.23407732878513,
+              "change": 75.66680203117795,
+              "low": 21.213250129,
+              "high": 130.120353934,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 520.9602754289045,
+              "model": 577.1749103927351,
+              "change": 56.21463496383058,
+              "low": -1.233043518,
+              "high": 113.580778281,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -373.3930001312974,
+              "model": -353.94083306395,
+              "change": 19.452167067347432,
+              "low": -66.443702824,
+              "high": 120.164583351,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 198.10080000000002,
+              "model": 227.4448,
+              "change": 29.343999999999966,
+              "low": -0.4736,
+              "high": 52.2512,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 44.69460253495408,
+              "model": 58.889210215960574,
+              "change": 14.194607681006495,
+              "low": 0.574768962,
+              "high": 30.24738125,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 157.7864224967,
+              "model": 152.25889808676263,
+              "change": -5.527524409937371,
+              "low": -33.355793223,
+              "high": 12.920675908,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 4,
+              "same": 0,
+              "down": 6
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Extreme": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 164.00101757623628,
+              "model": 181.24709377599942,
+              "change": 17.246076199763138,
+              "low": -8.308642952,
+              "high": 42.108129803,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 600.3002406397093,
+              "model": 549.2403228239748,
+              "change": -51.05991781573448,
+              "low": -142.53183113,
+              "high": 48.359895256,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -436.2992230634728,
+              "model": -367.9932290479752,
+              "change": 68.30599401549762,
+              "low": -52.855109989,
+              "high": 163.204346191,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 231.4208,
+              "model": 219.7616,
+              "change": -11.659200000000027,
+              "low": -33.888,
+              "high": 10.6096,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 42.520210173736224,
+              "model": 49.484648940306066,
+              "change": 6.964438766569842,
+              "low": -0.152666947,
+              "high": 12.479504639,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 155.63862210476566,
+              "model": 149.955312345007,
+              "change": -5.683309759758657,
+              "low": -33.368294148,
+              "high": 25.952652402,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 5,
+              "same": 0,
+              "down": 4
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Chosen": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 122.6109197614885,
+              "model": 133.14967953896104,
+              "change": 10.538759777472535,
+              "low": -29.96319304,
+              "high": 51.040712595,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 525.7090594544125,
+              "model": 536.3999621096148,
+              "change": 10.690902655202308,
+              "low": -27.14761749,
+              "high": 54.558307878,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -403.09813969292395,
+              "model": -403.2502825706539,
+              "change": -0.1521428777299434,
+              "low": -46.956339831,
+              "high": 46.652054075,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 185.74560000000002,
+              "model": 168.4304,
+              "change": -17.315200000000033,
+              "low": -45.6336,
+              "high": 6.4832,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 39.60608049767698,
+              "model": 47.43194086303698,
+              "change": 7.8258603653600005,
+              "low": -0.333234407,
+              "high": 22.489253643,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 169.81583180040195,
+              "model": 191.0818814571294,
+              "change": 21.26604965672746,
+              "low": -2.557559956,
+              "high": 33.981741684,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 3
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "All levels": {
+          "games": 70,
+          "capped": {
+            "baseline": 1,
+            "model": 2
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 315.30090648878706,
+              "model": 327.72724793177196,
+              "change": 12.426341442984892,
+              "low": -17.306872989,
+              "high": 40.180576145,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 326.65905620977037,
+              "model": 330.5005603187555,
+              "change": 3.8415041089851343,
+              "low": -15.684115409,
+              "high": 24.201225917,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -11.358149720983281,
+              "model": -2.77331238698355,
+              "change": 8.584837333999731,
+              "low": -27.585884309,
+              "high": 41.055527726,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 212.99040000000002,
+              "model": 208.03977142857144,
+              "change": -4.950628571428581,
+              "low": -17.512462857,
+              "high": 7.416577143,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 88.82115996461447,
+              "model": 94.51863334053724,
+              "change": 5.697473375922769,
+              "low": -0.600817792,
+              "high": 11.128658204,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 92.02078296761836,
+              "model": 95.31847436168613,
+              "change": 3.297691394067769,
+              "low": -3.135795363,
+              "high": 9.747166364,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 2,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 38,
+              "same": 0,
+              "down": 27
+            },
+            "down": {
+              "up": 2,
+              "same": 0,
+              "down": 1
+            }
+          },
+          "opposite_games": [
+            {
+              "setup_id": "development-5-03",
+              "policy_slot": 0,
+              "level": 5,
+              "baseline_outcome": "win",
+              "model_outcome": "draw",
+              "match_points_change": -0.5,
+              "net_damage_change": 71.15404282467534
+            },
+            {
+              "setup_id": "development-5-04",
+              "policy_slot": 1,
+              "level": 5,
+              "baseline_outcome": "win",
+              "model_outcome": "loss",
+              "match_points_change": -1.0,
+              "net_damage_change": 136.95237285714302
+            }
+          ],
+          "both_won": {
+            "games": 35,
+            "model_faster": 23,
+            "mean_changes": {
+              "damage_dealt": -5.735660277658691,
+              "damage_taken": 0.04288927494372063,
+              "net_damage": -5.778549552602414,
+              "seconds": -10.591085714285716
+            }
+          }
+        }
+      }
+    },
+    {
+      "baseline": "imitation",
+      "model": "ppo128",
+      "levels": {
+        "Dummy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 107.88973723102022,
+              "model": 119.8144498401876,
+              "change": 11.924712609167386,
+              "low": -17.080158445,
+              "high": 40.929583664,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 0.0,
+              "model": 0.0,
+              "change": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 107.88973723102022,
+              "model": 119.8144498401876,
+              "change": 11.924712609167386,
+              "low": -17.080158445,
+              "high": 40.929583664,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 84.46880000000002,
+              "model": 65.6096,
+              "change": -18.859200000000016,
+              "low": -38.888,
+              "high": 2.0496,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 76.63639395683627,
+              "model": 109.57035236324039,
+              "change": 32.933958406404116,
+              "low": -5.137721022,
+              "high": 53.403650099,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 0.0,
+              "model": 0.0,
+              "change": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 4,
+              "same": 0,
+              "down": 5
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 6,
+            "mean_changes": {
+              "damage_dealt": 6.224021670118628,
+              "damage_taken": 0.0,
+              "net_damage": 6.224021670118628,
+              "seconds": -13.932444444444448
+            }
+          }
+        },
+        "Weak": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 574.9811031959234,
+              "model": 518.1304303107834,
+              "change": -56.85067288514006,
+              "low": -113.357891213,
+              "high": -0.343454557,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 92.68952457589985,
+              "model": 64.97642272767118,
+              "change": -27.713101848228675,
+              "low": -35.255174846,
+              "high": -19.816642126,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 482.2915786200236,
+              "model": 453.15400758311216,
+              "change": -29.137571036911424,
+              "low": -90.079193234,
+              "high": 25.92790333,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 193.872,
+              "model": 155.8176,
+              "change": -38.054400000000015,
+              "low": -69.4512,
+              "high": -6.6576,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 177.94661525003818,
+              "model": 199.5142128915283,
+              "change": 21.567597641490124,
+              "low": -0.156967499,
+              "high": 44.020195718,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 28.68578997768626,
+              "model": 25.02018618988016,
+              "change": -3.6656037878060985,
+              "low": -8.967985167,
+              "high": 1.055040019,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 5,
+              "same": 0,
+              "down": 5
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 7,
+            "mean_changes": {
+              "damage_dealt": -56.850672885140014,
+              "damage_taken": -27.713101848228682,
+              "net_damage": -29.137571036911332,
+              "seconds": -38.0544
+            }
+          }
+        },
+        "Easy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 549.5894936964285,
+              "model": 532.5978590496865,
+              "change": -16.991634646742,
+              "low": -107.183595318,
+              "high": 66.337138757,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 195.56408398959644,
+              "model": 166.18831276190082,
+              "change": -29.375771227695623,
+              "low": -53.820088496,
+              "high": 2.566655825,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 354.0254097068322,
+              "model": 366.40954628778564,
+              "change": 12.384136580953452,
+              "low": -81.978921397,
+              "high": 106.747194559,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 256.6848,
+              "model": 210.448,
+              "change": -46.23679999999999,
+              "low": -77.7968,
+              "high": -23.1296,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 128.46638999187215,
+              "model": 151.8468768673553,
+              "change": 23.380486875483143,
+              "low": 15.154816683,
+              "high": 30.806126254,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 45.713049776908434,
+              "model": 47.381294978873875,
+              "change": 1.6682452019654406,
+              "low": -4.003971091,
+              "high": 10.523819699,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 6,
+              "same": 0,
+              "down": 4
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 7,
+            "mean_changes": {
+              "damage_dealt": -16.99163464674217,
+              "damage_taken": -29.375771227695658,
+              "net_damage": 12.384136580953504,
+              "seconds": -46.2368
+            }
+          }
+        },
+        "Medium": {
+          "games": 10,
+          "capped": {
+            "baseline": 1,
+            "model": 1
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 540.4667986628054,
+              "model": 598.1908692951599,
+              "change": 57.72407063235448,
+              "low": 8.470745248,
+              "high": 117.622165391,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 351.3902093798701,
+              "model": 309.6768346071175,
+              "change": -41.713374772752616,
+              "low": -93.247366883,
+              "high": 21.706960206,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 189.07658928293534,
+              "model": 288.51403468804244,
+              "change": 99.4374454051071,
+              "low": 62.926228458,
+              "high": 135.565346218,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 340.64,
+              "model": 308.3552,
+              "change": -32.28479999999996,
+              "low": -59.9712,
+              "high": 12.5456,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 95.1972989659709,
+              "model": 116.39645498992587,
+              "change": 21.19915602395497,
+              "low": 16.683246071,
+              "high": 29.790400245,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 61.89353147837074,
+              "model": 60.2571647127308,
+              "change": -1.6363667656399414,
+              "low": -8.1749369,
+              "high": 3.287296094,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 1
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 1
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 8,
+            "model_faster": 4,
+            "mean_changes": {
+              "damage_dealt": 52.77452261484779,
+              "damage_taken": -40.596932781417095,
+              "net_damage": 93.37145539626488,
+              "seconds": -27.320000000000007
+            }
+          }
+        },
+        "Hard": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 147.56727529760718,
+              "model": 257.53450444187564,
+              "change": 109.96722914426846,
+              "low": 24.96511611,
+              "high": 194.969342179,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 520.9602754289045,
+              "model": 608.6090244899422,
+              "change": 87.64874906103762,
+              "low": -8.003268785,
+              "high": 170.524893406,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -373.3930001312974,
+              "model": -351.0745200480665,
+              "change": 22.318480083230895,
+              "low": -112.112988619,
+              "high": 156.749948785,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 198.10080000000002,
+              "model": 264.84000000000003,
+              "change": 66.73920000000001,
+              "low": 44.968,
+              "high": 93.216,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 44.69460253495408,
+              "model": 58.344926244194745,
+              "change": 13.650323709240666,
+              "low": -2.953315396,
+              "high": 32.209089357,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 157.7864224967,
+              "model": 137.88151891480337,
+              "change": -19.904903581896633,
+              "low": -58.417590683,
+              "high": 8.163233664,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 6,
+              "same": 0,
+              "down": 4
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Extreme": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 164.00101757623628,
+              "model": 291.639681581073,
+              "change": 127.6386640048367,
+              "low": 76.736333531,
+              "high": 180.486072463,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 600.3002406397093,
+              "model": 575.8630322581306,
+              "change": -24.43720838157867,
+              "low": -93.228621834,
+              "high": 43.458060878,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -436.2992230634728,
+              "model": -284.22335067705774,
+              "change": 152.07587238641509,
+              "low": 103.978009838,
+              "high": 199.421837215,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 231.4208,
+              "model": 255.6464,
+              "change": 24.225599999999986,
+              "low": -17.5104,
+              "high": 65.9616,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 42.520210173736224,
+              "model": 68.44759360923673,
+              "change": 25.92738343550051,
+              "low": 21.529190858,
+              "high": 30.002312754,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 155.63862210476566,
+              "model": 135.15458044974557,
+              "change": -20.484041655020093,
+              "low": -29.561852825,
+              "high": -8.010041911,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 8,
+              "same": 0,
+              "down": 1
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Chosen": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 122.6109197614885,
+              "model": 180.1129475745644,
+              "change": 57.5020278130759,
+              "low": -41.963976169,
+              "high": 154.47159331,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 525.7090594544125,
+              "model": 543.3983624820916,
+              "change": 17.689303027679102,
+              "low": -51.816243053,
+              "high": 90.177334394,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -403.09813969292395,
+              "model": -363.28541490752707,
+              "change": 39.81272478539688,
+              "low": -65.887597766,
+              "high": 145.180323171,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 185.74560000000002,
+              "model": 192.9856,
+              "change": 7.239999999999981,
+              "low": -48.84,
+              "high": 60.6736,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 39.60608049767698,
+              "model": 55.99784053563511,
+              "change": 16.391760037958136,
+              "low": -12.048992398,
+              "high": 37.575439357,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 169.81583180040195,
+              "model": 168.94473861741753,
+              "change": -0.8710931829844242,
+              "low": -59.863015109,
+              "high": 22.934077161,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 3
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "All levels": {
+          "games": 70,
+          "capped": {
+            "baseline": 1,
+            "model": 1
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 315.30090648878706,
+              "model": 356.86010601333294,
+              "change": 41.559199524545875,
+              "low": 14.635788065,
+              "high": 67.968514351,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 326.65905620977037,
+              "model": 324.10171276097907,
+              "change": -2.5573434487913005,
+              "low": -23.582538481,
+              "high": 18.816628406,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -11.358149720983281,
+              "model": 32.75839325235381,
+              "change": 44.11654297333709,
+              "low": 13.225483473,
+              "high": 74.945614267,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 212.99040000000002,
+              "model": 207.67177142857142,
+              "change": -5.318628571428604,
+              "low": -18.939074286,
+              "high": 8.414531429,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 88.82115996461447,
+              "model": 103.10311417632649,
+              "change": 14.28195421171202,
+              "low": 8.785085595,
+              "high": 19.626690437,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 92.02078296761836,
+              "model": 93.63864251693552,
+              "change": 1.61785954931716,
+              "low": -4.279948188,
+              "high": 7.289408613,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 3,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 43,
+              "same": 0,
+              "down": 23
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 1
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 37,
+            "model_faster": 24,
+            "mean_changes": {
+              "damage_dealt": -7.032721604566807,
+              "damage_taken": -24.207140351637303,
+              "net_damage": 17.174418747070494,
+              "seconds": -32.077405405405415
+            }
+          }
+        }
+      }
+    },
+    {
+      "baseline": "imitation",
+      "model": "ppo256",
+      "levels": {
+        "Dummy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 107.88973723102022,
+              "model": 119.83543075861762,
+              "change": 11.945693527597399,
+              "low": -5.510149362,
+              "high": 40.356481583,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 0.0,
+              "model": 0.0,
+              "change": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 107.88973723102022,
+              "model": 119.83543075861762,
+              "change": 11.945693527597399,
+              "low": -5.510149362,
+              "high": 40.356481583,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 84.46880000000002,
+              "model": 108.3536,
+              "change": 23.884799999999984,
+              "low": -36.2736,
+              "high": 108.2352,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 76.63639395683627,
+              "model": 66.35797837374169,
+              "change": -10.278415583094585,
+              "low": -40.870915825,
+              "high": 31.360837798,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 0.0,
+              "model": 0.0,
+              "change": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 5,
+              "same": 0,
+              "down": 4
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 4,
+            "mean_changes": {
+              "damage_dealt": 11.654465030663792,
+              "damage_taken": 0.0,
+              "net_damage": 11.654465030663792,
+              "seconds": 34.272
+            }
+          }
+        },
+        "Weak": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 574.9811031959234,
+              "model": 573.4173201357141,
+              "change": -1.563783060209289,
+              "low": -100.130716496,
+              "high": 98.956608293,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 92.68952457589985,
+              "model": 53.49060571210597,
+              "change": -39.198918863793885,
+              "low": -64.22728625,
+              "high": -13.735009394,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 482.2915786200236,
+              "model": 519.9267144236081,
+              "change": 37.63513580358455,
+              "low": -38.957601079,
+              "high": 109.112410236,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 193.872,
+              "model": 150.8032,
+              "change": -43.06880000000001,
+              "low": -79.3232,
+              "high": -12.6,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 177.94661525003818,
+              "model": 228.14528609567205,
+              "change": 50.19867084563387,
+              "low": 40.983824768,
+              "high": 56.112166747,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 28.68578997768626,
+              "model": 21.282282754784763,
+              "change": -7.403507222901496,
+              "low": -12.66152621,
+              "high": -2.447456774,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 3
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 8,
+            "mean_changes": {
+              "damage_dealt": -1.5637830602092777,
+              "damage_taken": -39.19891886379388,
+              "net_damage": 37.635135803584596,
+              "seconds": -43.068799999999996
+            }
+          }
+        },
+        "Easy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 549.5894936964285,
+              "model": 525.6615204113637,
+              "change": -23.92797328506481,
+              "low": -123.730375209,
+              "high": 82.793262689,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 195.56408398959644,
+              "model": 151.92059999675323,
+              "change": -43.643483992843215,
+              "low": -87.629761114,
+              "high": -0.645422067,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 354.0254097068322,
+              "model": 373.7409204146104,
+              "change": 19.715510707778208,
+              "low": -81.425045328,
+              "high": 120.856066743,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 256.6848,
+              "model": 178.8496,
+              "change": -77.83519999999999,
+              "low": -155.2768,
+              "high": -6.3888,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 128.46638999187215,
+              "model": 176.34756367742403,
+              "change": 47.881173685551886,
+              "low": 19.829122701,
+              "high": 74.260259205,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 45.713049776908434,
+              "model": 50.96592891348482,
+              "change": 5.252879136576382,
+              "low": -5.893370533,
+              "high": 16.102256071,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 5,
+              "same": 0,
+              "down": 5
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 8,
+            "mean_changes": {
+              "damage_dealt": -23.92797328506499,
+              "damage_taken": -43.643483992843215,
+              "net_damage": 19.715510707778236,
+              "seconds": -77.8352
+            }
+          }
+        },
+        "Medium": {
+          "games": 10,
+          "capped": {
+            "baseline": 1,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 540.4667986628054,
+              "model": 570.2124166193471,
+              "change": 29.74561795654165,
+              "low": -39.414793156,
+              "high": 98.906029069,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 351.3902093798701,
+              "model": 189.57667490360035,
+              "change": -161.81353447626975,
+              "low": -198.297767499,
+              "high": -119.018458462,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 189.07658928293534,
+              "model": 380.63574171574675,
+              "change": 191.5591524328114,
+              "low": 137.927150182,
+              "high": 255.824037833,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 340.64,
+              "model": 223.92,
+              "change": -116.72,
+              "low": -159.1712,
+              "high": -66.1168,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 95.1972989659709,
+              "model": 152.7900366075421,
+              "change": 57.592737641571205,
+              "low": 43.360043721,
+              "high": 74.936707891,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 61.89353147837074,
+              "model": 50.79760849506977,
+              "change": -11.095922983300973,
+              "low": -15.277535308,
+              "high": -8.524352137,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 8,
+              "same": 0,
+              "down": 1
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 8,
+            "mean_changes": {
+              "damage_dealt": 26.967668824728907,
+              "damage_taken": -157.90147765881827,
+              "net_damage": 184.86914648354715,
+              "seconds": -95.09511111111111
+            }
+          }
+        },
+        "Hard": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 147.56727529760718,
+              "model": 430.1984946356045,
+              "change": 282.6312193379973,
+              "low": 207.141397142,
+              "high": 402.098202638,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 520.9602754289045,
+              "model": 598.8040289942841,
+              "change": 77.84375356537953,
+              "low": -35.941558284,
+              "high": 191.629065415,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -373.3930001312974,
+              "model": -168.6055343586796,
+              "change": 204.78746577261782,
+              "low": 67.339955886,
+              "high": 291.026651866,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 198.10080000000002,
+              "model": 295.54080000000005,
+              "change": 97.44000000000003,
+              "low": 23.3792,
+              "high": 176.944,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 44.69460253495408,
+              "model": 87.33788931388244,
+              "change": 42.64328677892836,
+              "low": 29.17608446,
+              "high": 51.725466042,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 157.7864224967,
+              "model": 121.56778942080769,
+              "change": -36.21863307589231,
+              "low": -64.799628523,
+              "high": -9.425021202,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 2,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 1
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Extreme": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 164.00101757623628,
+              "model": 373.15915605432775,
+              "change": 209.15813847809147,
+              "low": 112.932683685,
+              "high": 298.275558527,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 600.3002406397093,
+              "model": 547.1962439074782,
+              "change": -53.10399673223105,
+              "low": -180.518427335,
+              "high": 50.258999136,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -436.2992230634728,
+              "model": -174.03708785315035,
+              "change": 262.26213521032247,
+              "low": 150.825042886,
+              "high": 358.473451347,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 231.4208,
+              "model": 275.4816,
+              "change": 44.0608,
+              "low": 3.3616,
+              "high": 79.1088,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 42.520210173736224,
+              "model": 81.27420983201661,
+              "change": 38.753999658280385,
+              "low": 30.266973419,
+              "high": 44.551205665,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 155.63862210476566,
+              "model": 119.1795554928122,
+              "change": -36.45906661195346,
+              "low": -53.874517051,
+              "high": -23.612618913,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 2,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 1
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Chosen": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 122.6109197614885,
+              "model": 244.6571697727717,
+              "change": 122.0462500112832,
+              "low": 54.666625071,
+              "high": 208.99946105,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 525.7090594544125,
+              "model": 540.9759219813227,
+              "change": 15.266862526910245,
+              "low": -66.352584928,
+              "high": 119.464985395,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -403.09813969292395,
+              "model": -296.3187522085511,
+              "change": 106.77938748437288,
+              "low": 69.407743099,
+              "high": 149.572030297,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 185.74560000000002,
+              "model": 234.6752,
+              "change": 48.929599999999965,
+              "low": -1.4256,
+              "high": 111.0336,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 39.60608049767698,
+              "model": 62.55211537634272,
+              "change": 22.946034878665742,
+              "low": 10.984663971,
+              "high": 40.974380341,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 169.81583180040195,
+              "model": 138.312677772851,
+              "change": -31.50315402755095,
+              "low": -71.182208827,
+              "high": -15.299027135,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 8,
+              "same": 0,
+              "down": 1
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "All levels": {
+          "games": 70,
+          "capped": {
+            "baseline": 1,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 315.30090648878706,
+              "model": 405.3059297696781,
+              "change": 90.00502328089101,
+              "low": 58.486020906,
+              "high": 123.067670333,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 326.65905620977037,
+              "model": 297.4234393565064,
+              "change": -29.23561685326399,
+              "low": -57.324535428,
+              "high": -0.653159066,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -11.358149720983281,
+              "model": 107.88249041317171,
+              "change": 119.24064013415499,
+              "low": 87.589368608,
+              "high": 149.045754538,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 212.99040000000002,
+              "model": 209.66057142857142,
+              "change": -3.3298285714286067,
+              "low": -25.241405714,
+              "high": 19.355754286,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 88.82115996461447,
+              "model": 115.98917059360217,
+              "change": 27.1680106289877,
+              "low": 18.959931272,
+              "high": 34.73883222,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 92.02078296761836,
+              "model": 85.11570029498883,
+              "change": -6.905082672629533,
+              "low": -14.159691094,
+              "high": 0.198934531,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 7,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 47,
+              "same": 0,
+              "down": 16
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 38,
+            "model_faster": 28,
+            "mean_changes": {
+              "damage_dealt": 2.4389905590997816,
+              "damage_taken": -59.19835072357199,
+              "net_damage": 61.63734128267176,
+              "seconds": -46.22231578947368
+            }
+          }
+        }
+      }
+    },
+    {
+      "baseline": "imitation",
+      "model": "ppo512",
+      "levels": {
+        "Dummy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 107.88973723102022,
+              "model": 107.34067466666666,
+              "change": -0.5490625643535623,
+              "low": -20.806921957,
+              "high": 19.708796828,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 0.0,
+              "model": 2.93004,
+              "change": 2.93004,
+              "low": 0.0,
+              "high": 8.79012,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 107.88973723102022,
+              "model": 104.41063466666667,
+              "change": -3.4791025643535534,
+              "low": -26.667001957,
+              "high": 19.708796828,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 84.46880000000002,
+              "model": 98.05440000000002,
+              "change": 13.5856,
+              "low": -20.2368,
+              "high": 44.2848,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 76.63639395683627,
+              "model": 65.68232001827555,
+              "change": -10.954073938560725,
+              "low": -41.355592723,
+              "high": 31.069495081,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 0.0,
+              "model": 1.7929067945956527,
+              "change": 1.7929067945956527,
+              "low": 0.0,
+              "high": 5.024533565,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 4,
+              "same": 0,
+              "down": 5
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 5,
+            "mean_changes": {
+              "damage_dealt": -2.974100997429875,
+              "damage_taken": 3.2556,
+              "net_damage": -6.229700997429875,
+              "seconds": 18.480000000000004
+            }
+          }
+        },
+        "Weak": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 574.9811031959234,
+              "model": 546.0775946076603,
+              "change": -28.903508588263094,
+              "low": -139.764561365,
+              "high": 125.764948026,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 92.68952457589985,
+              "model": 42.2898846875,
+              "change": -50.399639888399854,
+              "low": -63.232246281,
+              "high": -39.815154978,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 482.2915786200236,
+              "model": 503.78770992016035,
+              "change": 21.496131300136767,
+              "low": -86.609234803,
+              "high": 164.728236142,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 193.872,
+              "model": 127.48479999999999,
+              "change": -66.38720000000002,
+              "low": -100.264,
+              "high": -29.6288,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 177.94661525003818,
+              "model": 257.00833100463444,
+              "change": 79.06171575459626,
+              "low": 64.790751694,
+              "high": 93.494829602,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 28.68578997768626,
+              "model": 19.903495014699793,
+              "change": -8.782294962986466,
+              "low": -11.584112093,
+              "high": -6.62285728,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 4,
+              "same": 0,
+              "down": 6
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 9,
+            "mean_changes": {
+              "damage_dealt": -28.903508588263072,
+              "damage_taken": -50.39963988839985,
+              "net_damage": 21.496131300136785,
+              "seconds": -66.38719999999999
+            }
+          }
+        },
+        "Easy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 549.5894936964285,
+              "model": 522.7306254375972,
+              "change": -26.858868258831308,
+              "low": -94.099078188,
+              "high": 39.72357594,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 195.56408398959644,
+              "model": 98.05083815102134,
+              "change": -97.5132458385751,
+              "low": -140.210590511,
+              "high": -54.815901166,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 354.0254097068322,
+              "model": 424.6797872865758,
+              "change": 70.6543775797436,
+              "low": 5.865592526,
+              "high": 133.025797966,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 256.6848,
+              "model": 170.6192,
+              "change": -86.06559999999999,
+              "low": -119.6368,
+              "high": -48.6688,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 128.46638999187215,
+              "model": 183.82361144733903,
+              "change": 55.357221455466885,
+              "low": 42.713642724,
+              "high": 70.815365421,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 45.713049776908434,
+              "model": 34.48058770092276,
+              "change": -11.232462075985673,
+              "low": -17.123913815,
+              "high": -2.899209131,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 3
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 8,
+            "mean_changes": {
+              "damage_dealt": -26.858868258831404,
+              "damage_taken": -97.51324583857513,
+              "net_damage": 70.65437757974374,
+              "seconds": -86.06559999999999
+            }
+          }
+        },
+        "Medium": {
+          "games": 10,
+          "capped": {
+            "baseline": 1,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 540.4667986628054,
+              "model": 569.0169094410867,
+              "change": 28.550110778281237,
+              "low": -26.399552842,
+              "high": 72.978922643,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 351.3902093798701,
+              "model": 105.19805514924505,
+              "change": -246.19215423062505,
+              "low": -274.380807192,
+              "high": -221.685144595,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 189.07658928293534,
+              "model": 463.81885429184166,
+              "change": 274.7422650089063,
+              "low": 219.899404399,
+              "high": 305.733279917,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 340.64,
+              "model": 203.3552,
+              "change": -137.2848,
+              "low": -186.0112,
+              "high": -98.9504,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 95.1972989659709,
+              "model": 167.88857411300623,
+              "change": 72.69127514703533,
+              "low": 48.256404104,
+              "high": 94.834793475,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 61.89353147837074,
+              "model": 31.0387111269085,
+              "change": -30.85482035146224,
+              "low": -40.441528719,
+              "high": -21.62052776,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 9,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 9,
+            "mean_changes": {
+              "damage_dealt": 36.855425594915715,
+              "damage_taken": -239.6770139599538,
+              "net_damage": 276.5324395548695,
+              "seconds": -119.29955555555554
+            }
+          }
+        },
+        "Hard": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 147.56727529760718,
+              "model": 524.695061284707,
+              "change": 377.1277859870998,
+              "low": 273.178222987,
+              "high": 477.12388245,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 520.9602754289045,
+              "model": 459.53410846709465,
+              "change": -61.426166961809884,
+              "low": -161.644805179,
+              "high": 38.792471255,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -373.3930001312974,
+              "model": 65.16095281761228,
+              "change": 438.5539529489097,
+              "low": 285.248468992,
+              "high": 571.565408044,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 198.10080000000002,
+              "model": 302.1408,
+              "change": 104.03999999999999,
+              "low": 18.3104,
+              "high": 160.8944,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 44.69460253495408,
+              "model": 104.1954733590512,
+              "change": 59.50087082409713,
+              "low": 37.508989381,
+              "high": 77.09287919,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 157.7864224967,
+              "model": 91.25562157783946,
+              "change": -66.53080091886054,
+              "low": -108.698492325,
+              "high": -33.979487627,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 5,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 5,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Extreme": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 164.00101757623628,
+              "model": 439.0618680862637,
+              "change": 275.0608505100274,
+              "low": 192.439339922,
+              "high": 357.048566176,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 600.3002406397093,
+              "model": 492.07283343427673,
+              "change": -108.22740720543254,
+              "low": -259.352738299,
+              "high": 37.102564532,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -436.2992230634728,
+              "model": -53.01096534801301,
+              "change": 383.2882577154598,
+              "low": 255.132827635,
+              "high": 575.420987271,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 231.4208,
+              "model": 279.59520000000003,
+              "change": 48.17440000000002,
+              "low": -13.5024,
+              "high": 105.5408,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 42.520210173736224,
+              "model": 94.22090252327587,
+              "change": 51.70069234953964,
+              "low": 33.663328768,
+              "high": 80.824859851,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 155.63862210476566,
+              "model": 105.59684145527748,
+              "change": -50.041780649488175,
+              "low": -58.275647767,
+              "high": -45.607201191,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 3,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Chosen": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 1
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 122.6109197614885,
+              "model": 371.25420977777776,
+              "change": 248.64329001628926,
+              "low": 155.518993929,
+              "high": 341.767586104,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 525.7090594544125,
+              "model": 593.9334036709133,
+              "change": 68.22434421650087,
+              "low": -44.972350767,
+              "high": 181.4210392,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -403.09813969292395,
+              "model": -222.6791938931355,
+              "change": 180.41894579978845,
+              "low": 47.008983403,
+              "high": 281.069615832,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 185.74560000000002,
+              "model": 271.85599999999994,
+              "change": 86.11039999999991,
+              "low": 8.64,
+              "high": 150.1488,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 39.60608049767698,
+              "model": 81.93768975732252,
+              "change": 42.33160925964554,
+              "low": 21.458446128,
+              "high": 62.720970057,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 169.81583180040195,
+              "model": 131.08411887269293,
+              "change": -38.731712927709026,
+              "low": -81.45781082,
+              "high": 7.878156508,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 2,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 1
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "All levels": {
+          "games": 70,
+          "capped": {
+            "baseline": 1,
+            "model": 1
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 315.30090648878706,
+              "model": 440.02527761453706,
+              "change": 124.72437112575,
+              "low": 92.988053582,
+              "high": 157.710105518,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 326.65905620977037,
+              "model": 256.2870233657216,
+              "change": -70.37203284404876,
+              "low": -101.45578145,
+              "high": -39.073773368,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -11.358149720983281,
+              "model": 183.73825424881548,
+              "change": 195.09640396979876,
+              "low": 154.579687446,
+              "high": 237.673290872,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 212.99040000000002,
+              "model": 207.58651428571432,
+              "change": -5.403885714285707,
+              "low": -26.319548571,
+              "high": 14.288468571,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 88.82115996461447,
+              "model": 127.18319755846068,
+              "change": 38.36203759384621,
+              "low": 28.623416802,
+              "high": 48.42726402,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 92.02078296761836,
+              "model": 74.07620603320437,
+              "change": -17.944576934413988,
+              "low": -25.900517469,
+              "high": -10.372610561,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 12,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 43,
+              "same": 0,
+              "down": 15
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 38,
+            "model_faster": 31,
+            "mean_changes": {
+              "damage_dealt": -6.6497854498308415,
+              "damage_taken": -94.91898902392985,
+              "net_damage": 88.269203574099,
+              "seconds": -63.99747368421054
+            }
+          }
+        }
+      }
+    },
+    {
+      "baseline": "imitation",
+      "model": "ppo1024",
+      "levels": {
+        "Dummy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 2
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 107.88973723102022,
+              "model": 117.41157866666667,
+              "change": 9.52184143564645,
+              "low": -27.815068597,
+              "high": 51.728398081,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 0.0,
+              "model": 2.7,
+              "change": 2.7,
+              "low": 0.0,
+              "high": 8.1,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 107.88973723102022,
+              "model": 114.71157866666665,
+              "change": 6.821841435646434,
+              "low": -27.815068597,
+              "high": 49.028398081,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 84.46880000000002,
+              "model": 146.42720000000003,
+              "change": 61.95840000000001,
+              "low": -16.0624,
+              "high": 203.128,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 76.63639395683627,
+              "model": 48.11056087939945,
+              "change": -28.525833077436822,
+              "low": -42.537064896,
+              "high": 57.517609965,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 0.0,
+              "model": 1.106351825343925,
+              "change": 1.106351825343925,
+              "low": 0.0,
+              "high": 6.925444596,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 1
+            },
+            "same": {
+              "up": 6,
+              "same": 0,
+              "down": 3
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [
+            {
+              "setup_id": "development-1-00",
+              "policy_slot": 1,
+              "level": 1,
+              "baseline_outcome": "loss",
+              "model_outcome": "win",
+              "match_points_change": 1.0,
+              "net_damage_change": -75.65881666666667
+            }
+          ],
+          "both_won": {
+            "games": 9,
+            "model_faster": 5,
+            "mean_changes": {
+              "damage_dealt": 18.986359002570126,
+              "damage_taken": 3.0,
+              "net_damage": 15.986359002570127,
+              "seconds": 35.42044444444444
+            }
+          }
+        },
+        "Weak": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 574.9811031959234,
+              "model": 521.6655903547619,
+              "change": -53.315512841161535,
+              "low": -154.20585233,
+              "high": 44.734980912,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 92.68952457589985,
+              "model": 40.93551589285714,
+              "change": -51.75400868304271,
+              "low": -78.84333375,
+              "high": -32.740729085,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 482.2915786200236,
+              "model": 480.7300744619048,
+              "change": -1.5615041581187938,
+              "low": -72.959190365,
+              "high": 76.593026541,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 193.872,
+              "model": 109.4896,
+              "change": -84.38240000000002,
+              "low": -110.528,
+              "high": -55.72,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 177.94661525003818,
+              "model": 285.8713103462403,
+              "change": 107.92469509620213,
+              "low": 99.66296988,
+              "high": 116.298708736,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 28.68578997768626,
+              "model": 22.43255024743381,
+              "change": -6.253239730252449,
+              "low": -12.124889748,
+              "high": -2.251630602,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 6,
+              "same": 0,
+              "down": 4
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 10,
+            "mean_changes": {
+              "damage_dealt": -53.31551284116155,
+              "damage_taken": -51.754008683042706,
+              "net_damage": -1.561504158118828,
+              "seconds": -84.38239999999999
+            }
+          }
+        },
+        "Easy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 549.5894936964285,
+              "model": 490.1083530809524,
+              "change": -59.48114061547608,
+              "low": -188.061324398,
+              "high": 69.099043167,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 195.56408398959644,
+              "model": 44.687114409722234,
+              "change": -150.8769695798742,
+              "low": -180.791679013,
+              "high": -113.931924008,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 354.0254097068322,
+              "model": 445.42123867123007,
+              "change": 91.39582896439788,
+              "low": -30.97977286,
+              "high": 213.771430789,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 256.6848,
+              "model": 122.63040000000001,
+              "change": -134.0544,
+              "low": -174.9248,
+              "high": -93.184,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 128.46638999187215,
+              "model": 239.79780857647975,
+              "change": 111.3314185846076,
+              "low": 93.241095702,
+              "high": 134.026002175,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 45.713049776908434,
+              "model": 21.864291925846562,
+              "change": -23.848757851061873,
+              "low": -27.663863498,
+              "high": -20.921521621,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 6,
+              "same": 0,
+              "down": 4
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 10,
+            "mean_changes": {
+              "damage_dealt": -59.481140615476235,
+              "damage_taken": -150.87696957987424,
+              "net_damage": 91.39582896439802,
+              "seconds": -134.05440000000002
+            }
+          }
+        },
+        "Medium": {
+          "games": 10,
+          "capped": {
+            "baseline": 1,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 540.4667986628054,
+              "model": 601.5507067603173,
+              "change": 61.08390809751188,
+              "low": -15.727775823,
+              "high": 113.61974597,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 351.3902093798701,
+              "model": 92.12883429057679,
+              "change": -259.2613750892933,
+              "low": -294.363684104,
+              "high": -225.335688247,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 189.07658928293534,
+              "model": 509.42187246974055,
+              "change": 320.3452831868052,
+              "low": 232.847036463,
+              "high": 385.284897979,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 340.64,
+              "model": 184.7904,
+              "change": -155.84959999999998,
+              "low": -180.1664,
+              "high": -131.5328,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 95.1972989659709,
+              "model": 195.31881745815278,
+              "change": 100.12151849218188,
+              "low": 73.499975141,
+              "high": 128.990943452,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 61.89353147837074,
+              "model": 29.913513133986434,
+              "change": -31.980018344384305,
+              "low": -38.037058608,
+              "high": -26.079251712,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 9,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 9,
+            "mean_changes": {
+              "damage_dealt": 63.17063753691806,
+              "damage_taken": -250.20041908069626,
+              "net_damage": 313.3710566176144,
+              "seconds": -135.68177777777777
+            }
+          }
+        },
+        "Hard": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 147.56727529760718,
+              "model": 600.206430742912,
+              "change": 452.63915544530477,
+              "low": 384.941148148,
+              "high": 524.384340481,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 520.9602754289045,
+              "model": 398.015369473815,
+              "change": -122.94490595508955,
+              "low": -276.261085056,
+              "high": 49.154800089,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": -373.3930001312974,
+              "model": 202.19106126909696,
+              "change": 575.5840614003944,
+              "low": 441.195530708,
+              "high": 714.582650477,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 198.10080000000002,
+              "model": 268.9072,
+              "change": 70.80639999999997,
+              "low": -3.704,
+              "high": 140.6816,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 44.69460253495408,
+              "model": 133.9212406531871,
+              "change": 89.22663811823304,
+              "low": 75.159801063,
+              "high": 106.134677217,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 157.7864224967,
+              "model": 88.8072992036989,
+              "change": -68.9791232930011,
+              "low": -109.230215765,
+              "high": -39.481275289,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 8,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 2,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Extreme": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 164.00101757623628,
+              "model": 570.533785692595,
+              "change": 406.5327681163587,
+              "low": 338.821689857,
+              "high": 470.106156186,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 600.3002406397093,
+              "model": 508.03887525032997,
+              "change": -92.2613653893793,
+              "low": -156.049993072,
+              "high": -28.40993381,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -436.2992230634728,
+              "model": 62.49491044226502,
+              "change": 498.7941335057378,
+              "low": 419.317768846,
+              "high": 564.48394069,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 231.4208,
+              "model": 261.976,
+              "change": 30.555199999999985,
+              "low": -5.5088,
+              "high": 66.6192,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 42.520210173736224,
+              "model": 130.66856178258962,
+              "change": 88.1483516088534,
+              "low": 80.080183261,
+              "high": 95.97745334,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 155.63862210476566,
+              "model": 116.35543910518444,
+              "change": -39.283182999581214,
+              "low": -64.305208095,
+              "high": -12.414882573,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 6,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 4,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Chosen": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 122.6109197614885,
+              "model": 509.58045187330407,
+              "change": 386.96953211181557,
+              "low": 292.440506886,
+              "high": 471.902787854,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 525.7090594544125,
+              "model": 462.63825160783654,
+              "change": -63.07080784657592,
+              "low": -99.29182827,
+              "high": -26.849787423,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -403.09813969292395,
+              "model": 46.942200265467605,
+              "change": 450.04033995839154,
+              "low": 367.680298624,
+              "high": 519.438337701,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 185.74560000000002,
+              "model": 240.6,
+              "change": 54.85439999999997,
+              "low": 23.8064,
+              "high": 84.5776,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 39.60608049767698,
+              "model": 127.07741941977658,
+              "change": 87.47133892209959,
+              "low": 65.894015562,
+              "high": 105.185882674,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 169.81583180040195,
+              "model": 115.37113506429839,
+              "change": -54.444696736103566,
+              "low": -110.954331406,
+              "high": -22.016563934,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 6,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 4,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "All levels": {
+          "games": 70,
+          "capped": {
+            "baseline": 1,
+            "model": 2
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 315.30090648878706,
+              "model": 487.2938424530728,
+              "change": 171.99293596428572,
+              "low": 139.650402443,
+              "high": 203.679457968,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 326.65905620977037,
+              "model": 221.3062801321625,
+              "change": -105.35277607760787,
+              "low": -131.206686541,
+              "high": -77.615510568,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -11.358149720983281,
+              "model": 265.98756232091023,
+              "change": 277.34571204189353,
+              "low": 242.633908929,
+              "high": 312.264207476,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 212.99040000000002,
+              "model": 190.6886857142857,
+              "change": -22.301714285714326,
+              "low": -43.305605714,
+              "high": 1.85372,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 88.82115996461447,
+              "model": 153.32650931892175,
+              "change": 64.50534935430728,
+              "low": 46.395339355,
+              "high": 80.021090668,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 92.02078296761836,
+              "model": 69.63379478017443,
+              "change": -22.386988187443933,
+              "low": -31.271365494,
+              "high": -13.876181179,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 21,
+              "same": 0,
+              "down": 1
+            },
+            "same": {
+              "up": 37,
+              "same": 0,
+              "down": 11
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [
+            {
+              "setup_id": "development-1-00",
+              "policy_slot": 1,
+              "level": 1,
+              "baseline_outcome": "loss",
+              "model_outcome": "win",
+              "match_points_change": 1.0,
+              "net_damage_change": -75.65881666666667
+            }
+          ],
+          "both_won": {
+            "games": 38,
+            "model_faster": 34,
+            "mean_changes": {
+              "damage_dealt": -10.22509383449958,
+              "damage_taken": -111.87140932514306,
+              "net_damage": 101.64631549064349,
+              "seconds": -81.22947368421053
+            }
+          }
+        }
+      }
+    },
+    {
+      "baseline": "imitation",
+      "model": "ppo2048",
+      "levels": {
+        "Dummy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 1
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 107.88973723102022,
+              "model": 92.36431,
+              "change": -15.525427231020217,
+              "low": -31.950874877,
+              "high": 4.319567747,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 0.0,
+              "model": 0.0,
+              "change": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "significant": false
+            },
+            "net_damage": {
+              "baseline": 107.88973723102022,
+              "model": 92.36431,
+              "change": -15.525427231020217,
+              "low": -31.950874877,
+              "high": 4.319567747,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 84.46880000000002,
+              "model": 124.46719999999998,
+              "change": 39.99839999999996,
+              "low": -27.8128,
+              "high": 163.5616,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 76.63639395683627,
+              "model": 44.52465067102017,
+              "change": -32.111743285816104,
+              "low": -46.160263106,
+              "high": 46.050121816,
+              "significant": false
+            },
+            "taken_per_minute": {
+              "baseline": 0.0,
+              "model": 0.0,
+              "change": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "significant": false
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 1
+            },
+            "same": {
+              "up": 2,
+              "same": 0,
+              "down": 7
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [
+            {
+              "setup_id": "development-1-00",
+              "policy_slot": 1,
+              "level": 1,
+              "baseline_outcome": "loss",
+              "model_outcome": "win",
+              "match_points_change": 1.0,
+              "net_damage_change": -68.24301666666668
+            }
+          ],
+          "both_won": {
+            "games": 9,
+            "model_faster": 7,
+            "mean_changes": {
+              "damage_dealt": -9.667917293726164,
+              "damage_taken": 0.0,
+              "net_damage": -9.667917293726164,
+              "seconds": 23.553777777777775
+            }
+          }
+        },
+        "Weak": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 574.9811031959234,
+              "model": 535.8255946666666,
+              "change": -39.15550852925685,
+              "low": -90.452375405,
+              "high": 3.770097362,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 92.68952457589985,
+              "model": 27.46055119047619,
+              "change": -65.22897338542367,
+              "low": -95.161074688,
+              "high": -37.382914219,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 482.2915786200236,
+              "model": 508.3650434761904,
+              "change": 26.073464856166822,
+              "low": -27.766616512,
+              "high": 69.912263494,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 193.872,
+              "model": 107.1088,
+              "change": -86.76320000000001,
+              "low": -117.0288,
+              "high": -56.4976,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 177.94661525003818,
+              "model": 300.15774315462403,
+              "change": 122.21112790458585,
+              "low": 94.608825499,
+              "high": 157.038419105,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 28.68578997768626,
+              "model": 15.382798345500756,
+              "change": -13.302991632185503,
+              "low": -22.622333067,
+              "high": -2.274669522,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 6,
+              "same": 0,
+              "down": 4
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 10,
+            "mean_changes": {
+              "damage_dealt": -39.155508529256814,
+              "damage_taken": -65.22897338542366,
+              "net_damage": 26.07346485616684,
+              "seconds": -86.7632
+            }
+          }
+        },
+        "Easy": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 549.5894936964285,
+              "model": 460.6562535736363,
+              "change": -88.93324012279214,
+              "low": -264.885133654,
+              "high": 52.913631766,
+              "significant": false
+            },
+            "damage_taken": {
+              "baseline": 195.56408398959644,
+              "model": 30.668658055555557,
+              "change": -164.89542593404087,
+              "low": -196.797969406,
+              "high": -133.493941448,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 354.0254097068322,
+              "model": 429.9875955180808,
+              "change": 75.96218581124862,
+              "low": -99.695093833,
+              "high": 216.276855499,
+              "significant": false
+            },
+            "seconds": {
+              "baseline": 256.6848,
+              "model": 104.04639999999999,
+              "change": -152.6384,
+              "low": -190.848,
+              "high": -111.5104,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 128.46638999187215,
+              "model": 265.64470480879856,
+              "change": 137.17831481692642,
+              "low": 112.753406153,
+              "high": 155.91566534,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 45.713049776908434,
+              "model": 17.68556608718162,
+              "change": -28.027483689726814,
+              "low": -38.49800883,
+              "high": -18.402139948,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 7,
+              "same": 0,
+              "down": 3
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 10,
+            "model_faster": 10,
+            "mean_changes": {
+              "damage_dealt": -88.93324012279223,
+              "damage_taken": -164.8954259340409,
+              "net_damage": 75.96218581124867,
+              "seconds": -152.6384
+            }
+          }
+        },
+        "Medium": {
+          "games": 10,
+          "capped": {
+            "baseline": 1,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 540.4667986628054,
+              "model": 615.5143157196969,
+              "change": 75.04751705689148,
+              "low": 8.550758548,
+              "high": 160.299664018,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 351.3902093798701,
+              "model": 77.19861960317459,
+              "change": -274.19158977669554,
+              "low": -289.413368811,
+              "high": -252.445509484,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": 189.07658928293534,
+              "model": 538.3156961165224,
+              "change": 349.2391068335871,
+              "low": 269.521647722,
+              "high": 447.954975499,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 340.64,
+              "model": 158.64640000000003,
+              "change": -181.99359999999996,
+              "low": -227.264,
+              "high": -137.056,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 95.1972989659709,
+              "model": 232.78724851734304,
+              "change": 137.58994955137214,
+              "low": 119.363640987,
+              "high": 155.696638853,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 61.89353147837074,
+              "model": 29.196484610999523,
+              "change": -32.69704686737121,
+              "low": -44.172177589,
+              "high": -23.883726955,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 9,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 9,
+            "model_faster": 9,
+            "mean_changes": {
+              "damage_dealt": 52.4964059044827,
+              "damage_taken": -271.2508502148469,
+              "net_damage": 323.74725611932956,
+              "seconds": -166.1688888888889
+            }
+          }
+        },
+        "Hard": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 147.56727529760718,
+              "model": 604.2943177114286,
+              "change": 456.7270424138214,
+              "low": 330.585040694,
+              "high": 550.994587917,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 520.9602754289045,
+              "model": 267.1679443795406,
+              "change": -253.79233104936395,
+              "low": -366.781614282,
+              "high": -109.367594467,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -373.3930001312974,
+              "model": 337.126373331888,
+              "change": 710.5193734631854,
+              "low": 601.567981673,
+              "high": 819.470765253,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 198.10080000000002,
+              "model": 205.1504,
+              "change": 7.04959999999997,
+              "low": -85.64,
+              "high": 77.8592,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 44.69460253495408,
+              "model": 176.73696499098085,
+              "change": 132.04236245602678,
+              "low": 112.999005883,
+              "high": 162.600760539,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 157.7864224967,
+              "model": 78.13816918111023,
+              "change": -79.64825331558977,
+              "low": -124.493730656,
+              "high": -44.152113886,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 9,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Extreme": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 164.00101757623628,
+              "model": 670.5883841918803,
+              "change": 506.58736661564404,
+              "low": 491.677511532,
+              "high": 525.162261518,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 600.3002406397093,
+              "model": 324.04618408671047,
+              "change": -276.2540565529988,
+              "low": -333.259399838,
+              "high": -192.789896716,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -436.2992230634728,
+              "model": 346.54220010516985,
+              "change": 782.8414231686427,
+              "low": 685.812253542,
+              "high": 849.925272602,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 231.4208,
+              "model": 244.86240000000004,
+              "change": 13.441600000000022,
+              "low": -8.7856,
+              "high": 31.4208,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 42.520210173736224,
+              "model": 164.31801310251313,
+              "change": 121.79780292877692,
+              "low": 107.828374249,
+              "high": 140.356081582,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 155.63862210476566,
+              "model": 79.40284439425011,
+              "change": -76.23577771051555,
+              "low": -86.433817791,
+              "high": -67.559269364,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 9,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "Chosen": {
+          "games": 10,
+          "capped": {
+            "baseline": 0,
+            "model": 0
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 122.6109197614885,
+              "model": 605.0188361320513,
+              "change": 482.4079163705628,
+              "low": 372.160864104,
+              "high": 592.654968637,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 525.7090594544125,
+              "model": 373.8258763288132,
+              "change": -151.88318312559926,
+              "low": -246.30331087,
+              "high": -33.252642372,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -403.09813969292395,
+              "model": 231.19295980323804,
+              "change": 634.291099496162,
+              "low": 421.663286503,
+              "high": 811.102228482,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 185.74560000000002,
+              "model": 224.64000000000001,
+              "change": 38.89439999999999,
+              "low": -0.5984,
+              "high": 80.5216,
+              "significant": false
+            },
+            "dealt_per_minute": {
+              "baseline": 39.60608049767698,
+              "model": 161.59691136005645,
+              "change": 121.99083086237948,
+              "low": 92.972502216,
+              "high": 162.066218848,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 169.81583180040195,
+              "model": 99.84665500235394,
+              "change": -69.96917679804801,
+              "low": -136.054152609,
+              "high": -31.659491599,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 9,
+              "same": 0,
+              "down": 0
+            },
+            "same": {
+              "up": 1,
+              "same": 0,
+              "down": 0
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [],
+          "both_won": {
+            "games": 0,
+            "model_faster": 0,
+            "mean_changes": null
+          }
+        },
+        "All levels": {
+          "games": 70,
+          "capped": {
+            "baseline": 1,
+            "model": 1
+          },
+          "changes": {
+            "damage_dealt": {
+              "baseline": 315.30090648878706,
+              "model": 512.0374302850514,
+              "change": 196.73652379626435,
+              "low": 160.562493144,
+              "high": 230.18856111,
+              "significant": true
+            },
+            "damage_taken": {
+              "baseline": 326.65905620977037,
+              "model": 157.19540480632438,
+              "change": -169.463651403446,
+              "low": -195.366053541,
+              "high": -140.186345446,
+              "significant": true
+            },
+            "net_damage": {
+              "baseline": -11.358149720983281,
+              "model": 354.84202547872707,
+              "change": 366.2001751997104,
+              "low": 320.039585805,
+              "high": 408.798533388,
+              "significant": true
+            },
+            "seconds": {
+              "baseline": 212.99040000000002,
+              "model": 166.9888,
+              "change": -46.001600000000025,
+              "low": -67.599822857,
+              "high": -22.722514286,
+              "significant": true
+            },
+            "dealt_per_minute": {
+              "baseline": 88.82115996461447,
+              "model": 183.9778824514164,
+              "change": 95.15672248680194,
+              "low": 73.095133002,
+              "high": 115.457537917,
+              "significant": true
+            },
+            "taken_per_minute": {
+              "baseline": 92.02078296761836,
+              "model": 56.481178907684004,
+              "change": -35.539604059934355,
+              "low": -44.562643659,
+              "high": -26.338679813,
+              "significant": true
+            }
+          },
+          "agreement": {
+            "up": {
+              "up": 28,
+              "same": 0,
+              "down": 1
+            },
+            "same": {
+              "up": 27,
+              "same": 0,
+              "down": 14
+            },
+            "down": {
+              "up": 0,
+              "same": 0,
+              "down": 0
+            }
+          },
+          "opposite_games": [
+            {
+              "setup_id": "development-1-00",
+              "policy_slot": 1,
+              "level": 1,
+              "baseline_outcome": "loss",
+              "model_outcome": "win",
+              "match_points_change": 1.0,
+              "net_damage_change": -68.24301666666668
+            }
+          ],
+          "both_won": {
+            "games": 38,
+            "model_faster": 36,
+            "mean_changes": {
+              "damage_dealt": -23.563976026939002,
+              "damage_taken": -124.80267487179651,
+              "net_damage": 101.23869884485752,
+              "seconds": -96.7776842105263
+            }
+          }
+        }
+      }
+    }
+  ]
+}

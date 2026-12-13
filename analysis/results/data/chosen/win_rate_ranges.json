@@ -1,0 +1,66 @@
+{
+  "confidence": 0.95,
+  "interval": "setup bootstrap within levels, 50000 samples",
+  "models": {
+    "ppo2048": {
+      "Dummy": null,
+      "Weak": null,
+      "Easy": null,
+      "Medium": null,
+      "Hard": null,
+      "Extreme": null,
+      "Chosen": {
+        "games": 100,
+        "outcomes": {
+          "win": 84,
+          "draw": 2,
+          "loss": 14
+        },
+        "points": 85.0,
+        "low": 78.0,
+        "high": 91.5
+      },
+      "All levels": {
+        "games": 100,
+        "outcomes": {
+          "win": 84,
+          "draw": 2,
+          "loss": 14
+        },
+        "points": 85.0,
+        "low": 78.0,
+        "high": 91.5
+      }
+    },
+    "ppo4096": {
+      "Dummy": null,
+      "Weak": null,
+      "Easy": null,
+      "Medium": null,
+      "Hard": null,
+      "Extreme": null,
+      "Chosen": {
+        "games": 100,
+        "outcomes": {
+          "win": 89,
+          "draw": 0,
+          "loss": 11
+        },
+        "points": 89.0,
+        "low": 82.0,
+        "high": 95.0
+      },
+      "All levels": {
+        "games": 100,
+        "outcomes": {
+          "win": 89,
+          "draw": 0,
+          "loss": 11
+        },
+        "points": 89.0,
+        "low": 82.0,
+        "high": 95.0
+      }
+    }
+  }
+}

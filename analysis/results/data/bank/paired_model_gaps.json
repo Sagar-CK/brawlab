@@ -1,0 +1,815 @@
+{
+  "confidence": 0.95,
+  "interval": "paired setup bootstrap within levels, 50000 samples",
+  "p_value": "paired setup sign-flip test, 50000 flips",
+  "adjustment": "Holm, per pair over single levels x metrics; pooled excluded",
+  "comparisons": [
+    {
+      "baseline": "imitation",
+      "model": "ppo2048",
+      "levels": {
+        "Dummy": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.005,
+            "low": -0.02,
+            "high": 0.035,
+            "significant": false,
+            "p_value": 1.0,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": -25.29679537212009,
+            "low": -45.824704387,
+            "high": -6.331046997,
+            "significant": true,
+            "p_value": 0.014399712005759884,
+            "p_holm": 0.07199856002879942,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": -0.22,
+            "low": -0.43,
+            "high": -0.03,
+            "significant": true,
+            "p_value": 0.0503989920201596,
+            "p_holm": 0.2015959680806384,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "Weak": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false,
+            "p_value": 1.0,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 60.240907741214166,
+            "low": 27.330276963,
+            "high": 94.415324493,
+            "significant": true,
+            "p_value": 0.0007199856002879943,
+            "p_holm": 0.004319913601727966,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 0.22,
+            "low": 0.11,
+            "high": 0.34,
+            "significant": true,
+            "p_value": 0.00031999360012799745,
+            "p_holm": 0.002239955200895982,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Easy": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.035,
+            "low": 0.005,
+            "high": 0.07,
+            "significant": true,
+            "p_value": 0.12871742565148697,
+            "p_holm": 0.3861522769544609,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 159.13205077698984,
+            "low": 123.42688665,
+            "high": 197.321262131,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 0.79,
+            "low": 0.6,
+            "high": 0.99,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Medium": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.23,
+            "low": 0.16,
+            "high": 0.3,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 368.0718416407502,
+            "low": 327.420713398,
+            "high": 409.662963954,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 1.91,
+            "low": 1.68,
+            "high": 2.14,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Hard": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.92,
+            "low": 0.86,
+            "high": 0.97,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 713.8855693617642,
+            "low": 670.201807531,
+            "high": 756.254420844,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 4.35,
+            "low": 4.04,
+            "high": 4.64,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Extreme": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.95,
+            "low": 0.905,
+            "high": 0.985,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 733.2656042250865,
+            "low": 694.749288308,
+            "high": 770.086672204,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 4.44,
+            "low": 4.2,
+            "high": 4.67,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Chosen": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.86,
+            "low": 0.8,
+            "high": 0.92,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 672.667999375528,
+            "low": 636.672751776,
+            "high": 708.072465822,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 4.21,
+            "low": 3.96,
+            "high": 4.45,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "All levels": {
+          "games": 700,
+          "setups": 350,
+          "match_points": {
+            "gap": 0.42857142857142855,
+            "low": 0.410714286,
+            "high": 0.445714286,
+            "significant": true,
+            "p_value": 1.999960000799984e-05
+          },
+          "net_damage": {
+            "gap": 383.1381682498874,
+            "low": 369.49928449,
+            "high": 396.723240733,
+            "significant": true,
+            "p_value": 1.999960000799984e-05
+          },
+          "stock_margin": {
+            "gap": 2.242857142857143,
+            "low": 2.157142857,
+            "high": 2.327142857,
+            "significant": true,
+            "p_value": 1.999960000799984e-05
+          }
+        }
+      }
+    },
+    {
+      "baseline": "imitation",
+      "model": "ppo4096",
+      "levels": {
+        "Dummy": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": -0.015,
+            "low": -0.045,
+            "high": 0.02,
+            "significant": false,
+            "p_value": 0.5656486870262595,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": -27.050357852429762,
+            "low": -47.77477985,
+            "high": -8.78941735,
+            "significant": true,
+            "p_value": 0.005839883202335953,
+            "p_holm": 0.040879182416351675,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": -0.29,
+            "low": -0.5,
+            "high": -0.1,
+            "significant": true,
+            "p_value": 0.009319813603727925,
+            "p_holm": 0.05591888162236755,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "Weak": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false,
+            "p_value": 1.0,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": -7.295963170734932,
+            "low": -42.795069362,
+            "high": 28.61799032,
+            "significant": false,
+            "p_value": 0.6933261334773304,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 0.15,
+            "low": 0.03,
+            "high": 0.28,
+            "significant": true,
+            "p_value": 0.02895942081158377,
+            "p_holm": 0.14479710405791885,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "Easy": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.035,
+            "low": 0.005,
+            "high": 0.07,
+            "significant": true,
+            "p_value": 0.12871742565148697,
+            "p_holm": 0.5148697026059479,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 92.02252917920784,
+            "low": 59.900174383,
+            "high": 123.780328998,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 0.66,
+            "low": 0.49,
+            "high": 0.84,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Medium": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.25,
+            "low": 0.17,
+            "high": 0.33,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 313.19999992183676,
+            "low": 273.384040965,
+            "high": 354.198348012,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 1.92,
+            "low": 1.65,
+            "high": 2.19,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Hard": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.98,
+            "low": 0.95,
+            "high": 1.0,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 764.4593537909657,
+            "low": 728.728442971,
+            "high": 799.950477246,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 4.87,
+            "low": 4.63,
+            "high": 5.09,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Extreme": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.935,
+            "low": 0.885,
+            "high": 0.975,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 788.553295507601,
+            "low": 753.323289323,
+            "high": 824.500754329,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 4.61,
+            "low": 4.34,
+            "high": 4.86,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Chosen": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.96,
+            "low": 0.92,
+            "high": 0.99,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 723.4740928844055,
+            "low": 680.36342887,
+            "high": 765.549448602,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 4.57,
+            "low": 4.37,
+            "high": 4.77,
+            "significant": true,
+            "p_value": 1.999960000799984e-05,
+            "p_holm": 0.00041999160016799666,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "All levels": {
+          "games": 700,
+          "setups": 350,
+          "match_points": {
+            "gap": 0.4492857142857143,
+            "low": 0.433571429,
+            "high": 0.465,
+            "significant": true,
+            "p_value": 1.999960000799984e-05
+          },
+          "net_damage": {
+            "gap": 378.1947071801217,
+            "low": 364.93729017,
+            "high": 391.462518094,
+            "significant": true,
+            "p_value": 1.999960000799984e-05
+          },
+          "stock_margin": {
+            "gap": 2.355714285714286,
+            "low": 2.274285714,
+            "high": 2.434285714,
+            "significant": true,
+            "p_value": 1.999960000799984e-05
+          }
+        }
+      }
+    },
+    {
+      "baseline": "ppo2048",
+      "model": "ppo4096",
+      "levels": {
+        "Dummy": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": -0.02,
+            "low": -0.045,
+            "high": 0.0,
+            "significant": false,
+            "p_value": 0.21887562248755024,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": -1.7535624803096739,
+            "low": -13.756610449,
+            "high": 10.384106373,
+            "significant": false,
+            "p_value": 0.7816043679126418,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": -0.07,
+            "low": -0.22,
+            "high": 0.09,
+            "significant": false,
+            "p_value": 0.4623307533849323,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "Weak": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false,
+            "p_value": 1.0,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": -67.5368709119491,
+            "low": -101.416733744,
+            "high": -33.265130357,
+            "significant": true,
+            "p_value": 0.00033999320013599726,
+            "p_holm": 0.006459870802583948,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": -0.07,
+            "low": -0.15,
+            "high": 0.01,
+            "significant": false,
+            "p_value": 0.16537669246615067,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "Easy": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false,
+            "p_value": 1.0,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": -67.10952159778202,
+            "low": -100.323181296,
+            "high": -34.517811404,
+            "significant": true,
+            "p_value": 0.00021999560008799824,
+            "p_holm": 0.004399912001759964,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": -0.13,
+            "low": -0.24,
+            "high": -0.02,
+            "significant": true,
+            "p_value": 0.034619307613847725,
+            "p_holm": 0.4154316913661727,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "Medium": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.02,
+            "low": -0.02,
+            "high": 0.06,
+            "significant": false,
+            "p_value": 0.624607507849843,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": -54.87184171891343,
+            "low": -84.458127158,
+            "high": -27.062180543,
+            "significant": true,
+            "p_value": 0.0003999920001599968,
+            "p_holm": 0.007199856002879942,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 0.01,
+            "low": -0.13,
+            "high": 0.15,
+            "significant": false,
+            "p_value": 1.0,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "Hard": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.06,
+            "low": 0.01,
+            "high": 0.12,
+            "significant": true,
+            "p_value": 0.10867782644347113,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 50.57378442920145,
+            "low": 15.333814719,
+            "high": 86.19442008,
+            "significant": true,
+            "p_value": 0.007039859202815944,
+            "p_holm": 0.10559788804223916,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 0.52,
+            "low": 0.27,
+            "high": 0.79,
+            "significant": true,
+            "p_value": 9.99980000399992e-05,
+            "p_holm": 0.0020999580008399833,
+            "significant_holm": true,
+            "holm_family_size": 21
+          }
+        },
+        "Extreme": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": -0.015,
+            "low": -0.07,
+            "high": 0.04,
+            "significant": false,
+            "p_value": 0.7252854942901142,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 55.287691282514615,
+            "low": 23.054216116,
+            "high": 87.842616043,
+            "significant": true,
+            "p_value": 0.0017799644007119857,
+            "p_holm": 0.030259394812103758,
+            "significant_holm": true,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 0.17,
+            "low": -0.08,
+            "high": 0.41,
+            "significant": false,
+            "p_value": 0.21743565128697426,
+            "p_holm": 1.0,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "Chosen": {
+          "games": 100,
+          "setups": 50,
+          "match_points": {
+            "gap": 0.1,
+            "low": 0.03,
+            "high": 0.17,
+            "significant": true,
+            "p_value": 0.021539569208615827,
+            "p_holm": 0.28001439971200576,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "net_damage": {
+            "gap": 50.80609350887772,
+            "low": 17.30045287,
+            "high": 86.145459592,
+            "significant": true,
+            "p_value": 0.005799884002319953,
+            "p_holm": 0.09279814403711925,
+            "significant_holm": false,
+            "holm_family_size": 21
+          },
+          "stock_margin": {
+            "gap": 0.36,
+            "low": 0.09,
+            "high": 0.64,
+            "significant": true,
+            "p_value": 0.018279634407311854,
+            "p_holm": 0.255914881702366,
+            "significant_holm": false,
+            "holm_family_size": 21
+          }
+        },
+        "All levels": {
+          "games": 700,
+          "setups": 350,
+          "match_points": {
+            "gap": 0.020714285714285713,
+            "low": 0.004285714,
+            "high": 0.037857143,
+            "significant": true,
+            "p_value": 0.025119497610047798
+          },
+          "net_damage": {
+            "gap": -4.943461069765778,
+            "low": -16.819504649,
+            "high": 6.903463848,
+            "significant": false,
+            "p_value": 0.45869082618347634
+          },
+          "stock_margin": {
+            "gap": 0.11285714285714285,
+            "low": 0.04,
+            "high": 0.187142857,
+            "significant": true,
+            "p_value": 0.0048399032019359614
+          }
+        }
+      }
+    }
+  ]
+}
