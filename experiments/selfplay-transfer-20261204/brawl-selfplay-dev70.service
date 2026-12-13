@@ -1,0 +1,10 @@
+[Unit]
+Description=Score the frozen self-play checkpoint on the original development games
+After=brawl-selfplay-transfer.service brawl-ppo-offline-steam.service
+Requires=brawl-ppo-offline-steam.service
+
+[Service]
+Type=oneshot
+TimeoutStartSec=90min
+WorkingDirectory=/home/user/brawl-boat/selfplay-transfer-20261204
+ExecStart=/usr/bin/sudo -n ip netns exec brawl-local-matches sudo -nu user -H env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONUNBUFFERED=1 /home/user/brawl-policy-env/bin/python /home/user/brawl-boat/selfplay-transfer-20261204/development.py

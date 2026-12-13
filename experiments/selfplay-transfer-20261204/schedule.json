@@ -1,0 +1,2634 @@
+{
+  "study": "selfplay-transfer-20261204",
+  "parent": "28dbda1e9ee330798cc7a8ce34b11014996b0bd9ebee821161b5a5973e4da281",
+  "child": "e4f4af25c1a463acb5aaf64f2b35089d563af9e8bb07048b693eca7f6f49ad78",
+  "suites": {
+    "duel": [
+      {
+        "setup_id": "transfer-duel-00",
+        "seed": 1449385393,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "sentinel",
+          "tezca"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1449385394,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1449385396
+      },
+      {
+        "setup_id": "transfer-duel-00",
+        "seed": 1449385393,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "sentinel",
+          "tezca"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1449385395,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1449385397
+      },
+      {
+        "setup_id": "transfer-duel-01",
+        "seed": 273572595,
+        "stage": "SmallSeven",
+        "legends": [
+          "hattori",
+          "ada"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 273572596,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 273572598
+      },
+      {
+        "setup_id": "transfer-duel-01",
+        "seed": 273572595,
+        "stage": "SmallSeven",
+        "legends": [
+          "hattori",
+          "ada"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 273572597,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 273572599
+      },
+      {
+        "setup_id": "transfer-duel-02",
+        "seed": 1369027923,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "zariel",
+          "b\u00f6dvar"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1369027924,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1369027926
+      },
+      {
+        "setup_id": "transfer-duel-02",
+        "seed": 1369027923,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "zariel",
+          "b\u00f6dvar"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1369027925,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1369027927
+      },
+      {
+        "setup_id": "transfer-duel-03",
+        "seed": 1061387578,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thatch",
+          "xull"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1061387579,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1061387581
+      },
+      {
+        "setup_id": "transfer-duel-03",
+        "seed": 1061387578,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thatch",
+          "xull"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1061387580,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1061387582
+      },
+      {
+        "setup_id": "transfer-duel-04",
+        "seed": 1291161873,
+        "stage": "SmallFortress",
+        "legends": [
+          "lucien",
+          "brynn"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1291161874,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1291161876
+      },
+      {
+        "setup_id": "transfer-duel-04",
+        "seed": 1291161873,
+        "stage": "SmallFortress",
+        "legends": [
+          "lucien",
+          "brynn"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1291161875,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1291161877
+      },
+      {
+        "setup_id": "transfer-duel-05",
+        "seed": 141847613,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "kor",
+          "jaeyun"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 141847614,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 141847616
+      },
+      {
+        "setup_id": "transfer-duel-05",
+        "seed": 141847613,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "kor",
+          "jaeyun"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 141847615,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 141847617
+      },
+      {
+        "setup_id": "transfer-duel-06",
+        "seed": 1423120786,
+        "stage": "SmallTemple",
+        "legends": [
+          "seven",
+          "ezio"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1423120787,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1423120789
+      },
+      {
+        "setup_id": "transfer-duel-06",
+        "seed": 1423120786,
+        "stage": "SmallTemple",
+        "legends": [
+          "seven",
+          "ezio"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1423120788,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1423120790
+      },
+      {
+        "setup_id": "transfer-duel-07",
+        "seed": 325074602,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "fait",
+          "tezca"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 325074603,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 325074605
+      },
+      {
+        "setup_id": "transfer-duel-07",
+        "seed": 325074602,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "fait",
+          "tezca"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 325074604,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 325074606
+      },
+      {
+        "setup_id": "transfer-duel-08",
+        "seed": 762457293,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "kingzuva",
+          "ulgrim"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 762457294,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 762457296
+      },
+      {
+        "setup_id": "transfer-duel-08",
+        "seed": 762457293,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "kingzuva",
+          "ulgrim"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 762457295,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 762457297
+      },
+      {
+        "setup_id": "transfer-duel-09",
+        "seed": 711530666,
+        "stage": "SmallDragon",
+        "legends": [
+          "imugi",
+          "reno"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 711530667,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 711530669
+      },
+      {
+        "setup_id": "transfer-duel-09",
+        "seed": 711530666,
+        "stage": "SmallDragon",
+        "legends": [
+          "imugi",
+          "reno"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 711530668,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 711530670
+      },
+      {
+        "setup_id": "transfer-duel-10",
+        "seed": 1876789848,
+        "stage": "SmallStadium",
+        "legends": [
+          "mako",
+          "ladyvera"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1876789849,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1876789851
+      },
+      {
+        "setup_id": "transfer-duel-10",
+        "seed": 1876789848,
+        "stage": "SmallStadium",
+        "legends": [
+          "mako",
+          "ladyvera"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1876789850,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1876789852
+      },
+      {
+        "setup_id": "transfer-duel-11",
+        "seed": 615066349,
+        "stage": "SmallFangwild",
+        "legends": [
+          "isaiah",
+          "ada"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 615066350,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 615066352
+      },
+      {
+        "setup_id": "transfer-duel-11",
+        "seed": 615066349,
+        "stage": "SmallFangwild",
+        "legends": [
+          "isaiah",
+          "ada"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 615066351,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 615066353
+      },
+      {
+        "setup_id": "transfer-duel-12",
+        "seed": 1689523975,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "kaya",
+          "kor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1689523976,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1689523978
+      },
+      {
+        "setup_id": "transfer-duel-12",
+        "seed": 1689523975,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "kaya",
+          "kor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1689523977,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1689523979
+      },
+      {
+        "setup_id": "transfer-duel-13",
+        "seed": 1349685282,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "diana",
+          "seven"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1349685283,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1349685285
+      },
+      {
+        "setup_id": "transfer-duel-13",
+        "seed": 1349685282,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "diana",
+          "seven"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1349685284,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1349685286
+      },
+      {
+        "setup_id": "transfer-duel-14",
+        "seed": 1136853740,
+        "stage": "SmallSeven",
+        "legends": [
+          "priya",
+          "thatch"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1136853741,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1136853743
+      },
+      {
+        "setup_id": "transfer-duel-14",
+        "seed": 1136853740,
+        "stage": "SmallSeven",
+        "legends": [
+          "priya",
+          "thatch"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1136853742,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1136853744
+      },
+      {
+        "setup_id": "transfer-duel-15",
+        "seed": 1258708480,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "thatch",
+          "dusk"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1258708481,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1258708483
+      },
+      {
+        "setup_id": "transfer-duel-15",
+        "seed": 1258708480,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "thatch",
+          "dusk"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1258708482,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1258708484
+      },
+      {
+        "setup_id": "transfer-duel-16",
+        "seed": 176645738,
+        "stage": "SmallEnigma",
+        "legends": [
+          "onyx",
+          "zariel"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 176645739,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 176645741
+      },
+      {
+        "setup_id": "transfer-duel-16",
+        "seed": 176645738,
+        "stage": "SmallEnigma",
+        "legends": [
+          "onyx",
+          "zariel"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 176645740,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 176645742
+      },
+      {
+        "setup_id": "transfer-duel-17",
+        "seed": 1737037123,
+        "stage": "SmallFortress",
+        "legends": [
+          "teros",
+          "wushang"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1737037124,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1737037126
+      },
+      {
+        "setup_id": "transfer-duel-17",
+        "seed": 1737037123,
+        "stage": "SmallFortress",
+        "legends": [
+          "teros",
+          "wushang"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1737037125,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1737037127
+      },
+      {
+        "setup_id": "transfer-duel-18",
+        "seed": 1777566621,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "rupture",
+          "ragnir"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1777566622,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1777566624
+      },
+      {
+        "setup_id": "transfer-duel-18",
+        "seed": 1777566621,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "rupture",
+          "ragnir"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1777566623,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1777566625
+      },
+      {
+        "setup_id": "transfer-duel-19",
+        "seed": 178273113,
+        "stage": "SmallTemple",
+        "legends": [
+          "asuri",
+          "arcadia"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 178273114,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 178273116
+      },
+      {
+        "setup_id": "transfer-duel-19",
+        "seed": 178273113,
+        "stage": "SmallTemple",
+        "legends": [
+          "asuri",
+          "arcadia"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 178273115,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 178273117
+      },
+      {
+        "setup_id": "transfer-duel-20",
+        "seed": 280919569,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "ladyvera",
+          "mordex"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 280919570,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 280919572
+      },
+      {
+        "setup_id": "transfer-duel-20",
+        "seed": 280919569,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "ladyvera",
+          "mordex"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 280919571,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 280919573
+      },
+      {
+        "setup_id": "transfer-duel-21",
+        "seed": 783182464,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "tezca",
+          "lordvraxx"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 783182465,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 783182467
+      },
+      {
+        "setup_id": "transfer-duel-21",
+        "seed": 783182464,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "tezca",
+          "lordvraxx"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 783182466,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 783182468
+      },
+      {
+        "setup_id": "transfer-duel-22",
+        "seed": 1766166319,
+        "stage": "SmallDragon",
+        "legends": [
+          "cassidy",
+          "ladyvera"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1766166320,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1766166322
+      },
+      {
+        "setup_id": "transfer-duel-22",
+        "seed": 1766166319,
+        "stage": "SmallDragon",
+        "legends": [
+          "cassidy",
+          "ladyvera"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1766166321,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1766166323
+      },
+      {
+        "setup_id": "transfer-duel-23",
+        "seed": 378132803,
+        "stage": "SmallStadium",
+        "legends": [
+          "scarlet",
+          "isaiah"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 378132804,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 378132806
+      },
+      {
+        "setup_id": "transfer-duel-23",
+        "seed": 378132803,
+        "stage": "SmallStadium",
+        "legends": [
+          "scarlet",
+          "isaiah"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 378132805,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 378132807
+      },
+      {
+        "setup_id": "transfer-duel-24",
+        "seed": 1620032908,
+        "stage": "SmallFangwild",
+        "legends": [
+          "ember",
+          "isaiah"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1620032909,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1620032911
+      },
+      {
+        "setup_id": "transfer-duel-24",
+        "seed": 1620032908,
+        "stage": "SmallFangwild",
+        "legends": [
+          "ember",
+          "isaiah"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1620032910,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1620032912
+      },
+      {
+        "setup_id": "transfer-duel-25",
+        "seed": 619673781,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "teros",
+          "cassidy"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 619673782,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 619673784
+      },
+      {
+        "setup_id": "transfer-duel-25",
+        "seed": 619673781,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "teros",
+          "cassidy"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 619673783,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 619673785
+      },
+      {
+        "setup_id": "transfer-duel-26",
+        "seed": 519896058,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "seven",
+          "cassidy"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 519896059,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 519896061
+      },
+      {
+        "setup_id": "transfer-duel-26",
+        "seed": 519896058,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "seven",
+          "cassidy"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 519896060,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 519896062
+      },
+      {
+        "setup_id": "transfer-duel-27",
+        "seed": 520946327,
+        "stage": "SmallSeven",
+        "legends": [
+          "arcadia",
+          "jaeyun"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 520946328,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 520946330
+      },
+      {
+        "setup_id": "transfer-duel-27",
+        "seed": 520946327,
+        "stage": "SmallSeven",
+        "legends": [
+          "arcadia",
+          "jaeyun"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 520946329,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 520946331
+      },
+      {
+        "setup_id": "transfer-duel-28",
+        "seed": 742570384,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "asuri",
+          "reno"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 742570385,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 742570387
+      },
+      {
+        "setup_id": "transfer-duel-28",
+        "seed": 742570384,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "asuri",
+          "reno"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 742570386,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 742570388
+      },
+      {
+        "setup_id": "transfer-duel-29",
+        "seed": 1663866109,
+        "stage": "SmallEnigma",
+        "legends": [
+          "mordex",
+          "munin"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1663866110,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1663866112
+      },
+      {
+        "setup_id": "transfer-duel-29",
+        "seed": 1663866109,
+        "stage": "SmallEnigma",
+        "legends": [
+          "mordex",
+          "munin"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1663866111,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1663866113
+      },
+      {
+        "setup_id": "transfer-duel-30",
+        "seed": 874964830,
+        "stage": "SmallFortress",
+        "legends": [
+          "seven",
+          "petra"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 874964831,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 874964833
+      },
+      {
+        "setup_id": "transfer-duel-30",
+        "seed": 874964830,
+        "stage": "SmallFortress",
+        "legends": [
+          "seven",
+          "petra"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 874964832,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 874964834
+      },
+      {
+        "setup_id": "transfer-duel-31",
+        "seed": 1746263307,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "jiro",
+          "diana"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1746263308,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1746263310
+      },
+      {
+        "setup_id": "transfer-duel-31",
+        "seed": 1746263307,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "jiro",
+          "diana"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1746263309,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1746263311
+      },
+      {
+        "setup_id": "transfer-duel-32",
+        "seed": 535172351,
+        "stage": "SmallTemple",
+        "legends": [
+          "jhala",
+          "hattori"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 535172352,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 535172354
+      },
+      {
+        "setup_id": "transfer-duel-32",
+        "seed": 535172351,
+        "stage": "SmallTemple",
+        "legends": [
+          "jhala",
+          "hattori"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 535172353,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 535172355
+      },
+      {
+        "setup_id": "transfer-duel-33",
+        "seed": 1000840701,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "rupture",
+          "ada"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1000840702,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1000840704
+      },
+      {
+        "setup_id": "transfer-duel-33",
+        "seed": 1000840701,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "rupture",
+          "ada"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1000840703,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1000840705
+      },
+      {
+        "setup_id": "transfer-duel-34",
+        "seed": 1887144072,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "cassidy",
+          "ember"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1887144073,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1887144075
+      },
+      {
+        "setup_id": "transfer-duel-34",
+        "seed": 1887144072,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "cassidy",
+          "ember"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1887144074,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1887144076
+      },
+      {
+        "setup_id": "transfer-duel-35",
+        "seed": 842606625,
+        "stage": "SmallDragon",
+        "legends": [
+          "isaiah",
+          "ulgrim"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 842606626,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 842606628
+      },
+      {
+        "setup_id": "transfer-duel-35",
+        "seed": 842606625,
+        "stage": "SmallDragon",
+        "legends": [
+          "isaiah",
+          "ulgrim"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 842606627,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 842606629
+      },
+      {
+        "setup_id": "transfer-duel-36",
+        "seed": 1637330872,
+        "stage": "SmallStadium",
+        "legends": [
+          "tezca",
+          "dusk"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1637330873,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1637330875
+      },
+      {
+        "setup_id": "transfer-duel-36",
+        "seed": 1637330872,
+        "stage": "SmallStadium",
+        "legends": [
+          "tezca",
+          "dusk"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1637330874,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1637330876
+      },
+      {
+        "setup_id": "transfer-duel-37",
+        "seed": 213119247,
+        "stage": "SmallFangwild",
+        "legends": [
+          "thatch",
+          "rayman"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 213119248,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 213119250
+      },
+      {
+        "setup_id": "transfer-duel-37",
+        "seed": 213119247,
+        "stage": "SmallFangwild",
+        "legends": [
+          "thatch",
+          "rayman"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 213119249,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 213119251
+      },
+      {
+        "setup_id": "transfer-duel-38",
+        "seed": 1884419486,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "sirroland",
+          "hattori"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1884419487,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1884419489
+      },
+      {
+        "setup_id": "transfer-duel-38",
+        "seed": 1884419486,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "sirroland",
+          "hattori"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1884419488,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1884419490
+      },
+      {
+        "setup_id": "transfer-duel-39",
+        "seed": 2045880808,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "wushang",
+          "hattori"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 2045880809,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 2045880811
+      },
+      {
+        "setup_id": "transfer-duel-39",
+        "seed": 2045880808,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "wushang",
+          "hattori"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 2045880810,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 2045880812
+      },
+      {
+        "setup_id": "transfer-duel-40",
+        "seed": 1356143598,
+        "stage": "SmallSeven",
+        "legends": [
+          "jiro",
+          "mako"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1356143599,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1356143601
+      },
+      {
+        "setup_id": "transfer-duel-40",
+        "seed": 1356143598,
+        "stage": "SmallSeven",
+        "legends": [
+          "jiro",
+          "mako"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1356143600,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1356143602
+      },
+      {
+        "setup_id": "transfer-duel-41",
+        "seed": 1376435045,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "asuri",
+          "caspian"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1376435046,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1376435048
+      },
+      {
+        "setup_id": "transfer-duel-41",
+        "seed": 1376435045,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "asuri",
+          "caspian"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1376435047,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1376435049
+      },
+      {
+        "setup_id": "transfer-duel-42",
+        "seed": 688658508,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thatch",
+          "ulgrim"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 688658509,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 688658511
+      },
+      {
+        "setup_id": "transfer-duel-42",
+        "seed": 688658508,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thatch",
+          "ulgrim"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 688658510,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 688658512
+      },
+      {
+        "setup_id": "transfer-duel-43",
+        "seed": 1680785074,
+        "stage": "SmallFortress",
+        "legends": [
+          "thor",
+          "qinghuabaobao"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1680785075,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1680785077
+      },
+      {
+        "setup_id": "transfer-duel-43",
+        "seed": 1680785074,
+        "stage": "SmallFortress",
+        "legends": [
+          "thor",
+          "qinghuabaobao"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1680785076,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1680785078
+      },
+      {
+        "setup_id": "transfer-duel-44",
+        "seed": 116846498,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "seven",
+          "aurus"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 116846499,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 116846501
+      },
+      {
+        "setup_id": "transfer-duel-44",
+        "seed": 116846498,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "seven",
+          "aurus"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 116846500,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 116846502
+      },
+      {
+        "setup_id": "transfer-duel-45",
+        "seed": 1806858525,
+        "stage": "SmallTemple",
+        "legends": [
+          "munin",
+          "rayman"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1806858526,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1806858528
+      },
+      {
+        "setup_id": "transfer-duel-45",
+        "seed": 1806858525,
+        "stage": "SmallTemple",
+        "legends": [
+          "munin",
+          "rayman"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1806858527,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1806858529
+      },
+      {
+        "setup_id": "transfer-duel-46",
+        "seed": 1069713702,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "aurus",
+          "jaeyun"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1069713703,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1069713705
+      },
+      {
+        "setup_id": "transfer-duel-46",
+        "seed": 1069713702,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "aurus",
+          "jaeyun"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1069713704,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 1069713706
+      },
+      {
+        "setup_id": "transfer-duel-47",
+        "seed": 62797968,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "ransom",
+          "lucien"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 62797969,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 62797971
+      },
+      {
+        "setup_id": "transfer-duel-47",
+        "seed": 62797968,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "ransom",
+          "lucien"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 62797970,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 62797972
+      },
+      {
+        "setup_id": "transfer-duel-48",
+        "seed": 2026044791,
+        "stage": "SmallDragon",
+        "legends": [
+          "lucien",
+          "wushang"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 2026044792,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 2026044794
+      },
+      {
+        "setup_id": "transfer-duel-48",
+        "seed": 2026044791,
+        "stage": "SmallDragon",
+        "legends": [
+          "lucien",
+          "wushang"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 2026044793,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 2026044795
+      },
+      {
+        "setup_id": "transfer-duel-49",
+        "seed": 66564517,
+        "stage": "SmallStadium",
+        "legends": [
+          "dusk",
+          "artemis"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 66564518,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 66564520
+      },
+      {
+        "setup_id": "transfer-duel-49",
+        "seed": 66564517,
+        "stage": "SmallStadium",
+        "legends": [
+          "dusk",
+          "artemis"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 66564519,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000,
+        "opponent_rng_seed": 66564521
+      }
+    ],
+    "dummy": [
+      {
+        "setup_id": "transfer-dummy-00",
+        "seed": 1220863941,
+        "stage": "SmallEnigma",
+        "legends": [
+          "kingzuva",
+          "redraptor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1220863942,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-00",
+        "seed": 1220863941,
+        "stage": "SmallEnigma",
+        "legends": [
+          "kingzuva",
+          "redraptor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1220863943,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-01",
+        "seed": 2036653582,
+        "stage": "SmallTemple",
+        "legends": [
+          "cross",
+          "redraptor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 2036653583,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-01",
+        "seed": 2036653582,
+        "stage": "SmallTemple",
+        "legends": [
+          "cross",
+          "redraptor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 2036653584,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-02",
+        "seed": 928313828,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "mordex",
+          "gnash"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 928313829,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-02",
+        "seed": 928313828,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "mordex",
+          "gnash"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 928313830,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-03",
+        "seed": 1539640881,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "isaiah",
+          "ransom"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1539640882,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-03",
+        "seed": 1539640881,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "isaiah",
+          "ransom"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1539640883,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-04",
+        "seed": 858398528,
+        "stage": "SmallDragon",
+        "legends": [
+          "orion",
+          "gnash"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 858398529,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-04",
+        "seed": 858398528,
+        "stage": "SmallDragon",
+        "legends": [
+          "orion",
+          "gnash"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 858398530,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-05",
+        "seed": 1362121371,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thea",
+          "munin"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1362121372,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-05",
+        "seed": 1362121371,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thea",
+          "munin"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1362121373,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-06",
+        "seed": 1676975059,
+        "stage": "SmallTemple",
+        "legends": [
+          "jiro",
+          "azoth"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1676975060,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-06",
+        "seed": 1676975059,
+        "stage": "SmallTemple",
+        "legends": [
+          "jiro",
+          "azoth"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1676975061,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-07",
+        "seed": 669950259,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "jaeyun",
+          "zariel"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 669950260,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-07",
+        "seed": 669950259,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "jaeyun",
+          "zariel"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 669950261,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-08",
+        "seed": 1358153176,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "vector",
+          "artemis"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1358153177,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-08",
+        "seed": 1358153176,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "vector",
+          "artemis"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1358153178,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-09",
+        "seed": 1646585017,
+        "stage": "SmallDragon",
+        "legends": [
+          "scarlet",
+          "loki"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1646585018,
+        "difficulty": [
+          8,
+          1
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-dummy-09",
+        "seed": 1646585017,
+        "stage": "SmallDragon",
+        "legends": [
+          "scarlet",
+          "loki"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1646585019,
+        "difficulty": [
+          1,
+          8
+        ],
+        "opponent_level": 1,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      }
+    ],
+    "chosen": [
+      {
+        "setup_id": "transfer-chosen-00",
+        "seed": 1269820323,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "artemis",
+          "lordvraxx"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1269820324,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-00",
+        "seed": 1269820323,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "artemis",
+          "lordvraxx"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1269820325,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-01",
+        "seed": 1035666925,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "ransom",
+          "ulgrim"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1035666926,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-01",
+        "seed": 1035666925,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "ransom",
+          "ulgrim"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1035666927,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-02",
+        "seed": 1317046015,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "lucien",
+          "ragnir"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1317046016,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-02",
+        "seed": 1317046015,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "lucien",
+          "ragnir"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1317046017,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-03",
+        "seed": 423182409,
+        "stage": "SmallSeven",
+        "legends": [
+          "brynn",
+          "ragnir"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 423182410,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-03",
+        "seed": 423182409,
+        "stage": "SmallSeven",
+        "legends": [
+          "brynn",
+          "ragnir"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 423182411,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-04",
+        "seed": 1597917633,
+        "stage": "SmallStadium",
+        "legends": [
+          "gnash",
+          "munin"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1597917634,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-04",
+        "seed": 1597917633,
+        "stage": "SmallStadium",
+        "legends": [
+          "gnash",
+          "munin"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1597917635,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-05",
+        "seed": 477839258,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "kor",
+          "ragnir"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 477839259,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-05",
+        "seed": 477839258,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "kor",
+          "ragnir"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 477839260,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-06",
+        "seed": 2036523542,
+        "stage": "SmallDragon",
+        "legends": [
+          "mirage",
+          "thea"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 2036523543,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-06",
+        "seed": 2036523542,
+        "stage": "SmallDragon",
+        "legends": [
+          "mirage",
+          "thea"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 2036523544,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-07",
+        "seed": 1120488342,
+        "stage": "SmallTemple",
+        "legends": [
+          "jaeyun",
+          "seven"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1120488343,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-07",
+        "seed": 1120488342,
+        "stage": "SmallTemple",
+        "legends": [
+          "jaeyun",
+          "seven"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1120488344,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-08",
+        "seed": 1663517372,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "volkov",
+          "jaeyun"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1663517373,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-08",
+        "seed": 1663517372,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "volkov",
+          "jaeyun"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1663517374,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-09",
+        "seed": 272777632,
+        "stage": "SmallFortress",
+        "legends": [
+          "lordvraxx",
+          "b\u00f6dvar"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 272777633,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "transfer-chosen-09",
+        "seed": 272777632,
+        "stage": "SmallFortress",
+        "legends": [
+          "lordvraxx",
+          "b\u00f6dvar"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 272777634,
+        "difficulty": [
+          8,
+          8
+        ],
+        "opponent_level": 8,
+        "benchmark": "selfplay-transfer-20261204",
+        "match_limit_ms": 480000
+      }
+    ]
+  },
+  "analysis": "Match points (win=1, draw=0.5), net damage and stock margin. Resample complete setups with both slots for percentile 95% intervals. Duel points against 0.5. On each bot compare child minus parent on the exact same fixtures. Dummy stages are deliberately platform-heavy. Bot checks are exploratory. No training or checkpoint selection."
+}

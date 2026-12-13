@@ -1,0 +1,13 @@
+[Unit]
+Description=Run 256 offline self-play training games from PPO-4096
+After=brawl-ppo-offline-steam.service
+Requires=brawl-ppo-offline-steam.service
+[Service]
+Type=simple
+WorkingDirectory=%h/brawl-boat/ppo4096-followup-20261202
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/user/brawl-policy-env/bin/python /home/user/brawl-boat/ppo4096-followup-20261202/selfplay.py controller
+Restart=no
+RuntimeMaxSec=80h
+[Install]
+WantedBy=default.target

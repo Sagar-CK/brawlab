@@ -1,0 +1,15 @@
+[Unit]
+Description=Continue PPO through 256 games and evaluate the 128- and 256-game policies
+StartLimitIntervalSec=3600
+StartLimitBurst=4
+
+[Service]
+Type=simple
+WorkingDirectory=%h/brawl-boat/ppo-bots-20261128
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/brawl-policy-env/bin/python %h/brawl-boat/ppo-bots-20261128/controller.py --extension
+Restart=on-failure
+RestartSec=45
+
+[Install]
+WantedBy=default.target

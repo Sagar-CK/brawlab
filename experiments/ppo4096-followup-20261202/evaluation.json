@@ -1,0 +1,27 @@
+{
+  "checkpoint": {
+    "checkpoint_step": 78104,
+    "checkpoint_sha256": "28dbda1e9ee330798cc7a8ce34b11014996b0bd9ebee821161b5a5973e4da281",
+    "optimizer_sha256": "b99d7cee8150ea480c9859fbf8fc5998385d50a3027727e7fea9912b5fbde039"
+  },
+  "bank": "experiments/size-pilot-20261115/final-bank.json",
+  "bank_sha256": "7399de2f435ef448e30f4f7f93816aba515d7e0ed268861126ca888dda547bac",
+  "ordered_schedule_sha256": "e1eb62c34c0a7f65ec08023dfa422dc9192bb7d834f5e07ee90514319282ab7c",
+  "games_to_play": 700,
+  "existing_comparison": "docs/figures/final-test-20261130/matches.csv",
+  "existing_comparison_sha256": "7f663836f89e471f24e265dcb885b62849ecfa65a92223cf5131dff52a2c6abe",
+  "existing_games": {
+    "imitation": 700,
+    "ppo2048": 700
+  },
+  "games_per_level": {
+    "1": 100,
+    "3": 100,
+    "4": 100,
+    "5": 100,
+    "6": 100,
+    "7": 100,
+    "8": 100
+  },
+  "interpretation": "Compare the PPO 4,096 checkpoint with the archived arms on the 700-game seven-level bank, preserving both fighter slots."
+}

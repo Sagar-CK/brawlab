@@ -1,0 +1,13 @@
+[Unit]
+Description=Continue frozen-opponent self-play to 512 games and evaluate its endpoint
+After=brawl-ppo-offline-steam.service
+Requires=brawl-ppo-offline-steam.service
+[Service]
+Type=simple
+WorkingDirectory=%h/brawl-boat/selfplay-512-20261204
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/user/brawl-policy-env/bin/python /home/user/brawl-boat/selfplay-512-20261204/continue.py controller
+Restart=no
+RuntimeMaxSec=22h
+[Install]
+WantedBy=default.target

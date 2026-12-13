@@ -1,0 +1,9 @@
+[Unit]
+Description=Frozen self-play checkpoint comparison on the offline arenas
+Requires=brawl-ppo-offline-steam.service
+After=brawl-ppo-offline-steam.service
+[Service]
+Type=oneshot
+TimeoutStartSec=4h
+ExecStartPre=/bin/bash -c 'for i in {1..90}; do pgrep -ix steam.exe >/dev/null && exit 0; sleep 2; done; exit 1'
+ExecStart=/usr/bin/sudo -n ip netns exec brawl-local-matches sudo -nu user -H env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONUNBUFFERED=1 /home/user/brawl-policy-env/bin/python /home/user/brawl-boat/selfplay-transfer-20261204/run.py

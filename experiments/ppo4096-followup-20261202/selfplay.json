@@ -1,0 +1,4942 @@
+{
+  "study": "ppo4096-followup-20261202",
+  "rounds": [
+    [
+      {
+        "setup_id": "selfplay-01-0",
+        "seed": 359903000,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "onyx",
+          "arcadia"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 359903001,
+        "opponent_rng_seed": 359903003,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-01-0",
+        "seed": 359903000,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "onyx",
+          "arcadia"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 359903002,
+        "opponent_rng_seed": 359903004,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-01-1",
+        "seed": 1568024444,
+        "stage": "SmallDragon",
+        "legends": [
+          "vivi",
+          "loki"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1568024445,
+        "opponent_rng_seed": 1568024447,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-01-1",
+        "seed": 1568024444,
+        "stage": "SmallDragon",
+        "legends": [
+          "vivi",
+          "loki"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1568024446,
+        "opponent_rng_seed": 1568024448,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-01-2",
+        "seed": 1173666983,
+        "stage": "SmallEnigma",
+        "legends": [
+          "arcadia",
+          "nix"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1173666984,
+        "opponent_rng_seed": 1173666986,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-01-2",
+        "seed": 1173666983,
+        "stage": "SmallEnigma",
+        "legends": [
+          "arcadia",
+          "nix"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1173666985,
+        "opponent_rng_seed": 1173666987,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-01-3",
+        "seed": 1018355840,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "aurus",
+          "priya"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1018355841,
+        "opponent_rng_seed": 1018355843,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-01-3",
+        "seed": 1018355840,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "aurus",
+          "priya"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1018355842,
+        "opponent_rng_seed": 1018355844,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-02-0",
+        "seed": 1401871653,
+        "stage": "SmallDragon",
+        "legends": [
+          "imugi",
+          "caspian"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1401871654,
+        "opponent_rng_seed": 1401871656,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-02-0",
+        "seed": 1401871653,
+        "stage": "SmallDragon",
+        "legends": [
+          "imugi",
+          "caspian"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1401871655,
+        "opponent_rng_seed": 1401871657,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-02-1",
+        "seed": 1427706383,
+        "stage": "SmallSeven",
+        "legends": [
+          "rayman",
+          "vector"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1427706384,
+        "opponent_rng_seed": 1427706386,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-02-1",
+        "seed": 1427706383,
+        "stage": "SmallSeven",
+        "legends": [
+          "rayman",
+          "vector"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1427706385,
+        "opponent_rng_seed": 1427706387,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-02-2",
+        "seed": 885134610,
+        "stage": "SmallEnigma",
+        "legends": [
+          "teros",
+          "yumiko"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 885134611,
+        "opponent_rng_seed": 885134613,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-02-2",
+        "seed": 885134610,
+        "stage": "SmallEnigma",
+        "legends": [
+          "teros",
+          "yumiko"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 885134612,
+        "opponent_rng_seed": 885134614,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-02-3",
+        "seed": 622522209,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "ember",
+          "reno"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 622522210,
+        "opponent_rng_seed": 622522212,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-02-3",
+        "seed": 622522209,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "ember",
+          "reno"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 622522211,
+        "opponent_rng_seed": 622522213,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-03-0",
+        "seed": 1017135865,
+        "stage": "SmallDragon",
+        "legends": [
+          "queennai",
+          "kingzuva"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1017135866,
+        "opponent_rng_seed": 1017135868,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-03-0",
+        "seed": 1017135865,
+        "stage": "SmallDragon",
+        "legends": [
+          "queennai",
+          "kingzuva"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1017135867,
+        "opponent_rng_seed": 1017135869,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-03-1",
+        "seed": 598669757,
+        "stage": "SmallTemple",
+        "legends": [
+          "thor",
+          "kingzuva"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 598669758,
+        "opponent_rng_seed": 598669760,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-03-1",
+        "seed": 598669757,
+        "stage": "SmallTemple",
+        "legends": [
+          "thor",
+          "kingzuva"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 598669759,
+        "opponent_rng_seed": 598669761,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-03-2",
+        "seed": 918671810,
+        "stage": "SmallFortress",
+        "legends": [
+          "ladyvera",
+          "cassidy"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 918671811,
+        "opponent_rng_seed": 918671813,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-03-2",
+        "seed": 918671810,
+        "stage": "SmallFortress",
+        "legends": [
+          "ladyvera",
+          "cassidy"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 918671812,
+        "opponent_rng_seed": 918671814,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-03-3",
+        "seed": 213331569,
+        "stage": "SmallStadium",
+        "legends": [
+          "mirage",
+          "mako"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 213331570,
+        "opponent_rng_seed": 213331572,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-03-3",
+        "seed": 213331569,
+        "stage": "SmallStadium",
+        "legends": [
+          "mirage",
+          "mako"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 213331571,
+        "opponent_rng_seed": 213331573,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-04-0",
+        "seed": 922060398,
+        "stage": "SmallFortress",
+        "legends": [
+          "redraptor",
+          "thatch"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 922060399,
+        "opponent_rng_seed": 922060401,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-04-0",
+        "seed": 922060398,
+        "stage": "SmallFortress",
+        "legends": [
+          "redraptor",
+          "thatch"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 922060400,
+        "opponent_rng_seed": 922060402,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-04-1",
+        "seed": 596808927,
+        "stage": "SmallTemple",
+        "legends": [
+          "magyar",
+          "thatch"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 596808928,
+        "opponent_rng_seed": 596808930,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-04-1",
+        "seed": 596808927,
+        "stage": "SmallTemple",
+        "legends": [
+          "magyar",
+          "thatch"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 596808929,
+        "opponent_rng_seed": 596808931,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-04-2",
+        "seed": 325685147,
+        "stage": "SmallFangwild",
+        "legends": [
+          "thea",
+          "ada"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 325685148,
+        "opponent_rng_seed": 325685150,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-04-2",
+        "seed": 325685147,
+        "stage": "SmallFangwild",
+        "legends": [
+          "thea",
+          "ada"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 325685149,
+        "opponent_rng_seed": 325685151,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-04-3",
+        "seed": 849359698,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thea",
+          "onyx"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 849359699,
+        "opponent_rng_seed": 849359701,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-04-3",
+        "seed": 849359698,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thea",
+          "onyx"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 849359700,
+        "opponent_rng_seed": 849359702,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-05-0",
+        "seed": 394129270,
+        "stage": "SmallSeven",
+        "legends": [
+          "redraptor",
+          "yumiko"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 394129271,
+        "opponent_rng_seed": 394129273,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-05-0",
+        "seed": 394129270,
+        "stage": "SmallSeven",
+        "legends": [
+          "redraptor",
+          "yumiko"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 394129272,
+        "opponent_rng_seed": 394129274,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-05-1",
+        "seed": 1494657902,
+        "stage": "SmallTemple",
+        "legends": [
+          "ezio",
+          "ember"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1494657903,
+        "opponent_rng_seed": 1494657905,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-05-1",
+        "seed": 1494657902,
+        "stage": "SmallTemple",
+        "legends": [
+          "ezio",
+          "ember"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1494657904,
+        "opponent_rng_seed": 1494657906,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-05-2",
+        "seed": 1860649556,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "zariel",
+          "petra"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1860649557,
+        "opponent_rng_seed": 1860649559,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-05-2",
+        "seed": 1860649556,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "zariel",
+          "petra"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1860649558,
+        "opponent_rng_seed": 1860649560,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-05-3",
+        "seed": 343971214,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "caspian",
+          "tezca"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 343971215,
+        "opponent_rng_seed": 343971217,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-05-3",
+        "seed": 343971214,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "caspian",
+          "tezca"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 343971216,
+        "opponent_rng_seed": 343971218,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-06-0",
+        "seed": 1222421532,
+        "stage": "SmallTemple",
+        "legends": [
+          "lordvraxx",
+          "linfei"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1222421533,
+        "opponent_rng_seed": 1222421535,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-06-0",
+        "seed": 1222421532,
+        "stage": "SmallTemple",
+        "legends": [
+          "lordvraxx",
+          "linfei"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1222421534,
+        "opponent_rng_seed": 1222421536,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-06-1",
+        "seed": 1728308178,
+        "stage": "SmallDragon",
+        "legends": [
+          "sidra",
+          "tezca"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1728308179,
+        "opponent_rng_seed": 1728308181,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-06-1",
+        "seed": 1728308178,
+        "stage": "SmallDragon",
+        "legends": [
+          "sidra",
+          "tezca"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1728308180,
+        "opponent_rng_seed": 1728308182,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-06-2",
+        "seed": 383515270,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "kaya",
+          "sentinel"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 383515271,
+        "opponent_rng_seed": 383515273,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-06-2",
+        "seed": 383515270,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "kaya",
+          "sentinel"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 383515272,
+        "opponent_rng_seed": 383515274,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-06-3",
+        "seed": 672121280,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "redraptor",
+          "seven"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 672121281,
+        "opponent_rng_seed": 672121283,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-06-3",
+        "seed": 672121280,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "redraptor",
+          "seven"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 672121282,
+        "opponent_rng_seed": 672121284,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-07-0",
+        "seed": 1439434787,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "volkov",
+          "caspian"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1439434788,
+        "opponent_rng_seed": 1439434790,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-07-0",
+        "seed": 1439434787,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "volkov",
+          "caspian"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1439434789,
+        "opponent_rng_seed": 1439434791,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-07-1",
+        "seed": 250151414,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "mordex",
+          "magyar"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 250151415,
+        "opponent_rng_seed": 250151417,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-07-1",
+        "seed": 250151414,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "mordex",
+          "magyar"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 250151416,
+        "opponent_rng_seed": 250151418,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-07-2",
+        "seed": 327177728,
+        "stage": "SmallEnigma",
+        "legends": [
+          "caspian",
+          "seven"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 327177729,
+        "opponent_rng_seed": 327177731,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-07-2",
+        "seed": 327177728,
+        "stage": "SmallEnigma",
+        "legends": [
+          "caspian",
+          "seven"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 327177730,
+        "opponent_rng_seed": 327177732,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-07-3",
+        "seed": 100277949,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "teros",
+          "isaiah"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 100277950,
+        "opponent_rng_seed": 100277952,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-07-3",
+        "seed": 100277949,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "teros",
+          "isaiah"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 100277951,
+        "opponent_rng_seed": 100277953,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-08-0",
+        "seed": 52972831,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "linfei",
+          "thor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 52972832,
+        "opponent_rng_seed": 52972834,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-08-0",
+        "seed": 52972831,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "linfei",
+          "thor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 52972833,
+        "opponent_rng_seed": 52972835,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-08-1",
+        "seed": 914686063,
+        "stage": "SmallFangwild",
+        "legends": [
+          "onyx",
+          "rupture"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 914686064,
+        "opponent_rng_seed": 914686066,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-08-1",
+        "seed": 914686063,
+        "stage": "SmallFangwild",
+        "legends": [
+          "onyx",
+          "rupture"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 914686065,
+        "opponent_rng_seed": 914686067,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-08-2",
+        "seed": 1097589808,
+        "stage": "SmallEnigma",
+        "legends": [
+          "ada",
+          "mako"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1097589809,
+        "opponent_rng_seed": 1097589811,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-08-2",
+        "seed": 1097589808,
+        "stage": "SmallEnigma",
+        "legends": [
+          "ada",
+          "mako"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1097589810,
+        "opponent_rng_seed": 1097589812,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-08-3",
+        "seed": 1318176222,
+        "stage": "SmallSeven",
+        "legends": [
+          "ragnir",
+          "azoth"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1318176223,
+        "opponent_rng_seed": 1318176225,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-08-3",
+        "seed": 1318176222,
+        "stage": "SmallSeven",
+        "legends": [
+          "ragnir",
+          "azoth"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1318176224,
+        "opponent_rng_seed": 1318176226,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-09-0",
+        "seed": 1245597898,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "mako",
+          "asuri"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1245597899,
+        "opponent_rng_seed": 1245597901,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-09-0",
+        "seed": 1245597898,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "mako",
+          "asuri"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1245597900,
+        "opponent_rng_seed": 1245597902,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-09-1",
+        "seed": 1380322505,
+        "stage": "SmallStadium",
+        "legends": [
+          "seven",
+          "caspian"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1380322506,
+        "opponent_rng_seed": 1380322508,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-09-1",
+        "seed": 1380322505,
+        "stage": "SmallStadium",
+        "legends": [
+          "seven",
+          "caspian"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1380322507,
+        "opponent_rng_seed": 1380322509,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-09-2",
+        "seed": 1576765055,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "queennai",
+          "qinghuabaobao"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1576765056,
+        "opponent_rng_seed": 1576765058,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-09-2",
+        "seed": 1576765055,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "queennai",
+          "qinghuabaobao"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1576765057,
+        "opponent_rng_seed": 1576765059,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-09-3",
+        "seed": 1312748799,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "sidra",
+          "linfei"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1312748800,
+        "opponent_rng_seed": 1312748802,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-09-3",
+        "seed": 1312748799,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "sidra",
+          "linfei"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1312748801,
+        "opponent_rng_seed": 1312748803,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-10-0",
+        "seed": 1392337314,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "ada",
+          "jaeyun"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1392337315,
+        "opponent_rng_seed": 1392337317,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-10-0",
+        "seed": 1392337314,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "ada",
+          "jaeyun"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1392337316,
+        "opponent_rng_seed": 1392337318,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-10-1",
+        "seed": 1996606600,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "qinghuabaobao",
+          "dusk"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1996606601,
+        "opponent_rng_seed": 1996606603,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-10-1",
+        "seed": 1996606600,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "qinghuabaobao",
+          "dusk"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1996606602,
+        "opponent_rng_seed": 1996606604,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-10-2",
+        "seed": 432313883,
+        "stage": "SmallDragon",
+        "legends": [
+          "seven",
+          "asuri"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 432313884,
+        "opponent_rng_seed": 432313886,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-10-2",
+        "seed": 432313883,
+        "stage": "SmallDragon",
+        "legends": [
+          "seven",
+          "asuri"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 432313885,
+        "opponent_rng_seed": 432313887,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-10-3",
+        "seed": 956512910,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "koji",
+          "nix"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 956512911,
+        "opponent_rng_seed": 956512913,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-10-3",
+        "seed": 956512910,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "koji",
+          "nix"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 956512912,
+        "opponent_rng_seed": 956512914,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-11-0",
+        "seed": 549503859,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "cross",
+          "brynn"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 549503860,
+        "opponent_rng_seed": 549503862,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-11-0",
+        "seed": 549503859,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "cross",
+          "brynn"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 549503861,
+        "opponent_rng_seed": 549503863,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-11-1",
+        "seed": 422852479,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "ezio",
+          "qinghuabaobao"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 422852480,
+        "opponent_rng_seed": 422852482,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-11-1",
+        "seed": 422852479,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "ezio",
+          "qinghuabaobao"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 422852481,
+        "opponent_rng_seed": 422852483,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-11-2",
+        "seed": 1030542234,
+        "stage": "SmallFortress",
+        "legends": [
+          "xull",
+          "ember"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1030542235,
+        "opponent_rng_seed": 1030542237,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-11-2",
+        "seed": 1030542234,
+        "stage": "SmallFortress",
+        "legends": [
+          "xull",
+          "ember"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1030542236,
+        "opponent_rng_seed": 1030542238,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-11-3",
+        "seed": 758383196,
+        "stage": "SmallEnigma",
+        "legends": [
+          "ulgrim",
+          "priya"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 758383197,
+        "opponent_rng_seed": 758383199,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-11-3",
+        "seed": 758383196,
+        "stage": "SmallEnigma",
+        "legends": [
+          "ulgrim",
+          "priya"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 758383198,
+        "opponent_rng_seed": 758383200,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-12-0",
+        "seed": 28730345,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "aurus",
+          "seven"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 28730346,
+        "opponent_rng_seed": 28730348,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-12-0",
+        "seed": 28730345,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "aurus",
+          "seven"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 28730347,
+        "opponent_rng_seed": 28730349,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-12-1",
+        "seed": 1364323561,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "vector",
+          "sentinel"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1364323562,
+        "opponent_rng_seed": 1364323564,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-12-1",
+        "seed": 1364323561,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "vector",
+          "sentinel"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1364323563,
+        "opponent_rng_seed": 1364323565,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-12-2",
+        "seed": 646916249,
+        "stage": "SmallTemple",
+        "legends": [
+          "priya",
+          "vivi"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 646916250,
+        "opponent_rng_seed": 646916252,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-12-2",
+        "seed": 646916249,
+        "stage": "SmallTemple",
+        "legends": [
+          "priya",
+          "vivi"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 646916251,
+        "opponent_rng_seed": 646916253,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-12-3",
+        "seed": 1075435296,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "azoth",
+          "rayman"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1075435297,
+        "opponent_rng_seed": 1075435299,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-12-3",
+        "seed": 1075435296,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "azoth",
+          "rayman"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1075435298,
+        "opponent_rng_seed": 1075435300,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-13-0",
+        "seed": 417077910,
+        "stage": "SmallEnigma",
+        "legends": [
+          "jaeyun",
+          "mako"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 417077911,
+        "opponent_rng_seed": 417077913,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-13-0",
+        "seed": 417077910,
+        "stage": "SmallEnigma",
+        "legends": [
+          "jaeyun",
+          "mako"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 417077912,
+        "opponent_rng_seed": 417077914,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-13-1",
+        "seed": 388722412,
+        "stage": "SmallTemple",
+        "legends": [
+          "kor",
+          "mordex"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 388722413,
+        "opponent_rng_seed": 388722415,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-13-1",
+        "seed": 388722412,
+        "stage": "SmallTemple",
+        "legends": [
+          "kor",
+          "mordex"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 388722414,
+        "opponent_rng_seed": 388722416,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-13-2",
+        "seed": 1795219901,
+        "stage": "SmallStadium",
+        "legends": [
+          "ladyvera",
+          "priya"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1795219902,
+        "opponent_rng_seed": 1795219904,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-13-2",
+        "seed": 1795219901,
+        "stage": "SmallStadium",
+        "legends": [
+          "ladyvera",
+          "priya"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1795219903,
+        "opponent_rng_seed": 1795219905,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-13-3",
+        "seed": 804133803,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "ember",
+          "ladyvera"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 804133804,
+        "opponent_rng_seed": 804133806,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-13-3",
+        "seed": 804133803,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "ember",
+          "ladyvera"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 804133805,
+        "opponent_rng_seed": 804133807,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-14-0",
+        "seed": 465486420,
+        "stage": "SmallFangwild",
+        "legends": [
+          "teros",
+          "diana"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 465486421,
+        "opponent_rng_seed": 465486423,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-14-0",
+        "seed": 465486420,
+        "stage": "SmallFangwild",
+        "legends": [
+          "teros",
+          "diana"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 465486422,
+        "opponent_rng_seed": 465486424,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-14-1",
+        "seed": 587712530,
+        "stage": "SmallStadium",
+        "legends": [
+          "asuri",
+          "ransom"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 587712531,
+        "opponent_rng_seed": 587712533,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-14-1",
+        "seed": 587712530,
+        "stage": "SmallStadium",
+        "legends": [
+          "asuri",
+          "ransom"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 587712532,
+        "opponent_rng_seed": 587712534,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-14-2",
+        "seed": 24811595,
+        "stage": "SmallFortress",
+        "legends": [
+          "orion",
+          "dusk"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 24811596,
+        "opponent_rng_seed": 24811598,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-14-2",
+        "seed": 24811595,
+        "stage": "SmallFortress",
+        "legends": [
+          "orion",
+          "dusk"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 24811597,
+        "opponent_rng_seed": 24811599,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-14-3",
+        "seed": 793487508,
+        "stage": "SmallSeven",
+        "legends": [
+          "thatch",
+          "kaya"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 793487509,
+        "opponent_rng_seed": 793487511,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-14-3",
+        "seed": 793487508,
+        "stage": "SmallSeven",
+        "legends": [
+          "thatch",
+          "kaya"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 793487510,
+        "opponent_rng_seed": 793487512,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-15-0",
+        "seed": 1735355210,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "ulgrim",
+          "petra"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1735355211,
+        "opponent_rng_seed": 1735355213,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-15-0",
+        "seed": 1735355210,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "ulgrim",
+          "petra"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1735355212,
+        "opponent_rng_seed": 1735355214,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-15-1",
+        "seed": 1521826223,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "ezio",
+          "wushang"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1521826224,
+        "opponent_rng_seed": 1521826226,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-15-1",
+        "seed": 1521826223,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "ezio",
+          "wushang"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1521826225,
+        "opponent_rng_seed": 1521826227,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-15-2",
+        "seed": 525506012,
+        "stage": "SmallFangwild",
+        "legends": [
+          "loki",
+          "magyar"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 525506013,
+        "opponent_rng_seed": 525506015,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-15-2",
+        "seed": 525506012,
+        "stage": "SmallFangwild",
+        "legends": [
+          "loki",
+          "magyar"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 525506014,
+        "opponent_rng_seed": 525506016,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-15-3",
+        "seed": 1137340763,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "lordvraxx",
+          "kingzuva"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1137340764,
+        "opponent_rng_seed": 1137340766,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-15-3",
+        "seed": 1137340763,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "lordvraxx",
+          "kingzuva"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1137340765,
+        "opponent_rng_seed": 1137340767,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-16-0",
+        "seed": 92198420,
+        "stage": "SmallFangwild",
+        "legends": [
+          "gnash",
+          "kor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 92198421,
+        "opponent_rng_seed": 92198423,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-16-0",
+        "seed": 92198420,
+        "stage": "SmallFangwild",
+        "legends": [
+          "gnash",
+          "kor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 92198422,
+        "opponent_rng_seed": 92198424,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-16-1",
+        "seed": 1086045885,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "dusk",
+          "wushang"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1086045886,
+        "opponent_rng_seed": 1086045888,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-16-1",
+        "seed": 1086045885,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "dusk",
+          "wushang"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1086045887,
+        "opponent_rng_seed": 1086045889,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-16-2",
+        "seed": 148801853,
+        "stage": "SmallFangwild",
+        "legends": [
+          "ezio",
+          "asuri"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 148801854,
+        "opponent_rng_seed": 148801856,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-16-2",
+        "seed": 148801853,
+        "stage": "SmallFangwild",
+        "legends": [
+          "ezio",
+          "asuri"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 148801855,
+        "opponent_rng_seed": 148801857,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-16-3",
+        "seed": 842492397,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "imugi",
+          "wushang"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 842492398,
+        "opponent_rng_seed": 842492400,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-16-3",
+        "seed": 842492397,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "imugi",
+          "wushang"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 842492399,
+        "opponent_rng_seed": 842492401,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-17-0",
+        "seed": 1560815735,
+        "stage": "SmallDragon",
+        "legends": [
+          "kingzuva",
+          "munin"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1560815736,
+        "opponent_rng_seed": 1560815738,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-17-0",
+        "seed": 1560815735,
+        "stage": "SmallDragon",
+        "legends": [
+          "kingzuva",
+          "munin"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1560815737,
+        "opponent_rng_seed": 1560815739,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-17-1",
+        "seed": 172259464,
+        "stage": "SmallSeven",
+        "legends": [
+          "diana",
+          "sirroland"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 172259465,
+        "opponent_rng_seed": 172259467,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-17-1",
+        "seed": 172259464,
+        "stage": "SmallSeven",
+        "legends": [
+          "diana",
+          "sirroland"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 172259466,
+        "opponent_rng_seed": 172259468,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-17-2",
+        "seed": 2058974302,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "azoth",
+          "asuri"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 2058974303,
+        "opponent_rng_seed": 2058974305,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-17-2",
+        "seed": 2058974302,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "azoth",
+          "asuri"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 2058974304,
+        "opponent_rng_seed": 2058974306,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-17-3",
+        "seed": 71222354,
+        "stage": "SmallStadium",
+        "legends": [
+          "teros",
+          "arcadia"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 71222355,
+        "opponent_rng_seed": 71222357,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-17-3",
+        "seed": 71222354,
+        "stage": "SmallStadium",
+        "legends": [
+          "teros",
+          "arcadia"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 71222356,
+        "opponent_rng_seed": 71222358,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-18-0",
+        "seed": 123221891,
+        "stage": "SmallStadium",
+        "legends": [
+          "volkov",
+          "mako"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 123221892,
+        "opponent_rng_seed": 123221894,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-18-0",
+        "seed": 123221891,
+        "stage": "SmallStadium",
+        "legends": [
+          "volkov",
+          "mako"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 123221893,
+        "opponent_rng_seed": 123221895,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-18-1",
+        "seed": 2006586500,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "cross",
+          "reno"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 2006586501,
+        "opponent_rng_seed": 2006586503,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-18-1",
+        "seed": 2006586500,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "cross",
+          "reno"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 2006586502,
+        "opponent_rng_seed": 2006586504,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-18-2",
+        "seed": 1955010909,
+        "stage": "SmallEnigma",
+        "legends": [
+          "hattori",
+          "jaeyun"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1955010910,
+        "opponent_rng_seed": 1955010912,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-18-2",
+        "seed": 1955010909,
+        "stage": "SmallEnigma",
+        "legends": [
+          "hattori",
+          "jaeyun"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1955010911,
+        "opponent_rng_seed": 1955010913,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-18-3",
+        "seed": 911364358,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "b\u00f6dvar",
+          "asuri"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 911364359,
+        "opponent_rng_seed": 911364361,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-18-3",
+        "seed": 911364358,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "b\u00f6dvar",
+          "asuri"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 911364360,
+        "opponent_rng_seed": 911364362,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-19-0",
+        "seed": 1492238823,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "xull",
+          "barraza"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1492238824,
+        "opponent_rng_seed": 1492238826,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-19-0",
+        "seed": 1492238823,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "xull",
+          "barraza"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1492238825,
+        "opponent_rng_seed": 1492238827,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-19-1",
+        "seed": 1414649203,
+        "stage": "SmallTemple",
+        "legends": [
+          "kaya",
+          "vivi"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1414649204,
+        "opponent_rng_seed": 1414649206,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-19-1",
+        "seed": 1414649203,
+        "stage": "SmallTemple",
+        "legends": [
+          "kaya",
+          "vivi"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1414649205,
+        "opponent_rng_seed": 1414649207,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-19-2",
+        "seed": 1829374734,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "azoth",
+          "thatch"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1829374735,
+        "opponent_rng_seed": 1829374737,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-19-2",
+        "seed": 1829374734,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "azoth",
+          "thatch"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1829374736,
+        "opponent_rng_seed": 1829374738,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-19-3",
+        "seed": 540422499,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "linfei",
+          "wushang"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 540422500,
+        "opponent_rng_seed": 540422502,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-19-3",
+        "seed": 540422499,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "linfei",
+          "wushang"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 540422501,
+        "opponent_rng_seed": 540422503,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-20-0",
+        "seed": 1530065481,
+        "stage": "SmallTemple",
+        "legends": [
+          "ember",
+          "volkov"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1530065482,
+        "opponent_rng_seed": 1530065484,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-20-0",
+        "seed": 1530065481,
+        "stage": "SmallTemple",
+        "legends": [
+          "ember",
+          "volkov"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1530065483,
+        "opponent_rng_seed": 1530065485,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-20-1",
+        "seed": 1510739034,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "brynn",
+          "ragnir"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1510739035,
+        "opponent_rng_seed": 1510739037,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-20-1",
+        "seed": 1510739034,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "brynn",
+          "ragnir"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1510739036,
+        "opponent_rng_seed": 1510739038,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-20-2",
+        "seed": 936391837,
+        "stage": "SmallSeven",
+        "legends": [
+          "azoth",
+          "redraptor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 936391838,
+        "opponent_rng_seed": 936391840,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-20-2",
+        "seed": 936391837,
+        "stage": "SmallSeven",
+        "legends": [
+          "azoth",
+          "redraptor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 936391839,
+        "opponent_rng_seed": 936391841,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-20-3",
+        "seed": 599280501,
+        "stage": "SmallFangwild",
+        "legends": [
+          "rupture",
+          "wushang"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 599280502,
+        "opponent_rng_seed": 599280504,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-20-3",
+        "seed": 599280501,
+        "stage": "SmallFangwild",
+        "legends": [
+          "rupture",
+          "wushang"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 599280503,
+        "opponent_rng_seed": 599280505,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-21-0",
+        "seed": 1989883510,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "linfei",
+          "cassidy"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1989883511,
+        "opponent_rng_seed": 1989883513,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-21-0",
+        "seed": 1989883510,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "linfei",
+          "cassidy"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1989883512,
+        "opponent_rng_seed": 1989883514,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-21-1",
+        "seed": 598614803,
+        "stage": "SmallTemple",
+        "legends": [
+          "rupture",
+          "petra"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 598614804,
+        "opponent_rng_seed": 598614806,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-21-1",
+        "seed": 598614803,
+        "stage": "SmallTemple",
+        "legends": [
+          "rupture",
+          "petra"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 598614805,
+        "opponent_rng_seed": 598614807,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-21-2",
+        "seed": 740716087,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "vector",
+          "munin"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 740716088,
+        "opponent_rng_seed": 740716090,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-21-2",
+        "seed": 740716087,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "vector",
+          "munin"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 740716089,
+        "opponent_rng_seed": 740716091,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-21-3",
+        "seed": 849860860,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "xull",
+          "azoth"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 849860861,
+        "opponent_rng_seed": 849860863,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-21-3",
+        "seed": 849860860,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "xull",
+          "azoth"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 849860862,
+        "opponent_rng_seed": 849860864,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-22-0",
+        "seed": 916604095,
+        "stage": "SmallEnigma",
+        "legends": [
+          "zariel",
+          "kor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 916604096,
+        "opponent_rng_seed": 916604098,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-22-0",
+        "seed": 916604095,
+        "stage": "SmallEnigma",
+        "legends": [
+          "zariel",
+          "kor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 916604097,
+        "opponent_rng_seed": 916604099,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-22-1",
+        "seed": 620321757,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "fait",
+          "ember"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 620321758,
+        "opponent_rng_seed": 620321760,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-22-1",
+        "seed": 620321757,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "fait",
+          "ember"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 620321759,
+        "opponent_rng_seed": 620321761,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-22-2",
+        "seed": 1513035130,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "cross",
+          "rayman"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1513035131,
+        "opponent_rng_seed": 1513035133,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-22-2",
+        "seed": 1513035130,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "cross",
+          "rayman"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1513035132,
+        "opponent_rng_seed": 1513035134,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-22-3",
+        "seed": 134192348,
+        "stage": "SmallDragon",
+        "legends": [
+          "ezio",
+          "onyx"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 134192349,
+        "opponent_rng_seed": 134192351,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-22-3",
+        "seed": 134192348,
+        "stage": "SmallDragon",
+        "legends": [
+          "ezio",
+          "onyx"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 134192350,
+        "opponent_rng_seed": 134192352,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-23-0",
+        "seed": 1987840080,
+        "stage": "SmallFangwild",
+        "legends": [
+          "priya",
+          "redraptor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1987840081,
+        "opponent_rng_seed": 1987840083,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-23-0",
+        "seed": 1987840080,
+        "stage": "SmallFangwild",
+        "legends": [
+          "priya",
+          "redraptor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1987840082,
+        "opponent_rng_seed": 1987840084,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-23-1",
+        "seed": 532571190,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "mirage",
+          "yumiko"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 532571191,
+        "opponent_rng_seed": 532571193,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-23-1",
+        "seed": 532571190,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "mirage",
+          "yumiko"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 532571192,
+        "opponent_rng_seed": 532571194,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-23-2",
+        "seed": 1326503450,
+        "stage": "SmallTemple",
+        "legends": [
+          "arcadia",
+          "ember"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1326503451,
+        "opponent_rng_seed": 1326503453,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-23-2",
+        "seed": 1326503450,
+        "stage": "SmallTemple",
+        "legends": [
+          "arcadia",
+          "ember"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1326503452,
+        "opponent_rng_seed": 1326503454,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-23-3",
+        "seed": 679867234,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "sentinel",
+          "wushang"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 679867235,
+        "opponent_rng_seed": 679867237,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-23-3",
+        "seed": 679867234,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "sentinel",
+          "wushang"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 679867236,
+        "opponent_rng_seed": 679867238,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-24-0",
+        "seed": 1759278784,
+        "stage": "SmallSeven",
+        "legends": [
+          "isaiah",
+          "aurus"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1759278785,
+        "opponent_rng_seed": 1759278787,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-24-0",
+        "seed": 1759278784,
+        "stage": "SmallSeven",
+        "legends": [
+          "isaiah",
+          "aurus"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1759278786,
+        "opponent_rng_seed": 1759278788,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-24-1",
+        "seed": 1242071350,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "thea",
+          "ragnir"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1242071351,
+        "opponent_rng_seed": 1242071353,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-24-1",
+        "seed": 1242071350,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "thea",
+          "ragnir"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1242071352,
+        "opponent_rng_seed": 1242071354,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-24-2",
+        "seed": 1530322685,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "caspian",
+          "val"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1530322686,
+        "opponent_rng_seed": 1530322688,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-24-2",
+        "seed": 1530322685,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "caspian",
+          "val"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1530322687,
+        "opponent_rng_seed": 1530322689,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-24-3",
+        "seed": 1795125449,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "cross",
+          "seven"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1795125450,
+        "opponent_rng_seed": 1795125452,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-24-3",
+        "seed": 1795125449,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "cross",
+          "seven"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1795125451,
+        "opponent_rng_seed": 1795125453,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-25-0",
+        "seed": 351146185,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "ezio",
+          "queennai"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 351146186,
+        "opponent_rng_seed": 351146188,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-25-0",
+        "seed": 351146185,
+        "stage": "SmallRefineryDoors",
+        "legends": [
+          "ezio",
+          "queennai"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 351146187,
+        "opponent_rng_seed": 351146189,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-25-1",
+        "seed": 438883703,
+        "stage": "SmallTemple",
+        "legends": [
+          "loki",
+          "brynn"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 438883704,
+        "opponent_rng_seed": 438883706,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-25-1",
+        "seed": 438883703,
+        "stage": "SmallTemple",
+        "legends": [
+          "loki",
+          "brynn"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 438883705,
+        "opponent_rng_seed": 438883707,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-25-2",
+        "seed": 565650256,
+        "stage": "SmallDragon",
+        "legends": [
+          "lordvraxx",
+          "kor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 565650257,
+        "opponent_rng_seed": 565650259,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-25-2",
+        "seed": 565650256,
+        "stage": "SmallDragon",
+        "legends": [
+          "lordvraxx",
+          "kor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 565650258,
+        "opponent_rng_seed": 565650260,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-25-3",
+        "seed": 1963894409,
+        "stage": "SmallSeven",
+        "legends": [
+          "ladyvera",
+          "vector"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1963894410,
+        "opponent_rng_seed": 1963894412,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-25-3",
+        "seed": 1963894409,
+        "stage": "SmallSeven",
+        "legends": [
+          "ladyvera",
+          "vector"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1963894411,
+        "opponent_rng_seed": 1963894413,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-26-0",
+        "seed": 1124774124,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "brynn",
+          "linfei"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1124774125,
+        "opponent_rng_seed": 1124774127,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-26-0",
+        "seed": 1124774124,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "brynn",
+          "linfei"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1124774126,
+        "opponent_rng_seed": 1124774128,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-26-1",
+        "seed": 1266494679,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "linfei",
+          "loki"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1266494680,
+        "opponent_rng_seed": 1266494682,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-26-1",
+        "seed": 1266494679,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "linfei",
+          "loki"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1266494681,
+        "opponent_rng_seed": 1266494683,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-26-2",
+        "seed": 277949874,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "rupture",
+          "ransom"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 277949875,
+        "opponent_rng_seed": 277949877,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-26-2",
+        "seed": 277949874,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "rupture",
+          "ransom"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 277949876,
+        "opponent_rng_seed": 277949878,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-26-3",
+        "seed": 1756548185,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "volkov",
+          "sirroland"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1756548186,
+        "opponent_rng_seed": 1756548188,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-26-3",
+        "seed": 1756548185,
+        "stage": "SmallBrawlhaven",
+        "legends": [
+          "volkov",
+          "sirroland"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1756548187,
+        "opponent_rng_seed": 1756548189,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-27-0",
+        "seed": 1937899880,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "tezca",
+          "kor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1937899881,
+        "opponent_rng_seed": 1937899883,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-27-0",
+        "seed": 1937899880,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "tezca",
+          "kor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1937899882,
+        "opponent_rng_seed": 1937899884,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-27-1",
+        "seed": 1723512420,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "redraptor",
+          "vector"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1723512421,
+        "opponent_rng_seed": 1723512423,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-27-1",
+        "seed": 1723512420,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "redraptor",
+          "vector"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1723512422,
+        "opponent_rng_seed": 1723512424,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-27-2",
+        "seed": 148809147,
+        "stage": "SmallSeven",
+        "legends": [
+          "thea",
+          "thor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 148809148,
+        "opponent_rng_seed": 148809150,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-27-2",
+        "seed": 148809147,
+        "stage": "SmallSeven",
+        "legends": [
+          "thea",
+          "thor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 148809149,
+        "opponent_rng_seed": 148809151,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-27-3",
+        "seed": 1356131910,
+        "stage": "SmallFangwild",
+        "legends": [
+          "rupture",
+          "barraza"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1356131911,
+        "opponent_rng_seed": 1356131913,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-27-3",
+        "seed": 1356131910,
+        "stage": "SmallFangwild",
+        "legends": [
+          "rupture",
+          "barraza"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1356131912,
+        "opponent_rng_seed": 1356131914,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-28-0",
+        "seed": 1925696252,
+        "stage": "SmallSeven",
+        "legends": [
+          "lucien",
+          "val"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1925696253,
+        "opponent_rng_seed": 1925696255,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-28-0",
+        "seed": 1925696252,
+        "stage": "SmallSeven",
+        "legends": [
+          "lucien",
+          "val"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1925696254,
+        "opponent_rng_seed": 1925696256,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-28-1",
+        "seed": 548992215,
+        "stage": "SmallEnigma",
+        "legends": [
+          "munin",
+          "kingzuva"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 548992216,
+        "opponent_rng_seed": 548992218,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-28-1",
+        "seed": 548992215,
+        "stage": "SmallEnigma",
+        "legends": [
+          "munin",
+          "kingzuva"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 548992217,
+        "opponent_rng_seed": 548992219,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-28-2",
+        "seed": 1876692569,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thatch",
+          "thea"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1876692570,
+        "opponent_rng_seed": 1876692572,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-28-2",
+        "seed": 1876692569,
+        "stage": "SmallEnigma",
+        "legends": [
+          "thatch",
+          "thea"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1876692571,
+        "opponent_rng_seed": 1876692573,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-28-3",
+        "seed": 264111440,
+        "stage": "SmallStadium",
+        "legends": [
+          "sentinel",
+          "ragnir"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 264111441,
+        "opponent_rng_seed": 264111443,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-28-3",
+        "seed": 264111440,
+        "stage": "SmallStadium",
+        "legends": [
+          "sentinel",
+          "ragnir"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 264111442,
+        "opponent_rng_seed": 264111444,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-29-0",
+        "seed": 2016318261,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "kor",
+          "magyar"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 2016318262,
+        "opponent_rng_seed": 2016318264,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-29-0",
+        "seed": 2016318261,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "kor",
+          "magyar"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 2016318263,
+        "opponent_rng_seed": 2016318265,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-29-1",
+        "seed": 1397520348,
+        "stage": "SmallFortress",
+        "legends": [
+          "queennai",
+          "thea"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1397520349,
+        "opponent_rng_seed": 1397520351,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-29-1",
+        "seed": 1397520348,
+        "stage": "SmallFortress",
+        "legends": [
+          "queennai",
+          "thea"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1397520350,
+        "opponent_rng_seed": 1397520352,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-29-2",
+        "seed": 890853858,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "asuri",
+          "kaya"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 890853859,
+        "opponent_rng_seed": 890853861,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-29-2",
+        "seed": 890853858,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "asuri",
+          "kaya"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 890853860,
+        "opponent_rng_seed": 890853862,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-29-3",
+        "seed": 1982103248,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "reno",
+          "ladyvera"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1982103249,
+        "opponent_rng_seed": 1982103251,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-29-3",
+        "seed": 1982103248,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "reno",
+          "ladyvera"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1982103250,
+        "opponent_rng_seed": 1982103252,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-30-0",
+        "seed": 1884974293,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "orion",
+          "ladyvera"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1884974294,
+        "opponent_rng_seed": 1884974296,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-30-0",
+        "seed": 1884974293,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "orion",
+          "ladyvera"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1884974295,
+        "opponent_rng_seed": 1884974297,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-30-1",
+        "seed": 1924678232,
+        "stage": "SmallEnigma",
+        "legends": [
+          "rupture",
+          "imugi"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1924678233,
+        "opponent_rng_seed": 1924678235,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-30-1",
+        "seed": 1924678232,
+        "stage": "SmallEnigma",
+        "legends": [
+          "rupture",
+          "imugi"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1924678234,
+        "opponent_rng_seed": 1924678236,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-30-2",
+        "seed": 1182847842,
+        "stage": "SmallTemple",
+        "legends": [
+          "vector",
+          "ember"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1182847843,
+        "opponent_rng_seed": 1182847845,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-30-2",
+        "seed": 1182847842,
+        "stage": "SmallTemple",
+        "legends": [
+          "vector",
+          "ember"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1182847844,
+        "opponent_rng_seed": 1182847846,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-30-3",
+        "seed": 339300045,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "jiro",
+          "b\u00f6dvar"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 339300046,
+        "opponent_rng_seed": 339300048,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-30-3",
+        "seed": 339300045,
+        "stage": "SmallBlackguard",
+        "legends": [
+          "jiro",
+          "b\u00f6dvar"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 339300047,
+        "opponent_rng_seed": 339300049,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-31-0",
+        "seed": 2090884559,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "ladyvera",
+          "koji"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 2090884560,
+        "opponent_rng_seed": 2090884562,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-31-0",
+        "seed": 2090884559,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "ladyvera",
+          "koji"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 2090884561,
+        "opponent_rng_seed": 2090884563,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-31-1",
+        "seed": 27993457,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "rayman",
+          "redraptor"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 27993458,
+        "opponent_rng_seed": 27993460,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-31-1",
+        "seed": 27993457,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "rayman",
+          "redraptor"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 27993459,
+        "opponent_rng_seed": 27993461,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-31-2",
+        "seed": 988639238,
+        "stage": "SmallTemple",
+        "legends": [
+          "barraza",
+          "linfei"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 988639239,
+        "opponent_rng_seed": 988639241,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-31-2",
+        "seed": 988639238,
+        "stage": "SmallTemple",
+        "legends": [
+          "barraza",
+          "linfei"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 988639240,
+        "opponent_rng_seed": 988639242,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-31-3",
+        "seed": 1840542260,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "brynn",
+          "reno"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1840542261,
+        "opponent_rng_seed": 1840542263,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-31-3",
+        "seed": 1840542260,
+        "stage": "SmallGreatHall",
+        "legends": [
+          "brynn",
+          "reno"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1840542262,
+        "opponent_rng_seed": 1840542264,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ],
+    [
+      {
+        "setup_id": "selfplay-32-0",
+        "seed": 313230201,
+        "stage": "SmallDragon",
+        "legends": [
+          "ezio",
+          "thatch"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 313230202,
+        "opponent_rng_seed": 313230204,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-32-0",
+        "seed": 313230201,
+        "stage": "SmallDragon",
+        "legends": [
+          "ezio",
+          "thatch"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 313230203,
+        "opponent_rng_seed": 313230205,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-32-1",
+        "seed": 619337763,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "val",
+          "barraza"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 619337764,
+        "opponent_rng_seed": 619337766,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-32-1",
+        "seed": 619337763,
+        "stage": "SmallKingsPass",
+        "legends": [
+          "val",
+          "barraza"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 619337765,
+        "opponent_rng_seed": 619337767,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-32-2",
+        "seed": 10611775,
+        "stage": "SmallFortress",
+        "legends": [
+          "sidra",
+          "teros"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 10611776,
+        "opponent_rng_seed": 10611778,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-32-2",
+        "seed": 10611775,
+        "stage": "SmallFortress",
+        "legends": [
+          "sidra",
+          "teros"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 10611777,
+        "opponent_rng_seed": 10611779,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-32-3",
+        "seed": 1806200121,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "loki",
+          "cross"
+        ],
+        "policy_slot": 0,
+        "policy_rng_seed": 1806200122,
+        "opponent_rng_seed": 1806200124,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      },
+      {
+        "setup_id": "selfplay-32-3",
+        "seed": 1806200121,
+        "stage": "SmallGalvanPrime",
+        "legends": [
+          "loki",
+          "cross"
+        ],
+        "policy_slot": 1,
+        "policy_rng_seed": 1806200123,
+        "opponent_rng_seed": 1806200125,
+        "opponent_level": 8,
+        "difficulty": [
+          8,
+          8
+        ],
+        "benchmark": "ppo4096-followup-20261202",
+        "match_limit_ms": 480000
+      }
+    ]
+  ],
+  "games": 256,
+  "opponent": "fixed PPO-4096 snapshot",
+  "checkpoint": {
+    "checkpoint_step": 78104,
+    "checkpoint_sha256": "28dbda1e9ee330798cc7a8ce34b11014996b0bd9ebee821161b5a5973e4da281",
+    "optimizer_sha256": "b99d7cee8150ea480c9859fbf8fc5998385d50a3027727e7fea9912b5fbde039"
+  },
+  "reference_sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+  "previous_plan_sha256": "5193db273d7568ef88f62b5284b0ad60ed17cc4cdab1cae62da763a0fd0fd0a6"
+}

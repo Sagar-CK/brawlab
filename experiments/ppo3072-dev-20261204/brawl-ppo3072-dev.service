@@ -1,0 +1,15 @@
+[Unit]
+Description=Score PPO-3072 on the 70 shared development games after self-play finishes
+After=brawl-ppo-offline-steam.service
+Requires=brawl-ppo-offline-steam.service
+StartLimitIntervalSec=1800
+StartLimitBurst=3
+
+[Service]
+Type=simple
+WorkingDirectory=%h/brawl-boat/ppo3072-dev-20261204
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/brawl-policy-env/bin/python %h/brawl-boat/ppo3072-dev-20261204/evaluate.py controller
+Restart=on-failure
+RestartSec=60
+RuntimeMaxSec=12h
