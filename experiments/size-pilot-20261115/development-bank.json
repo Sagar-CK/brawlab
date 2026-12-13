@@ -1,0 +1,8413 @@
+{
+  "format": 1,
+  "status": "reserved; two-slot runner and legend forcing require verification before evaluation",
+  "game_build": "b4352ef2a1c9",
+  "lives": 3,
+  "match_limit_ms": 480000,
+  "cadence_ms": 16,
+  "action_mode": "sample",
+  "temperature": 1.0,
+  "draw_score": 0.5,
+  "setups": [
+    {
+      "setup_id": "development-1-00",
+      "seed": 969021219,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "caspian",
+        "mako"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 969021219
+    },
+    {
+      "setup_id": "development-1-00",
+      "seed": 969021219,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "caspian",
+        "mako"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 969021220
+    },
+    {
+      "setup_id": "development-1-01",
+      "seed": 1783604449,
+      "stage": "SmallDragon",
+      "legends": [
+        "tezca",
+        "orion"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1783604449
+    },
+    {
+      "setup_id": "development-1-01",
+      "seed": 1783604449,
+      "stage": "SmallDragon",
+      "legends": [
+        "tezca",
+        "orion"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1783604450
+    },
+    {
+      "setup_id": "development-1-02",
+      "seed": 669338549,
+      "stage": "SmallEnigma",
+      "legends": [
+        "b\u00f6dvar",
+        "redraptor"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 669338549
+    },
+    {
+      "setup_id": "development-1-02",
+      "seed": 669338549,
+      "stage": "SmallEnigma",
+      "legends": [
+        "b\u00f6dvar",
+        "redraptor"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 669338550
+    },
+    {
+      "setup_id": "development-1-03",
+      "seed": 759981527,
+      "stage": "SmallFangwild",
+      "legends": [
+        "ladyvera",
+        "rayman"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 759981527
+    },
+    {
+      "setup_id": "development-1-03",
+      "seed": 759981527,
+      "stage": "SmallFangwild",
+      "legends": [
+        "ladyvera",
+        "rayman"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 759981528
+    },
+    {
+      "setup_id": "development-1-04",
+      "seed": 21012932,
+      "stage": "SmallFortress",
+      "legends": [
+        "magyar",
+        "wushang"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 21012932
+    },
+    {
+      "setup_id": "development-1-04",
+      "seed": 21012932,
+      "stage": "SmallFortress",
+      "legends": [
+        "magyar",
+        "wushang"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 21012933
+    },
+    {
+      "setup_id": "development-1-05",
+      "seed": 2099447772,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "petra",
+        "priya"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 2099447772
+    },
+    {
+      "setup_id": "development-1-05",
+      "seed": 2099447772,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "petra",
+        "priya"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 2099447773
+    },
+    {
+      "setup_id": "development-1-06",
+      "seed": 1851318477,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "scarlet",
+        "aurus"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1851318477
+    },
+    {
+      "setup_id": "development-1-06",
+      "seed": 1851318477,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "scarlet",
+        "aurus"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1851318478
+    },
+    {
+      "setup_id": "development-1-07",
+      "seed": 2062243723,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "fait",
+        "onyx"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 2062243723
+    },
+    {
+      "setup_id": "development-1-07",
+      "seed": 2062243723,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "fait",
+        "onyx"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 2062243724
+    },
+    {
+      "setup_id": "development-1-08",
+      "seed": 681883339,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "scarlet",
+        "ransom"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 681883339
+    },
+    {
+      "setup_id": "development-1-08",
+      "seed": 681883339,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "scarlet",
+        "ransom"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 681883340
+    },
+    {
+      "setup_id": "development-1-09",
+      "seed": 1718751755,
+      "stage": "SmallSeven",
+      "legends": [
+        "val",
+        "jaeyun"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1718751755
+    },
+    {
+      "setup_id": "development-1-09",
+      "seed": 1718751755,
+      "stage": "SmallSeven",
+      "legends": [
+        "val",
+        "jaeyun"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1718751756
+    },
+    {
+      "setup_id": "development-1-10",
+      "seed": 725184150,
+      "stage": "SmallStadium",
+      "legends": [
+        "zariel",
+        "ladyvera"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 725184150
+    },
+    {
+      "setup_id": "development-1-10",
+      "seed": 725184150,
+      "stage": "SmallStadium",
+      "legends": [
+        "zariel",
+        "ladyvera"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 725184151
+    },
+    {
+      "setup_id": "development-1-11",
+      "seed": 1591921130,
+      "stage": "SmallTemple",
+      "legends": [
+        "vivi",
+        "linfei"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1591921130
+    },
+    {
+      "setup_id": "development-1-11",
+      "seed": 1591921130,
+      "stage": "SmallTemple",
+      "legends": [
+        "vivi",
+        "linfei"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1591921131
+    },
+    {
+      "setup_id": "development-1-12",
+      "seed": 461156092,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "nix",
+        "ember"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 461156092
+    },
+    {
+      "setup_id": "development-1-12",
+      "seed": 461156092,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "nix",
+        "ember"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 461156093
+    },
+    {
+      "setup_id": "development-1-13",
+      "seed": 417535910,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "sidra",
+        "brynn"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 417535910
+    },
+    {
+      "setup_id": "development-1-13",
+      "seed": 417535910,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "sidra",
+        "brynn"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 417535911
+    },
+    {
+      "setup_id": "development-1-14",
+      "seed": 199650177,
+      "stage": "SmallDragon",
+      "legends": [
+        "ada",
+        "wushang"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 199650177
+    },
+    {
+      "setup_id": "development-1-14",
+      "seed": 199650177,
+      "stage": "SmallDragon",
+      "legends": [
+        "ada",
+        "wushang"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 199650178
+    },
+    {
+      "setup_id": "development-1-15",
+      "seed": 784047100,
+      "stage": "SmallEnigma",
+      "legends": [
+        "qinghuabaobao",
+        "thea"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 784047100
+    },
+    {
+      "setup_id": "development-1-15",
+      "seed": 784047100,
+      "stage": "SmallEnigma",
+      "legends": [
+        "qinghuabaobao",
+        "thea"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 784047101
+    },
+    {
+      "setup_id": "development-1-16",
+      "seed": 1772531260,
+      "stage": "SmallFangwild",
+      "legends": [
+        "caspian",
+        "kaya"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1772531260
+    },
+    {
+      "setup_id": "development-1-16",
+      "seed": 1772531260,
+      "stage": "SmallFangwild",
+      "legends": [
+        "caspian",
+        "kaya"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1772531261
+    },
+    {
+      "setup_id": "development-1-17",
+      "seed": 1946760813,
+      "stage": "SmallFortress",
+      "legends": [
+        "koji",
+        "val"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1946760813
+    },
+    {
+      "setup_id": "development-1-17",
+      "seed": 1946760813,
+      "stage": "SmallFortress",
+      "legends": [
+        "koji",
+        "val"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1946760814
+    },
+    {
+      "setup_id": "development-1-18",
+      "seed": 1067753391,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "petra",
+        "jhala"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1067753391
+    },
+    {
+      "setup_id": "development-1-18",
+      "seed": 1067753391,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "petra",
+        "jhala"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1067753392
+    },
+    {
+      "setup_id": "development-1-19",
+      "seed": 1107730265,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "ladyvera",
+        "lordvraxx"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1107730265
+    },
+    {
+      "setup_id": "development-1-19",
+      "seed": 1107730265,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "ladyvera",
+        "lordvraxx"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1107730266
+    },
+    {
+      "setup_id": "development-1-20",
+      "seed": 953131308,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "loki",
+        "caspian"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 953131308
+    },
+    {
+      "setup_id": "development-1-20",
+      "seed": 953131308,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "loki",
+        "caspian"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 953131309
+    },
+    {
+      "setup_id": "development-1-21",
+      "seed": 1945389091,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "isaiah",
+        "artemis"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1945389091
+    },
+    {
+      "setup_id": "development-1-21",
+      "seed": 1945389091,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "isaiah",
+        "artemis"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1945389092
+    },
+    {
+      "setup_id": "development-1-22",
+      "seed": 406753654,
+      "stage": "SmallSeven",
+      "legends": [
+        "artemis",
+        "xull"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 406753654
+    },
+    {
+      "setup_id": "development-1-22",
+      "seed": 406753654,
+      "stage": "SmallSeven",
+      "legends": [
+        "artemis",
+        "xull"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 406753655
+    },
+    {
+      "setup_id": "development-1-23",
+      "seed": 1036476832,
+      "stage": "SmallStadium",
+      "legends": [
+        "jiro",
+        "ember"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1036476832
+    },
+    {
+      "setup_id": "development-1-23",
+      "seed": 1036476832,
+      "stage": "SmallStadium",
+      "legends": [
+        "jiro",
+        "ember"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1036476833
+    },
+    {
+      "setup_id": "development-1-24",
+      "seed": 431763101,
+      "stage": "SmallTemple",
+      "legends": [
+        "diana",
+        "isaiah"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 431763101
+    },
+    {
+      "setup_id": "development-1-24",
+      "seed": 431763101,
+      "stage": "SmallTemple",
+      "legends": [
+        "diana",
+        "isaiah"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 431763102
+    },
+    {
+      "setup_id": "development-1-25",
+      "seed": 863458071,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "diana",
+        "orion"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 863458071
+    },
+    {
+      "setup_id": "development-1-25",
+      "seed": 863458071,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "diana",
+        "orion"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 863458072
+    },
+    {
+      "setup_id": "development-1-26",
+      "seed": 83970144,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "sentinel",
+        "aurus"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 83970144
+    },
+    {
+      "setup_id": "development-1-26",
+      "seed": 83970144,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "sentinel",
+        "aurus"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 83970145
+    },
+    {
+      "setup_id": "development-1-27",
+      "seed": 1640500042,
+      "stage": "SmallDragon",
+      "legends": [
+        "kaya",
+        "magyar"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1640500042
+    },
+    {
+      "setup_id": "development-1-27",
+      "seed": 1640500042,
+      "stage": "SmallDragon",
+      "legends": [
+        "kaya",
+        "magyar"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1640500043
+    },
+    {
+      "setup_id": "development-1-28",
+      "seed": 204222272,
+      "stage": "SmallEnigma",
+      "legends": [
+        "mirage",
+        "dusk"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 204222272
+    },
+    {
+      "setup_id": "development-1-28",
+      "seed": 204222272,
+      "stage": "SmallEnigma",
+      "legends": [
+        "mirage",
+        "dusk"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 204222273
+    },
+    {
+      "setup_id": "development-1-29",
+      "seed": 1592109437,
+      "stage": "SmallFangwild",
+      "legends": [
+        "seven",
+        "gnash"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1592109437
+    },
+    {
+      "setup_id": "development-1-29",
+      "seed": 1592109437,
+      "stage": "SmallFangwild",
+      "legends": [
+        "seven",
+        "gnash"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1592109438
+    },
+    {
+      "setup_id": "development-1-30",
+      "seed": 1225452482,
+      "stage": "SmallFortress",
+      "legends": [
+        "linfei",
+        "lordvraxx"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1225452482
+    },
+    {
+      "setup_id": "development-1-30",
+      "seed": 1225452482,
+      "stage": "SmallFortress",
+      "legends": [
+        "linfei",
+        "lordvraxx"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1225452483
+    },
+    {
+      "setup_id": "development-1-31",
+      "seed": 138694604,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "barraza",
+        "jhala"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 138694604
+    },
+    {
+      "setup_id": "development-1-31",
+      "seed": 138694604,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "barraza",
+        "jhala"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 138694605
+    },
+    {
+      "setup_id": "development-1-32",
+      "seed": 19301216,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "diana",
+        "artemis"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 19301216
+    },
+    {
+      "setup_id": "development-1-32",
+      "seed": 19301216,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "diana",
+        "artemis"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 19301217
+    },
+    {
+      "setup_id": "development-1-33",
+      "seed": 1655950174,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "barraza",
+        "wushang"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1655950174
+    },
+    {
+      "setup_id": "development-1-33",
+      "seed": 1655950174,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "barraza",
+        "wushang"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1655950175
+    },
+    {
+      "setup_id": "development-1-34",
+      "seed": 1344079422,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "teros",
+        "cross"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1344079422
+    },
+    {
+      "setup_id": "development-1-34",
+      "seed": 1344079422,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "teros",
+        "cross"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1344079423
+    },
+    {
+      "setup_id": "development-1-35",
+      "seed": 955577268,
+      "stage": "SmallSeven",
+      "legends": [
+        "koji",
+        "xull"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 955577268
+    },
+    {
+      "setup_id": "development-1-35",
+      "seed": 955577268,
+      "stage": "SmallSeven",
+      "legends": [
+        "koji",
+        "xull"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 955577269
+    },
+    {
+      "setup_id": "development-1-36",
+      "seed": 1369671632,
+      "stage": "SmallStadium",
+      "legends": [
+        "gnash",
+        "brynn"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1369671632
+    },
+    {
+      "setup_id": "development-1-36",
+      "seed": 1369671632,
+      "stage": "SmallStadium",
+      "legends": [
+        "gnash",
+        "brynn"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1369671633
+    },
+    {
+      "setup_id": "development-1-37",
+      "seed": 1196074919,
+      "stage": "SmallTemple",
+      "legends": [
+        "artemis",
+        "yumiko"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1196074919
+    },
+    {
+      "setup_id": "development-1-37",
+      "seed": 1196074919,
+      "stage": "SmallTemple",
+      "legends": [
+        "artemis",
+        "yumiko"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1196074920
+    },
+    {
+      "setup_id": "development-1-38",
+      "seed": 1847562698,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "orion",
+        "barraza"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1847562698
+    },
+    {
+      "setup_id": "development-1-38",
+      "seed": 1847562698,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "orion",
+        "barraza"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1847562699
+    },
+    {
+      "setup_id": "development-1-39",
+      "seed": 319025484,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "ezio",
+        "vector"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 319025484
+    },
+    {
+      "setup_id": "development-1-39",
+      "seed": 319025484,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "ezio",
+        "vector"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 319025485
+    },
+    {
+      "setup_id": "development-1-40",
+      "seed": 419785774,
+      "stage": "SmallDragon",
+      "legends": [
+        "caspian",
+        "lordvraxx"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 419785774
+    },
+    {
+      "setup_id": "development-1-40",
+      "seed": 419785774,
+      "stage": "SmallDragon",
+      "legends": [
+        "caspian",
+        "lordvraxx"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 419785775
+    },
+    {
+      "setup_id": "development-1-41",
+      "seed": 1694460441,
+      "stage": "SmallEnigma",
+      "legends": [
+        "ransom",
+        "orion"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1694460441
+    },
+    {
+      "setup_id": "development-1-41",
+      "seed": 1694460441,
+      "stage": "SmallEnigma",
+      "legends": [
+        "ransom",
+        "orion"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1694460442
+    },
+    {
+      "setup_id": "development-1-42",
+      "seed": 1687574987,
+      "stage": "SmallFangwild",
+      "legends": [
+        "teros",
+        "reno"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1687574987
+    },
+    {
+      "setup_id": "development-1-42",
+      "seed": 1687574987,
+      "stage": "SmallFangwild",
+      "legends": [
+        "teros",
+        "reno"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1687574988
+    },
+    {
+      "setup_id": "development-1-43",
+      "seed": 245302112,
+      "stage": "SmallFortress",
+      "legends": [
+        "fait",
+        "dusk"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 245302112
+    },
+    {
+      "setup_id": "development-1-43",
+      "seed": 245302112,
+      "stage": "SmallFortress",
+      "legends": [
+        "fait",
+        "dusk"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 245302113
+    },
+    {
+      "setup_id": "development-1-44",
+      "seed": 1275286317,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "koji",
+        "scarlet"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1275286317
+    },
+    {
+      "setup_id": "development-1-44",
+      "seed": 1275286317,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "koji",
+        "scarlet"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1275286318
+    },
+    {
+      "setup_id": "development-1-45",
+      "seed": 140935954,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "hattori",
+        "vector"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 140935954
+    },
+    {
+      "setup_id": "development-1-45",
+      "seed": 140935954,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "hattori",
+        "vector"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 140935955
+    },
+    {
+      "setup_id": "development-1-46",
+      "seed": 668459287,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "mordex",
+        "ragnir"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 668459287
+    },
+    {
+      "setup_id": "development-1-46",
+      "seed": 668459287,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "mordex",
+        "ragnir"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 668459288
+    },
+    {
+      "setup_id": "development-1-47",
+      "seed": 890057592,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "loki",
+        "jhala"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 890057592
+    },
+    {
+      "setup_id": "development-1-47",
+      "seed": 890057592,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "loki",
+        "jhala"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 890057593
+    },
+    {
+      "setup_id": "development-1-48",
+      "seed": 1089811354,
+      "stage": "SmallSeven",
+      "legends": [
+        "sentinel",
+        "vivi"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 1089811354
+    },
+    {
+      "setup_id": "development-1-48",
+      "seed": 1089811354,
+      "stage": "SmallSeven",
+      "legends": [
+        "sentinel",
+        "vivi"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 1089811355
+    },
+    {
+      "setup_id": "development-1-49",
+      "seed": 356675053,
+      "stage": "SmallStadium",
+      "legends": [
+        "hattori",
+        "ransom"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 0,
+      "policy_rng_seed": 356675053
+    },
+    {
+      "setup_id": "development-1-49",
+      "seed": 356675053,
+      "stage": "SmallStadium",
+      "legends": [
+        "hattori",
+        "ransom"
+      ],
+      "opponent_level": 1,
+      "policy_slot": 1,
+      "policy_rng_seed": 356675054
+    },
+    {
+      "setup_id": "development-3-00",
+      "seed": 572739580,
+      "stage": "SmallEnigma",
+      "legends": [
+        "mordex",
+        "caspian"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 572739580
+    },
+    {
+      "setup_id": "development-3-00",
+      "seed": 572739580,
+      "stage": "SmallEnigma",
+      "legends": [
+        "mordex",
+        "caspian"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 572739581
+    },
+    {
+      "setup_id": "development-3-01",
+      "seed": 1003581705,
+      "stage": "SmallFangwild",
+      "legends": [
+        "jiro",
+        "ragnir"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1003581705
+    },
+    {
+      "setup_id": "development-3-01",
+      "seed": 1003581705,
+      "stage": "SmallFangwild",
+      "legends": [
+        "jiro",
+        "ragnir"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1003581706
+    },
+    {
+      "setup_id": "development-3-02",
+      "seed": 192083997,
+      "stage": "SmallFortress",
+      "legends": [
+        "teros",
+        "rupture"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 192083997
+    },
+    {
+      "setup_id": "development-3-02",
+      "seed": 192083997,
+      "stage": "SmallFortress",
+      "legends": [
+        "teros",
+        "rupture"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 192083998
+    },
+    {
+      "setup_id": "development-3-03",
+      "seed": 1543964836,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "magyar",
+        "vivi"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1543964836
+    },
+    {
+      "setup_id": "development-3-03",
+      "seed": 1543964836,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "magyar",
+        "vivi"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1543964837
+    },
+    {
+      "setup_id": "development-3-04",
+      "seed": 1826289674,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "hattori",
+        "diana"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1826289674
+    },
+    {
+      "setup_id": "development-3-04",
+      "seed": 1826289674,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "hattori",
+        "diana"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1826289675
+    },
+    {
+      "setup_id": "development-3-05",
+      "seed": 109286580,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "artemis",
+        "magyar"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 109286580
+    },
+    {
+      "setup_id": "development-3-05",
+      "seed": 109286580,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "artemis",
+        "magyar"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 109286581
+    },
+    {
+      "setup_id": "development-3-06",
+      "seed": 1760751080,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "teros",
+        "ada"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1760751080
+    },
+    {
+      "setup_id": "development-3-06",
+      "seed": 1760751080,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "teros",
+        "ada"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1760751081
+    },
+    {
+      "setup_id": "development-3-07",
+      "seed": 1610932483,
+      "stage": "SmallSeven",
+      "legends": [
+        "xull",
+        "teros"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1610932483
+    },
+    {
+      "setup_id": "development-3-07",
+      "seed": 1610932483,
+      "stage": "SmallSeven",
+      "legends": [
+        "xull",
+        "teros"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1610932484
+    },
+    {
+      "setup_id": "development-3-08",
+      "seed": 838876803,
+      "stage": "SmallStadium",
+      "legends": [
+        "munin",
+        "jhala"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 838876803
+    },
+    {
+      "setup_id": "development-3-08",
+      "seed": 838876803,
+      "stage": "SmallStadium",
+      "legends": [
+        "munin",
+        "jhala"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 838876804
+    },
+    {
+      "setup_id": "development-3-09",
+      "seed": 837869605,
+      "stage": "SmallTemple",
+      "legends": [
+        "zariel",
+        "caspian"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 837869605
+    },
+    {
+      "setup_id": "development-3-09",
+      "seed": 837869605,
+      "stage": "SmallTemple",
+      "legends": [
+        "zariel",
+        "caspian"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 837869606
+    },
+    {
+      "setup_id": "development-3-10",
+      "seed": 1526271543,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "kor",
+        "jiro"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1526271543
+    },
+    {
+      "setup_id": "development-3-10",
+      "seed": 1526271543,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "kor",
+        "jiro"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1526271544
+    },
+    {
+      "setup_id": "development-3-11",
+      "seed": 1880953888,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "kaya",
+        "barraza"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1880953888
+    },
+    {
+      "setup_id": "development-3-11",
+      "seed": 1880953888,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "kaya",
+        "barraza"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1880953889
+    },
+    {
+      "setup_id": "development-3-12",
+      "seed": 550650005,
+      "stage": "SmallDragon",
+      "legends": [
+        "vector",
+        "kor"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 550650005
+    },
+    {
+      "setup_id": "development-3-12",
+      "seed": 550650005,
+      "stage": "SmallDragon",
+      "legends": [
+        "vector",
+        "kor"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 550650006
+    },
+    {
+      "setup_id": "development-3-13",
+      "seed": 1431979454,
+      "stage": "SmallEnigma",
+      "legends": [
+        "vivi",
+        "thea"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1431979454
+    },
+    {
+      "setup_id": "development-3-13",
+      "seed": 1431979454,
+      "stage": "SmallEnigma",
+      "legends": [
+        "vivi",
+        "thea"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1431979455
+    },
+    {
+      "setup_id": "development-3-14",
+      "seed": 1532503937,
+      "stage": "SmallFangwild",
+      "legends": [
+        "mako",
+        "cross"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1532503937
+    },
+    {
+      "setup_id": "development-3-14",
+      "seed": 1532503937,
+      "stage": "SmallFangwild",
+      "legends": [
+        "mako",
+        "cross"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1532503938
+    },
+    {
+      "setup_id": "development-3-15",
+      "seed": 406374523,
+      "stage": "SmallFortress",
+      "legends": [
+        "queennai",
+        "zariel"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 406374523
+    },
+    {
+      "setup_id": "development-3-15",
+      "seed": 406374523,
+      "stage": "SmallFortress",
+      "legends": [
+        "queennai",
+        "zariel"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 406374524
+    },
+    {
+      "setup_id": "development-3-16",
+      "seed": 510194014,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "brynn",
+        "val"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 510194014
+    },
+    {
+      "setup_id": "development-3-16",
+      "seed": 510194014,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "brynn",
+        "val"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 510194015
+    },
+    {
+      "setup_id": "development-3-17",
+      "seed": 110188807,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "ember",
+        "thea"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 110188807
+    },
+    {
+      "setup_id": "development-3-17",
+      "seed": 110188807,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "ember",
+        "thea"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 110188808
+    },
+    {
+      "setup_id": "development-3-18",
+      "seed": 1233298732,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "dusk",
+        "redraptor"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1233298732
+    },
+    {
+      "setup_id": "development-3-18",
+      "seed": 1233298732,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "dusk",
+        "redraptor"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1233298733
+    },
+    {
+      "setup_id": "development-3-19",
+      "seed": 2115035132,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "tezca",
+        "artemis"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 2115035132
+    },
+    {
+      "setup_id": "development-3-19",
+      "seed": 2115035132,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "tezca",
+        "artemis"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 2115035133
+    },
+    {
+      "setup_id": "development-3-20",
+      "seed": 1936866255,
+      "stage": "SmallSeven",
+      "legends": [
+        "ember",
+        "sirroland"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1936866255
+    },
+    {
+      "setup_id": "development-3-20",
+      "seed": 1936866255,
+      "stage": "SmallSeven",
+      "legends": [
+        "ember",
+        "sirroland"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1936866256
+    },
+    {
+      "setup_id": "development-3-21",
+      "seed": 1312787658,
+      "stage": "SmallStadium",
+      "legends": [
+        "sentinel",
+        "linfei"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1312787658
+    },
+    {
+      "setup_id": "development-3-21",
+      "seed": 1312787658,
+      "stage": "SmallStadium",
+      "legends": [
+        "sentinel",
+        "linfei"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1312787659
+    },
+    {
+      "setup_id": "development-3-22",
+      "seed": 1914011441,
+      "stage": "SmallTemple",
+      "legends": [
+        "diana",
+        "fait"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1914011441
+    },
+    {
+      "setup_id": "development-3-22",
+      "seed": 1914011441,
+      "stage": "SmallTemple",
+      "legends": [
+        "diana",
+        "fait"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1914011442
+    },
+    {
+      "setup_id": "development-3-23",
+      "seed": 209148557,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "sentinel",
+        "kingzuva"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 209148557
+    },
+    {
+      "setup_id": "development-3-23",
+      "seed": 209148557,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "sentinel",
+        "kingzuva"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 209148558
+    },
+    {
+      "setup_id": "development-3-24",
+      "seed": 182414815,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "ulgrim",
+        "thatch"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 182414815
+    },
+    {
+      "setup_id": "development-3-24",
+      "seed": 182414815,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "ulgrim",
+        "thatch"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 182414816
+    },
+    {
+      "setup_id": "development-3-25",
+      "seed": 1319252057,
+      "stage": "SmallDragon",
+      "legends": [
+        "artemis",
+        "lordvraxx"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1319252057
+    },
+    {
+      "setup_id": "development-3-25",
+      "seed": 1319252057,
+      "stage": "SmallDragon",
+      "legends": [
+        "artemis",
+        "lordvraxx"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1319252058
+    },
+    {
+      "setup_id": "development-3-26",
+      "seed": 1369572030,
+      "stage": "SmallEnigma",
+      "legends": [
+        "val",
+        "asuri"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1369572030
+    },
+    {
+      "setup_id": "development-3-26",
+      "seed": 1369572030,
+      "stage": "SmallEnigma",
+      "legends": [
+        "val",
+        "asuri"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1369572031
+    },
+    {
+      "setup_id": "development-3-27",
+      "seed": 567133043,
+      "stage": "SmallFangwild",
+      "legends": [
+        "isaiah",
+        "ezio"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 567133043
+    },
+    {
+      "setup_id": "development-3-27",
+      "seed": 567133043,
+      "stage": "SmallFangwild",
+      "legends": [
+        "isaiah",
+        "ezio"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 567133044
+    },
+    {
+      "setup_id": "development-3-28",
+      "seed": 948441152,
+      "stage": "SmallFortress",
+      "legends": [
+        "cross",
+        "seven"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 948441152
+    },
+    {
+      "setup_id": "development-3-28",
+      "seed": 948441152,
+      "stage": "SmallFortress",
+      "legends": [
+        "cross",
+        "seven"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 948441153
+    },
+    {
+      "setup_id": "development-3-29",
+      "seed": 1491495905,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "cassidy",
+        "seven"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1491495905
+    },
+    {
+      "setup_id": "development-3-29",
+      "seed": 1491495905,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "cassidy",
+        "seven"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1491495906
+    },
+    {
+      "setup_id": "development-3-30",
+      "seed": 775387638,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "ladyvera",
+        "kingzuva"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 775387638
+    },
+    {
+      "setup_id": "development-3-30",
+      "seed": 775387638,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "ladyvera",
+        "kingzuva"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 775387639
+    },
+    {
+      "setup_id": "development-3-31",
+      "seed": 450807784,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "hattori",
+        "diana"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 450807784
+    },
+    {
+      "setup_id": "development-3-31",
+      "seed": 450807784,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "hattori",
+        "diana"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 450807785
+    },
+    {
+      "setup_id": "development-3-32",
+      "seed": 1500623118,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "seven",
+        "qinghuabaobao"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1500623118
+    },
+    {
+      "setup_id": "development-3-32",
+      "seed": 1500623118,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "seven",
+        "qinghuabaobao"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1500623119
+    },
+    {
+      "setup_id": "development-3-33",
+      "seed": 468093163,
+      "stage": "SmallSeven",
+      "legends": [
+        "arcadia",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 468093163
+    },
+    {
+      "setup_id": "development-3-33",
+      "seed": 468093163,
+      "stage": "SmallSeven",
+      "legends": [
+        "arcadia",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 468093164
+    },
+    {
+      "setup_id": "development-3-34",
+      "seed": 418724950,
+      "stage": "SmallStadium",
+      "legends": [
+        "hattori",
+        "aurus"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 418724950
+    },
+    {
+      "setup_id": "development-3-34",
+      "seed": 418724950,
+      "stage": "SmallStadium",
+      "legends": [
+        "hattori",
+        "aurus"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 418724951
+    },
+    {
+      "setup_id": "development-3-35",
+      "seed": 792846697,
+      "stage": "SmallTemple",
+      "legends": [
+        "arcadia",
+        "queennai"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 792846697
+    },
+    {
+      "setup_id": "development-3-35",
+      "seed": 792846697,
+      "stage": "SmallTemple",
+      "legends": [
+        "arcadia",
+        "queennai"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 792846698
+    },
+    {
+      "setup_id": "development-3-36",
+      "seed": 334584180,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "qinghuabaobao",
+        "rayman"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 334584180
+    },
+    {
+      "setup_id": "development-3-36",
+      "seed": 334584180,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "qinghuabaobao",
+        "rayman"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 334584181
+    },
+    {
+      "setup_id": "development-3-37",
+      "seed": 153552600,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "vector",
+        "sentinel"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 153552600
+    },
+    {
+      "setup_id": "development-3-37",
+      "seed": 153552600,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "vector",
+        "sentinel"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 153552601
+    },
+    {
+      "setup_id": "development-3-38",
+      "seed": 671372887,
+      "stage": "SmallDragon",
+      "legends": [
+        "jhala",
+        "ladyvera"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 671372887
+    },
+    {
+      "setup_id": "development-3-38",
+      "seed": 671372887,
+      "stage": "SmallDragon",
+      "legends": [
+        "jhala",
+        "ladyvera"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 671372888
+    },
+    {
+      "setup_id": "development-3-39",
+      "seed": 259396964,
+      "stage": "SmallEnigma",
+      "legends": [
+        "vector",
+        "queennai"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 259396964
+    },
+    {
+      "setup_id": "development-3-39",
+      "seed": 259396964,
+      "stage": "SmallEnigma",
+      "legends": [
+        "vector",
+        "queennai"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 259396965
+    },
+    {
+      "setup_id": "development-3-40",
+      "seed": 1233982945,
+      "stage": "SmallFangwild",
+      "legends": [
+        "linfei",
+        "sidra"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1233982945
+    },
+    {
+      "setup_id": "development-3-40",
+      "seed": 1233982945,
+      "stage": "SmallFangwild",
+      "legends": [
+        "linfei",
+        "sidra"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1233982946
+    },
+    {
+      "setup_id": "development-3-41",
+      "seed": 564334498,
+      "stage": "SmallFortress",
+      "legends": [
+        "orion",
+        "loki"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 564334498
+    },
+    {
+      "setup_id": "development-3-41",
+      "seed": 564334498,
+      "stage": "SmallFortress",
+      "legends": [
+        "orion",
+        "loki"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 564334499
+    },
+    {
+      "setup_id": "development-3-42",
+      "seed": 1026411822,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "wushang",
+        "hattori"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1026411822
+    },
+    {
+      "setup_id": "development-3-42",
+      "seed": 1026411822,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "wushang",
+        "hattori"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1026411823
+    },
+    {
+      "setup_id": "development-3-43",
+      "seed": 2034966746,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "priya",
+        "arcadia"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 2034966746
+    },
+    {
+      "setup_id": "development-3-43",
+      "seed": 2034966746,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "priya",
+        "arcadia"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 2034966747
+    },
+    {
+      "setup_id": "development-3-44",
+      "seed": 1258877465,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "barraza",
+        "azoth"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1258877465
+    },
+    {
+      "setup_id": "development-3-44",
+      "seed": 1258877465,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "barraza",
+        "azoth"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1258877466
+    },
+    {
+      "setup_id": "development-3-45",
+      "seed": 373294983,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "scarlet",
+        "brynn"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 373294983
+    },
+    {
+      "setup_id": "development-3-45",
+      "seed": 373294983,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "scarlet",
+        "brynn"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 373294984
+    },
+    {
+      "setup_id": "development-3-46",
+      "seed": 1536002423,
+      "stage": "SmallSeven",
+      "legends": [
+        "orion",
+        "barraza"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1536002423
+    },
+    {
+      "setup_id": "development-3-46",
+      "seed": 1536002423,
+      "stage": "SmallSeven",
+      "legends": [
+        "orion",
+        "barraza"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1536002424
+    },
+    {
+      "setup_id": "development-3-47",
+      "seed": 1311427915,
+      "stage": "SmallStadium",
+      "legends": [
+        "ember",
+        "lordvraxx"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 1311427915
+    },
+    {
+      "setup_id": "development-3-47",
+      "seed": 1311427915,
+      "stage": "SmallStadium",
+      "legends": [
+        "ember",
+        "lordvraxx"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 1311427916
+    },
+    {
+      "setup_id": "development-3-48",
+      "seed": 292757531,
+      "stage": "SmallTemple",
+      "legends": [
+        "aurus",
+        "lucien"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 292757531
+    },
+    {
+      "setup_id": "development-3-48",
+      "seed": 292757531,
+      "stage": "SmallTemple",
+      "legends": [
+        "aurus",
+        "lucien"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 292757532
+    },
+    {
+      "setup_id": "development-3-49",
+      "seed": 75614103,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "ezio",
+        "ladyvera"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 0,
+      "policy_rng_seed": 75614103
+    },
+    {
+      "setup_id": "development-3-49",
+      "seed": 75614103,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "ezio",
+        "ladyvera"
+      ],
+      "opponent_level": 3,
+      "policy_slot": 1,
+      "policy_rng_seed": 75614104
+    },
+    {
+      "setup_id": "development-4-00",
+      "seed": 1925271282,
+      "stage": "SmallFangwild",
+      "legends": [
+        "lordvraxx",
+        "ragnir"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1925271282
+    },
+    {
+      "setup_id": "development-4-00",
+      "seed": 1925271282,
+      "stage": "SmallFangwild",
+      "legends": [
+        "lordvraxx",
+        "ragnir"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1925271283
+    },
+    {
+      "setup_id": "development-4-01",
+      "seed": 1614932809,
+      "stage": "SmallFortress",
+      "legends": [
+        "barraza",
+        "sentinel"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1614932809
+    },
+    {
+      "setup_id": "development-4-01",
+      "seed": 1614932809,
+      "stage": "SmallFortress",
+      "legends": [
+        "barraza",
+        "sentinel"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1614932810
+    },
+    {
+      "setup_id": "development-4-02",
+      "seed": 62896290,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "volkov",
+        "kor"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 62896290
+    },
+    {
+      "setup_id": "development-4-02",
+      "seed": 62896290,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "volkov",
+        "kor"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 62896291
+    },
+    {
+      "setup_id": "development-4-03",
+      "seed": 2123545544,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "thea",
+        "cross"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 2123545544
+    },
+    {
+      "setup_id": "development-4-03",
+      "seed": 2123545544,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "thea",
+        "cross"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 2123545545
+    },
+    {
+      "setup_id": "development-4-04",
+      "seed": 1544672623,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "diana",
+        "magyar"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1544672623
+    },
+    {
+      "setup_id": "development-4-04",
+      "seed": 1544672623,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "diana",
+        "magyar"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1544672624
+    },
+    {
+      "setup_id": "development-4-05",
+      "seed": 665428433,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "magyar",
+        "ransom"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 665428433
+    },
+    {
+      "setup_id": "development-4-05",
+      "seed": 665428433,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "magyar",
+        "ransom"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 665428434
+    },
+    {
+      "setup_id": "development-4-06",
+      "seed": 1359991398,
+      "stage": "SmallSeven",
+      "legends": [
+        "mako",
+        "linfei"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1359991398
+    },
+    {
+      "setup_id": "development-4-06",
+      "seed": 1359991398,
+      "stage": "SmallSeven",
+      "legends": [
+        "mako",
+        "linfei"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1359991399
+    },
+    {
+      "setup_id": "development-4-07",
+      "seed": 2114074281,
+      "stage": "SmallStadium",
+      "legends": [
+        "queennai",
+        "loki"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 2114074281
+    },
+    {
+      "setup_id": "development-4-07",
+      "seed": 2114074281,
+      "stage": "SmallStadium",
+      "legends": [
+        "queennai",
+        "loki"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 2114074282
+    },
+    {
+      "setup_id": "development-4-08",
+      "seed": 22394359,
+      "stage": "SmallTemple",
+      "legends": [
+        "lordvraxx",
+        "thatch"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 22394359
+    },
+    {
+      "setup_id": "development-4-08",
+      "seed": 22394359,
+      "stage": "SmallTemple",
+      "legends": [
+        "lordvraxx",
+        "thatch"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 22394360
+    },
+    {
+      "setup_id": "development-4-09",
+      "seed": 93597706,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "ladyvera",
+        "petra"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 93597706
+    },
+    {
+      "setup_id": "development-4-09",
+      "seed": 93597706,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "ladyvera",
+        "petra"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 93597707
+    },
+    {
+      "setup_id": "development-4-10",
+      "seed": 1496330350,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "artemis",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1496330350
+    },
+    {
+      "setup_id": "development-4-10",
+      "seed": 1496330350,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "artemis",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1496330351
+    },
+    {
+      "setup_id": "development-4-11",
+      "seed": 379572020,
+      "stage": "SmallDragon",
+      "legends": [
+        "fait",
+        "gnash"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 379572020
+    },
+    {
+      "setup_id": "development-4-11",
+      "seed": 379572020,
+      "stage": "SmallDragon",
+      "legends": [
+        "fait",
+        "gnash"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 379572021
+    },
+    {
+      "setup_id": "development-4-12",
+      "seed": 1156570886,
+      "stage": "SmallEnigma",
+      "legends": [
+        "thor",
+        "thatch"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1156570886
+    },
+    {
+      "setup_id": "development-4-12",
+      "seed": 1156570886,
+      "stage": "SmallEnigma",
+      "legends": [
+        "thor",
+        "thatch"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1156570887
+    },
+    {
+      "setup_id": "development-4-13",
+      "seed": 1257814699,
+      "stage": "SmallFangwild",
+      "legends": [
+        "lordvraxx",
+        "ulgrim"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1257814699
+    },
+    {
+      "setup_id": "development-4-13",
+      "seed": 1257814699,
+      "stage": "SmallFangwild",
+      "legends": [
+        "lordvraxx",
+        "ulgrim"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1257814700
+    },
+    {
+      "setup_id": "development-4-14",
+      "seed": 1191291743,
+      "stage": "SmallFortress",
+      "legends": [
+        "nix",
+        "aurus"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1191291743
+    },
+    {
+      "setup_id": "development-4-14",
+      "seed": 1191291743,
+      "stage": "SmallFortress",
+      "legends": [
+        "nix",
+        "aurus"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1191291744
+    },
+    {
+      "setup_id": "development-4-15",
+      "seed": 685752355,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "barraza",
+        "petra"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 685752355
+    },
+    {
+      "setup_id": "development-4-15",
+      "seed": 685752355,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "barraza",
+        "petra"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 685752356
+    },
+    {
+      "setup_id": "development-4-16",
+      "seed": 197349194,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "zariel",
+        "reno"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 197349194
+    },
+    {
+      "setup_id": "development-4-16",
+      "seed": 197349194,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "zariel",
+        "reno"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 197349195
+    },
+    {
+      "setup_id": "development-4-17",
+      "seed": 331486979,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "priya",
+        "thatch"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 331486979
+    },
+    {
+      "setup_id": "development-4-17",
+      "seed": 331486979,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "priya",
+        "thatch"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 331486980
+    },
+    {
+      "setup_id": "development-4-18",
+      "seed": 2071944735,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "artemis",
+        "orion"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 2071944735
+    },
+    {
+      "setup_id": "development-4-18",
+      "seed": 2071944735,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "artemis",
+        "orion"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 2071944736
+    },
+    {
+      "setup_id": "development-4-19",
+      "seed": 1870369681,
+      "stage": "SmallSeven",
+      "legends": [
+        "barraza",
+        "priya"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1870369681
+    },
+    {
+      "setup_id": "development-4-19",
+      "seed": 1870369681,
+      "stage": "SmallSeven",
+      "legends": [
+        "barraza",
+        "priya"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1870369682
+    },
+    {
+      "setup_id": "development-4-20",
+      "seed": 148870413,
+      "stage": "SmallStadium",
+      "legends": [
+        "rupture",
+        "orion"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 148870413
+    },
+    {
+      "setup_id": "development-4-20",
+      "seed": 148870413,
+      "stage": "SmallStadium",
+      "legends": [
+        "rupture",
+        "orion"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 148870414
+    },
+    {
+      "setup_id": "development-4-21",
+      "seed": 1765320985,
+      "stage": "SmallTemple",
+      "legends": [
+        "wushang",
+        "isaiah"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1765320985
+    },
+    {
+      "setup_id": "development-4-21",
+      "seed": 1765320985,
+      "stage": "SmallTemple",
+      "legends": [
+        "wushang",
+        "isaiah"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1765320986
+    },
+    {
+      "setup_id": "development-4-22",
+      "seed": 500460548,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "queennai",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 500460548
+    },
+    {
+      "setup_id": "development-4-22",
+      "seed": 500460548,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "queennai",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 500460549
+    },
+    {
+      "setup_id": "development-4-23",
+      "seed": 778604773,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "sirroland",
+        "petra"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 778604773
+    },
+    {
+      "setup_id": "development-4-23",
+      "seed": 778604773,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "sirroland",
+        "petra"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 778604774
+    },
+    {
+      "setup_id": "development-4-24",
+      "seed": 1286111436,
+      "stage": "SmallDragon",
+      "legends": [
+        "jaeyun",
+        "thea"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1286111436
+    },
+    {
+      "setup_id": "development-4-24",
+      "seed": 1286111436,
+      "stage": "SmallDragon",
+      "legends": [
+        "jaeyun",
+        "thea"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1286111437
+    },
+    {
+      "setup_id": "development-4-25",
+      "seed": 959815279,
+      "stage": "SmallEnigma",
+      "legends": [
+        "priya",
+        "kor"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 959815279
+    },
+    {
+      "setup_id": "development-4-25",
+      "seed": 959815279,
+      "stage": "SmallEnigma",
+      "legends": [
+        "priya",
+        "kor"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 959815280
+    },
+    {
+      "setup_id": "development-4-26",
+      "seed": 1131880128,
+      "stage": "SmallFangwild",
+      "legends": [
+        "cross",
+        "queennai"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1131880128
+    },
+    {
+      "setup_id": "development-4-26",
+      "seed": 1131880128,
+      "stage": "SmallFangwild",
+      "legends": [
+        "cross",
+        "queennai"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1131880129
+    },
+    {
+      "setup_id": "development-4-27",
+      "seed": 1962626993,
+      "stage": "SmallFortress",
+      "legends": [
+        "fait",
+        "barraza"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1962626993
+    },
+    {
+      "setup_id": "development-4-27",
+      "seed": 1962626993,
+      "stage": "SmallFortress",
+      "legends": [
+        "fait",
+        "barraza"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1962626994
+    },
+    {
+      "setup_id": "development-4-28",
+      "seed": 1348620638,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "sentinel",
+        "asuri"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1348620638
+    },
+    {
+      "setup_id": "development-4-28",
+      "seed": 1348620638,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "sentinel",
+        "asuri"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1348620639
+    },
+    {
+      "setup_id": "development-4-29",
+      "seed": 1135703981,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "sidra",
+        "mako"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1135703981
+    },
+    {
+      "setup_id": "development-4-29",
+      "seed": 1135703981,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "sidra",
+        "mako"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1135703982
+    },
+    {
+      "setup_id": "development-4-30",
+      "seed": 1170256505,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "imugi",
+        "rupture"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1170256505
+    },
+    {
+      "setup_id": "development-4-30",
+      "seed": 1170256505,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "imugi",
+        "rupture"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1170256506
+    },
+    {
+      "setup_id": "development-4-31",
+      "seed": 1990413242,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "brynn",
+        "cassidy"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1990413242
+    },
+    {
+      "setup_id": "development-4-31",
+      "seed": 1990413242,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "brynn",
+        "cassidy"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1990413243
+    },
+    {
+      "setup_id": "development-4-32",
+      "seed": 832374066,
+      "stage": "SmallSeven",
+      "legends": [
+        "gnash",
+        "lucien"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 832374066
+    },
+    {
+      "setup_id": "development-4-32",
+      "seed": 832374066,
+      "stage": "SmallSeven",
+      "legends": [
+        "gnash",
+        "lucien"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 832374067
+    },
+    {
+      "setup_id": "development-4-33",
+      "seed": 1191356357,
+      "stage": "SmallStadium",
+      "legends": [
+        "reno",
+        "cross"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1191356357
+    },
+    {
+      "setup_id": "development-4-33",
+      "seed": 1191356357,
+      "stage": "SmallStadium",
+      "legends": [
+        "reno",
+        "cross"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1191356358
+    },
+    {
+      "setup_id": "development-4-34",
+      "seed": 1112848095,
+      "stage": "SmallTemple",
+      "legends": [
+        "ember",
+        "ulgrim"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1112848095
+    },
+    {
+      "setup_id": "development-4-34",
+      "seed": 1112848095,
+      "stage": "SmallTemple",
+      "legends": [
+        "ember",
+        "ulgrim"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1112848096
+    },
+    {
+      "setup_id": "development-4-35",
+      "seed": 200842103,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "queennai",
+        "gnash"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 200842103
+    },
+    {
+      "setup_id": "development-4-35",
+      "seed": 200842103,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "queennai",
+        "gnash"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 200842104
+    },
+    {
+      "setup_id": "development-4-36",
+      "seed": 746183163,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "asuri",
+        "linfei"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 746183163
+    },
+    {
+      "setup_id": "development-4-36",
+      "seed": 746183163,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "asuri",
+        "linfei"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 746183164
+    },
+    {
+      "setup_id": "development-4-37",
+      "seed": 1005627024,
+      "stage": "SmallDragon",
+      "legends": [
+        "vector",
+        "cassidy"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1005627024
+    },
+    {
+      "setup_id": "development-4-37",
+      "seed": 1005627024,
+      "stage": "SmallDragon",
+      "legends": [
+        "vector",
+        "cassidy"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1005627025
+    },
+    {
+      "setup_id": "development-4-38",
+      "seed": 1086948902,
+      "stage": "SmallEnigma",
+      "legends": [
+        "azoth",
+        "mordex"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1086948902
+    },
+    {
+      "setup_id": "development-4-38",
+      "seed": 1086948902,
+      "stage": "SmallEnigma",
+      "legends": [
+        "azoth",
+        "mordex"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1086948903
+    },
+    {
+      "setup_id": "development-4-39",
+      "seed": 593012888,
+      "stage": "SmallFangwild",
+      "legends": [
+        "val",
+        "linfei"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 593012888
+    },
+    {
+      "setup_id": "development-4-39",
+      "seed": 593012888,
+      "stage": "SmallFangwild",
+      "legends": [
+        "val",
+        "linfei"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 593012889
+    },
+    {
+      "setup_id": "development-4-40",
+      "seed": 206170142,
+      "stage": "SmallFortress",
+      "legends": [
+        "sirroland",
+        "ransom"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 206170142
+    },
+    {
+      "setup_id": "development-4-40",
+      "seed": 206170142,
+      "stage": "SmallFortress",
+      "legends": [
+        "sirroland",
+        "ransom"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 206170143
+    },
+    {
+      "setup_id": "development-4-41",
+      "seed": 1550696020,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "scarlet",
+        "vivi"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1550696020
+    },
+    {
+      "setup_id": "development-4-41",
+      "seed": 1550696020,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "scarlet",
+        "vivi"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1550696021
+    },
+    {
+      "setup_id": "development-4-42",
+      "seed": 1296790479,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "val",
+        "mirage"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1296790479
+    },
+    {
+      "setup_id": "development-4-42",
+      "seed": 1296790479,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "val",
+        "mirage"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1296790480
+    },
+    {
+      "setup_id": "development-4-43",
+      "seed": 1790399834,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "zariel",
+        "kingzuva"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1790399834
+    },
+    {
+      "setup_id": "development-4-43",
+      "seed": 1790399834,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "zariel",
+        "kingzuva"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1790399835
+    },
+    {
+      "setup_id": "development-4-44",
+      "seed": 1622896465,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "yumiko",
+        "cassidy"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1622896465
+    },
+    {
+      "setup_id": "development-4-44",
+      "seed": 1622896465,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "yumiko",
+        "cassidy"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1622896466
+    },
+    {
+      "setup_id": "development-4-45",
+      "seed": 1062306320,
+      "stage": "SmallSeven",
+      "legends": [
+        "barraza",
+        "yumiko"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1062306320
+    },
+    {
+      "setup_id": "development-4-45",
+      "seed": 1062306320,
+      "stage": "SmallSeven",
+      "legends": [
+        "barraza",
+        "yumiko"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1062306321
+    },
+    {
+      "setup_id": "development-4-46",
+      "seed": 502858681,
+      "stage": "SmallStadium",
+      "legends": [
+        "onyx",
+        "seven"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 502858681
+    },
+    {
+      "setup_id": "development-4-46",
+      "seed": 502858681,
+      "stage": "SmallStadium",
+      "legends": [
+        "onyx",
+        "seven"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 502858682
+    },
+    {
+      "setup_id": "development-4-47",
+      "seed": 1682588103,
+      "stage": "SmallTemple",
+      "legends": [
+        "wushang",
+        "mordex"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 1682588103
+    },
+    {
+      "setup_id": "development-4-47",
+      "seed": 1682588103,
+      "stage": "SmallTemple",
+      "legends": [
+        "wushang",
+        "mordex"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 1682588104
+    },
+    {
+      "setup_id": "development-4-48",
+      "seed": 451966054,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "caspian",
+        "orion"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 451966054
+    },
+    {
+      "setup_id": "development-4-48",
+      "seed": 451966054,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "caspian",
+        "orion"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 451966055
+    },
+    {
+      "setup_id": "development-4-49",
+      "seed": 583680324,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "sirroland",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 0,
+      "policy_rng_seed": 583680324
+    },
+    {
+      "setup_id": "development-4-49",
+      "seed": 583680324,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "sirroland",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 4,
+      "policy_slot": 1,
+      "policy_rng_seed": 583680325
+    },
+    {
+      "setup_id": "development-5-00",
+      "seed": 1337865905,
+      "stage": "SmallFortress",
+      "legends": [
+        "ezio",
+        "sidra"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1337865905
+    },
+    {
+      "setup_id": "development-5-00",
+      "seed": 1337865905,
+      "stage": "SmallFortress",
+      "legends": [
+        "ezio",
+        "sidra"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1337865906
+    },
+    {
+      "setup_id": "development-5-01",
+      "seed": 1047714821,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "reno",
+        "sidra"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1047714821
+    },
+    {
+      "setup_id": "development-5-01",
+      "seed": 1047714821,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "reno",
+        "sidra"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1047714822
+    },
+    {
+      "setup_id": "development-5-02",
+      "seed": 690814783,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "orion",
+        "caspian"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 690814783
+    },
+    {
+      "setup_id": "development-5-02",
+      "seed": 690814783,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "orion",
+        "caspian"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 690814784
+    },
+    {
+      "setup_id": "development-5-03",
+      "seed": 1281402918,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "lucien",
+        "sirroland"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1281402918
+    },
+    {
+      "setup_id": "development-5-03",
+      "seed": 1281402918,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "lucien",
+        "sirroland"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1281402919
+    },
+    {
+      "setup_id": "development-5-04",
+      "seed": 1347110304,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "azoth",
+        "tezca"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1347110304
+    },
+    {
+      "setup_id": "development-5-04",
+      "seed": 1347110304,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "azoth",
+        "tezca"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1347110305
+    },
+    {
+      "setup_id": "development-5-05",
+      "seed": 1451334696,
+      "stage": "SmallSeven",
+      "legends": [
+        "thor",
+        "kingzuva"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1451334696
+    },
+    {
+      "setup_id": "development-5-05",
+      "seed": 1451334696,
+      "stage": "SmallSeven",
+      "legends": [
+        "thor",
+        "kingzuva"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1451334697
+    },
+    {
+      "setup_id": "development-5-06",
+      "seed": 2105657151,
+      "stage": "SmallStadium",
+      "legends": [
+        "mirage",
+        "cassidy"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 2105657151
+    },
+    {
+      "setup_id": "development-5-06",
+      "seed": 2105657151,
+      "stage": "SmallStadium",
+      "legends": [
+        "mirage",
+        "cassidy"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 2105657152
+    },
+    {
+      "setup_id": "development-5-07",
+      "seed": 739976354,
+      "stage": "SmallTemple",
+      "legends": [
+        "fait",
+        "yumiko"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 739976354
+    },
+    {
+      "setup_id": "development-5-07",
+      "seed": 739976354,
+      "stage": "SmallTemple",
+      "legends": [
+        "fait",
+        "yumiko"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 739976355
+    },
+    {
+      "setup_id": "development-5-08",
+      "seed": 366113756,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "thea",
+        "aurus"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 366113756
+    },
+    {
+      "setup_id": "development-5-08",
+      "seed": 366113756,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "thea",
+        "aurus"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 366113757
+    },
+    {
+      "setup_id": "development-5-09",
+      "seed": 1260181488,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "lucien",
+        "kor"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1260181488
+    },
+    {
+      "setup_id": "development-5-09",
+      "seed": 1260181488,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "lucien",
+        "kor"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1260181489
+    },
+    {
+      "setup_id": "development-5-10",
+      "seed": 1390337501,
+      "stage": "SmallDragon",
+      "legends": [
+        "volkov",
+        "lucien"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1390337501
+    },
+    {
+      "setup_id": "development-5-10",
+      "seed": 1390337501,
+      "stage": "SmallDragon",
+      "legends": [
+        "volkov",
+        "lucien"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1390337502
+    },
+    {
+      "setup_id": "development-5-11",
+      "seed": 200101613,
+      "stage": "SmallEnigma",
+      "legends": [
+        "wushang",
+        "priya"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 200101613
+    },
+    {
+      "setup_id": "development-5-11",
+      "seed": 200101613,
+      "stage": "SmallEnigma",
+      "legends": [
+        "wushang",
+        "priya"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 200101614
+    },
+    {
+      "setup_id": "development-5-12",
+      "seed": 730550437,
+      "stage": "SmallFangwild",
+      "legends": [
+        "jhala",
+        "thatch"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 730550437
+    },
+    {
+      "setup_id": "development-5-12",
+      "seed": 730550437,
+      "stage": "SmallFangwild",
+      "legends": [
+        "jhala",
+        "thatch"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 730550438
+    },
+    {
+      "setup_id": "development-5-13",
+      "seed": 1144457194,
+      "stage": "SmallFortress",
+      "legends": [
+        "jiro",
+        "brynn"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1144457194
+    },
+    {
+      "setup_id": "development-5-13",
+      "seed": 1144457194,
+      "stage": "SmallFortress",
+      "legends": [
+        "jiro",
+        "brynn"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1144457195
+    },
+    {
+      "setup_id": "development-5-14",
+      "seed": 1380005049,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "mirage",
+        "seven"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1380005049
+    },
+    {
+      "setup_id": "development-5-14",
+      "seed": 1380005049,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "mirage",
+        "seven"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1380005050
+    },
+    {
+      "setup_id": "development-5-15",
+      "seed": 1086207470,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "munin",
+        "ulgrim"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1086207470
+    },
+    {
+      "setup_id": "development-5-15",
+      "seed": 1086207470,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "munin",
+        "ulgrim"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1086207471
+    },
+    {
+      "setup_id": "development-5-16",
+      "seed": 1343603200,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "artemis",
+        "hattori"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1343603200
+    },
+    {
+      "setup_id": "development-5-16",
+      "seed": 1343603200,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "artemis",
+        "hattori"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1343603201
+    },
+    {
+      "setup_id": "development-5-17",
+      "seed": 1740821632,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "magyar",
+        "hattori"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1740821632
+    },
+    {
+      "setup_id": "development-5-17",
+      "seed": 1740821632,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "magyar",
+        "hattori"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1740821633
+    },
+    {
+      "setup_id": "development-5-18",
+      "seed": 108451822,
+      "stage": "SmallSeven",
+      "legends": [
+        "orion",
+        "jhala"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 108451822
+    },
+    {
+      "setup_id": "development-5-18",
+      "seed": 108451822,
+      "stage": "SmallSeven",
+      "legends": [
+        "orion",
+        "jhala"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 108451823
+    },
+    {
+      "setup_id": "development-5-19",
+      "seed": 309036944,
+      "stage": "SmallStadium",
+      "legends": [
+        "ulgrim",
+        "isaiah"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 309036944
+    },
+    {
+      "setup_id": "development-5-19",
+      "seed": 309036944,
+      "stage": "SmallStadium",
+      "legends": [
+        "ulgrim",
+        "isaiah"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 309036945
+    },
+    {
+      "setup_id": "development-5-20",
+      "seed": 558880625,
+      "stage": "SmallTemple",
+      "legends": [
+        "wushang",
+        "sirroland"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 558880625
+    },
+    {
+      "setup_id": "development-5-20",
+      "seed": 558880625,
+      "stage": "SmallTemple",
+      "legends": [
+        "wushang",
+        "sirroland"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 558880626
+    },
+    {
+      "setup_id": "development-5-21",
+      "seed": 1934224103,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "barraza",
+        "kingzuva"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1934224103
+    },
+    {
+      "setup_id": "development-5-21",
+      "seed": 1934224103,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "barraza",
+        "kingzuva"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1934224104
+    },
+    {
+      "setup_id": "development-5-22",
+      "seed": 2024067969,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "rupture",
+        "mordex"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 2024067969
+    },
+    {
+      "setup_id": "development-5-22",
+      "seed": 2024067969,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "rupture",
+        "mordex"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 2024067970
+    },
+    {
+      "setup_id": "development-5-23",
+      "seed": 1182268984,
+      "stage": "SmallDragon",
+      "legends": [
+        "sentinel",
+        "ada"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1182268984
+    },
+    {
+      "setup_id": "development-5-23",
+      "seed": 1182268984,
+      "stage": "SmallDragon",
+      "legends": [
+        "sentinel",
+        "ada"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1182268985
+    },
+    {
+      "setup_id": "development-5-24",
+      "seed": 537736151,
+      "stage": "SmallEnigma",
+      "legends": [
+        "isaiah",
+        "ulgrim"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 537736151
+    },
+    {
+      "setup_id": "development-5-24",
+      "seed": 537736151,
+      "stage": "SmallEnigma",
+      "legends": [
+        "isaiah",
+        "ulgrim"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 537736152
+    },
+    {
+      "setup_id": "development-5-25",
+      "seed": 188826578,
+      "stage": "SmallFangwild",
+      "legends": [
+        "tezca",
+        "wushang"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 188826578
+    },
+    {
+      "setup_id": "development-5-25",
+      "seed": 188826578,
+      "stage": "SmallFangwild",
+      "legends": [
+        "tezca",
+        "wushang"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 188826579
+    },
+    {
+      "setup_id": "development-5-26",
+      "seed": 344037764,
+      "stage": "SmallFortress",
+      "legends": [
+        "loki",
+        "barraza"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 344037764
+    },
+    {
+      "setup_id": "development-5-26",
+      "seed": 344037764,
+      "stage": "SmallFortress",
+      "legends": [
+        "loki",
+        "barraza"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 344037765
+    },
+    {
+      "setup_id": "development-5-27",
+      "seed": 1150821207,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "magyar",
+        "azoth"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1150821207
+    },
+    {
+      "setup_id": "development-5-27",
+      "seed": 1150821207,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "magyar",
+        "azoth"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1150821208
+    },
+    {
+      "setup_id": "development-5-28",
+      "seed": 788592123,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "scarlet",
+        "hattori"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 788592123
+    },
+    {
+      "setup_id": "development-5-28",
+      "seed": 788592123,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "scarlet",
+        "hattori"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 788592124
+    },
+    {
+      "setup_id": "development-5-29",
+      "seed": 411160893,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "scarlet",
+        "asuri"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 411160893
+    },
+    {
+      "setup_id": "development-5-29",
+      "seed": 411160893,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "scarlet",
+        "asuri"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 411160894
+    },
+    {
+      "setup_id": "development-5-30",
+      "seed": 1498999161,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "thatch",
+        "ladyvera"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1498999161
+    },
+    {
+      "setup_id": "development-5-30",
+      "seed": 1498999161,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "thatch",
+        "ladyvera"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1498999162
+    },
+    {
+      "setup_id": "development-5-31",
+      "seed": 444932934,
+      "stage": "SmallSeven",
+      "legends": [
+        "hattori",
+        "lordvraxx"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 444932934
+    },
+    {
+      "setup_id": "development-5-31",
+      "seed": 444932934,
+      "stage": "SmallSeven",
+      "legends": [
+        "hattori",
+        "lordvraxx"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 444932935
+    },
+    {
+      "setup_id": "development-5-32",
+      "seed": 1809347182,
+      "stage": "SmallStadium",
+      "legends": [
+        "imugi",
+        "hattori"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1809347182
+    },
+    {
+      "setup_id": "development-5-32",
+      "seed": 1809347182,
+      "stage": "SmallStadium",
+      "legends": [
+        "imugi",
+        "hattori"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1809347183
+    },
+    {
+      "setup_id": "development-5-33",
+      "seed": 456539303,
+      "stage": "SmallTemple",
+      "legends": [
+        "redraptor",
+        "scarlet"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 456539303
+    },
+    {
+      "setup_id": "development-5-33",
+      "seed": 456539303,
+      "stage": "SmallTemple",
+      "legends": [
+        "redraptor",
+        "scarlet"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 456539304
+    },
+    {
+      "setup_id": "development-5-34",
+      "seed": 1993360744,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "priya",
+        "sidra"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1993360744
+    },
+    {
+      "setup_id": "development-5-34",
+      "seed": 1993360744,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "priya",
+        "sidra"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1993360745
+    },
+    {
+      "setup_id": "development-5-35",
+      "seed": 115039926,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "reno",
+        "teros"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 115039926
+    },
+    {
+      "setup_id": "development-5-35",
+      "seed": 115039926,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "reno",
+        "teros"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 115039927
+    },
+    {
+      "setup_id": "development-5-36",
+      "seed": 430478461,
+      "stage": "SmallDragon",
+      "legends": [
+        "magyar",
+        "azoth"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 430478461
+    },
+    {
+      "setup_id": "development-5-36",
+      "seed": 430478461,
+      "stage": "SmallDragon",
+      "legends": [
+        "magyar",
+        "azoth"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 430478462
+    },
+    {
+      "setup_id": "development-5-37",
+      "seed": 534027769,
+      "stage": "SmallEnigma",
+      "legends": [
+        "lucien",
+        "aurus"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 534027769
+    },
+    {
+      "setup_id": "development-5-37",
+      "seed": 534027769,
+      "stage": "SmallEnigma",
+      "legends": [
+        "lucien",
+        "aurus"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 534027770
+    },
+    {
+      "setup_id": "development-5-38",
+      "seed": 658185309,
+      "stage": "SmallFangwild",
+      "legends": [
+        "ulgrim",
+        "asuri"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 658185309
+    },
+    {
+      "setup_id": "development-5-38",
+      "seed": 658185309,
+      "stage": "SmallFangwild",
+      "legends": [
+        "ulgrim",
+        "asuri"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 658185310
+    },
+    {
+      "setup_id": "development-5-39",
+      "seed": 623818885,
+      "stage": "SmallFortress",
+      "legends": [
+        "rayman",
+        "seven"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 623818885
+    },
+    {
+      "setup_id": "development-5-39",
+      "seed": 623818885,
+      "stage": "SmallFortress",
+      "legends": [
+        "rayman",
+        "seven"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 623818886
+    },
+    {
+      "setup_id": "development-5-40",
+      "seed": 1089939241,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "orion",
+        "loki"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1089939241
+    },
+    {
+      "setup_id": "development-5-40",
+      "seed": 1089939241,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "orion",
+        "loki"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1089939242
+    },
+    {
+      "setup_id": "development-5-41",
+      "seed": 588147147,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "vector",
+        "kaya"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 588147147
+    },
+    {
+      "setup_id": "development-5-41",
+      "seed": 588147147,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "vector",
+        "kaya"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 588147148
+    },
+    {
+      "setup_id": "development-5-42",
+      "seed": 299533651,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "volkov",
+        "qinghuabaobao"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 299533651
+    },
+    {
+      "setup_id": "development-5-42",
+      "seed": 299533651,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "volkov",
+        "qinghuabaobao"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 299533652
+    },
+    {
+      "setup_id": "development-5-43",
+      "seed": 270414233,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "b\u00f6dvar",
+        "priya"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 270414233
+    },
+    {
+      "setup_id": "development-5-43",
+      "seed": 270414233,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "b\u00f6dvar",
+        "priya"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 270414234
+    },
+    {
+      "setup_id": "development-5-44",
+      "seed": 1460036499,
+      "stage": "SmallSeven",
+      "legends": [
+        "rupture",
+        "brynn"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1460036499
+    },
+    {
+      "setup_id": "development-5-44",
+      "seed": 1460036499,
+      "stage": "SmallSeven",
+      "legends": [
+        "rupture",
+        "brynn"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1460036500
+    },
+    {
+      "setup_id": "development-5-45",
+      "seed": 352689259,
+      "stage": "SmallStadium",
+      "legends": [
+        "lordvraxx",
+        "nix"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 352689259
+    },
+    {
+      "setup_id": "development-5-45",
+      "seed": 352689259,
+      "stage": "SmallStadium",
+      "legends": [
+        "lordvraxx",
+        "nix"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 352689260
+    },
+    {
+      "setup_id": "development-5-46",
+      "seed": 1445579974,
+      "stage": "SmallTemple",
+      "legends": [
+        "rayman",
+        "vivi"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1445579974
+    },
+    {
+      "setup_id": "development-5-46",
+      "seed": 1445579974,
+      "stage": "SmallTemple",
+      "legends": [
+        "rayman",
+        "vivi"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1445579975
+    },
+    {
+      "setup_id": "development-5-47",
+      "seed": 1990175811,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "ada",
+        "kingzuva"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 1990175811
+    },
+    {
+      "setup_id": "development-5-47",
+      "seed": 1990175811,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "ada",
+        "kingzuva"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 1990175812
+    },
+    {
+      "setup_id": "development-5-48",
+      "seed": 630013123,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "vivi",
+        "sentinel"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 630013123
+    },
+    {
+      "setup_id": "development-5-48",
+      "seed": 630013123,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "vivi",
+        "sentinel"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 630013124
+    },
+    {
+      "setup_id": "development-5-49",
+      "seed": 2132441007,
+      "stage": "SmallDragon",
+      "legends": [
+        "val",
+        "jiro"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 0,
+      "policy_rng_seed": 2132441007
+    },
+    {
+      "setup_id": "development-5-49",
+      "seed": 2132441007,
+      "stage": "SmallDragon",
+      "legends": [
+        "val",
+        "jiro"
+      ],
+      "opponent_level": 5,
+      "policy_slot": 1,
+      "policy_rng_seed": 2132441008
+    },
+    {
+      "setup_id": "development-6-00",
+      "seed": 422559926,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "thea",
+        "onyx"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 422559926
+    },
+    {
+      "setup_id": "development-6-00",
+      "seed": 422559926,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "thea",
+        "onyx"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 422559927
+    },
+    {
+      "setup_id": "development-6-01",
+      "seed": 1914917854,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "imugi",
+        "cassidy"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1914917854
+    },
+    {
+      "setup_id": "development-6-01",
+      "seed": 1914917854,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "imugi",
+        "cassidy"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1914917855
+    },
+    {
+      "setup_id": "development-6-02",
+      "seed": 1317559876,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "cross",
+        "kor"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1317559876
+    },
+    {
+      "setup_id": "development-6-02",
+      "seed": 1317559876,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "cross",
+        "kor"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1317559877
+    },
+    {
+      "setup_id": "development-6-03",
+      "seed": 2108564916,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "onyx",
+        "diana"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 2108564916
+    },
+    {
+      "setup_id": "development-6-03",
+      "seed": 2108564916,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "onyx",
+        "diana"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 2108564917
+    },
+    {
+      "setup_id": "development-6-04",
+      "seed": 13406742,
+      "stage": "SmallSeven",
+      "legends": [
+        "mako",
+        "redraptor"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 13406742
+    },
+    {
+      "setup_id": "development-6-04",
+      "seed": 13406742,
+      "stage": "SmallSeven",
+      "legends": [
+        "mako",
+        "redraptor"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 13406743
+    },
+    {
+      "setup_id": "development-6-05",
+      "seed": 1764221929,
+      "stage": "SmallStadium",
+      "legends": [
+        "onyx",
+        "jaeyun"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1764221929
+    },
+    {
+      "setup_id": "development-6-05",
+      "seed": 1764221929,
+      "stage": "SmallStadium",
+      "legends": [
+        "onyx",
+        "jaeyun"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1764221930
+    },
+    {
+      "setup_id": "development-6-06",
+      "seed": 1694391988,
+      "stage": "SmallTemple",
+      "legends": [
+        "petra",
+        "priya"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1694391988
+    },
+    {
+      "setup_id": "development-6-06",
+      "seed": 1694391988,
+      "stage": "SmallTemple",
+      "legends": [
+        "petra",
+        "priya"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1694391989
+    },
+    {
+      "setup_id": "development-6-07",
+      "seed": 2147160891,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "teros",
+        "seven"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 2147160891
+    },
+    {
+      "setup_id": "development-6-07",
+      "seed": 2147160891,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "teros",
+        "seven"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 2147160892
+    },
+    {
+      "setup_id": "development-6-08",
+      "seed": 409967175,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "priya",
+        "lordvraxx"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 409967175
+    },
+    {
+      "setup_id": "development-6-08",
+      "seed": 409967175,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "priya",
+        "lordvraxx"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 409967176
+    },
+    {
+      "setup_id": "development-6-09",
+      "seed": 1838553720,
+      "stage": "SmallDragon",
+      "legends": [
+        "brynn",
+        "ember"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1838553720
+    },
+    {
+      "setup_id": "development-6-09",
+      "seed": 1838553720,
+      "stage": "SmallDragon",
+      "legends": [
+        "brynn",
+        "ember"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1838553721
+    },
+    {
+      "setup_id": "development-6-10",
+      "seed": 1367385067,
+      "stage": "SmallEnigma",
+      "legends": [
+        "scarlet",
+        "tezca"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1367385067
+    },
+    {
+      "setup_id": "development-6-10",
+      "seed": 1367385067,
+      "stage": "SmallEnigma",
+      "legends": [
+        "scarlet",
+        "tezca"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1367385068
+    },
+    {
+      "setup_id": "development-6-11",
+      "seed": 638920107,
+      "stage": "SmallFangwild",
+      "legends": [
+        "jhala",
+        "arcadia"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 638920107
+    },
+    {
+      "setup_id": "development-6-11",
+      "seed": 638920107,
+      "stage": "SmallFangwild",
+      "legends": [
+        "jhala",
+        "arcadia"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 638920108
+    },
+    {
+      "setup_id": "development-6-12",
+      "seed": 2096924691,
+      "stage": "SmallFortress",
+      "legends": [
+        "imugi",
+        "scarlet"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 2096924691
+    },
+    {
+      "setup_id": "development-6-12",
+      "seed": 2096924691,
+      "stage": "SmallFortress",
+      "legends": [
+        "imugi",
+        "scarlet"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 2096924692
+    },
+    {
+      "setup_id": "development-6-13",
+      "seed": 283635298,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "qinghuabaobao",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 283635298
+    },
+    {
+      "setup_id": "development-6-13",
+      "seed": 283635298,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "qinghuabaobao",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 283635299
+    },
+    {
+      "setup_id": "development-6-14",
+      "seed": 1651054806,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "artemis",
+        "dusk"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1651054806
+    },
+    {
+      "setup_id": "development-6-14",
+      "seed": 1651054806,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "artemis",
+        "dusk"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1651054807
+    },
+    {
+      "setup_id": "development-6-15",
+      "seed": 1506991938,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "aurus",
+        "ember"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1506991938
+    },
+    {
+      "setup_id": "development-6-15",
+      "seed": 1506991938,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "aurus",
+        "ember"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1506991939
+    },
+    {
+      "setup_id": "development-6-16",
+      "seed": 1924494561,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "magyar",
+        "jaeyun"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1924494561
+    },
+    {
+      "setup_id": "development-6-16",
+      "seed": 1924494561,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "magyar",
+        "jaeyun"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1924494562
+    },
+    {
+      "setup_id": "development-6-17",
+      "seed": 1403096939,
+      "stage": "SmallSeven",
+      "legends": [
+        "isaiah",
+        "seven"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1403096939
+    },
+    {
+      "setup_id": "development-6-17",
+      "seed": 1403096939,
+      "stage": "SmallSeven",
+      "legends": [
+        "isaiah",
+        "seven"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1403096940
+    },
+    {
+      "setup_id": "development-6-18",
+      "seed": 878220133,
+      "stage": "SmallStadium",
+      "legends": [
+        "qinghuabaobao",
+        "cassidy"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 878220133
+    },
+    {
+      "setup_id": "development-6-18",
+      "seed": 878220133,
+      "stage": "SmallStadium",
+      "legends": [
+        "qinghuabaobao",
+        "cassidy"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 878220134
+    },
+    {
+      "setup_id": "development-6-19",
+      "seed": 1619778032,
+      "stage": "SmallTemple",
+      "legends": [
+        "kor",
+        "sirroland"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1619778032
+    },
+    {
+      "setup_id": "development-6-19",
+      "seed": 1619778032,
+      "stage": "SmallTemple",
+      "legends": [
+        "kor",
+        "sirroland"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1619778033
+    },
+    {
+      "setup_id": "development-6-20",
+      "seed": 46165347,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "munin",
+        "barraza"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 46165347
+    },
+    {
+      "setup_id": "development-6-20",
+      "seed": 46165347,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "munin",
+        "barraza"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 46165348
+    },
+    {
+      "setup_id": "development-6-21",
+      "seed": 1995183301,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "volkov",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1995183301
+    },
+    {
+      "setup_id": "development-6-21",
+      "seed": 1995183301,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "volkov",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1995183302
+    },
+    {
+      "setup_id": "development-6-22",
+      "seed": 351130246,
+      "stage": "SmallDragon",
+      "legends": [
+        "artemis",
+        "ezio"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 351130246
+    },
+    {
+      "setup_id": "development-6-22",
+      "seed": 351130246,
+      "stage": "SmallDragon",
+      "legends": [
+        "artemis",
+        "ezio"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 351130247
+    },
+    {
+      "setup_id": "development-6-23",
+      "seed": 1069725449,
+      "stage": "SmallEnigma",
+      "legends": [
+        "hattori",
+        "reno"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1069725449
+    },
+    {
+      "setup_id": "development-6-23",
+      "seed": 1069725449,
+      "stage": "SmallEnigma",
+      "legends": [
+        "hattori",
+        "reno"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1069725450
+    },
+    {
+      "setup_id": "development-6-24",
+      "seed": 1749931220,
+      "stage": "SmallFangwild",
+      "legends": [
+        "orion",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1749931220
+    },
+    {
+      "setup_id": "development-6-24",
+      "seed": 1749931220,
+      "stage": "SmallFangwild",
+      "legends": [
+        "orion",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1749931221
+    },
+    {
+      "setup_id": "development-6-25",
+      "seed": 1665062724,
+      "stage": "SmallFortress",
+      "legends": [
+        "qinghuabaobao",
+        "thea"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1665062724
+    },
+    {
+      "setup_id": "development-6-25",
+      "seed": 1665062724,
+      "stage": "SmallFortress",
+      "legends": [
+        "qinghuabaobao",
+        "thea"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1665062725
+    },
+    {
+      "setup_id": "development-6-26",
+      "seed": 122991847,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "wushang",
+        "gnash"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 122991847
+    },
+    {
+      "setup_id": "development-6-26",
+      "seed": 122991847,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "wushang",
+        "gnash"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 122991848
+    },
+    {
+      "setup_id": "development-6-27",
+      "seed": 1855063162,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "ransom",
+        "loki"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1855063162
+    },
+    {
+      "setup_id": "development-6-27",
+      "seed": 1855063162,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "ransom",
+        "loki"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1855063163
+    },
+    {
+      "setup_id": "development-6-28",
+      "seed": 365727011,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "onyx",
+        "caspian"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 365727011
+    },
+    {
+      "setup_id": "development-6-28",
+      "seed": 365727011,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "onyx",
+        "caspian"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 365727012
+    },
+    {
+      "setup_id": "development-6-29",
+      "seed": 1757119034,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "jaeyun",
+        "mordex"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1757119034
+    },
+    {
+      "setup_id": "development-6-29",
+      "seed": 1757119034,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "jaeyun",
+        "mordex"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1757119035
+    },
+    {
+      "setup_id": "development-6-30",
+      "seed": 94891105,
+      "stage": "SmallSeven",
+      "legends": [
+        "cassidy",
+        "fait"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 94891105
+    },
+    {
+      "setup_id": "development-6-30",
+      "seed": 94891105,
+      "stage": "SmallSeven",
+      "legends": [
+        "cassidy",
+        "fait"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 94891106
+    },
+    {
+      "setup_id": "development-6-31",
+      "seed": 2141333409,
+      "stage": "SmallStadium",
+      "legends": [
+        "cassidy",
+        "sentinel"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 2141333409
+    },
+    {
+      "setup_id": "development-6-31",
+      "seed": 2141333409,
+      "stage": "SmallStadium",
+      "legends": [
+        "cassidy",
+        "sentinel"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 2141333410
+    },
+    {
+      "setup_id": "development-6-32",
+      "seed": 803255591,
+      "stage": "SmallTemple",
+      "legends": [
+        "qinghuabaobao",
+        "kor"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 803255591
+    },
+    {
+      "setup_id": "development-6-32",
+      "seed": 803255591,
+      "stage": "SmallTemple",
+      "legends": [
+        "qinghuabaobao",
+        "kor"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 803255592
+    },
+    {
+      "setup_id": "development-6-33",
+      "seed": 262221067,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "sentinel",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 262221067
+    },
+    {
+      "setup_id": "development-6-33",
+      "seed": 262221067,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "sentinel",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 262221068
+    },
+    {
+      "setup_id": "development-6-34",
+      "seed": 1814945744,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "ezio",
+        "munin"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1814945744
+    },
+    {
+      "setup_id": "development-6-34",
+      "seed": 1814945744,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "ezio",
+        "munin"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1814945745
+    },
+    {
+      "setup_id": "development-6-35",
+      "seed": 787072473,
+      "stage": "SmallDragon",
+      "legends": [
+        "seven",
+        "rayman"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 787072473
+    },
+    {
+      "setup_id": "development-6-35",
+      "seed": 787072473,
+      "stage": "SmallDragon",
+      "legends": [
+        "seven",
+        "rayman"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 787072474
+    },
+    {
+      "setup_id": "development-6-36",
+      "seed": 351548142,
+      "stage": "SmallEnigma",
+      "legends": [
+        "ember",
+        "val"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 351548142
+    },
+    {
+      "setup_id": "development-6-36",
+      "seed": 351548142,
+      "stage": "SmallEnigma",
+      "legends": [
+        "ember",
+        "val"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 351548143
+    },
+    {
+      "setup_id": "development-6-37",
+      "seed": 426473563,
+      "stage": "SmallFangwild",
+      "legends": [
+        "scarlet",
+        "loki"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 426473563
+    },
+    {
+      "setup_id": "development-6-37",
+      "seed": 426473563,
+      "stage": "SmallFangwild",
+      "legends": [
+        "scarlet",
+        "loki"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 426473564
+    },
+    {
+      "setup_id": "development-6-38",
+      "seed": 1368810152,
+      "stage": "SmallFortress",
+      "legends": [
+        "munin",
+        "isaiah"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1368810152
+    },
+    {
+      "setup_id": "development-6-38",
+      "seed": 1368810152,
+      "stage": "SmallFortress",
+      "legends": [
+        "munin",
+        "isaiah"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1368810153
+    },
+    {
+      "setup_id": "development-6-39",
+      "seed": 2060278604,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "ada",
+        "gnash"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 2060278604
+    },
+    {
+      "setup_id": "development-6-39",
+      "seed": 2060278604,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "ada",
+        "gnash"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 2060278605
+    },
+    {
+      "setup_id": "development-6-40",
+      "seed": 1045429860,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "rupture",
+        "arcadia"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1045429860
+    },
+    {
+      "setup_id": "development-6-40",
+      "seed": 1045429860,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "rupture",
+        "arcadia"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1045429861
+    },
+    {
+      "setup_id": "development-6-41",
+      "seed": 232524426,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "ember",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 232524426
+    },
+    {
+      "setup_id": "development-6-41",
+      "seed": 232524426,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "ember",
+        "ladyvera"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 232524427
+    },
+    {
+      "setup_id": "development-6-42",
+      "seed": 452479232,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "priya",
+        "cassidy"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 452479232
+    },
+    {
+      "setup_id": "development-6-42",
+      "seed": 452479232,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "priya",
+        "cassidy"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 452479233
+    },
+    {
+      "setup_id": "development-6-43",
+      "seed": 41342461,
+      "stage": "SmallSeven",
+      "legends": [
+        "orion",
+        "isaiah"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 41342461
+    },
+    {
+      "setup_id": "development-6-43",
+      "seed": 41342461,
+      "stage": "SmallSeven",
+      "legends": [
+        "orion",
+        "isaiah"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 41342462
+    },
+    {
+      "setup_id": "development-6-44",
+      "seed": 1219138157,
+      "stage": "SmallStadium",
+      "legends": [
+        "lucien",
+        "thor"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1219138157
+    },
+    {
+      "setup_id": "development-6-44",
+      "seed": 1219138157,
+      "stage": "SmallStadium",
+      "legends": [
+        "lucien",
+        "thor"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1219138158
+    },
+    {
+      "setup_id": "development-6-45",
+      "seed": 1205006223,
+      "stage": "SmallTemple",
+      "legends": [
+        "queennai",
+        "lucien"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1205006223
+    },
+    {
+      "setup_id": "development-6-45",
+      "seed": 1205006223,
+      "stage": "SmallTemple",
+      "legends": [
+        "queennai",
+        "lucien"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1205006224
+    },
+    {
+      "setup_id": "development-6-46",
+      "seed": 309669983,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "petra",
+        "tezca"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 309669983
+    },
+    {
+      "setup_id": "development-6-46",
+      "seed": 309669983,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "petra",
+        "tezca"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 309669984
+    },
+    {
+      "setup_id": "development-6-47",
+      "seed": 1941344648,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "magyar",
+        "lucien"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 1941344648
+    },
+    {
+      "setup_id": "development-6-47",
+      "seed": 1941344648,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "magyar",
+        "lucien"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 1941344649
+    },
+    {
+      "setup_id": "development-6-48",
+      "seed": 665604222,
+      "stage": "SmallDragon",
+      "legends": [
+        "volkov",
+        "cassidy"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 665604222
+    },
+    {
+      "setup_id": "development-6-48",
+      "seed": 665604222,
+      "stage": "SmallDragon",
+      "legends": [
+        "volkov",
+        "cassidy"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 665604223
+    },
+    {
+      "setup_id": "development-6-49",
+      "seed": 428057823,
+      "stage": "SmallEnigma",
+      "legends": [
+        "fait",
+        "seven"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 0,
+      "policy_rng_seed": 428057823
+    },
+    {
+      "setup_id": "development-6-49",
+      "seed": 428057823,
+      "stage": "SmallEnigma",
+      "legends": [
+        "fait",
+        "seven"
+      ],
+      "opponent_level": 6,
+      "policy_slot": 1,
+      "policy_rng_seed": 428057824
+    },
+    {
+      "setup_id": "development-7-00",
+      "seed": 1174684046,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "vector",
+        "artemis"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1174684046
+    },
+    {
+      "setup_id": "development-7-00",
+      "seed": 1174684046,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "vector",
+        "artemis"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1174684047
+    },
+    {
+      "setup_id": "development-7-01",
+      "seed": 459168720,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "aurus",
+        "thea"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 459168720
+    },
+    {
+      "setup_id": "development-7-01",
+      "seed": 459168720,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "aurus",
+        "thea"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 459168721
+    },
+    {
+      "setup_id": "development-7-02",
+      "seed": 1712476295,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "cross",
+        "val"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1712476295
+    },
+    {
+      "setup_id": "development-7-02",
+      "seed": 1712476295,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "cross",
+        "val"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1712476296
+    },
+    {
+      "setup_id": "development-7-03",
+      "seed": 77665497,
+      "stage": "SmallSeven",
+      "legends": [
+        "brynn",
+        "loki"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 77665497
+    },
+    {
+      "setup_id": "development-7-03",
+      "seed": 77665497,
+      "stage": "SmallSeven",
+      "legends": [
+        "brynn",
+        "loki"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 77665498
+    },
+    {
+      "setup_id": "development-7-04",
+      "seed": 997428370,
+      "stage": "SmallStadium",
+      "legends": [
+        "thea",
+        "reno"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 997428370
+    },
+    {
+      "setup_id": "development-7-04",
+      "seed": 997428370,
+      "stage": "SmallStadium",
+      "legends": [
+        "thea",
+        "reno"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 997428371
+    },
+    {
+      "setup_id": "development-7-05",
+      "seed": 1826052118,
+      "stage": "SmallTemple",
+      "legends": [
+        "sirroland",
+        "jhala"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1826052118
+    },
+    {
+      "setup_id": "development-7-05",
+      "seed": 1826052118,
+      "stage": "SmallTemple",
+      "legends": [
+        "sirroland",
+        "jhala"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1826052119
+    },
+    {
+      "setup_id": "development-7-06",
+      "seed": 307203014,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "tezca",
+        "queennai"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 307203014
+    },
+    {
+      "setup_id": "development-7-06",
+      "seed": 307203014,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "tezca",
+        "queennai"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 307203015
+    },
+    {
+      "setup_id": "development-7-07",
+      "seed": 1851065004,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "ember",
+        "rupture"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1851065004
+    },
+    {
+      "setup_id": "development-7-07",
+      "seed": 1851065004,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "ember",
+        "rupture"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1851065005
+    },
+    {
+      "setup_id": "development-7-08",
+      "seed": 265258493,
+      "stage": "SmallDragon",
+      "legends": [
+        "loki",
+        "dusk"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 265258493
+    },
+    {
+      "setup_id": "development-7-08",
+      "seed": 265258493,
+      "stage": "SmallDragon",
+      "legends": [
+        "loki",
+        "dusk"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 265258494
+    },
+    {
+      "setup_id": "development-7-09",
+      "seed": 954634600,
+      "stage": "SmallEnigma",
+      "legends": [
+        "reno",
+        "jhala"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 954634600
+    },
+    {
+      "setup_id": "development-7-09",
+      "seed": 954634600,
+      "stage": "SmallEnigma",
+      "legends": [
+        "reno",
+        "jhala"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 954634601
+    },
+    {
+      "setup_id": "development-7-10",
+      "seed": 1493542746,
+      "stage": "SmallFangwild",
+      "legends": [
+        "linfei",
+        "scarlet"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1493542746
+    },
+    {
+      "setup_id": "development-7-10",
+      "seed": 1493542746,
+      "stage": "SmallFangwild",
+      "legends": [
+        "linfei",
+        "scarlet"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1493542747
+    },
+    {
+      "setup_id": "development-7-11",
+      "seed": 468349361,
+      "stage": "SmallFortress",
+      "legends": [
+        "lucien",
+        "qinghuabaobao"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 468349361
+    },
+    {
+      "setup_id": "development-7-11",
+      "seed": 468349361,
+      "stage": "SmallFortress",
+      "legends": [
+        "lucien",
+        "qinghuabaobao"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 468349362
+    },
+    {
+      "setup_id": "development-7-12",
+      "seed": 1972081771,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "mako",
+        "wushang"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1972081771
+    },
+    {
+      "setup_id": "development-7-12",
+      "seed": 1972081771,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "mako",
+        "wushang"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1972081772
+    },
+    {
+      "setup_id": "development-7-13",
+      "seed": 221158345,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "kingzuva",
+        "kor"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 221158345
+    },
+    {
+      "setup_id": "development-7-13",
+      "seed": 221158345,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "kingzuva",
+        "kor"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 221158346
+    },
+    {
+      "setup_id": "development-7-14",
+      "seed": 847820171,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "volkov",
+        "teros"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 847820171
+    },
+    {
+      "setup_id": "development-7-14",
+      "seed": 847820171,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "volkov",
+        "teros"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 847820172
+    },
+    {
+      "setup_id": "development-7-15",
+      "seed": 234327070,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "jaeyun",
+        "scarlet"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 234327070
+    },
+    {
+      "setup_id": "development-7-15",
+      "seed": 234327070,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "jaeyun",
+        "scarlet"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 234327071
+    },
+    {
+      "setup_id": "development-7-16",
+      "seed": 1092135922,
+      "stage": "SmallSeven",
+      "legends": [
+        "azoth",
+        "petra"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1092135922
+    },
+    {
+      "setup_id": "development-7-16",
+      "seed": 1092135922,
+      "stage": "SmallSeven",
+      "legends": [
+        "azoth",
+        "petra"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1092135923
+    },
+    {
+      "setup_id": "development-7-17",
+      "seed": 830614989,
+      "stage": "SmallStadium",
+      "legends": [
+        "azoth",
+        "jiro"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 830614989
+    },
+    {
+      "setup_id": "development-7-17",
+      "seed": 830614989,
+      "stage": "SmallStadium",
+      "legends": [
+        "azoth",
+        "jiro"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 830614990
+    },
+    {
+      "setup_id": "development-7-18",
+      "seed": 504781377,
+      "stage": "SmallTemple",
+      "legends": [
+        "asuri",
+        "nix"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 504781377
+    },
+    {
+      "setup_id": "development-7-18",
+      "seed": 504781377,
+      "stage": "SmallTemple",
+      "legends": [
+        "asuri",
+        "nix"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 504781378
+    },
+    {
+      "setup_id": "development-7-19",
+      "seed": 2126663362,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "artemis",
+        "lordvraxx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 2126663362
+    },
+    {
+      "setup_id": "development-7-19",
+      "seed": 2126663362,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "artemis",
+        "lordvraxx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 2126663363
+    },
+    {
+      "setup_id": "development-7-20",
+      "seed": 177568758,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "onyx",
+        "loki"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 177568758
+    },
+    {
+      "setup_id": "development-7-20",
+      "seed": 177568758,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "onyx",
+        "loki"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 177568759
+    },
+    {
+      "setup_id": "development-7-21",
+      "seed": 33281988,
+      "stage": "SmallDragon",
+      "legends": [
+        "asuri",
+        "koji"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 33281988
+    },
+    {
+      "setup_id": "development-7-21",
+      "seed": 33281988,
+      "stage": "SmallDragon",
+      "legends": [
+        "asuri",
+        "koji"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 33281989
+    },
+    {
+      "setup_id": "development-7-22",
+      "seed": 639954322,
+      "stage": "SmallEnigma",
+      "legends": [
+        "onyx",
+        "jaeyun"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 639954322
+    },
+    {
+      "setup_id": "development-7-22",
+      "seed": 639954322,
+      "stage": "SmallEnigma",
+      "legends": [
+        "onyx",
+        "jaeyun"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 639954323
+    },
+    {
+      "setup_id": "development-7-23",
+      "seed": 1822791775,
+      "stage": "SmallFangwild",
+      "legends": [
+        "queennai",
+        "xull"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1822791775
+    },
+    {
+      "setup_id": "development-7-23",
+      "seed": 1822791775,
+      "stage": "SmallFangwild",
+      "legends": [
+        "queennai",
+        "xull"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1822791776
+    },
+    {
+      "setup_id": "development-7-24",
+      "seed": 1744905295,
+      "stage": "SmallFortress",
+      "legends": [
+        "loki",
+        "thor"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1744905295
+    },
+    {
+      "setup_id": "development-7-24",
+      "seed": 1744905295,
+      "stage": "SmallFortress",
+      "legends": [
+        "loki",
+        "thor"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1744905296
+    },
+    {
+      "setup_id": "development-7-25",
+      "seed": 1377941856,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "dusk",
+        "volkov"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1377941856
+    },
+    {
+      "setup_id": "development-7-25",
+      "seed": 1377941856,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "dusk",
+        "volkov"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1377941857
+    },
+    {
+      "setup_id": "development-7-26",
+      "seed": 85024937,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "mordex",
+        "barraza"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 85024937
+    },
+    {
+      "setup_id": "development-7-26",
+      "seed": 85024937,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "mordex",
+        "barraza"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 85024938
+    },
+    {
+      "setup_id": "development-7-27",
+      "seed": 1782314524,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "sirroland",
+        "val"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1782314524
+    },
+    {
+      "setup_id": "development-7-27",
+      "seed": 1782314524,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "sirroland",
+        "val"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1782314525
+    },
+    {
+      "setup_id": "development-7-28",
+      "seed": 857269554,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "lordvraxx",
+        "cross"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 857269554
+    },
+    {
+      "setup_id": "development-7-28",
+      "seed": 857269554,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "lordvraxx",
+        "cross"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 857269555
+    },
+    {
+      "setup_id": "development-7-29",
+      "seed": 1291294423,
+      "stage": "SmallSeven",
+      "legends": [
+        "azoth",
+        "rayman"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1291294423
+    },
+    {
+      "setup_id": "development-7-29",
+      "seed": 1291294423,
+      "stage": "SmallSeven",
+      "legends": [
+        "azoth",
+        "rayman"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1291294424
+    },
+    {
+      "setup_id": "development-7-30",
+      "seed": 1253924189,
+      "stage": "SmallStadium",
+      "legends": [
+        "yumiko",
+        "nix"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1253924189
+    },
+    {
+      "setup_id": "development-7-30",
+      "seed": 1253924189,
+      "stage": "SmallStadium",
+      "legends": [
+        "yumiko",
+        "nix"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1253924190
+    },
+    {
+      "setup_id": "development-7-31",
+      "seed": 105378056,
+      "stage": "SmallTemple",
+      "legends": [
+        "linfei",
+        "tezca"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 105378056
+    },
+    {
+      "setup_id": "development-7-31",
+      "seed": 105378056,
+      "stage": "SmallTemple",
+      "legends": [
+        "linfei",
+        "tezca"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 105378057
+    },
+    {
+      "setup_id": "development-7-32",
+      "seed": 630108803,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "queennai",
+        "isaiah"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 630108803
+    },
+    {
+      "setup_id": "development-7-32",
+      "seed": 630108803,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "queennai",
+        "isaiah"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 630108804
+    },
+    {
+      "setup_id": "development-7-33",
+      "seed": 1532764280,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "imugi",
+        "onyx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1532764280
+    },
+    {
+      "setup_id": "development-7-33",
+      "seed": 1532764280,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "imugi",
+        "onyx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1532764281
+    },
+    {
+      "setup_id": "development-7-34",
+      "seed": 1512670822,
+      "stage": "SmallDragon",
+      "legends": [
+        "kor",
+        "mordex"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1512670822
+    },
+    {
+      "setup_id": "development-7-34",
+      "seed": 1512670822,
+      "stage": "SmallDragon",
+      "legends": [
+        "kor",
+        "mordex"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1512670823
+    },
+    {
+      "setup_id": "development-7-35",
+      "seed": 2134810811,
+      "stage": "SmallEnigma",
+      "legends": [
+        "kingzuva",
+        "onyx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 2134810811
+    },
+    {
+      "setup_id": "development-7-35",
+      "seed": 2134810811,
+      "stage": "SmallEnigma",
+      "legends": [
+        "kingzuva",
+        "onyx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 2134810812
+    },
+    {
+      "setup_id": "development-7-36",
+      "seed": 1391929586,
+      "stage": "SmallFangwild",
+      "legends": [
+        "ada",
+        "lordvraxx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1391929586
+    },
+    {
+      "setup_id": "development-7-36",
+      "seed": 1391929586,
+      "stage": "SmallFangwild",
+      "legends": [
+        "ada",
+        "lordvraxx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1391929587
+    },
+    {
+      "setup_id": "development-7-37",
+      "seed": 364529816,
+      "stage": "SmallFortress",
+      "legends": [
+        "vivi",
+        "ragnir"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 364529816
+    },
+    {
+      "setup_id": "development-7-37",
+      "seed": 364529816,
+      "stage": "SmallFortress",
+      "legends": [
+        "vivi",
+        "ragnir"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 364529817
+    },
+    {
+      "setup_id": "development-7-38",
+      "seed": 939174570,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "loki",
+        "priya"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 939174570
+    },
+    {
+      "setup_id": "development-7-38",
+      "seed": 939174570,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "loki",
+        "priya"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 939174571
+    },
+    {
+      "setup_id": "development-7-39",
+      "seed": 2034464992,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "kingzuva",
+        "nix"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 2034464992
+    },
+    {
+      "setup_id": "development-7-39",
+      "seed": 2034464992,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "kingzuva",
+        "nix"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 2034464993
+    },
+    {
+      "setup_id": "development-7-40",
+      "seed": 1246061326,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "scarlet",
+        "ragnir"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1246061326
+    },
+    {
+      "setup_id": "development-7-40",
+      "seed": 1246061326,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "scarlet",
+        "ragnir"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1246061327
+    },
+    {
+      "setup_id": "development-7-41",
+      "seed": 849177026,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "aurus",
+        "kaya"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 849177026
+    },
+    {
+      "setup_id": "development-7-41",
+      "seed": 849177026,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "aurus",
+        "kaya"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 849177027
+    },
+    {
+      "setup_id": "development-7-42",
+      "seed": 139327139,
+      "stage": "SmallSeven",
+      "legends": [
+        "vector",
+        "onyx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 139327139
+    },
+    {
+      "setup_id": "development-7-42",
+      "seed": 139327139,
+      "stage": "SmallSeven",
+      "legends": [
+        "vector",
+        "onyx"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 139327140
+    },
+    {
+      "setup_id": "development-7-43",
+      "seed": 1475838311,
+      "stage": "SmallStadium",
+      "legends": [
+        "ragnir",
+        "cassidy"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1475838311
+    },
+    {
+      "setup_id": "development-7-43",
+      "seed": 1475838311,
+      "stage": "SmallStadium",
+      "legends": [
+        "ragnir",
+        "cassidy"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1475838312
+    },
+    {
+      "setup_id": "development-7-44",
+      "seed": 290182423,
+      "stage": "SmallTemple",
+      "legends": [
+        "redraptor",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 290182423
+    },
+    {
+      "setup_id": "development-7-44",
+      "seed": 290182423,
+      "stage": "SmallTemple",
+      "legends": [
+        "redraptor",
+        "b\u00f6dvar"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 290182424
+    },
+    {
+      "setup_id": "development-7-45",
+      "seed": 835238176,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "loki",
+        "isaiah"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 835238176
+    },
+    {
+      "setup_id": "development-7-45",
+      "seed": 835238176,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "loki",
+        "isaiah"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 835238177
+    },
+    {
+      "setup_id": "development-7-46",
+      "seed": 1009696479,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "linfei",
+        "caspian"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1009696479
+    },
+    {
+      "setup_id": "development-7-46",
+      "seed": 1009696479,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "linfei",
+        "caspian"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1009696480
+    },
+    {
+      "setup_id": "development-7-47",
+      "seed": 286983889,
+      "stage": "SmallDragon",
+      "legends": [
+        "ezio",
+        "mordex"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 286983889
+    },
+    {
+      "setup_id": "development-7-47",
+      "seed": 286983889,
+      "stage": "SmallDragon",
+      "legends": [
+        "ezio",
+        "mordex"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 286983890
+    },
+    {
+      "setup_id": "development-7-48",
+      "seed": 1420103734,
+      "stage": "SmallEnigma",
+      "legends": [
+        "gnash",
+        "teros"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 1420103734
+    },
+    {
+      "setup_id": "development-7-48",
+      "seed": 1420103734,
+      "stage": "SmallEnigma",
+      "legends": [
+        "gnash",
+        "teros"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 1420103735
+    },
+    {
+      "setup_id": "development-7-49",
+      "seed": 810848358,
+      "stage": "SmallFangwild",
+      "legends": [
+        "seven",
+        "kaya"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 0,
+      "policy_rng_seed": 810848358
+    },
+    {
+      "setup_id": "development-7-49",
+      "seed": 810848358,
+      "stage": "SmallFangwild",
+      "legends": [
+        "seven",
+        "kaya"
+      ],
+      "opponent_level": 7,
+      "policy_slot": 1,
+      "policy_rng_seed": 810848359
+    },
+    {
+      "setup_id": "development-8-00",
+      "seed": 1796508808,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "orion",
+        "artemis"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1796508808
+    },
+    {
+      "setup_id": "development-8-00",
+      "seed": 1796508808,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "orion",
+        "artemis"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1796508809
+    },
+    {
+      "setup_id": "development-8-01",
+      "seed": 1808262730,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "xull",
+        "sirroland"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1808262730
+    },
+    {
+      "setup_id": "development-8-01",
+      "seed": 1808262730,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "xull",
+        "sirroland"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1808262731
+    },
+    {
+      "setup_id": "development-8-02",
+      "seed": 761710044,
+      "stage": "SmallSeven",
+      "legends": [
+        "munin",
+        "dusk"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 761710044
+    },
+    {
+      "setup_id": "development-8-02",
+      "seed": 761710044,
+      "stage": "SmallSeven",
+      "legends": [
+        "munin",
+        "dusk"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 761710045
+    },
+    {
+      "setup_id": "development-8-03",
+      "seed": 535653240,
+      "stage": "SmallStadium",
+      "legends": [
+        "linfei",
+        "petra"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 535653240
+    },
+    {
+      "setup_id": "development-8-03",
+      "seed": 535653240,
+      "stage": "SmallStadium",
+      "legends": [
+        "linfei",
+        "petra"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 535653241
+    },
+    {
+      "setup_id": "development-8-04",
+      "seed": 1298026252,
+      "stage": "SmallTemple",
+      "legends": [
+        "vivi",
+        "thea"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1298026252
+    },
+    {
+      "setup_id": "development-8-04",
+      "seed": 1298026252,
+      "stage": "SmallTemple",
+      "legends": [
+        "vivi",
+        "thea"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1298026253
+    },
+    {
+      "setup_id": "development-8-05",
+      "seed": 1679047178,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "orion",
+        "scarlet"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1679047178
+    },
+    {
+      "setup_id": "development-8-05",
+      "seed": 1679047178,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "orion",
+        "scarlet"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1679047179
+    },
+    {
+      "setup_id": "development-8-06",
+      "seed": 320090280,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "magyar",
+        "hattori"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 320090280
+    },
+    {
+      "setup_id": "development-8-06",
+      "seed": 320090280,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "magyar",
+        "hattori"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 320090281
+    },
+    {
+      "setup_id": "development-8-07",
+      "seed": 1888879624,
+      "stage": "SmallDragon",
+      "legends": [
+        "cross",
+        "ada"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1888879624
+    },
+    {
+      "setup_id": "development-8-07",
+      "seed": 1888879624,
+      "stage": "SmallDragon",
+      "legends": [
+        "cross",
+        "ada"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1888879625
+    },
+    {
+      "setup_id": "development-8-08",
+      "seed": 503691166,
+      "stage": "SmallEnigma",
+      "legends": [
+        "teros",
+        "thatch"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 503691166
+    },
+    {
+      "setup_id": "development-8-08",
+      "seed": 503691166,
+      "stage": "SmallEnigma",
+      "legends": [
+        "teros",
+        "thatch"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 503691167
+    },
+    {
+      "setup_id": "development-8-09",
+      "seed": 597625526,
+      "stage": "SmallFangwild",
+      "legends": [
+        "sentinel",
+        "wushang"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 597625526
+    },
+    {
+      "setup_id": "development-8-09",
+      "seed": 597625526,
+      "stage": "SmallFangwild",
+      "legends": [
+        "sentinel",
+        "wushang"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 597625527
+    },
+    {
+      "setup_id": "development-8-10",
+      "seed": 1116359333,
+      "stage": "SmallFortress",
+      "legends": [
+        "dusk",
+        "tezca"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1116359333
+    },
+    {
+      "setup_id": "development-8-10",
+      "seed": 1116359333,
+      "stage": "SmallFortress",
+      "legends": [
+        "dusk",
+        "tezca"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1116359334
+    },
+    {
+      "setup_id": "development-8-11",
+      "seed": 972125449,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "kor",
+        "azoth"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 972125449
+    },
+    {
+      "setup_id": "development-8-11",
+      "seed": 972125449,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "kor",
+        "azoth"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 972125450
+    },
+    {
+      "setup_id": "development-8-12",
+      "seed": 988722744,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "linfei",
+        "val"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 988722744
+    },
+    {
+      "setup_id": "development-8-12",
+      "seed": 988722744,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "linfei",
+        "val"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 988722745
+    },
+    {
+      "setup_id": "development-8-13",
+      "seed": 1153982914,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "yumiko",
+        "teros"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1153982914
+    },
+    {
+      "setup_id": "development-8-13",
+      "seed": 1153982914,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "yumiko",
+        "teros"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1153982915
+    },
+    {
+      "setup_id": "development-8-14",
+      "seed": 292321011,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "scarlet",
+        "gnash"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 292321011
+    },
+    {
+      "setup_id": "development-8-14",
+      "seed": 292321011,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "scarlet",
+        "gnash"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 292321012
+    },
+    {
+      "setup_id": "development-8-15",
+      "seed": 1839650457,
+      "stage": "SmallSeven",
+      "legends": [
+        "volkov",
+        "nix"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1839650457
+    },
+    {
+      "setup_id": "development-8-15",
+      "seed": 1839650457,
+      "stage": "SmallSeven",
+      "legends": [
+        "volkov",
+        "nix"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1839650458
+    },
+    {
+      "setup_id": "development-8-16",
+      "seed": 1580934005,
+      "stage": "SmallStadium",
+      "legends": [
+        "sidra",
+        "priya"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1580934005
+    },
+    {
+      "setup_id": "development-8-16",
+      "seed": 1580934005,
+      "stage": "SmallStadium",
+      "legends": [
+        "sidra",
+        "priya"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1580934006
+    },
+    {
+      "setup_id": "development-8-17",
+      "seed": 321664427,
+      "stage": "SmallTemple",
+      "legends": [
+        "dusk",
+        "reno"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 321664427
+    },
+    {
+      "setup_id": "development-8-17",
+      "seed": 321664427,
+      "stage": "SmallTemple",
+      "legends": [
+        "dusk",
+        "reno"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 321664428
+    },
+    {
+      "setup_id": "development-8-18",
+      "seed": 1078370321,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "vivi",
+        "onyx"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1078370321
+    },
+    {
+      "setup_id": "development-8-18",
+      "seed": 1078370321,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "vivi",
+        "onyx"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1078370322
+    },
+    {
+      "setup_id": "development-8-19",
+      "seed": 166318811,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "lordvraxx",
+        "jaeyun"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 166318811
+    },
+    {
+      "setup_id": "development-8-19",
+      "seed": 166318811,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "lordvraxx",
+        "jaeyun"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 166318812
+    },
+    {
+      "setup_id": "development-8-20",
+      "seed": 770569322,
+      "stage": "SmallDragon",
+      "legends": [
+        "hattori",
+        "thea"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 770569322
+    },
+    {
+      "setup_id": "development-8-20",
+      "seed": 770569322,
+      "stage": "SmallDragon",
+      "legends": [
+        "hattori",
+        "thea"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 770569323
+    },
+    {
+      "setup_id": "development-8-21",
+      "seed": 1153595882,
+      "stage": "SmallEnigma",
+      "legends": [
+        "dusk",
+        "rupture"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1153595882
+    },
+    {
+      "setup_id": "development-8-21",
+      "seed": 1153595882,
+      "stage": "SmallEnigma",
+      "legends": [
+        "dusk",
+        "rupture"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1153595883
+    },
+    {
+      "setup_id": "development-8-22",
+      "seed": 2068157776,
+      "stage": "SmallFangwild",
+      "legends": [
+        "hattori",
+        "xull"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 2068157776
+    },
+    {
+      "setup_id": "development-8-22",
+      "seed": 2068157776,
+      "stage": "SmallFangwild",
+      "legends": [
+        "hattori",
+        "xull"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 2068157777
+    },
+    {
+      "setup_id": "development-8-23",
+      "seed": 37869371,
+      "stage": "SmallFortress",
+      "legends": [
+        "tezca",
+        "teros"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 37869371
+    },
+    {
+      "setup_id": "development-8-23",
+      "seed": 37869371,
+      "stage": "SmallFortress",
+      "legends": [
+        "tezca",
+        "teros"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 37869372
+    },
+    {
+      "setup_id": "development-8-24",
+      "seed": 958634511,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "cassidy",
+        "cross"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 958634511
+    },
+    {
+      "setup_id": "development-8-24",
+      "seed": 958634511,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "cassidy",
+        "cross"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 958634512
+    },
+    {
+      "setup_id": "development-8-25",
+      "seed": 2096312802,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "gnash",
+        "cassidy"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 2096312802
+    },
+    {
+      "setup_id": "development-8-25",
+      "seed": 2096312802,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "gnash",
+        "cassidy"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 2096312803
+    },
+    {
+      "setup_id": "development-8-26",
+      "seed": 918344094,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "ragnir",
+        "vector"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 918344094
+    },
+    {
+      "setup_id": "development-8-26",
+      "seed": 918344094,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "ragnir",
+        "vector"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 918344095
+    },
+    {
+      "setup_id": "development-8-27",
+      "seed": 538256034,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "wushang",
+        "tezca"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 538256034
+    },
+    {
+      "setup_id": "development-8-27",
+      "seed": 538256034,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "wushang",
+        "tezca"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 538256035
+    },
+    {
+      "setup_id": "development-8-28",
+      "seed": 1371547538,
+      "stage": "SmallSeven",
+      "legends": [
+        "mako",
+        "barraza"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1371547538
+    },
+    {
+      "setup_id": "development-8-28",
+      "seed": 1371547538,
+      "stage": "SmallSeven",
+      "legends": [
+        "mako",
+        "barraza"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1371547539
+    },
+    {
+      "setup_id": "development-8-29",
+      "seed": 2076598016,
+      "stage": "SmallStadium",
+      "legends": [
+        "vivi",
+        "vector"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 2076598016
+    },
+    {
+      "setup_id": "development-8-29",
+      "seed": 2076598016,
+      "stage": "SmallStadium",
+      "legends": [
+        "vivi",
+        "vector"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 2076598017
+    },
+    {
+      "setup_id": "development-8-30",
+      "seed": 1106694759,
+      "stage": "SmallTemple",
+      "legends": [
+        "reno",
+        "hattori"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1106694759
+    },
+    {
+      "setup_id": "development-8-30",
+      "seed": 1106694759,
+      "stage": "SmallTemple",
+      "legends": [
+        "reno",
+        "hattori"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1106694760
+    },
+    {
+      "setup_id": "development-8-31",
+      "seed": 613243942,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "val",
+        "gnash"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 613243942
+    },
+    {
+      "setup_id": "development-8-31",
+      "seed": 613243942,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "val",
+        "gnash"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 613243943
+    },
+    {
+      "setup_id": "development-8-32",
+      "seed": 1127199796,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "onyx",
+        "artemis"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1127199796
+    },
+    {
+      "setup_id": "development-8-32",
+      "seed": 1127199796,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "onyx",
+        "artemis"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1127199797
+    },
+    {
+      "setup_id": "development-8-33",
+      "seed": 1222776292,
+      "stage": "SmallDragon",
+      "legends": [
+        "magyar",
+        "tezca"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1222776292
+    },
+    {
+      "setup_id": "development-8-33",
+      "seed": 1222776292,
+      "stage": "SmallDragon",
+      "legends": [
+        "magyar",
+        "tezca"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1222776293
+    },
+    {
+      "setup_id": "development-8-34",
+      "seed": 430860598,
+      "stage": "SmallEnigma",
+      "legends": [
+        "petra",
+        "caspian"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 430860598
+    },
+    {
+      "setup_id": "development-8-34",
+      "seed": 430860598,
+      "stage": "SmallEnigma",
+      "legends": [
+        "petra",
+        "caspian"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 430860599
+    },
+    {
+      "setup_id": "development-8-35",
+      "seed": 977055343,
+      "stage": "SmallFangwild",
+      "legends": [
+        "jiro",
+        "gnash"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 977055343
+    },
+    {
+      "setup_id": "development-8-35",
+      "seed": 977055343,
+      "stage": "SmallFangwild",
+      "legends": [
+        "jiro",
+        "gnash"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 977055344
+    },
+    {
+      "setup_id": "development-8-36",
+      "seed": 1556720931,
+      "stage": "SmallFortress",
+      "legends": [
+        "b\u00f6dvar",
+        "zariel"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1556720931
+    },
+    {
+      "setup_id": "development-8-36",
+      "seed": 1556720931,
+      "stage": "SmallFortress",
+      "legends": [
+        "b\u00f6dvar",
+        "zariel"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1556720932
+    },
+    {
+      "setup_id": "development-8-37",
+      "seed": 1794660796,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "kor",
+        "jiro"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1794660796
+    },
+    {
+      "setup_id": "development-8-37",
+      "seed": 1794660796,
+      "stage": "SmallGalvanPrime",
+      "legends": [
+        "kor",
+        "jiro"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1794660797
+    },
+    {
+      "setup_id": "development-8-38",
+      "seed": 1589130531,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "wushang",
+        "jhala"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1589130531
+    },
+    {
+      "setup_id": "development-8-38",
+      "seed": 1589130531,
+      "stage": "SmallGreatHall",
+      "legends": [
+        "wushang",
+        "jhala"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1589130532
+    },
+    {
+      "setup_id": "development-8-39",
+      "seed": 1365446336,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "reno",
+        "val"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1365446336
+    },
+    {
+      "setup_id": "development-8-39",
+      "seed": 1365446336,
+      "stage": "SmallKingsPass",
+      "legends": [
+        "reno",
+        "val"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1365446337
+    },
+    {
+      "setup_id": "development-8-40",
+      "seed": 2027949531,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "yumiko",
+        "thor"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 2027949531
+    },
+    {
+      "setup_id": "development-8-40",
+      "seed": 2027949531,
+      "stage": "SmallRefineryDoors",
+      "legends": [
+        "yumiko",
+        "thor"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 2027949532
+    },
+    {
+      "setup_id": "development-8-41",
+      "seed": 720010039,
+      "stage": "SmallSeven",
+      "legends": [
+        "val",
+        "vector"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 720010039
+    },
+    {
+      "setup_id": "development-8-41",
+      "seed": 720010039,
+      "stage": "SmallSeven",
+      "legends": [
+        "val",
+        "vector"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 720010040
+    },
+    {
+      "setup_id": "development-8-42",
+      "seed": 686579683,
+      "stage": "SmallStadium",
+      "legends": [
+        "jhala",
+        "lordvraxx"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 686579683
+    },
+    {
+      "setup_id": "development-8-42",
+      "seed": 686579683,
+      "stage": "SmallStadium",
+      "legends": [
+        "jhala",
+        "lordvraxx"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 686579684
+    },
+    {
+      "setup_id": "development-8-43",
+      "seed": 1603733835,
+      "stage": "SmallTemple",
+      "legends": [
+        "teros",
+        "nix"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1603733835
+    },
+    {
+      "setup_id": "development-8-43",
+      "seed": 1603733835,
+      "stage": "SmallTemple",
+      "legends": [
+        "teros",
+        "nix"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1603733836
+    },
+    {
+      "setup_id": "development-8-44",
+      "seed": 984765409,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "dusk",
+        "onyx"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 984765409
+    },
+    {
+      "setup_id": "development-8-44",
+      "seed": 984765409,
+      "stage": "SmallBrawlhaven",
+      "legends": [
+        "dusk",
+        "onyx"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 984765410
+    },
+    {
+      "setup_id": "development-8-45",
+      "seed": 1420861487,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "fait",
+        "jiro"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 1420861487
+    },
+    {
+      "setup_id": "development-8-45",
+      "seed": 1420861487,
+      "stage": "SmallBlackguard",
+      "legends": [
+        "fait",
+        "jiro"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 1420861488
+    },
+    {
+      "setup_id": "development-8-46",
+      "seed": 2100966381,
+      "stage": "SmallDragon",
+      "legends": [
+        "thor",
+        "priya"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 2100966381
+    },
+    {
+      "setup_id": "development-8-46",
+      "seed": 2100966381,
+      "stage": "SmallDragon",
+      "legends": [
+        "thor",
+        "priya"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 2100966382
+    },
+    {
+      "setup_id": "development-8-47",
+      "seed": 395638044,
+      "stage": "SmallEnigma",
+      "legends": [
+        "jiro",
+        "thatch"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 395638044
+    },
+    {
+      "setup_id": "development-8-47",
+      "seed": 395638044,
+      "stage": "SmallEnigma",
+      "legends": [
+        "jiro",
+        "thatch"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 395638045
+    },
+    {
+      "setup_id": "development-8-48",
+      "seed": 180637314,
+      "stage": "SmallFangwild",
+      "legends": [
+        "lordvraxx",
+        "ulgrim"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 180637314
+    },
+    {
+      "setup_id": "development-8-48",
+      "seed": 180637314,
+      "stage": "SmallFangwild",
+      "legends": [
+        "lordvraxx",
+        "ulgrim"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 180637315
+    },
+    {
+      "setup_id": "development-8-49",
+      "seed": 333156931,
+      "stage": "SmallFortress",
+      "legends": [
+        "jiro",
+        "rayman"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 0,
+      "policy_rng_seed": 333156931
+    },
+    {
+      "setup_id": "development-8-49",
+      "seed": 333156931,
+      "stage": "SmallFortress",
+      "legends": [
+        "jiro",
+        "rayman"
+      ],
+      "opponent_level": 8,
+      "policy_slot": 1,
+      "policy_rng_seed": 333156932
+    }
+  ]
+}

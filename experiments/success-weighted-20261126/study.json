@@ -1,0 +1,11 @@
+{
+  "study": "success-weighted-20261126",
+  "model_dir": "w256-h32-entity-s101",
+  "variant": "entity",
+  "arm": "w256-h32-entity-s101-success-4h",
+  "endpoint_seconds": 14400,
+  "call_id": "fc-01M8D3QXCF837VN07GDQK54V28",
+  "transfer_app": "brawl-lab-success-weighted-transfer",
+  "policy_source_sha256": "254613dbd63fcb2fcda62916593f70a06dc115f7717908d7cf146cfde5dcd425",
+  "expires": 1795822904
+}

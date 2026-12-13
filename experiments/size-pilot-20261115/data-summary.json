@@ -1,0 +1,27 @@
+{
+  "matches": {
+    "train": 32417,
+    "val": 1834,
+    "test": 1756
+  },
+  "expert_perspective_ticks": {
+    "train": 852562634,
+    "val": 48059531,
+    "test": 45679912
+  },
+  "training_opponent_perspectives": {
+    "7": 11126,
+    "5": 1522,
+    "8": 10946,
+    "4": 1610,
+    "3": 1588,
+    "6": 11098
+  },
+  "contract_sha256": "7041286e90cad27e02d91736a64ee031d47d49abb4df1b5e74a54cca017792fb",
+  "reserved_unique_game_seeds": 700,
+  "pilot_limitations": [
+    "No Chosen-vs-Dummy demonstrations in reused recordings",
+    "Live evaluation adapter requires two-slot and fixed-legend verification",
+    "One training seed; fixed optimizer; no convergence claim"
+  ]
+}

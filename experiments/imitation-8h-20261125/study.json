@@ -1,0 +1,13 @@
+{
+  "study": "imitation-8h-20261125",
+  "arm": "w256-h32-entity-s101",
+  "variant": "entity",
+  "input_ablation": "none",
+  "model_dir": "w256-h32-entity-s101",
+  "call_id": "fc-01M8AQX46RRG89J8AE632VSC45",
+  "transfer_app": "brawl-lab-imitation-8h-transfer",
+  "allocation_hours": [6, 8],
+  "parent_policy_sha256": "b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9",
+  "policy_source_sha256": "254613dbd63fcb2fcda62916593f70a06dc115f7717908d7cf146cfde5dcd425",
+  "expires": 1795744800
+}
