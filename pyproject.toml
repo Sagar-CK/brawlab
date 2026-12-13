@@ -1,0 +1,24 @@
+[project]
+name = "brawl-lab"
+version = "0.1.0"
+description = "Imitation learning, PPO, and self-play for Brawlhalla from structured game state"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "numpy>=1.26,<3",
+  "pillow>=10,<13",
+  "gymnasium>=1,<2",
+  "pettingzoo>=1.24,<2",
+  "torch>=2.6,<3",
+  "wandb>=0.31.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

@@ -1,0 +1,30 @@
+# Local data, runs and checkpoints (large or private; never committed)
+/data/
+/runs/
+/checkpoints/
+/experiments/size-pilot-20261115/data-contract.json
+*.pt
+*.tar.gz
+
+# Build output and dependencies
+.build/
+.swiftpm/
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+/figures/build/
+
+# Misc
+.DS_Store
+*.log
+.env
+.env.*
+
+# Local paper drafts, review comments and Overleaf backups
+/docs/report/overleaf-*/
+/docs/report/Brawl Lab*.pdf
+/docs/report/Brawl Lab*.zip
