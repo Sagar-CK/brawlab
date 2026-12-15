@@ -11,3 +11,17 @@ Check whether a lost life within the next two seconds is more common at rare tha
 From the project root, run `uv run python experiments/imitation-state-coverage-20261205/coverage.py --verify`. It reconstructs all comparisons in [review.json](review.json) from the [per-game table](game-coverage.csv) with 50,000 resamples. The seeds are 111 for the full set, 111 plus the difficulty number for each level and 222 for Small Brawlhaven.
 
 The exposure and loss columns are fractions of all active samples in a game. Exposure counts samples with a full two seconds of follow-up or a known loss within the window. After matching and averaging across games, dividing losses by exposure gives the estimated probability of a loss. Rebuilding the table itself requires the original recordings.
+
+## PPO follow-up to Figure 6
+
+We applied the same definition of rare states to the recorded PPO 4,096 test games. We matched the 524 imitation games by setup and fighter slot and checked the seed, stage, opponent and characters. The original 5,440 training recordings define the rare states. We verified the original cutoffs and all six per-game measurements for imitation before scoring PPO. We used the same 1,724 held-out Chosen games and the same weights as in Figure 6.
+
+On the 262 paired setups, time in rare states fell from 10.5% to 7.1% (decrease of 3.4 percentage points, paired 95% CI 3.0 to 3.8). A life was lost within two seconds of 11.4% of rare observations under imitation and 6.1% under PPO (decrease of 5.3 points, CI 4.4 to 6.2). For other observations the rates were 1.9% and 0.5%. In the paper's 300 games against Hard, Extreme and Chosen, the share of time in rare states fell from 13.0% to 6.5%. It rose against Weak.
+
+The resampling unit is the setup within stage and opponent. Both slots and both policies stay together. Each of 50,000 draws also resamples held-out expert games within stage, opponent and slot. Estimates use the mean per-game share of active samples. For the two-second loss rates we divide the mean loss share by the mean exposure share. Consecutive samples can precede the same loss. The policies can reach different situations within a bin, so these comparisons do not measure recovery from identical positions or establish what caused the extra wins.
+
+[Figure 6 with PPO](../../../figures/pdf/state-coverage-ppo.pdf) uses open circles for imitation, blue dots for PPO and black ticks for held-out Chosen. The right panel has a shorter horizontal scale.
+
+Run `uv run python experiments/imitation-state-coverage-20261205/ppo_coverage.py --verify` from the project root to reproduce [the estimates](ppo4096-review.json) from [the PPO games](ppo4096-games.csv) and [the original games](game-coverage.csv). Each result gives the estimate followed by the lower and upper 95% bounds, as fractions. Changes are PPO minus the named comparison policy. The original `difference` field is imitation minus Chosen.
+
+With the original recordings available locally, `--extract` rebuilds the PPO table and estimates. This uses existing per-tick recordings and requires no new training, gameplay or logging. Rebuild the figure with `uv run --no-project --with numpy --with pymupdf python figures/build.py state-coverage-ppo --png`.

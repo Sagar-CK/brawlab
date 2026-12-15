@@ -52,11 +52,12 @@ def expert_index():
     return result
 
 
-def policies():
+def policies(study="final-test-20261130", arm="imitation",
+             checkpoint="b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9"):
     pairs=defaultdict(dict)
-    for f in sorted((ROOT/"runs/final-test-20261130").glob("block-*/imitation/final-*/diagnostics/rolling/*/accepted.json")):
+    for f in sorted((ROOT/"runs"/study).glob(f"block-*/{arm}/final-*/diagnostics/rolling/*/accepted.json")):
         receipt=read(f)
-        assert receipt["checkpoint"]=="b23cb18ea5281dbc80f32ed99eca93cdd31e29408645d51f7d99ecafdc15d9c9"
+        assert receipt["checkpoint"]==checkpoint
         r=receipt["row"];v=r["policy_slot"]
         assert r["complete"] and r["benchmark_valid"] and r["applied_match"]==1
         p=f.parent/"parity-recordings"/Path(r["file"]).with_suffix(".npz")
@@ -104,6 +105,13 @@ def sample(item):
         return dict(key=key,name=path.name,hero=r["entities"][order[v]],bins=counts,exposure=exposure,events=events,ledge=ledge)
 
 
+def rare_bins(ref):
+    prob=np.mean([z["bins"]/z["bins"].sum() for z in ref],axis=0)
+    ordered=np.sort(prob)
+    threshold=ordered[np.searchsorted(np.cumsum(ordered),.05)]
+    return prob<=threshold, threshold
+
+
 def shares(z,rare):
     n=z["bins"].sum()
     return np.array([z["bins"][rare].sum()/n,z["exposure"][rare].sum()/n,z["exposure"][~rare].sum()/n,
@@ -118,23 +126,33 @@ def stats(a):
 def summarize(keys,groups,seed):
     rng=np.random.default_rng(seed)
     trials=BOOTSTRAP_SAMPLES
-    sampled=np.zeros((2,trials,6));means=np.zeros((2,6));n=0
+    paired = len(groups[keys[0]]) == 3
+    arms = 3 if paired else 2
+    sampled=np.zeros((arms,trials,6));means=np.zeros((arms,6));n=0
     for label in keys:
-        a,b=groups[label]  # policy: paired setups x slots; expert: independent held-out games per slot
+        a,b=groups[label][:2]  # policy: paired setups x slots; expert: independent held-out games per slot
         size=len(a);n+=size
         ix=rng.integers(size,size=(trials,size))
-        pairmean=a.mean(axis=1)
-        means[0]+=pairmean.sum(axis=0)
-        sampled[0]+=pairmean[ix].sum(axis=1)
+        # Both policies use the very same setup draws, with the two fighter slots kept together.
+        for j in ([0,2] if paired else [0]):
+            pairmean=groups[label][j].mean(axis=1)
+            means[j]+=pairmean.sum(axis=0)
+            sampled[j]+=pairmean[ix].sum(axis=1)
         for v in (0,1):
             x=b[v]; means[1]+=size*x.mean(axis=0)/2
             sampled[1]+=size*x[rng.integers(len(x),size=(trials,len(x)))].mean(axis=1)/2
     obs=stats(means/n);boot=[stats(values/n) for values in sampled]
     out={"setups":n,"imitation_games":2*n}
-    for label,a,b in [("imitation",obs[0],boot[0]),("expert",obs[1],boot[1]),("difference",obs[0]-obs[1],boot[0]-boot[1])]:
+    results=[("imitation",obs[0],boot[0]),("expert",obs[1],boot[1]),("difference",obs[0]-obs[1],boot[0]-boot[1])]
+    if paired:
+        out["ppo4096_games"]=2*n
+        results.extend([("ppo4096",obs[2],boot[2]),
+                        ("ppo_minus_imitation",obs[2]-obs[0],boot[2]-boot[0]),
+                        ("ppo_minus_expert",obs[2]-obs[1],boot[2]-boot[1])])
+    for label,a,b in results:
         out[label]={col:[float(v) for v in (a[i],*np.quantile(b[:,i],[.025,.975]))]
                     for i,col in enumerate(["rare_fraction","loss_within_2s_if_rare","loss_within_2s_if_common","below_edge_moving_out"])}
-        if label!="difference":
+        if label in ("imitation","expert","ppo4096"):
             d=b[:,1]-b[:,2]
             out[label]["rare_minus_common_loss_risk"]=[float(a[1]-a[2]),*map(float,np.quantile(d,[.025,.975]))]
         if any(k[0]!="smallbrawlhaven" for k in keys):
@@ -205,9 +223,7 @@ def main():
                 key=(stage,level,v)
                 ref=list(pool.map(sample,index[key,"train"][:40]))
                 assert all(z["key"]==key for z in ref)
-                prob=np.mean([z["bins"]/z["bins"].sum() for z in ref],axis=0)
-                ordered=np.sort(prob); threshold=ordered[min(np.searchsorted(np.cumsum(ordered),.05),len(ordered)-1)]
-                rare=prob<=threshold
+                rare,threshold=rare_bins(ref)
                 train_ids.extend((z["name"],stage,level,v) for z in ref)
                 for arm,items,names,target in [("expert",index[key,"test"],None,expert),("imitation",[s[v] for _,s in fixtures],[name for name,_ in fixtures],by_slot)]:
                     values=[]
