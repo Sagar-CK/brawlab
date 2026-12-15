@@ -81,6 +81,7 @@ PREAMBLE = r"""\documentclass{article}
 \usepackage[utf8]{inputenc}
 \usepackage{amsmath,amssymb}
 \usepackage{pgfplots}
+\usetikzlibrary{arrows.meta}
 \usepgfplotslibrary{groupplots}
 \pgfplotsset{compat=1.18}
 \usepackage[active,tightpage]{preview}
@@ -746,7 +747,45 @@ def coverage():
     ))
 
 
+def coverage_ppo():
+    review = json.loads((COVERAGE_DIR / "ppo4096-review.json").read_text())
+    rows = [(LEVELS[k], review["by_difficulty"][k]) for k in LEVELS if k != "1"]
+    rows.append(("Overall", review["overall"]))
+    ys = [7.4, 6.4, 5.4, 4.4, 3.4, 2.4, 1]
+    measures = (
+        (r"(a) Active time\\in rare states", "rare_fraction", 16),
+        (r"(b) Life lost within 2 s\\from rare states", "loss_within_2s_if_rare", 16),
+        (r"(c) Life lost within 2 s\\from other states", "loss_within_2s_if_common", 4),
+    )
+    panels = []
+    for i, (title, metric, limit) in enumerate(measures):
+        def values(arm):
+            return [100 * row[arm][metric][0] for _, row in rows]
+
+        im, ppo, expert = values("imitation"), values("ppo4096"), values("expert")
+        if max(im + ppo + expert) > limit:
+            raise ValueError(f"Values out of range for {metric}")
+        # Separate the two series vertically so both are visible even when the rates coincide.
+        spans = " (nan,nan) ".join(
+            f"({num(x)},{num(y+.16)})({num(z)},{num(y-.16)})"
+            for x, z, y in zip(im, ppo, ys, strict=True)
+        )
+        panels.append(axis(
+            i * 1.62, 1.34, tall(ys, .208),
+            [*row_options([name for name, _ in rows], ys, i == 0), "title style={align=left}", f"title={{{title}}}",
+             *span("x", -.055 * limit, 1.05 * limit), *ticks("x", [0, limit/2, limit],
+             [r"$0\%$", fr"{limit//2}\%", fr"{limit}\%"])],
+            [f"\\draw[black!25] (axis cs:0,1.7) -- (axis cs:{limit},1.7);",
+             f"\\addplot[link, line width=1.5pt] coordinates {{{spans}}};",
+             points("ref, forget plot", zip(expert, ys)),
+             points("imi, forget plot", zip(im, [y + .16 for y in ys])),
+             points("ppo, forget plot", zip(ppo, [y - .16 for y in ys]))],
+        ))
+    return "\n".join(panels)
+
+
 def figures(games):
+    yield "playing", None  # Hand-drawn TikZ source.
     tests = test_games(games)
     yield "ladder", ladder(games, tests)
     yield "progress", progress(games)
@@ -754,6 +793,7 @@ def figures(games):
         "Weapon pickups", "\\% of weapon visits", (-6, 76), (0, 35, 70), pickups))
     yield "imitation-loss", loss()
     yield "state-coverage", coverage()
+    yield "state-coverage-ppo", coverage_ppo()
     yield "scores-bots", scores_bots(games)
     yield "measures-bots", measures_bots(games)
     yield "scores-stages", scores_stages(games)
@@ -797,8 +837,11 @@ def main():
     for name, drawing in figures(games):
         if only and name not in only:
             continue
-        picture = "\\begin{tikzpicture}\n" + drawing + "\n\\end{tikzpicture}\n"
-        (source / f"{name}.tex").write_text(picture)
+        if drawing is None:
+            picture = (source / f"{name}.tex").read_text()
+        else:
+            picture = "\\begin{tikzpicture}\n" + drawing + "\n\\end{tikzpicture}\n"
+            (source / f"{name}.tex").write_text(picture)
         (build / f"{name}.tex").write_text(PREAMBLE + picture + "\\end{document}\n")
         done = subprocess.run(["tectonic", "-X", "compile", f"{name}.tex"], cwd=build, capture_output=True, text=True)
         if done.returncode:

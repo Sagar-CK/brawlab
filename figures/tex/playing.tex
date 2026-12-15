@@ -1,0 +1,80 @@
+% Figure 1(b). Inside the existing figure, use \input{figures/playing.tex}.
+% Requires TikZ with the arrows.meta library.
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,inner sep=0pt,
+  block/.style={rounded corners=3bp,line width=.7bp},
+  flowarrow/.style={draw=black!64,line width=.7bp,-{Stealth[length=4.1bp,width=3.3bp]}}]
+  \definecolor{player}{HTML}{204DA2}
+  \definecolor{rival}{HTML}{C44F12}
+  \node[anchor=west] at (0,94) {(b) Playing: The network chooses buttons every 16 ms of game time.};
+  \draw[block,draw=black!50,fill=black!2] (0,22) rectangle (86,75);
+  \draw[block,draw=player,fill=player!6] (113,22) rectangle (199,75);
+  \draw[block,draw=player,fill=player!6] (226,22) rectangle (292,75);
+  \draw[block,draw=rival,fill=rival!6] (319,22) rectangle (395,75);
+  \foreach \a/\b in {86/112.5,199/225.5,292/318.5}
+    \draw[flowarrow] (\a,48.5) -- (\b,48.5);
+  \node[font=\footnotesize\bfseries] at (43,68.5) {Game state};
+  % Two original silhouettes. All shapes are vector paths, including the raised platform.
+  \begin{scope}[shift={(43,28)}]
+    \fill[black!70] (-32,0) -- (24,0) -- (22,-1.6) -- (-30,-1.6) -- cycle;
+    \fill[black!70] (6,10.5) -- (32,10.5) -- (30.5,9.2) -- (7.5,9.2) -- cycle;
+    \fill[black!50] (0,1) -- (2.2,3.2) -- (0,5.4) -- (-2.2,3.2) -- cycle;
+    % Blue fighter stepping forward, one hand extended and the other guarding.
+    \begin{scope}[shift={(-17,0)},x=.259bp,y=.259bp]
+      \fill[player!78!black] (-9,42) -- (6,33) -- (-18,14) -- (-26,8) -- (-20,3) -- (-21,0)
+        -- (-46,0) -- (-43,8) -- (-35,11) -- (-28,24) -- (-21,27) -- cycle;
+      \fill[player] (-12,46) -- (5,46) -- (25,36) -- (28,11) -- (39,5) -- (40,0)
+        -- (15,0) -- (15,7) -- (18,13) -- (13,26) -- (-5,30) -- (-15,34) -- cycle;
+      \fill[player] (-14,43) -- (-10,56) -- (-14,65) .. controls (-10,74) and (2,73) .. (9,71)
+        -- (17,65) -- (13,54) -- (6,46) -- (9,39) -- cycle;
+      \fill[player] (8,70) -- (19,64) -- (35,69) -- (40,60) -- (20,52) -- (9,55) -- cycle;
+      \fill[player!82!black] (34,70) -- (38,78) -- (48,79) -- (53,72) -- (50,62)
+        -- (40,59) -- cycle;
+      \fill[player] (-10,70) -- (-19,66) -- (-29,48) -- (-23,42) -- (-11,45)
+        -- (2,57) -- (-4,63) -- (-16,56) -- cycle;
+      \fill[player!78!black] (-6,66) -- (3,70) -- (10,65) -- (9,56) -- (1,52) -- (-6,56) -- cycle;
+      \fill[player] (-2,72) -- (-5,82) -- (-2,91) -- (10,94) -- (18,87) -- (18,80)
+        -- (21,77) -- (17,75) -- (15,69) -- (9,69) -- (7,65) -- cycle;
+      \fill[player!73!black] (-4,79) -- (-13,86) -- (-7,86) -- (-12,95) -- (1,92)
+        -- (-1,99) -- (15,94) -- (22,87) -- (10,86) -- (4,80) -- cycle;
+      \fill[player!75] (-3,82) .. controls (-19,89) and (-24,73) .. (-43,81)
+        .. controls (-34,68) and (-21,73) .. (-12,76) -- (-26,67) -- (-17,68) -- (-3,78) -- cycle;
+      \fill[white] (8,82) -- (18,81) -- (12,78) -- cycle;
+      \fill[white] (-13,46) -- (7,43) -- (8,40) -- (-14,43) -- cycle;
+      \fill[white] (32,68) -- (35,69) -- (40,60) -- (37,59) -- cycle;
+      \fill[white] (-8,60) -- (-5,62) -- (2,54) -- (-1,52) -- cycle;
+    \end{scope}
+    % Orange fighter crouched on the high ledge, hands up.
+    \begin{scope}[shift={(19,10.5)},x=-.233bp,y=.233bp]
+      \fill[rival!78!black] (-12,43) -- (2,33) -- (-18,18) -- (-29,10) -- (-23,4)
+        -- (-22,0) -- (-46,0) -- (-44,8) -- (-36,11) -- (-28,29) -- cycle;
+      \fill[rival] (-15,42) -- (0,44) -- (26,38) -- (29,32) -- (22,12)
+        -- (24,8) -- (36,4) -- (37,0) -- (11,0) -- (10,6) -- (14,11) -- (13,25)
+        -- (-3,25) -- (-18,34) -- cycle;
+      \fill[rival] (-15,39) -- (-10,56) -- (-16,65) .. controls (-8,77) and (10,75) .. (14,63)
+        -- (11,51) -- (4,42) -- (6,37) -- cycle;
+      \fill[rival] (7,68) -- (22,54) -- (30,68) -- (40,62) -- (29,43)
+        -- (20,41) -- (7,50) -- cycle;
+      \fill[rival!78!black] (27,69) -- (28,79) -- (39,81) -- (45,74) -- (41,64)
+        -- (37,61) -- cycle;
+      \fill[rival] (-12,70) -- (-23,63) -- (-25,44) -- (-17,42) -- (1,55) -- (-5,65)
+        -- (-13,58) -- cycle;
+      \fill[rival!75!black] (-6,66) -- (-2,73) -- (10,72) -- (14,62) -- (9,55) -- (0,54) -- cycle;
+      \fill[rival] (-4,70) -- (-7,80) -- (-1,90) -- (13,90) -- (18,84) -- (17,78)
+        -- (20,75) -- (16,73) -- (14,67) -- (5,68) -- (1,64) -- cycle;
+      \fill[rival!78!black] (-7,74) -- (-10,85) -- (-3,94) -- (12,94) -- (21,87)
+        -- (16,83) -- (4,85) -- (1,76) -- cycle;
+      \fill[rival!78!black] (-6,89) circle[radius=8];
+      \fill[rival] (-9,89) .. controls (-24,95) and (-35,85) .. (-42,71)
+        .. controls (-26,81) and (-24,70) .. (-9,87) -- cycle;
+      \fill[white] (8,81) -- (17,80) -- (11,77) -- cycle;
+      \fill[white] (28,66) -- (30,69) -- (40,62) -- (38,59) -- cycle;
+      \fill[white] (-8,62) -- (-5,65) -- (2,55) -- (-1,53) -- cycle;
+      \fill[white] (-14,45) -- (5,42) -- (5,39) -- (-15,42) -- cycle;
+    \end{scope}
+  \end{scope}
+  \node[align=center] at (156,48.5) {\textbf{Entity encoder}\\summarizes the\\current game state};
+  \node[align=center] at (259,48.5) {\textbf{Transformer}\\reads the last\\32 ticks ($\approx$0.5 s)};
+  \node[align=center] at (357,48.5) {\textbf{Next buttons}\\one of 1,024\\combinations};
+  \draw[flowarrow,rounded corners=4bp] (357,21.7) -- (357,0) -- (43,0) -- (43,21.7);
+  \node[fill=white,inner xsep=4bp] at (200,0) {Brawlhalla applies the buttons and advances one tick};
+\end{tikzpicture}
