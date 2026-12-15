@@ -4,7 +4,7 @@ How far can a fighting-game agent get by copying an expert, and what does it gai
 
 ![A Brawlhalla match beside the recorded positions of Petra, Lin Fei, the platforms, and a weapon pickup](figures/game-state/game-state.png)
 
-**Figure 1. Recorded game state, 31 seconds into a match.** Arrows trace half a second of recorded movement behind each fighter; the dashed ring marks the 100-unit pickup radius. Every 16 milliseconds the **policy**, a neural network that chooses buttons from the last 32 ticks of game state, reads both fighters' positions, velocities, damage, lives, weapons, and recent buttons alongside loose items and stage geometry, and samples one of the 1,024 combinations of the ten game buttons.
+**Figure 1. Recorded game state, 31 seconds into a match.** Arrows trace half a second of recorded movement behind each fighter; the dashed ring marks the 100-unit pickup radius. Every 16 milliseconds the **policy**, a neural network that chooses buttons from the last 32 ticks of game state, reads both fighters' positions, velocities, damage, lives, weapons, and recent buttons alongside loose items and stage geometry, and samples one of the 1,024 combinations of the ten game buttons. [Figure 1(b) in the paper](figures/pdf/playing.pdf)
 
 We built an offline environment that exposes the game state every 16 milliseconds and waits for the policy to choose its buttons. We recorded [36,007 games](experiments/size-pilot-20261115/data-summary.json) pairing each state with the buttons pressed by Chosen, the strongest built-in bot.
 
@@ -63,13 +63,19 @@ Each PPO iteration played eight new games (one setup each against Medium, Hard, 
 
 Net damage moved before match points: by 128 training games, net damage on the 70 development games had already risen by +44.1 per game (95% CI +13.6 to +75.2), while development wins against the three hardest bots climbed from 0 at imitation to 27 of 30 at 2,048 games and plateaued at 28 and 27 at 3,072 and 4,096 games. On 50 additional fresh setups against Chosen (100 games), PPO 4,096 went 89–0–11 against 84–2–14 for PPO 2,048, taking 83.2 less damage per game (95% CI −111.9 to −54.6) and finishing 40.3 seconds faster (−52.3 to −29.2). [Fresh Chosen games](figures/data/chosen-followup.csv)
 
+![Active time in rare demonstration states and two-second life-loss rates for imitation, PPO 4,096, and held-out Chosen demonstrations](figures/png/state-coverage-ppo.png)
+
+**Figure 5. Rare-state exposure and two-second life-loss rates after PPO.** Open circles mark imitation, blue dots mark PPO 4,096, and vertical ticks mark held-out Chosen demonstrations across the same 524 matched test games (262 setups) and fixed training bins as Figure 3. Panel (c) uses a shorter horizontal scale (0% to 4%). [Figure 6 in the paper](figures/pdf/state-coverage-ppo.pdf) · [PPO state-coverage script](experiments/imitation-state-coverage-20261205/ppo_coverage.py) · [PPO summary](analysis/results/state-coverage/ppo4096-review.json) · [Protocol](analysis/results/state-coverage/protocol.md)
+
+Using the same 5,440 training games to define rare states, PPO 4,096 lowered active time in rare states from 10.5% to 7.1% across the 524 paired games (change −3.4 percentage points, paired 95% CI −3.8 to −3.0) and from 13.0% to 6.5% across the 300 games against Hard, Extreme, and Chosen (−6.5 points, −7.0 to −6.1), while rising from 5.5% to 8.3% against Weak (+2.8 points, +1.5 to +4.1). Two-second life-loss rates fell from 11.4% to 6.1% after rare states (−5.3 points, −6.2 to −4.4) and from 1.9% to 0.5% after other states (−1.4 points, −1.5 to −1.3). Because the two policies can reach different situations within the same bin, these paired comparisons do not isolate recovery from identical positions or establish what caused the extra wins.
+
 ## Self-play
 
 Because PPO 4,096 already won 677 of 700 test games against the built-in bots, we first ran two rounds of 256 self-play games (32 iterations each) using the same PPO settings and imitation KL anchor. Round 1 trained against frozen PPO 4,096 to produce **self-play 256**; round 2 trained against frozen self-play 256 to produce **self-play 512**. [Self-play 256 runner](experiments/ppo4096-followup-20261202/selfplay.py) · [Self-play 512 runner](experiments/selfplay-512-20261204/continue.py)
 
 ![Self-play direct matches against predecessors and outcomes on the 700 test games, Chosen, and Dummy](figures/png/selfplay-test-games.png)
 
-**Figure 5. Self-play progress.** Panel (a) shows 100 fresh head-to-head games (50 setups from both slots) against the frozen predecessor with paired 95% CIs. Panels (b–d) compare the three policies on the 700 test games and the 100-game Chosen and Dummy subsets.
+**Figure 6. Self-play progress.** Panel (a) shows 100 fresh head-to-head games (50 setups from both slots) against the frozen predecessor with paired 95% CIs. Panels (b–d) compare the three policies on the 700 test games and the 100-game Chosen and Dummy subsets.
 
 In two matches of 100 fresh games each, self-play 256 beat PPO 4,096 66–0–34 (95% CI 56 to 75), and self-play 512 beat self-play 256 61–0–39 (52 to 70). Against the built-in bots, test points remained near the ceiling (682.5, 680.5, and 684.0) while margins widened: net damage rose by +25 (95% CI +14 to +37) and +21 (+11 to +31) over PPO 4,096, and stock lead rose by +0.07 (+0.004 to +0.14) and +0.09 (+0.03 to +0.16). [Replay archive and self-play tables](analysis/results/replay-metrics/README.md)
 
@@ -81,7 +87,7 @@ PPO concentrated on a smaller set of attacks and picked up weapons more reliably
 
 ![Attack-type shares on the 700 test games for imitation, PPO 4,096, and the Chosen reference](figures/png/attack-mix.png)
 
-**Figure 6. Attack distribution on the 700 test games.** PPO 4,096 shifts sharply toward neutral light, side light, side air, and ground pound while rarely using signatures or down air.
+**Figure 7. Attack distribution on the 700 test games.** PPO 4,096 shifts sharply toward neutral light, side light, side air, and ground pound while rarely using signatures or down air.
 
 Two weaknesses persisted through self-play:
 
@@ -94,18 +100,19 @@ Two weaknesses persisted through self-play:
 | --- | --- |
 | [brawl_lab/](brawl_lab/) | Policy architecture (`state_v6.py`, `state_v5.py`), imitation training (`train_v6.py`, `v6_data.py`), PPO (`ppo_core.py`, `ppo_v6.py`, `ppo_pilot.py`), arena server (`state_play.py`, `state_play_cpu.py`), and replay metrics (`replay_metrics.py`, `fight_events.py`) |
 | [analysis/](analysis/) | Statistical evaluation tools (`paired_model_gaps.py`, `win_rate_ranges.py`, `game_rates.py`, `play_style.py`), replay archive builders (`replay_*.py`), and published tables under [analysis/results/](analysis/results/) |
-| [figures/](figures/) | Paper figure builder ([build.py](figures/build.py)), pgfplots sources ([tex/](figures/tex/)), compiled vector PDFs ([pdf/](figures/pdf/)), README PNGs ([png/](figures/png/)), and the game-state schematic ([game-state/](figures/game-state/)) |
+| [figures/](figures/) | Paper figure builder ([build.py](figures/build.py)), TikZ and pgfplots sources ([tex/](figures/tex/)), compiled vector PDFs ([pdf/](figures/pdf/)), README PNGs ([png/](figures/png/)), and the game-state schematic ([game-state/](figures/game-state/)) |
 | [experiments/](experiments/) | Frozen evaluation schedules (`size-pilot-20261115/`) and study runners for imitation variants, PPO through 4,096, [self-play through 1,024](experiments/selfplay-1024/README.md), the six-policy bank, and rare-state coverage |
 | [cloud/](cloud/) | Modal GPU launchers for imitation variants and PPO training |
 | [tests/](tests/) | Offline unit tests for v6 models, PPO primitives, replay metrics, and published result checks |
 
-The following commands check the original 4,200 scores, the 1,000 self-play extension games and the rare-state comparisons, then rebuild the figures from the included tables.
+The following commands check the original 4,200 scores, the 1,000 self-play extension games, and both rare-state comparisons, then rebuild the figures from the included tables.
 
 ```sh
 uv run pytest
 PYTHONPATH=. uv run python experiments/checkpoint-bank-20261205/verify_scores.py
 uv run python -m analysis.selfplay_1024
 uv run python experiments/imitation-state-coverage-20261205/coverage.py --verify
+uv run python experiments/imitation-state-coverage-20261205/ppo_coverage.py --verify
 uv run --no-project --with numpy --with pymupdf python figures/build.py --png
 uv run --no-project --with matplotlib --with numpy python figures/game-state/plot.py
 uv run --no-project --with numpy --with matplotlib python -m analysis.replay_figures
