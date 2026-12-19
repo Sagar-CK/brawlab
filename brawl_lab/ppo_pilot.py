@@ -1,4 +1,4 @@
-"""PPO on fresh Boat games with a fixed ordinary-imitation reference."""
+"""PPO on fresh Boat games with an optional fixed imitation reference."""
 from pathlib import Path
 import json
 import math
@@ -28,13 +28,19 @@ def train_round(settings, n, parent, baseline, rollouts, output, previous_optimi
     fixture_key = lambda r: (r["setup_id"], r["policy_slot"])
     entries = sorted(settings["train_rounds"][n-1], key=fixture_key)
     metas = sorted(manifest["games"], key=lambda m: fixture_key(m["fixture"]))
+    beta = settings["reference_kl_coefficient"]
+    if not math.isfinite(beta) or beta < 0:
+        raise ValueError("invalid reference KL coefficient")
     if ([m["fixture"] for m in metas] != entries or digest(parent) != manifest["behavior_sha256"]
-            or digest(baseline) != settings["parent_sha256"]):
+            or (n == 1 and manifest["behavior_sha256"] != settings["parent_sha256"])
+            or (beta and (baseline is None or digest(baseline) != settings["parent_sha256"]))):
         raise ValueError("incorrect fixtures, behavior checkpoint, or reference")
     c = torch.load(parent, map_location="cpu", weights_only=True)
     policy = state_v6.load_checkpoint(c).to(device)
-    reference = policy if n == 1 else state_v6.load_checkpoint(torch.load(
-        baseline, map_location="cpu", weights_only=True)).to(device)
+    reference = None
+    if beta:
+        reference = policy if n == 1 else state_v6.load_checkpoint(torch.load(
+            baseline, map_location="cpu", weights_only=True)).to(device)
     if n > 1 and c["ppo"]["round"] != n-1:
         raise ValueError("round does not follow its behavior checkpoint")
     actor_opt = torch.optim.AdamW(policy.parameters(), lr=settings["learning_rate"], weight_decay=0)
@@ -60,8 +66,9 @@ def train_round(settings, n, parent, baseline, rollouts, output, previous_optimi
             h, lp = replay(policy, g, device)
             parity.append(validate_probabilities(lp, g.old_logp))
             features.append(h)
-            href = h if reference is policy else replay(reference, g, device)[0]
-            references.append(first_logits(reference, href[:-1]).log_softmax(-1))
+            if reference is not None:
+                href = h if reference is policy else replay(reference, g, device)[0]
+                references.append(first_logits(reference, href[:-1]).log_softmax(-1))
             v = critic(h).cpu().numpy()
             bootstrap = 0.0 if g.terminal else float(v[-1])
             targets.append(generalized_advantages(g.rewards, v[:-1], .995, .95, bootstrap)[1])
@@ -108,10 +115,13 @@ def train_round(settings, n, parent, baseline, rollouts, output, previous_optimi
                 lp = logdist.gather(1, g.actions[a:b,None]).squeeze(1)
                 objective, stat = clipped_policy_loss(lp, g.old_logp[a:b], (advantages[i][a:b]-mean)/sd,
                     torch.ones_like(lp, dtype=torch.bool), .2)
-                ref_kl = F.kl_div(references[i][a:b], logdist, reduction="batchmean", log_target=True)
+                ref_kl = metrics.new_zeros(())
+                if beta:
+                    ref_kl = F.kl_div(references[i][a:b], logdist, reduction="batchmean", log_target=True)
+                    objective = objective + beta * ref_kl
                 frac = (b-a)/count
                 metrics += frac*torch.stack([stat["approx_kl"], stat["clip_fraction"], ref_kl.detach()])
-                ((objective + settings["reference_kl_coefficient"]*ref_kl)*frac).backward()
+                (objective*frac).backward()
             kl, fraction, ref_kl = metrics.tolist()
             if not all(map(math.isfinite, (kl,fraction,ref_kl))): raise ValueError("nonfinite PPO metric")
             if kl > settings["behavior_kl_stop"]:
@@ -121,7 +131,7 @@ def train_round(settings, n, parent, baseline, rollouts, output, previous_optimi
             actor_opt.step()
             updates += 1
             row = dict(round=n, epoch=epoch, update=updates, gradient_norm=norm, behavior_kl=kl,
-                       reference_kl=ref_kl, clipped_fraction=fraction, minibatch_actions=count)
+                       reference_kl=ref_kl if beta else None, clipped_fraction=fraction, minibatch_actions=count)
             history.append(row)
             if updates == 1 or updates % 8 == 0: record(row)
             if updates >= limit: break
@@ -142,7 +152,7 @@ def train_round(settings, n, parent, baseline, rollouts, output, previous_optimi
     step = c["step"] + updates
     checkpoint = {k:c[k] for k in ("format","config","vocab","assets","input_precision")}
     checkpoint.update(model=params, step=step, ppo=dict(round=n,parent_sha256=manifest["behavior_sha256"],
-                      reference_sha256=settings["parent_sha256"],critic=critic.cpu().state_dict()))
+                      reference_sha256=settings["parent_sha256"] if beta else None,critic=critic.cpu().state_dict()))
     torch.save(checkpoint, output/"policy.tmp")
     (output/"policy.tmp").replace(output/"policy.pt")
     weight_sha = digest(output/"policy.pt")

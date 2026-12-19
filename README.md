@@ -69,6 +69,10 @@ Net damage moved before match points: by 128 training games, net damage on the 7
 
 Using the same 5,440 training games to define rare states, PPO 4,096 lowered active time in rare states from 10.5% to 7.1% across the 524 paired games (change −3.4 percentage points, paired 95% CI −3.8 to −3.0) and from 13.0% to 6.5% across the 300 games against Hard, Extreme, and Chosen (−6.5 points, −7.0 to −6.1), while rising from 5.5% to 8.3% against Weak (+2.8 points, +1.5 to +4.1). Two-second life-loss rates fell from 11.4% to 6.1% after rare states (−5.3 points, −6.2 to −4.4) and from 1.9% to 0.5% after other states (−1.4 points, −1.5 to −1.3). Because the two policies can reach different situations within the same bin, these paired comparisons do not isolate recovery from identical positions or establish what caused the extra wins.
 
+### How did imitation help?
+
+We ran PPO twice more without the penalty for moving away from the imitation policy. After 4,096 training games, PPO won 666 of 700 test games starting from imitation and 12 starting from scratch. With twice as many training games, PPO from scratch won 15. In these runs, learning by imitation first mattered more than keeping the penalty during PPO. [Control runs and results](experiments/ppo-controls-20261216/README.md) · [Game scores](analysis/results/ppo-controls/matches.csv)
+
 ## Self-play
 
 Because PPO 4,096 already won 677 of 700 test games against the built-in bots, we first ran two rounds of 256 self-play games (32 iterations each) using the same PPO settings and imitation KL anchor. Round 1 trained against frozen PPO 4,096 to produce **self-play 256**; round 2 trained against frozen self-play 256 to produce **self-play 512**. [Self-play 256 runner](experiments/ppo4096-followup-20261202/selfplay.py) · [Self-play 512 runner](experiments/selfplay-512-20261204/continue.py)
@@ -101,15 +105,16 @@ Two weaknesses persisted through self-play:
 | [brawl_lab/](brawl_lab/) | Policy architecture (`state_v6.py`, `state_v5.py`), imitation training (`train_v6.py`, `v6_data.py`), PPO (`ppo_core.py`, `ppo_v6.py`, `ppo_pilot.py`), arena server (`state_play.py`, `state_play_cpu.py`), and replay metrics (`replay_metrics.py`, `fight_events.py`) |
 | [analysis/](analysis/) | Statistical evaluation tools (`paired_model_gaps.py`, `win_rate_ranges.py`, `game_rates.py`, `play_style.py`), replay archive builders (`replay_*.py`), and published tables under [analysis/results/](analysis/results/) |
 | [figures/](figures/) | Paper figure builder ([build.py](figures/build.py)), TikZ and pgfplots sources ([tex/](figures/tex/)), compiled vector PDFs ([pdf/](figures/pdf/)), README PNGs ([png/](figures/png/)), and the game-state schematic ([game-state/](figures/game-state/)) |
-| [experiments/](experiments/) | Frozen evaluation schedules (`size-pilot-20261115/`) and study runners for imitation variants, PPO through 4,096, [self-play through 1,024](experiments/selfplay-1024/README.md), the six-policy bank, and rare-state coverage |
+| [experiments/](experiments/) | Frozen evaluation schedules (`size-pilot-20261115/`) and study runners for imitation variants, PPO through 4,096, [PPO controls](experiments/ppo-controls-20261216/README.md), [self-play through 1,024](experiments/selfplay-1024/README.md), the six-policy bank, and rare-state coverage |
 | [cloud/](cloud/) | Modal GPU launchers for imitation variants and PPO training |
 | [tests/](tests/) | Offline unit tests for v6 models, PPO primitives, replay metrics, and published result checks |
 
-The following commands check the original 4,200 scores, the 1,000 self-play extension games, and both rare-state comparisons, then rebuild the figures from the included tables.
+The following commands check the original 4,200 scores, the 3,430 PPO control scores, the 1,000 self-play extension games, and both rare-state comparisons, then rebuild the figures from the included tables.
 
 ```sh
 uv run pytest
 PYTHONPATH=. uv run python experiments/checkpoint-bank-20261205/verify_scores.py
+uv run python experiments/ppo-controls-20261216/results.py
 uv run python -m analysis.selfplay_1024
 uv run python experiments/imitation-state-coverage-20261205/coverage.py --verify
 uv run python experiments/imitation-state-coverage-20261205/ppo_coverage.py --verify

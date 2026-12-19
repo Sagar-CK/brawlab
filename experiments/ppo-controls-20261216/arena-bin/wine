@@ -1,0 +1,72 @@
+#!/usr/bin/python3 -I
+"""Limit concurrent game processes without changing the runner's lane assignments."""
+import fcntl
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+
+def acquire(directory, limit):
+    # Queue at one lock so a rolling evaluation cannot keep jumping ahead of a waiter.
+    directory.mkdir(mode=0o700, exist_ok=True)
+    with (directory / "queue").open("a") as queue:
+        fcntl.flock(queue, fcntl.LOCK_EX)
+        while True:
+            for index in range(limit):
+                slot = (directory / str(index)).open("a")
+                try:
+                    fcntl.flock(slot, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                except BlockingIOError:
+                    slot.close()
+                else:
+                    return slot
+            time.sleep(0.2)
+
+
+def check_boot(log, fd, lane):
+    """Use the runner's normal cleanup if Wine is waiting for a debugger before boot."""
+    try:
+        area = log.parent
+        if (log.name != "game.log" or area.name != lane or not os.path.samefile(log, fd)
+                or time.time() - log.stat().st_mtime < 30):
+            return
+        with log.open("rb") as stream:
+            crashed = any(line.startswith(b"wine: Unhandled page fault ") and
+                          b"starting debugger..." in line for line in stream.read(4096).splitlines())
+        if crashed and not (area / "status.json").exists() and not (area / "matches").exists():
+            # The training runner moves this lane, including STOP, into the failed trial.
+            with (area / "STOP").open("x") as marker:
+                marker.write("Wine page fault before game startup\n")
+    except OSError:
+        # If the log is unavailable, leave the existing runner deadline in charge.
+        return
+
+
+def main():
+    here = Path(__file__).resolve().parent
+    prefix, _, path = os.environ["PATH"].partition(os.pathsep)
+    limit = int(os.environ.pop("BRAWL_GAME_LIMIT"))
+    watch_boot = os.environ.pop("BRAWL_WATCH_TRAIN_BOOT", None) == "1"
+    if (prefix != str(here) or not path or limit not in (4, 6)
+            or sys.argv[1:] != ["./Brawlhalla.exe", "-forceoffline"]):
+        raise SystemExit("Unexpected offline arena launch")
+    os.environ["PATH"] = path
+    queued = time.monotonic()
+    with acquire(here.parent / ".arena-slots", limit) as slot:
+        print(f"arena slot={Path(slot.name).name} limit={limit} wait={time.monotonic()-queued:.2f}s",
+              flush=True)
+        # Keep the lock in this process. Wine may close inherited descriptors.
+        # Inherit the runner's process group so its normal cleanup stops both.
+        with subprocess.Popen(["wine", *sys.argv[1:]]) as child:
+            if watch_boot:
+                try:
+                    return child.wait(timeout=90)
+                except subprocess.TimeoutExpired:
+                    check_boot(Path("/proc/self/fd/1").resolve(), 1, Path.cwd().name)
+            return child.wait()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

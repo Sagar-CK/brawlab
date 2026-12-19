@@ -1,0 +1,17 @@
+[Unit]
+Description=Single-seed PPO control %i
+Requires=brawl-ppo-offline-steam.service
+After=brawl-ppo-offline-steam.service
+StartLimitIntervalSec=3600
+StartLimitBurst=4
+
+[Service]
+WorkingDirectory=%h/brawl-boat/ppo-controls-20261216
+Environment=PYTHONUNBUFFERED=1
+ExecCondition=/usr/bin/test ! -f %h/brawl-boat/ppo-controls-20261216/%i/finished
+ExecStart=%h/brawl-policy-env/bin/python %h/brawl-boat/ppo-controls-20261216/run.py %i run
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=default.target

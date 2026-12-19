@@ -1,0 +1,7 @@
+[Unit]
+Description=Check the PPO control %i training history
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/brawl-boat/ppo-controls-20261216
+ExecStart=%h/brawl-policy-env/bin/python %h/brawl-boat/ppo-controls-20261216/health.py %i
